@@ -105,9 +105,9 @@ export function ArticleESPrepararITVDiesel2026() {
           80 a 150&nbsp;EUR. Un cambio de linea trasera completa 400 a
           900&nbsp;EUR. El Escaneo Sonoro detecta las fugas por su firma
           acustica &mdash; vea{" "}
-          <Link href="/es/blog/control-preventivo-sonido-evitar-factura-cascada">
-            el control preventivo por el sonido
-          </Link>
+          
+          el control preventivo por el sonido
+          
           .
         </p>
 

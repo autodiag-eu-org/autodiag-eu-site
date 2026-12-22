@@ -12,6 +12,11 @@ export const routing = defineRouting({
   locales,
   defaultLocale: "fr",
   localePrefix: "as-needed",
+  // La langue est donnée par l'adresse seule : « / » = français, « /en », « /de »,
+  // « /es », « /pt » = autres langues. Pas de détection automatique (cookie ou
+  // langue du navigateur) : elle provoquait des redirections permanentes de « / »
+  // vers une autre langue, mémorisées par le navigateur (site ouvert en portugais).
+  localeDetection: false,
 });
 
 export const { Link, redirect, usePathname, useRouter } =

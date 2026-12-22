@@ -143,9 +143,9 @@ export function ArticleDECheckup5Punkte() {
           Die Sichtpruefung ist kein Einzelwerkzeug. Sie ist Teil einer
           Dreifaltigkeit: KI-Vision fuer aussen, Klang-Scan fuer die
           Geraeusche (siehe{" "}
-          <Link href="/de/blog/11-motorpannen-erkennbar-durch-klanganalyse">
-            11 Pannen, die am Klang erkennbar sind
-          </Link>
+          
+          11 Pannen, die am Klang erkennbar sind
+          
           ), OBD2-Scan fuer die Elektronik (siehe{" "}
           <Link href="/de/codes/p0171">
             Code P0171 und Mager-Gemisch-Codes

@@ -116,9 +116,9 @@ export function ArticleESEscanearVIN() {
           acabaron las idas y venidas al proveedor, los errores a
           30&nbsp;EUR de gastos de devolucion. Para el mantenimiento
           regular, lee tambien el articulo sobre el{" "}
-          <Link href="/es/blog/prevenir-rotura-motor-diagnostico-sonoro-preventivo">
-            diagnostico preventivo
-          </Link>
+          
+          diagnostico preventivo
+          
           .
         </p>
 

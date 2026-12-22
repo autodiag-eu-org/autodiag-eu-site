@@ -38,7 +38,7 @@ export function ArticleScanVIN() {
         category="Used Car Buying"
       >
         <p>
-          Seventeen characters. That is all you need to know a car's
+          Seventeen characters. That is all you need to know a car&apos;s
           entire story. The VIN (Vehicle Identification Number) is the
           true DNA of a vehicle: it encodes maker, plant, model year,
           engine type, bodywork, and each unit gets its own unique
@@ -65,7 +65,7 @@ export function ArticleScanVIN() {
         <p>
           The VIN is stamped or stickered in several places on a car.
           The most accessible is the lower portion of the windscreen on
-          the driver's side, visible from outside through the glass.
+          the driver&apos;s side, visible from outside through the glass.
           The etching is small, reflective, often partly obscured by
           dust. Vision AI handles that: it equalises exposure, removes
           reflections, and reads the 17 characters with built-in
@@ -115,9 +115,9 @@ export function ArticleScanVIN() {
           finds the right reference first time. No more round trips to
           the motor factor, no more 20 GBP restocking fees. See also
           our piece on{" "}
-          <Link href="/en/blog/prevent-engine-failure-preventive-sound-diagnosis">
-            preventive sound diagnosis
-          </Link>
+          
+          preventive sound diagnosis
+          
           .
         </p>
 

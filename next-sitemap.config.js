@@ -1,5 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 const dtcCodes = require('./data/dtc/dtc_codes.json');
+const unpublished = new Set(require('./data/blog-unpublished.json').posts);
 
 const SITE_URL = 'https://www.autodiag-eu.com';
 const locales = ['fr', 'en', 'de', 'es', 'pt'];
@@ -21,10 +22,10 @@ const staticPages = [
   '/codes',
   '/compatibilite',
   '/demo',
-  '/stethoscope',
   '/economies',
   '/controle-technique',
   '/quiz',
+  '/contact',
   '/garages',
   '/prix',
   '/comparaison',
@@ -178,7 +179,10 @@ const config = {
     }
 
     // Blog articles (per group with hreflang alternates)
-    for (const group of blogGroups) {
+    for (const fullGroup of blogGroups) {
+      // Articles retirés (data/blog-unpublished.json) : hors sitemap et hors hreflang.
+      const group = fullGroup.filter((e) => !unpublished.has(`${e.locale}/${e.slug}`));
+      if (group.length === 0) continue;
       const alternates = buildBlogAlternates(group);
       for (const entry of group) {
         paths.push({

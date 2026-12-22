@@ -117,9 +117,9 @@ export function ArticlePTScanearVIN() {
           a primeira. Acabaram-se as idas e voltas ao fornecedor, os
           erros a 30&nbsp;EUR de custos de devolucao. Para a
           manutencao regular, leia tambem o artigo sobre o{" "}
-          <Link href="/pt/blog/prevenir-avaria-motor-diagnostico-sonoro-preventivo">
-            diagnostico preventivo
-          </Link>
+          
+          diagnostico preventivo
+          
           .
         </p>
 

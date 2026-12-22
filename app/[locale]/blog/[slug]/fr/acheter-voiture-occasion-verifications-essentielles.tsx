@@ -113,19 +113,9 @@ export function ArticleAcheterOccasionVerifs() {
           avertissement serieux.
         </p>
 
-        <h2>Scan sonore : ce que le vendeur ne peut pas masquer</h2>
+        <h2>Scan sonore : un indice de plus</h2>
         <p>
-          Le scan sonore est impossible a manipuler. Meme si le vendeur
-          a efface tous les codes, l&apos;usure mecanique laisse sa
-          signature acoustique. Lancez un enregistrement de 30 secondes
-          moteur chaud au ralenti, puis un autre a 2500 tr/min. Le SVM
-          classe les anomalies. Une confiance superieure a 70% sur une
-          classe bearing, knock ou tick est un signal qui merite
-          discussion. Voir{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
-            les 11 pannes detectables par analyse sonore
-          </Link>
-          .
+          Meme si le vendeur a efface les codes defaut, l&apos;usure mecanique s&apos;entend souvent. Enregistrez 30 secondes moteur chaud au ralenti, puis 30 secondes a 2500 tr/min. Le scan sonore (fonction en beta) peut signaler un bruit anormal : c&apos;est une indication a faire confirmer par un mecanicien, pas un verdict.
         </p>
 
         <h2>Essai routier methodique</h2>

@@ -98,9 +98,9 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
           sechs Monaten reproduziert. Die Vision-KI macht die Verbindung
           automatisch und leitet Sie zur richtigen Massnahme. Sie koennen
           auch mit einem{" "}
-          <Link href="/de/blog/fahrwerksgeraeusch-ki-erkennt-stossdaempfer">
-            Fahrwerks-Klang-Scan
-          </Link>{" "}
+          
+          Fahrwerks-Klang-Scan
+          {" "}
           abgleichen.
         </p>
 

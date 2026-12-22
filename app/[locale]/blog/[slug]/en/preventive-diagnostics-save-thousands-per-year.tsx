@@ -40,7 +40,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
         <p>
           Nobody enjoys paying for an unexpected repair. A 1600 GBP
           quote on a Friday afternoon is exactly the moment you wonder
-          why you didn't see it coming. Most of the time, these big
+          why you didn&apos;t see it coming. Most of the time, these big
           bills are not fate. They are small faults left untreated
           until they destroyed something else. Preventive diagnostics
           has only one goal: break that cascade.
@@ -55,9 +55,9 @@ export function ArticlePreventiveDiagnosticsSavings() {
           costs 120 GBP. Caught late, it costs 800 GBP. The sound scan
           picks up the bearing noise signature at the 5% abnormal wear
           mark, long before you hear it. See{" "}
-          <Link href="/en/blog/worn-engine-bearing-ai-hears-what-you-cant">
-            the article on tired engine bearings
-          </Link>
+          
+          the article on tired engine bearings
+          
           .
         </p>
 
@@ -84,9 +84,9 @@ export function ArticlePreventiveDiagnosticsSavings() {
           between 450 and 1100 GBP. The sound scan identifies
           slackening or abnormal tension signatures before failure.
           See{" "}
-          <Link href="/en/blog/worn-timing-belt-detect-by-sound-before-it-snaps">
-            detect a worn timing belt by sound
-          </Link>
+          
+          detect a worn timing belt by sound
+          
           .
         </p>
 
@@ -106,7 +106,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
           A shock absorber leaking progressively stops damping. The
           tyre bounces instead of following the road, wear becomes
           uneven, discs heat more, the running gear ages faster.
-          Replace a pair of shocks: 250 to 450 GBP. Don't replace
+          Replace a pair of shocks: 250 to 450 GBP. Don&apos;t replace
           them: a pair of tyres at 350 GBP per year plus accelerated
           wear across the whole axle. The Drive Test accelerometer
           analysis measures the damping ratio zeta while rolling over
@@ -146,9 +146,9 @@ export function ArticlePreventiveDiagnosticsSavings() {
           fixed against the cost it would have reached without action.
           The health score, archived inside the app, makes that
           comparison visible and concrete. See{" "}
-          <Link href="/en/blog/vehicle-health-score-how-we-calculate-rating">
-            how the health score is calculated
-          </Link>
+          
+          how the health score is calculated
+          
           .
         </p>
 

@@ -40,7 +40,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
             </h2>
             <p>
               These Terms and Conditions (&ldquo;T&amp;Cs&rdquo;) govern the
-              contractual relationship between AutoDiag EU Sarl (registration in
+              contractual relationship between AutoDiag EU (registration in
               progress), Route du Jura 10, 2926 Boncourt, Switzerland
               (&ldquo;the Publisher&rdquo;) and any individual or legal entity
               wishing to subscribe to the Premium offer of the AutoDiag EU
@@ -70,7 +70,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
                 <strong className="text-white">Premium version:</strong> all
                 features without restriction — audio scans, PIDs, fault code
                 clearing, repair estimates, pre-MOT check for 5 countries, PDF
-                export, Drive Test without dongle, unlimited AI mechanic,
+                export, unlimited AI mechanic,
                 unlimited history
               </li>
             </ul>
@@ -300,7 +300,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
           </section>
 
           <p className="pt-4 text-sm text-secondary/60">
-            Last updated: 3 April 2026
+            Last updated: 22 December 2026
           </p>
         </div>
       </div>
@@ -321,7 +321,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
           <p>
             Les presentes conditions generales de vente (ci-apres
             &laquo; CGV &raquo;) regissent les relations contractuelles entre
-            AutoDiag EU Sarl (en cours de creation), Route du Jura 10, 2926
+            AutoDiag EU — exploité par Reda Kaouani (société pas encore immatriculée), Route du Jura 10, 2926
             Boncourt, Suisse (ci-apres &laquo; l&apos;Editeur &raquo;) et
             toute personne physique ou morale souhaitant souscrire a
             l&apos;offre Premium de l&apos;application AutoDiag EU (ci-apres
@@ -354,7 +354,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
               <strong className="text-white">Version Premium :</strong> toutes
               les fonctionnalites en illimite — scans audio, PIDs, effacement
               de codes, devis reparation, pre-controle technique 5 pays,
-              export PDF, Drive Test sans dongle, IA mecanicien illimitee,
+              export PDF, IA mecanicien illimitee,
               historique illimite
             </li>
           </ul>
@@ -576,7 +576,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
         </section>
 
         <p className="pt-4 text-sm text-secondary/60">
-          Derniere mise a jour : 3 avril 2026
+          Dernière mise à jour : 22 décembre 2026
         </p>
       </div>
     </div>

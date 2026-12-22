@@ -112,13 +112,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
 
         <h2>Klang-Scan: was der Verkaeufer nicht verbergen kann</h2>
         <p>
-          Der Klang-Scan laesst sich nicht manipulieren. Selbst wenn der
-          Verkaeufer alle Codes geloescht hat, hinterlaesst mechanischer
-          Verschleiss seine akustische Signatur. Starten Sie eine
-          30-Sekunden-Aufnahme warm im Leerlauf und eine weitere bei
-          2500&nbsp;U/min. Der SVM klassifiziert die Anomalien. Eine
-          Konfidenz ueber 70&nbsp;% auf einer Klasse Bearing, Knock oder
-          Tick ist ein Signal zur Diskussion.
+          Selbst wenn der Verkaeufer die Fehlercodes geloescht hat, ist mechanischer Verschleiss oft hoerbar. Nehmen Sie 30 Sekunden warm im Leerlauf und 30 Sekunden bei 2500&nbsp;U/min auf. Der Klang-Scan (Beta-Funktion) kann ein auffaelliges Geraeusch melden: ein Hinweis, den eine Werkstatt bestaetigen sollte, kein Urteil.
         </p>
 
         <h2>Methodische Probefahrt</h2>

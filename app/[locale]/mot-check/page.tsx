@@ -73,7 +73,7 @@ export default async function MOTCheckPage({ params }: MOTPageProps) {
 
       <div className="mb-10 text-center">
         <span className="mb-4 inline-block rounded-full bg-cyan/10 px-4 py-1.5 text-sm font-medium text-cyan">
-          UK Exclusive
+          For UK drivers
         </span>
         <h1 className="text-3xl font-bold sm:text-4xl lg:text-5xl">
           MOT Preparation{" "}

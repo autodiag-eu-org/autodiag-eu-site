@@ -108,9 +108,9 @@ export function ArticleOilWarningLight() {
           head gasket. A monthly level check prevents surprises.
           Sound scanning can detect some of these wears before they
           become visible. See{" "}
-          <Link href="/en/blog/11-engine-faults-detectable-by-sound-analysis">
-            the 11 engine faults detectable by sound
-          </Link>
+          
+          the 11 engine faults detectable by sound
+          
           .
         </p>
 
@@ -135,7 +135,7 @@ export function ArticleOilWarningLight() {
           test the bulbs. The red oil light goes out as soon as the
           engine runs. If it stays on more than 3 seconds after
           startup, treat it as an active warning and apply the
-          emergency procedure. Don't hesitate, don't wait, don't
+          emergency procedure. Don&apos;t hesitate, don&apos;t wait, don&apos;t
           drive to test.
         </p>
 

@@ -123,9 +123,9 @@ export function ArticlePTConsumoExcessivoCombustivel() {
           desgaste desigual, consumo em alta. Um rolamento muito cansado
           tambem produz resistencia ao rolamento. Pneus de neve deixados
           no verao sobem o consumo em 0,5 litros. Veja{" "}
-          <Link href="/pt/blog/ruido-rolamento-roda-antes-ipo">
-            detetar um ruido de rolamento
-          </Link>
+          
+          detetar um ruido de rolamento
+          
           .
         </p>
 

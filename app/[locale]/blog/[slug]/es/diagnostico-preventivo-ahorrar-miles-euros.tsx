@@ -57,9 +57,9 @@ export function ArticleESDiagnosticoPreventivo() {
           tiempo: 150&nbsp;EUR. Tarde: 900&nbsp;EUR. El Escaneo Sonoro
           capta la firma bearing noise desde el 5&nbsp;% de desgaste
           anormal. Vea{" "}
-          <Link href="/es/blog/ruido-rodamiento-rueda-antes-itv">
-            el articulo sobre rodamientos
-          </Link>
+          
+          el articulo sobre rodamientos
+          
           .
         </p>
 
@@ -140,9 +140,9 @@ export function ArticleESDiagnosticoPreventivo() {
           reparaciones hechas. Por eso muchos propietarios descuidan el
           diagnostico preventivo. La puntuacion de salud, historiada en
           la app, hace este comparativo visible y concreto. Vea{" "}
-          <Link href="/es/blog/puntuacion-salud-vehiculo-calculo-nota-100">
-            como se calcula la puntuacion de salud
-          </Link>
+          
+          como se calcula la puntuacion de salud
+          
           .
         </p>
 

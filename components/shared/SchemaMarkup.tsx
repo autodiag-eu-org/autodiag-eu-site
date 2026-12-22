@@ -1,3 +1,4 @@
+import { PLAY_STORE_URL, APP_PUBLISHED } from '@/lib/links';
 interface OrganizationSchema {
   '@context': 'https://schema.org';
   '@type': 'Organization';
@@ -117,9 +118,6 @@ interface SchemaMarkupProps {
 }
 
 const SITE_URL = 'https://www.autodiag-eu.com';
-const PLAY_STORE_URL =
-  process.env.NEXT_PUBLIC_PLAY_STORE_URL ??
-  'https://play.google.com/store/apps/details?id=com.autodiag.eu';
 
 const ORG_DESCRIPTIONS: Record<string, string> = {
   fr: 'Diagnostic automobile intelligent. Scan audio IA, lecture de codes de défaut OBD2, compatibilité 677 véhicules européens.',
@@ -136,7 +134,7 @@ export function buildOrganizationSchema(locale: string): OrganizationSchema {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'AutoDiag EU Sarl',
+    name: 'AutoDiag EU',
     url: 'https://www.autodiag-eu.com',
     logo: 'https://www.autodiag-eu.com/images/icon-192.png',
     description: ORG_DESCRIPTIONS[locale] ?? ORG_DESCRIPTIONS.en,
@@ -152,7 +150,7 @@ export function buildOrganizationSchema(locale: string): OrganizationSchema {
       '@type': 'Person',
       name: 'Reda Kaouani',
     },
-    sameAs: [PLAY_STORE_URL],
+    sameAs: APP_PUBLISHED ? [PLAY_STORE_URL] : [],
   };
 }
 
@@ -178,7 +176,7 @@ export function buildSoftwareApplicationSchema(
     description: ORG_DESCRIPTIONS[locale] ?? ORG_DESCRIPTIONS.en,
     operatingSystem: 'Android',
     applicationCategory: 'UtilitiesApplication',
-    url: PLAY_STORE_URL,
+    url: APP_PUBLISHED ? PLAY_STORE_URL : SITE_URL,
     image: `${SITE_URL}/images/icon-192.png`,
     offers: {
       '@type': 'Offer',
@@ -187,7 +185,7 @@ export function buildSoftwareApplicationSchema(
     },
     publisher: {
       '@type': 'Organization',
-      name: 'AutoDiag EU Sarl',
+      name: 'AutoDiag EU',
     },
   };
 }
@@ -206,7 +204,7 @@ export function buildWebSiteSchema(locale: string): WebSiteSchema {
     inLanguage: locale,
     publisher: {
       '@type': 'Organization',
-      name: 'AutoDiag EU Sarl',
+      name: 'AutoDiag EU',
     },
     potentialAction: {
       '@type': 'SearchAction',

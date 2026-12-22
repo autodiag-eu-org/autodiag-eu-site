@@ -96,7 +96,7 @@ export function ArticleBuyingUsedCarChecks() {
           tread looks fine.
         </p>
 
-        <h2>OBD2 scan: the ECU's honesty</h2>
+        <h2>OBD2 scan: the ECU&apos;s honesty</h2>
         <p>
           Plug in your ELM327 dongle and run a full scan. Three
           things to check. One: active and pending codes. Two: OBD2
@@ -109,18 +109,9 @@ export function ArticleBuyingUsedCarChecks() {
           serious warning.
         </p>
 
-        <h2>Sound scan: what the seller cannot hide</h2>
+        <h2>Sound scan: one more clue</h2>
         <p>
-          The sound scan is impossible to manipulate. Even if the
-          seller has cleared every code, mechanical wear leaves its
-          acoustic signature. Launch a 30-second recording at hot
-          idle, then another at 2500 RPM. The SVM classifies
-          anomalies. Confidence above 70% on a bearing, knock or
-          tick class is a signal worth discussing. See{" "}
-          <Link href="/en/blog/11-engine-faults-detectable-by-sound-analysis">
-            the 11 engine faults detectable by sound
-          </Link>
-          .
+          Even if the seller has cleared the fault codes, mechanical wear can often be heard. Record 30 seconds at hot idle, then 30 seconds at 2500 RPM. The sound scan (beta feature) can flag an abnormal noise: treat it as a clue to have checked by a mechanic, not a verdict.
         </p>
 
         <h2>Methodical test drive</h2>
@@ -129,14 +120,14 @@ export function ArticleBuyingUsedCarChecks() {
           from stationary, motorway, hard braking, tight cornering.
           Listen for suspicious noises, check that gears engage
           without jolts, that braking is firm and straight, that the
-          steering doesn't pull, that air-con cools quickly. Stop
+          steering doesn&apos;t pull, that air-con cools quickly. Stop
           the warm engine and restart: a labouring starter or smoke
           on startup are major red flags.
         </p>
 
         <h2>Checking the paperwork</h2>
         <p>
-          Original V5C in the seller's name, recent HPI check, valid
+          Original V5C in the seller&apos;s name, recent HPI check, valid
           MOT certificate, service book coherent with mileage,
           invoices for important repairs. On cars over 5 years old
           the timing job invoice is crucial. See also{" "}
@@ -150,7 +141,7 @@ export function ArticleBuyingUsedCarChecks() {
           repair quotes, remediation cost, vehicle depreciation. A
           serious seller accepts a documented negotiation. A seller
           who gets agitated over a 400 GBP quote is likely surprised
-          himself by what you found. Walk away if needed — there's
+          himself by what you found. Walk away if needed — there&apos;s
           always another advert.
         </p>
       </ArticleLayoutV2>

@@ -103,9 +103,9 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           kostet 80 bis 150&nbsp;EUR. Ein kompletter Hinterteiltausch 400 bis
           900&nbsp;EUR. Der Klang-Scan erkennt Leckagen an ihrer Signatur
           &mdash; siehe{" "}
-          <Link href="/de/blog/vorbeugende-klangpruefung-kaskadenrechnung-vermeiden">
-            die vorbeugende Klangpruefung
-          </Link>
+          
+          die vorbeugende Klangpruefung
+          
           .
         </p>
 

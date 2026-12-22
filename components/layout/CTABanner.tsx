@@ -3,13 +3,14 @@
 import { useState, useEffect } from 'react';
 import { useTranslations } from 'next-intl';
 import { motion, AnimatePresence } from 'framer-motion';
+import { DOWNLOAD_URL } from '@/lib/links';
 
 const STORAGE_KEY = 'cta-banner-dismissed';
 
 export default function CTABanner() {
   const t = useTranslations('cta');
   const [isVisible, setIsVisible] = useState(false);
-  const playStoreUrl = process.env.NEXT_PUBLIC_PLAY_STORE_URL || '#';
+  const playStoreUrl = DOWNLOAD_URL;
 
   useEffect(() => {
     try {

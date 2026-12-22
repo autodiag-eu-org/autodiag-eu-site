@@ -146,9 +146,9 @@ export function ArticleCheckup5Points() {
           Le checkup visuel n&apos;est pas un outil isole. Il fait partie
           d&apos;une triade : Vision IA pour l&apos;exterieur, scan sonore
           pour les bruits (voir{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
-            les 11 pannes detectables a l&apos;oreille
-          </Link>
+          
+          les 11 pannes detectables a l&apos;oreille
+          
           ), scan OBD2 pour l&apos;electronique (voir{" "}
           <Link href="/fr/codes/p0171">
             code P0171 et les codes de melange pauvre

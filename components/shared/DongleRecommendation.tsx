@@ -2,8 +2,13 @@
 
 import { motion } from "framer-motion";
 
-const AMAZON_UK_TAG = process.env.NEXT_PUBLIC_AMAZON_UK_TAG ?? "autodiageu-21";
-const AMAZON_UK_URL = `https://www.amazon.co.uk/s?k=Vgate+iCar+Pro+Bluetooth+OBD2&tag=${AMAZON_UK_TAG}`;
+// Identifiant Amazon Partenaires : seulement quand le compte AutoDiag EU existera
+// (variable NEXT_PUBLIC_AMAZON_UK_TAG). Sans lui, lien de recherche simple.
+const AMAZON_UK_TAG = process.env.NEXT_PUBLIC_AMAZON_UK_TAG;
+const AMAZON_UK_URL =
+  "https://www.amazon.co.uk/s?k=Vgate+iCar+Pro+Bluetooth+OBD2" +
+  (AMAZON_UK_TAG ? `&tag=${AMAZON_UK_TAG}` : "");
+const AMAZON_UK_REL = AMAZON_UK_TAG ? "noopener noreferrer sponsored" : "noopener noreferrer";
 
 interface DongleRecommendationProps {
   locale?: string;
@@ -54,7 +59,7 @@ export default function DongleRecommendation({ locale = "fr" }: DongleRecommenda
               <a
                 href={AMAZON_UK_URL}
                 target="_blank"
-                rel="noopener noreferrer sponsored"
+                rel={AMAZON_UK_REL}
                 className="inline-flex items-center gap-2 rounded-lg bg-[#FF9900] px-5 py-2.5 text-sm font-semibold text-black transition-all hover:brightness-110"
               >
                 <svg

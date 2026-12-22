@@ -56,9 +56,9 @@ export function ArticleDEVorbeugendeDiagnose() {
           Achsschenkel (250&nbsp;EUR). Frueh erkannt: 150&nbsp;EUR. Spaet:
           900&nbsp;EUR. Der Klang-Scan erkennt die bearing-noise-Signatur
           ab 5&nbsp;% abnormem Verschleiss. Siehe{" "}
-          <Link href="/de/blog/radlagergeraeusch-vor-tuev-erkennen">
-            den Artikel ueber muede Lager
-          </Link>
+          
+          den Artikel ueber muede Lager
+          
           .
         </p>
 
@@ -140,9 +140,9 @@ export function ArticleDEVorbeugendeDiagnose() {
           Reparaturen, die man gemacht hat. Daher vernachlaessigen viele
           Besitzer die vorbeugende Diagnose. Der in der App archivierte
           Gesundheitsscore macht diesen Vergleich sichtbar. Siehe{" "}
-          <Link href="/de/blog/fahrzeug-gesundheitsscore-berechnung-100-punkte">
-            wie der Gesundheitsscore berechnet wird
-          </Link>
+          
+          wie der Gesundheitsscore berechnet wird
+          
           .
         </p>
 

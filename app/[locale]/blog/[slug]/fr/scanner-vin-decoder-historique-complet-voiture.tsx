@@ -125,9 +125,9 @@ export function ArticleScannerVIN() {
           parts dealer, finies les erreurs a 30 euros de frais de retour.
           Pour l&apos;entretien regulier, voyez aussi l&apos;article sur
           le{" "}
-          <Link href="/fr/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
-            diagnostic preventif
-          </Link>
+          
+          diagnostic preventif
+          
           .
         </p>
 

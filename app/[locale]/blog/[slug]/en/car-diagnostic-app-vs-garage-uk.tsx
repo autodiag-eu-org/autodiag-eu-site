@@ -124,11 +124,7 @@ export function ArticleCarDiagnosticAppVsGarageUK() {
           but a quick app scan takes two minutes and costs nothing.
         </li>
         <li>
-          <strong>AI audio diagnostics:</strong> AutoDiag EU&apos;s audio scan
-          uses your phone&apos;s microphone and machine learning to identify
-          engine and cabin sounds &mdash; bearing noise, belt squeal, exhaust
-          leaks, injector knock, and more. No garage offers this as a standard
-          service.
+          <strong>Sound scan (beta):</strong> AutoDiag EU listens to engine and cabin noises with your phone&apos;s microphone and flags unusual sounds worth having checked.
         </li>
         <li>
           <strong>Drive Test:</strong> Using just your phone&apos;s sensors

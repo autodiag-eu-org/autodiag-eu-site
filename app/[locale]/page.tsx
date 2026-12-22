@@ -5,7 +5,6 @@ import InnovationCards from "@/components/landing/InnovationCards";
 import PricingSection from "@/components/landing/PricingSection";
 import BetaForm from "@/components/landing/BetaForm";
 import IOSWaitlist from "@/components/landing/IOSWaitlist";
-import TestimonialSection from "@/components/landing/TestimonialSection";
 import DongleRecommendation from "@/components/shared/DongleRecommendation";
 import SchemaMarkup, {
   buildSoftwareApplicationSchema,
@@ -57,9 +56,7 @@ export default async function LandingPage({ params }: LandingPageProps) {
         <IOSWaitlist />
       </section>
 
-      <section id="avis">
-        <TestimonialSection />
-      </section>
+      {/* Section avis masquee jusqu'aux premiers avis reels (apres la beta). */}
     </main>
   );
 }

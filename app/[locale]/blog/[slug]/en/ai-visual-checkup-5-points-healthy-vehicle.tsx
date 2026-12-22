@@ -124,7 +124,7 @@ export function ArticleVisualCheckup5Points() {
           At the end of the five points, the app generates a single
           report with a colour code: green if everything is fine, amber
           if a point needs watching, red if a point demands action. The
-          report is archived in the vehicle's history. Month after
+          report is archived in the vehicle&apos;s history. Month after
           month, you see the curves: tread depth falling, pad thickness
           dropping, levels wobbling. The day a curve tips into the
           abnormal, you are warned before you notice anything yourself.
@@ -135,9 +135,9 @@ export function ArticleVisualCheckup5Points() {
           The visual checkup is not a standalone tool. It is part of a
           triad: Vision AI for the exterior, sound scanning for noises
           (see{" "}
-          <Link href="/en/blog/11-engine-faults-detectable-by-sound-analysis">
-            the 11 faults detectable by sound
-          </Link>
+          
+          the 11 faults detectable by sound
+          
           ), OBD2 scanning for the electronics (see{" "}
           <Link href="/en/codes/p0171">
             P0171 and the lean mixture codes

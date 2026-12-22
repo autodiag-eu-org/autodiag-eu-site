@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import { rateLimit } from "@/lib/rate-limit";
+import { escapeHtml } from '@/lib/html';
+import { ADMIN_NOTIFY_EMAIL } from "@/lib/email";
 // Email sending inlined — lib/email.ts had bundling issues on Vercel
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
@@ -136,7 +138,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
           from: fromAddr,
           to: emailAddr,
           subject: "Bienvenue dans la beta AutoDiag EU !",
-          html: `<div style="font-family:system-ui,sans-serif;max-width:600px;margin:0 auto;padding:24px"><h1 style="color:#00e5ff">Bienvenue ${emailName} !</h1><p>Merci de rejoindre la beta d'AutoDiag EU.</p><p><strong>Important :</strong> Vous aurez besoin d'un compte Google (Gmail) pour installer l'application.</p><div style="margin:32px 0;text-align:center"><a href="${betaUrl}" style="display:inline-block;padding:14px 32px;background:linear-gradient(135deg,#00e5ff,#00c853);color:#050510;font-weight:700;text-decoration:none;border-radius:8px">Rejoindre la beta sur Google Play</a></div><p style="color:#666;font-size:14px">Questions ? <a href="mailto:info@autodiag-eu.com" style="color:#00e5ff">info@autodiag-eu.com</a></p><hr style="border:none;border-top:1px solid #eee;margin:24px 0"><p style="color:#999;font-size:12px">AutoDiag EU Sarl — Boncourt, Suisse</p></div>`,
+          html: `<div style="font-family:system-ui,sans-serif;max-width:600px;margin:0 auto;padding:24px"><h1 style="color:#00e5ff">Bienvenue ${escapeHtml(emailName)} !</h1><p>Merci de rejoindre la beta d'AutoDiag EU.</p><p><strong>Important :</strong> Vous aurez besoin d'un compte Google (Gmail) pour installer l'application.</p><div style="margin:32px 0;text-align:center"><a href="${betaUrl}" style="display:inline-block;padding:14px 32px;background:linear-gradient(135deg,#00e5ff,#00c853);color:#050510;font-weight:700;text-decoration:none;border-radius:8px">Rejoindre la beta sur Google Play</a></div><p style="color:#666;font-size:14px">Questions ? <a href="mailto:info@autodiag-eu.com" style="color:#00e5ff">info@autodiag-eu.com</a></p><hr style="border:none;border-top:1px solid #eee;margin:24px 0"><p style="color:#999;font-size:12px">AutoDiag EU — Boncourt, Suisse</p></div>`,
         }),
       });
       emailSent = welcomeRes.ok;
@@ -158,9 +160,9 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
         headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
         body: JSON.stringify({
           from: fromAddr,
-          to: "r.kaouani25@gmail.com",
+          to: ADMIN_NOTIFY_EMAIL,
           subject: "[AutoDiag EU] Nouveau beta testeur",
-          html: `<div style="font-family:system-ui,sans-serif;padding:20px"><h2 style="color:#00e5ff">Nouveau beta testeur</h2><p>Nom : ${emailName}</p><p>Email : ${emailAddr}</p><p>Vehicule : ${body.vehicle?.trim() || "Non renseigne"}</p><p>Pays : ${body.country.trim()}</p><hr style="border:none;border-top:1px solid #eee;margin:20px 0"><p style="color:#999;font-size:12px">Notification automatique — autodiag-eu.com</p></div>`,
+          html: `<div style="font-family:system-ui,sans-serif;padding:20px"><h2 style="color:#00e5ff">Nouveau beta testeur</h2><p>Nom : ${escapeHtml(emailName)}</p><p>Email : ${escapeHtml(emailAddr)}</p><p>Vehicule : ${escapeHtml(body.vehicle?.trim() || "Non renseigné")}</p><p>Pays : ${escapeHtml(body.country.trim())}</p><hr style="border:none;border-top:1px solid #eee;margin:20px 0"><p style="color:#999;font-size:12px">Notification automatique — autodiag-eu.com</p></div>`,
         }),
       });
     } catch {

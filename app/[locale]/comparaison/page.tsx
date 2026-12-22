@@ -35,14 +35,13 @@ export async function generateMetadata({
 /* ── Structural data — text comes from i18n ── */
 
 const COMPARISON_KEYS = [
-  'scanAudio', 'scanCabin', 'visionAI', 'aiMechanic', 'noDongle',
-  'preCT', 'autoQuote', 'multiSensor', 'dtcRead', 'liveData',
-  'dtcClear', 'annualPrice', 'languages',
+  'scanAudio', 'scanCabin', 'visionAI', 'aiMechanic',
+  'preCT', 'autoQuote', 'dtcRead', 'liveData', 'dtcClear',
 ] as const;
 
 const UNIQUE_SET = new Set([
   'scanAudio', 'scanCabin', 'visionAI', 'aiMechanic',
-  'noDongle', 'preCT', 'autoQuote', 'multiSensor',
+  'preCT', 'autoQuote',
 ]);
 
 /** Competitor values — prices/numbers/dashes don't translate */
@@ -51,15 +50,11 @@ const COMPETITOR_DATA: Record<string, { carly: string; carscanner: string; obdel
   scanCabin: { carly: '—', carscanner: '—', obdeleven: '—' },
   visionAI: { carly: '—', carscanner: '—', obdeleven: '—' },
   aiMechanic: { carly: '—', carscanner: '—', obdeleven: '—' },
-  noDongle: { carly: '—', carscanner: '—', obdeleven: '—' },
   preCT: { carly: '—', carscanner: '—', obdeleven: '—' },
   autoQuote: { carly: '—', carscanner: '—', obdeleven: '—' },
-  multiSensor: { carly: '—', carscanner: '—', obdeleven: '—' },
   dtcRead: { carly: '✓', carscanner: '✓', obdeleven: '✓' },
   liveData: { carly: '✓', carscanner: '✓', obdeleven: '✓' },
   dtcClear: { carly: '✓', carscanner: '✓', obdeleven: '✓' },
-  annualPrice: { carly: '59,99 EUR', carscanner: '5,99 EUR/an', obdeleven: '49,99 EUR' },
-  languages: { carly: '18', carscanner: '40+', obdeleven: '12' },
 };
 
 const UNIQUE_ICON_KEYS = ['audio', 'vision', 'phone', 'fusion'] as const;

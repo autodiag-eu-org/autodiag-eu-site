@@ -10,6 +10,7 @@ import deData from "@/data/ct/de.json";
 import chData from "@/data/ct/ch.json";
 import esData from "@/data/ct/es.json";
 import ptData from "@/data/ct/pt.json";
+import { DOWNLOAD_URL } from '@/lib/links';
 
 /* ──────────────── Types ──────────────── */
 
@@ -339,7 +340,7 @@ export default function CTChecklist() {
           {/* ── CTA ── */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <a
-              href={process.env.NEXT_PUBLIC_PLAY_STORE_URL ?? "#"}
+              href={DOWNLOAD_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-cyan to-green px-6 py-3 text-sm font-semibold text-black transition-shadow duration-300 hover:shadow-[0_0_30px_rgba(0,229,255,0.4)]"

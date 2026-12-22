@@ -108,9 +108,9 @@ export function ArticlePreparerCTDiesel2026() {
           150 euros. Un remplacement de ligne arriere complete entre 400 et
           900 euros. Le scan sonore detecte les fuites par leur signature
           typique — voir{" "}
-          <Link href="/fr/blog/controle-preventif-son-eviter-facture-cascade">
-            le controle preventif par le son
-          </Link>
+          
+          le controle preventif par le son
+          
           .
         </p>
 

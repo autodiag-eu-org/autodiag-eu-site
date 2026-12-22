@@ -3,7 +3,8 @@
  * The Resend SDK had issues in Vercel serverless runtime.
  */
 
-const REDA_EMAIL = "r.kaouani25@gmail.com";
+// Alertes internes (nouvel inscrit beta, liste iOS). Ancienne adresse perdue : remplacee le 22/12/2026.
+export const ADMIN_NOTIFY_EMAIL = process.env.ADMIN_NOTIFY_EMAIL || "info@autodiag-eu.com";
 const RESEND_API = "https://api.resend.com/emails";
 
 interface ResendResponse {
@@ -86,7 +87,7 @@ export async function sendBetaWelcomeEmail(
       </p>
       <hr style="border: none; border-top: 1px solid #eee; margin: 24px 0;" />
       <p style="color: #999; font-size: 12px;">
-        AutoDiag EU Sarl — Route du Jura 10, 2926 Boncourt, Suisse
+        AutoDiag EU — Route du Jura 10, 2926 Boncourt, Suisse
       </p>
     </div>`
   );
@@ -120,7 +121,7 @@ export async function notifyRedaIOSWaitlist(email: string): Promise<void> {
 
 async function notifyReda(subject: string, lines: string[]): Promise<void> {
   await sendEmail(
-    REDA_EMAIL,
+    ADMIN_NOTIFY_EMAIL,
     `[AutoDiag EU] ${subject}`,
     `<div style="font-family: system-ui, -apple-system, sans-serif; max-width: 500px; padding: 20px;">
       <h2 style="color: #00e5ff; margin-bottom: 16px;">${subject}</h2>

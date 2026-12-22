@@ -71,9 +71,9 @@ export function ArticlePTDesgastePastilhasVisao() {
           ou menos e critico: o material aproxima-se perigosamente
           da placa metalica que, em contacto com o disco, ira risca-lo
           em poucos quilometros. O{" "}
-          <Link href="/pt/blog/chiar-travoes-desgaste-normal-ou-perigo">
-            chiar dos travoes
-          </Link>{" "}
+          
+          chiar dos travoes
+          {" "}
           merece o seu proprio artigo.
         </p>
 
@@ -109,9 +109,9 @@ export function ArticlePTDesgastePastilhasVisao() {
         <h2>A ligacao com o ruido de travao</h2>
         <p>
           A Visao IA deteta o visivel, o{" "}
-          <Link href="/pt/blog/chiar-travoes-desgaste-normal-ou-perigo">
-            scan sonoro de ruidos de travao
-          </Link>{" "}
+          
+          scan sonoro de ruidos de travao
+          {" "}
           deteta o audivel. Juntos cobrem 95&nbsp;% dos problemas de
           travagem. Se ve uma pastilha a 4&nbsp;mm e ja ouve um
           chiado ciclico, esta provavelmente para la do uso normal:

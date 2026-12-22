@@ -197,10 +197,7 @@ export function ArticleBestOBD2AppUK2026() {
       <p><strong>Pros:</strong></p>
       <ul>
         <li>
-          <strong>AI audio scan:</strong> Uses machine learning (SVM with 91.3%
-          accuracy) to identify 11 categories of engine and cabin sounds &mdash;
-          from bearing noise to belt squeal, exhaust leaks to injector knock.
-          No other OBD2 app offers this.
+          <strong>Sound scan (beta):</strong> listens to engine and cabin noises with your phone&apos;s microphone and flags anything unusual to have checked by a mechanic.
         </li>
         <li>
           <strong>Vision AI:</strong> Take a photo under the bonnet and the AI

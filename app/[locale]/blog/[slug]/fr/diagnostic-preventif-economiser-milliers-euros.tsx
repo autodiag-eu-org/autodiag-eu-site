@@ -57,9 +57,9 @@ export function ArticleDiagnosticPreventifEconomies() {
           Detectee tard, elle coute 900 euros. Le scan sonore detecte la
           signature bearing noise des 5% d&apos;usure anormale, bien avant
           que vous ne l&apos;entendiez. Voir{" "}
-          <Link href="/fr/blog/roulement-moteur-fatigue-ia-entend">
-            l&apos;article sur les roulements fatigues
-          </Link>
+          
+          l&apos;article sur les roulements fatigues
+          
           .
         </p>
 
@@ -86,9 +86,9 @@ export function ArticleDiagnosticPreventifEconomies() {
           modele) coute entre 500 et 1200 euros. Le scan sonore identifie
           les signatures de desserrage ou tension anormale avant la casse.
           Voir{" "}
-          <Link href="/fr/blog/courroie-distribution-usee-detecter-par-son">
-            detecter une courroie de distribution usee par le son
-          </Link>
+          
+          detecter une courroie de distribution usee par le son
+          
           .
         </p>
 
@@ -154,9 +154,9 @@ export function ArticleDiagnosticPreventifEconomies() {
           auraient atteint sans intervention. Le score de sante, historise
           dans l&apos;application, rend ce comparatif visible et concret.
           Voir{" "}
-          <Link href="/fr/blog/score-sante-vehicule-comment-calculer-note-100">
-            comment le score de sante est calcule
-          </Link>
+          
+          comment le score de sante est calcule
+          
           .
         </p>
 

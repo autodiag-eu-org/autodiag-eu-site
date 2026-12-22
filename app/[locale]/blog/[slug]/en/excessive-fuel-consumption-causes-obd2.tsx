@@ -38,7 +38,7 @@ export function ArticleExcessiveFuelConsumption() {
         category="Diagnostic"
       >
         <p>
-          When fuel consumption rises for no obvious reason, it's
+          When fuel consumption rises for no obvious reason, it&apos;s
           rarely a dead end. In 80% of cases, a methodical OBD2
           diagnostic finds the cause in under an hour. This guide
           gives you the exact checklist to identify the culprit, from
@@ -110,7 +110,7 @@ export function ArticleExcessiveFuelConsumption() {
         <h2>EGR and emissions systems</h2>
         <p>
           A stuck-open EGR valve dilutes the air intake and raises
-          consumption. A stuck-closed EGR saturates NOx but doesn't
+          consumption. A stuck-closed EGR saturates NOx but doesn&apos;t
           affect consumption. A clogged DPF raises exhaust back
           pressure and therefore engine work: noticeable
           consumption rise. An OBD2 scan reads EGR positions and
@@ -124,9 +124,9 @@ export function ArticleExcessiveFuelConsumption() {
           wear, rising consumption. A very tired wheel bearing also
           adds rolling resistance. Winter tyres left on through
           summer add 2 to 4 mpg. See{" "}
-          <Link href="/en/blog/wheel-bearing-noise-detect-wear-before-mot">
-            detect a wheel bearing noise
-          </Link>
+          
+          detect a wheel bearing noise
+          
           .
         </p>
 
@@ -148,7 +148,7 @@ export function ArticleExcessiveFuelConsumption() {
           If after checking the points above consumption remains
           abnormal, a visit to a mechanic with an advanced
           diagnostic tool allows reading manufacturer modes and
-          accessing parameters that standard OBD2 doesn't expose.
+          accessing parameters that standard OBD2 doesn&apos;t expose.
           Expect 45 to 90 GBP for a serious engine diagnostic,
           easily paid back on the fuel bill saved in the following
           months.

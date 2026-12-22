@@ -104,9 +104,9 @@ export function ArticleDieselMOT2026() {
           small weld repair costs 70 to 130 GBP. A full rear line
           replacement runs 350 to 800 GBP. Sound scanning detects
           leaks by their typical signature — see{" "}
-          <Link href="/en/blog/preventive-sound-check-avoid-cascade-repair-bill">
-            preventive sound check
-          </Link>
+          
+          preventive sound check
+          
           .
         </p>
 
@@ -145,7 +145,7 @@ export function ArticleDieselMOT2026() {
 
         <h2>If you fail</h2>
         <p>
-          Don't panic. The retest happens within ten working days and
+          Don&apos;t panic. The retest happens within ten working days and
           only rechecks the failed points. Priority: pinpoint the
           failing point from the fail sheet, fix quickly, return. For
           a failed DPF, consider professional cleaning rather than

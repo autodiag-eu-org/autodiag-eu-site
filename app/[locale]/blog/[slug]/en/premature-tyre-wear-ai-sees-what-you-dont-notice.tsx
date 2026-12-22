@@ -98,9 +98,9 @@ export function ArticleTyreWearAI() {
           the same pattern again in six months. Vision AI spots the link
           automatically and redirects you to the right repair. You can
           cross-check with a{" "}
-          <Link href="/en/blog/suspension-noise-ai-identifies-failing-shock">
-            suspension noise scan
-          </Link>{" "}
+          
+          suspension noise scan
+          {" "}
           to confirm before the garage visit.
         </p>
 

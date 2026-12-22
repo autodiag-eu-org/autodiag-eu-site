@@ -60,11 +60,6 @@
         "limit": null
       },
       {
-        "name": { "fr": "Drive Test sans dongle" },
-        "included": false,
-        "limit": null
-      },
-      {
         "name": { "fr": "Tous les PIDs OBD2" },
         "included": false,
         "limit": null
@@ -137,11 +132,6 @@
         "name": { "fr": "Export PDF rapports" },
         "included": true,
         "limit": { "fr": "Illimite" }
-      },
-      {
-        "name": { "fr": "Drive Test sans dongle" },
-        "included": true,
-        "limit": { "fr": "Accelerometre + gyroscope + GPS + micro" }
       },
       {
         "name": { "fr": "Tous les PIDs OBD2" },

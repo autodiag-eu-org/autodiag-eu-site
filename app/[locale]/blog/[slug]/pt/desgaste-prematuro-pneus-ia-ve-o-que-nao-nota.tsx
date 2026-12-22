@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 
@@ -10,7 +9,7 @@ export function ArticlePTDesgastePrematuroPneus() {
     },
     {
       q: "Como o scan sonoro deteta o desgaste dos pneus?",
-      a: "Um pneu gasto em serra ou em cupula produz uma assinatura acustica muito particular: um ronco ritmado modulado pela velocidade, que sobe em torno dos 200-600&nbsp;Hz com harmonicos. O SVM habitaculo apanha-o na classe &laquo;pneu_desgastado&raquo;.",
+      a: "Um pneu gasto em serra ou em cupula produz uma assinatura acustica muito particular: um ronco ritmado modulado pela velocidade, que sobe em torno dos 200-600&nbsp;Hz com harmonicos. O scan sonoro do habitaculo (funcao em beta) pode assinala-lo.",
     },
     {
       q: "Um pneu gasto destroi realmente outras pecas?",
@@ -68,9 +67,7 @@ export function ArticlePTDesgastePrematuroPneus() {
         <p>
           Um pneu com desgaste em serra emite um ronco caracteristico
           que varia com a velocidade, tipicamente entre 200 e 600&nbsp;Hz,
-          com harmonicos subtis. O SVM habitaculo (7 classes, 75,05&nbsp;%
-          de precisao) apanha essa assinatura mesmo que voce ja nao a
-          ouca conscientemente.
+          com harmonicos subtis. O scan sonoro do habitaculo (funcao em beta) pode assinalar esse ruido, mesmo que ja nao o ouca conscientemente.
         </p>
 
         <h2>A cascata de danos colaterais</h2>
@@ -99,20 +96,19 @@ export function ArticlePTDesgastePrematuroPneus() {
           frequencia. Entre 200 e 600&nbsp;Hz, o ouvido esta dominado
           pelo ruido do motor, do vento e da estrada. Uma subida
           progressiva de 3&nbsp;dB na assinatura do pneu passa
-          totalmente despercebida. O SVM, que compara com uma referencia
-          saudavel, deteta a mudanca.
+          totalmente despercebida. Uma gravacao regular ajuda a reparar nessa mudanca.
         </p>
 
         <h2>Para ir mais longe</h2>
         <p>
           Leia o artigo sobre o{" "}
-          <Link href="/pt/blog/desgaste-invisivel-peca-cansada-danifica-outra">
-            desgaste invisivel em cascata
-          </Link>{" "}
+          
+          desgaste invisivel em cascata
+          {" "}
           e o{" "}
-          <Link href="/pt/blog/controlo-preventivo-som-evitar-fatura-cascata">
-            controlo preventivo por som
-          </Link>
+          
+          controlo preventivo por som
+          
           .
         </p>
       </ArticleLayoutV2>

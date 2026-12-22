@@ -1,10 +1,11 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { DOWNLOAD_URL } from '@/lib/links';
 
 export default function DownloadButton() {
   const t = useTranslations('download');
-  const playStoreUrl = process.env.NEXT_PUBLIC_PLAY_STORE_URL || '#';
+  const playStoreUrl = DOWNLOAD_URL;
 
   return (
     <a

@@ -90,9 +90,9 @@ export function ArticleESDesgastePrematuroNeumaticos() {
           tocar la suspension es garantizar que el nuevo reproducira el
           mismo patron en seis meses. La vision IA hace el vinculo
           automaticamente. Puedes cruzar con una escucha de{" "}
-          <Link href="/es/blog/ruido-suspension-ia-identifica-amortiguador">
-            ruido de suspension
-          </Link>
+          
+          ruido de suspension
+          
           .
         </p>
 

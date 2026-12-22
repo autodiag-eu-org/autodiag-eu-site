@@ -131,9 +131,9 @@ export function ArticleConsommationExcessiveCarburant() {
           fatigue produit aussi de la resistance au roulement. Des
           pneus-neige laisses en ete font monter la conso de 0.5 litre.
           Voir{" "}
-          <Link href="/fr/blog/bruit-roulement-roue-detecter-usure-avant-ct">
-            detecter un bruit de roulement
-          </Link>
+          
+          detecter un bruit de roulement
+          
           .
         </p>
 

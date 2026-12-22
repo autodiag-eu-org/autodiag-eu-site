@@ -76,9 +76,9 @@ export function ArticleUsurePlaquettesVision() {
           la garniture se rapproche dangereusement de la plaque metallique
           qui, une fois en contact avec le disque, va le rayer en quelques
           kilometres. Le{" "}
-          <Link href="/fr/blog/grincement-freins-usure-normale-ou-danger">
-            grincement de freins
-          </Link>{" "}
+          
+          grincement de freins
+          {" "}
           merite son article complet a ce sujet.
         </p>
 
@@ -118,9 +118,9 @@ export function ArticleUsurePlaquettesVision() {
         <h2>Le lien avec le bruit de frein</h2>
         <p>
           La Vision IA detecte ce qui est visible, le{" "}
-          <Link href="/fr/blog/grincement-freins-usure-normale-ou-danger">
-            scan sonore des bruits de frein
-          </Link>{" "}
+          
+          scan sonore des bruits de frein
+          {" "}
           detecte ce qui est audible. Ensemble, les deux technologies
           couvrent 95% des problemes de freinage. Si vous voyez une
           plaquette a 4 mm et que vous entendez deja un grincement

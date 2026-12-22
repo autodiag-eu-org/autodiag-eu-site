@@ -39,7 +39,7 @@ export default async function ConfidentialitePage({
           <section>
             <div className="rounded-2xl border border-cyan/20 bg-cyan/5 p-6">
               <p className="text-white">
-                AutoDiag EU Sarl complies with the{" "}
+                AutoDiag EU complies with the{" "}
                 <strong>
                   UK General Data Protection Regulation (UK GDPR)
                 </strong>{" "}
@@ -65,7 +65,7 @@ export default async function ConfidentialitePage({
               1. Data Controller
             </h2>
             <p>
-              AutoDiag EU Sarl (registration in progress)
+              AutoDiag EU — operated by Reda Kaouani (company not yet registered)
               <br />
               Route du Jura 10, 2926 Boncourt, Switzerland
               <br />
@@ -206,6 +206,19 @@ export default async function ConfidentialitePage({
               <li>
                 <strong className="text-white">Google (USA):</strong> Google
                 Analytics 4, only if you have accepted cookies
+              </li>
+              <li>
+                <strong className="text-white">Sentry (USA):</strong>{" "}
+                technical error reports (error message, page address), only
+                when error reporting is enabled
+              </li>
+              <li>
+                <strong className="text-white">Infomaniak (Switzerland):</strong>{" "}
+                domain name and e-mail hosting
+              </li>
+              <li>
+                <strong className="text-white">Cloudflare (USA):</strong>{" "}
+                DNS and traffic routing for the website
               </li>
             </ul>
             <p className="mt-3">
@@ -356,7 +369,7 @@ export default async function ConfidentialitePage({
           </section>
 
           <p className="pt-4 text-sm text-secondary/60">
-            Last updated: 3 April 2026
+            Last updated: 22 December 2026
           </p>
         </div>
       </div>
@@ -373,7 +386,7 @@ export default async function ConfidentialitePage({
         <section>
           <div className="rounded-2xl border border-cyan/20 bg-cyan/5 p-6">
             <p className="text-white">
-              AutoDiag EU Sarl respecte la{" "}
+              AutoDiag EU respecte la{" "}
               <strong>
                 Loi federale suisse sur la protection des donnees (nDSG)
               </strong>{" "}
@@ -393,7 +406,7 @@ export default async function ConfidentialitePage({
             1. Responsable du traitement
           </h2>
           <p>
-            AutoDiag EU Sarl (en cours de creation)
+            AutoDiag EU — exploité par Reda Kaouani (société pas encore immatriculée)
             <br />
             Route du Jura 10, 2926 Boncourt, Suisse
             <br />
@@ -532,6 +545,19 @@ export default async function ConfidentialitePage({
               <strong className="text-white">Google (USA) :</strong> Google
               Analytics 4, uniquement si vous avez accepte les cookies
             </li>
+            <li>
+              <strong className="text-white">Sentry (USA) :</strong>{" "}
+              rapports d&apos;erreurs techniques (message d&apos;erreur, adresse
+              de la page), uniquement si le suivi des erreurs est activé
+            </li>
+            <li>
+              <strong className="text-white">Infomaniak (Suisse) :</strong>{" "}
+              hébergement du nom de domaine et de la messagerie
+            </li>
+            <li>
+              <strong className="text-white">Cloudflare (USA) :</strong>{" "}
+              DNS et acheminement du trafic du site
+            </li>
           </ul>
           <p className="mt-3">
             Les transferts vers des pays tiers (USA) sont encadres par les
@@ -635,7 +661,7 @@ export default async function ConfidentialitePage({
           </p>
           <ul className="mt-3 list-inside list-disc space-y-2">
             <li>
-              <strong className="text-white">Suisse :</strong> Prpose federal
+              <strong className="text-white">Suisse :</strong> Préposé fédéral
               a la protection des donnees et a la transparence (PFPDT)
             </li>
             <li>
@@ -679,7 +705,7 @@ export default async function ConfidentialitePage({
         </section>
 
         <p className="pt-4 text-sm text-secondary/60">
-          Derniere mise a jour : 3 avril 2026
+          Dernière mise à jour : 22 décembre 2026
         </p>
       </div>
     </div>

@@ -4,6 +4,7 @@ import { useEffect, useRef, useCallback } from 'react';
 import { Link } from '@/lib/i18n';
 import { useTranslations } from 'next-intl';
 import { motion, AnimatePresence } from 'framer-motion';
+import { DOWNLOAD_URL } from '@/lib/links';
 
 interface MobileMenuProps {
   isOpen: boolean;
@@ -23,7 +24,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
   const t = useTranslations('nav');
   const menuRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
-  const playStoreUrl = process.env.NEXT_PUBLIC_PLAY_STORE_URL || '#';
+  const playStoreUrl = DOWNLOAD_URL;
 
   // Focus trap
   const handleKeyDown = useCallback(

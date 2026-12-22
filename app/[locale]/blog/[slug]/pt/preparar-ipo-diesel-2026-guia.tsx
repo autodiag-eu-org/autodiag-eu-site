@@ -103,9 +103,9 @@ export function ArticlePTPrepararIPODiesel2026() {
           soldadura custa 80 a 150&nbsp;EUR. Uma troca de linha traseira
           completa 400 a 900&nbsp;EUR. O Scan Sonoro deteta as fugas pela
           assinatura acustica &mdash; veja{" "}
-          <Link href="/pt/blog/controlo-preventivo-som-evitar-fatura-cascata">
-            o controlo preventivo pelo som
-          </Link>
+          
+          o controlo preventivo pelo som
+          
           .
         </p>
 

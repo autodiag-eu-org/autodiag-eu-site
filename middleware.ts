@@ -11,7 +11,9 @@ const intlMiddleware = createMiddleware(routing);
 export default function middleware(request: NextRequest) {
   let response = intlMiddleware(request);
 
-  // Upgrade any temporary locale redirect (307) to permanent (308) for SEO.
+  // Upgrade temporary redirects (307) to permanent (308) for SEO.
+  // Sans danger depuis localeDetection: false : les seules redirections restantes
+  // sont canoniques (ex. « /fr/… » → « /… »), identiques pour tous les visiteurs.
   // Googlebot treats 307 as "keep the original URL indexed" which blocks indexation
   // of the target — 308 tells Google to transfer signals to the canonical URL.
   if (response.status === 307 || response.status === 302) {

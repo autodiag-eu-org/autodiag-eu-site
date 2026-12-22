@@ -18,7 +18,6 @@ const PLAN_FEATURE_KEYS = [
   "Quote",
   "CT",
   "Export",
-  "DriveTest",
 ] as const;
 
 /* Features that have a non-dash free value */
@@ -34,16 +33,13 @@ const FREE_INCLUDED = new Set([
 /* ── Competitor comparison — structural data only ── */
 
 const COMPETITOR_KEYS = [
-  "annualPrice",
   "scanAudio",
   "visionAI",
-  "driveTest",
   "aiMechanic",
   "preCT",
   "dtcRead",
   "liveData",
   "dtcClear",
-  "sensorFusion",
 ] as const;
 
 /** Static competitor values (prices/numbers don't translate) */
@@ -51,16 +47,13 @@ const COMPETITOR_VALUES: Record<
   string,
   { carly: string; carScanner: string; obdeleven: string }
 > = {
-  annualPrice: { carly: "59,99 EUR", carScanner: "5,99 EUR/an", obdeleven: "49,99 EUR" },
   scanAudio: { carly: "—", carScanner: "—", obdeleven: "—" },
   visionAI: { carly: "—", carScanner: "—", obdeleven: "—" },
-  driveTest: { carly: "—", carScanner: "—", obdeleven: "—" },
   aiMechanic: { carly: "—", carScanner: "—", obdeleven: "—" },
   preCT: { carly: "—", carScanner: "—", obdeleven: "—" },
   dtcRead: { carly: "✓", carScanner: "✓", obdeleven: "✓" },
   liveData: { carly: "✓", carScanner: "✓", obdeleven: "✓" },
   dtcClear: { carly: "✓", carScanner: "Premium", obdeleven: "✓" },
-  sensorFusion: { carly: "—", carScanner: "—", obdeleven: "—" },
 };
 
 /* ── FAQ keys ── */
@@ -166,6 +159,7 @@ export default function PrixClient() {
             <span className="text-4xl font-bold text-gradient">{cur.format(cur.premiumAmount)}</span>
             <span className="text-secondary">/ {t("perYear")}</span>
           </div>
+          <p className="mt-1 text-xs text-secondary">{t("launchPriceNote")}</p>
           <p className="mt-2 text-sm text-cyan/80">
             {t("premiumTrialDesc")}
           </p>

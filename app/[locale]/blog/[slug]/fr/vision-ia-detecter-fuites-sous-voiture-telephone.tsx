@@ -122,9 +122,9 @@ export function ArticleVisionFuitesSousVoiture() {
           pont. Elle ne detecte pas les fuites internes qui ne sortent pas au
           sol, comme un joint de culasse qui envoie du coolant dans
           l&apos;huile. Pour ces cas, le{" "}
-          <Link href="/fr/blog/votre-moteur-parle-detection-pannes-par-son">
-            scan sonore moteur
-          </Link>{" "}
+          
+          scan sonore moteur
+          {" "}
           prend le relais : il entend les micro-claquements que la fuite
           interne produit sur les coussinets.
         </p>

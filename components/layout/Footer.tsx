@@ -98,6 +98,14 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
+                  href={`/${locale}/contact`}
+                  className="text-sm text-secondary transition-colors duration-200 hover:text-white"
+                >
+                  {t('contact')}
+                </Link>
+              </li>
+              <li>
+                <Link
                   href={`/${locale}/compatibilite`}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >

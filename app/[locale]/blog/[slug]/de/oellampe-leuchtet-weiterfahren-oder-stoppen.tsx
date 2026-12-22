@@ -105,9 +105,9 @@ export function ArticleDEOellampeLeuchtet() {
           Kolbenringe, Ventilschaftdichtungen, Turbo, der zur Ansaugung
           leckt, beginnende Kopfdichtungsundichtigkeit. Eine monatliche
           Standkontrolle verhindert Ueberraschungen. Siehe{" "}
-          <Link href="/de/blog/11-pannes-detectables-analyse-sonore-moteur">
-            die 11 durch Klanganalyse erkennbaren Pannen
-          </Link>
+          
+          die 11 durch Klanganalyse erkennbaren Pannen
+          
           .
         </p>
 

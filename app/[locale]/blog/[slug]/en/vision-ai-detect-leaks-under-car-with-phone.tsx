@@ -115,9 +115,9 @@ export function ArticleVisionLeaksUnderCar() {
           It misses internal leaks that never reach the ground, like a
           head gasket pushing coolant into the oil gallery. For those
           cases the{" "}
-          <Link href="/en/blog/your-engine-speaks-ai-fault-detection-by-sound">
-            engine sound scan
-          </Link>{" "}
+          
+          engine sound scan
+          {" "}
           takes over: it catches the micro-knocks a hidden leak creates on
           the bearings.
         </p>

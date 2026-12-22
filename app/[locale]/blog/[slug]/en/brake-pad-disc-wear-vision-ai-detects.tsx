@@ -71,9 +71,9 @@ export function ArticleBrakePadDiscWearVision() {
           alert. At 2 mm or less it becomes critical: the friction is
           dangerously close to the steel backing plate which, once in
           contact with the disc, will score it within a few miles. The{" "}
-          <Link href="/en/blog/brake-squealing-normal-wear-or-danger">
-            brake squealing article
-          </Link>{" "}
+          
+          brake squealing article
+          {" "}
           covers the audible side in depth.
         </p>
 
@@ -109,9 +109,9 @@ export function ArticleBrakePadDiscWearVision() {
         <h2>The link with brake noise</h2>
         <p>
           Vision AI catches what is visible, the{" "}
-          <Link href="/en/blog/brake-squealing-normal-wear-or-danger">
-            brake noise sound scan
-          </Link>{" "}
+          
+          brake noise sound scan
+          {" "}
           catches what is audible. Together they cover 95% of brake
           problems. If you see a pad at 4 mm and you already hear a
           cyclic squeal, you are beyond normal use: there is probably

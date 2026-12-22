@@ -131,9 +131,9 @@ export function ArticleBatterieFaiblesse() {
           (au-dessus de 15V) : regulateur fou qui surcharge et tue la
           batterie prematurement. Le scan sonore peut detecter un
           alternateur qui commence a siffler. Voir{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
-            les 11 pannes detectables par analyse sonore
-          </Link>
+          
+          les 11 pannes detectables par analyse sonore
+          
           .
         </p>
 

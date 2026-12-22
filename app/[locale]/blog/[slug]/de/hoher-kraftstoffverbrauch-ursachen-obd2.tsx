@@ -133,9 +133,9 @@ export function ArticleDEHoherKraftstoffverbrauch() {
           Fahrzeug. Vorausschauen, rechtzeitig vom Gas, 110 statt 130
           fahren, Motor im laengeren Stillstand ausmachen, alles
           zusammen macht einen echten Unterschied. Siehe auch{" "}
-          <Link href="/de/blog/vorbeugende-klangpruefung-kaskadenrechnung-vermeiden">
-            die vorbeugende Klangpruefung
-          </Link>
+          
+          die vorbeugende Klangpruefung
+          
           .
         </p>
 

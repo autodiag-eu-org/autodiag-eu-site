@@ -71,9 +71,9 @@ export function ArticleESDesgastePastillasVision() {
           menos es critico: el material se acerca peligrosamente a la
           placa metalica que, en contacto con el disco, lo rayara en
           pocos kilometros. El{" "}
-          <Link href="/es/blog/chirrido-frenos-desgaste-normal-o-peligro">
-            chirrido de frenos
-          </Link>{" "}
+          
+          chirrido de frenos
+          {" "}
           merece su propio articulo.
         </p>
 
@@ -108,9 +108,9 @@ export function ArticleESDesgastePastillasVision() {
         <h2>El vinculo con el ruido de freno</h2>
         <p>
           La Vision IA detecta lo visible, el{" "}
-          <Link href="/es/blog/chirrido-frenos-desgaste-normal-o-peligro">
-            escaneo sonoro de ruidos de freno
-          </Link>{" "}
+          
+          escaneo sonoro de ruidos de freno
+          {" "}
           detecta lo audible. Juntas cubren el 95&nbsp;% de los
           problemas de frenado. Si ves una pastilla a 4&nbsp;mm y ya
           oyes un chirrido ciclico, estas probablemente mas alla del

@@ -56,9 +56,9 @@ export function ArticlePTDiagnosticoPreventivo() {
           (250&nbsp;EUR). Detetado cedo: 150&nbsp;EUR. Tarde:
           900&nbsp;EUR. O Scan Sonoro capta a assinatura bearing noise
           a partir de 5&nbsp;% de desgaste anormal. Veja{" "}
-          <Link href="/pt/blog/ruido-rolamento-roda-antes-ipo">
-            o artigo sobre rolamentos
-          </Link>
+          
+          o artigo sobre rolamentos
+          
           .
         </p>
 
@@ -137,9 +137,9 @@ export function ArticlePTDiagnosticoPreventivo() {
           Por isso muitos proprietarios descuidam o diagnostico
           preventivo. A pontuacao de saude, historiada na app, torna
           esse comparativo visivel e concreto. Veja{" "}
-          <Link href="/pt/blog/pontuacao-saude-veiculo-calculo-nota-100">
-            como se calcula a pontuacao de saude
-          </Link>
+          
+          como se calcula a pontuacao de saude
+          
           .
         </p>
 

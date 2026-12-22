@@ -41,7 +41,6 @@ const PREMIUM_FEATURE_KEYS = [
   "featureQuote",
   "featureCT",
   "featureExport",
-  "featureDriveTest",
 ] as const;
 
 export default function PricingSection() {
@@ -115,6 +114,7 @@ export default function PricingSection() {
             </span>
             <span className="text-secondary">/ {t('perYear')}</span>
           </div>
+          <p className="mt-1 text-xs text-secondary">{t('launchPriceNote')}</p>
           <p className="mt-2 text-sm text-cyan/80">
             {t('trial')}
           </p>

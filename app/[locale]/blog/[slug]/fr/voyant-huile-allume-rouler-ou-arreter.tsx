@@ -113,9 +113,9 @@ export function ArticleVoyantHuileAllume() {
           verification niveau mensuelle previent les surprises. Le scan
           sonore peut detecter certaines de ces usures avant qu&apos;elles
           ne deviennent visibles. Voir{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
-            les 11 pannes detectables par analyse sonore
-          </Link>
+          
+          les 11 pannes detectables par analyse sonore
+          
           .
         </p>
 

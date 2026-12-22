@@ -5,6 +5,7 @@ import { Link } from '@/lib/i18n';
 import { useTranslations } from 'next-intl';
 import { motion, useMotionValueEvent, useScroll } from 'framer-motion';
 import MobileMenu from './MobileMenu';
+import { DOWNLOAD_URL } from '@/lib/links';
 
 const NAV_LINKS = [
   { key: 'home', href: '/' },
@@ -49,7 +50,7 @@ export default function Navigation() {
     };
   }, [isMobileMenuOpen]);
 
-  const playStoreUrl = process.env.NEXT_PUBLIC_PLAY_STORE_URL || '#';
+  const playStoreUrl = DOWNLOAD_URL;
 
   return (
     <>

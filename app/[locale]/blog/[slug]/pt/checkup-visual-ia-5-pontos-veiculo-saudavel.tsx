@@ -139,9 +139,9 @@ export function ArticlePTCheckup5Pontos() {
           O check-up visual nao e uma ferramenta isolada. Faz parte
           de uma triade: Visao IA para o exterior, Scan Sonoro para
           os ruidos (ver{" "}
-          <Link href="/pt/blog/11-avarias-motor-detetaveis-analise-sonora">
-            as 11 avarias detetaveis pelo som
-          </Link>
+          
+          as 11 avarias detetaveis pelo som
+          
           ), scan OBD2 para a eletronica (ver{" "}
           <Link href="/pt/codes/p0171">
             codigo P0171 e codigos de mistura pobre

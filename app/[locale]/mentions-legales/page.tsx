@@ -15,8 +15,8 @@ export async function generateMetadata({
       ? "Legal Notice — Impressum"
       : "Mentions legales — Impressum",
     description: isEn
-      ? "Legal notice and impressum for AutoDiag EU Sarl, a Swiss company based in Boncourt, Canton of Jura."
-      : "Mentions legales et impressum d'AutoDiag EU Sarl, entreprise suisse basee a Boncourt, Canton du Jura.",
+      ? "Legal notice and impressum for AutoDiag EU, a Swiss project based in Boncourt, Canton of Jura."
+      : "Mentions legales et impressum d'AutoDiag EU, projet suisse basé à Boncourt, Canton du Jura.",
     locale,
     path: "mentions-legales",
   });
@@ -41,12 +41,11 @@ export default async function MentionsLegalesPage({
             <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
               <p className="mb-2">
                 <strong className="text-white">Company name:</strong>{" "}
-                AutoDiag EU Sarl (registration in progress)
+                AutoDiag EU — operated by Reda Kaouani (company not yet registered)
               </p>
               <p className="mb-2">
                 <strong className="text-white">Legal form:</strong>{" "}
-                Swiss limited liability company (Sarl / GmbH) under Swiss
-                Code of Obligations (CO)
+                Not yet registered — a Swiss limited liability company (Sàrl) is planned
               </p>
               <p className="mb-2">
                 <strong className="text-white">Registered address:</strong>{" "}
@@ -71,7 +70,7 @@ export default async function MentionsLegalesPage({
               </p>
               <p>
                 <strong className="text-white">Commercial register:</strong>{" "}
-                Canton of Jura, Switzerland
+                Not yet registered (Canton of Jura, Switzerland)
               </p>
             </div>
           </section>
@@ -108,7 +107,7 @@ export default async function MentionsLegalesPage({
             </h2>
             <p>
               All content on this website (text, images, graphics, logo, icons,
-              software) is the exclusive property of AutoDiag EU Sarl or its
+              software) is the exclusive property of AutoDiag EU or its
               partners and is protected by Swiss and international intellectual
               property laws.
             </p>
@@ -116,7 +115,7 @@ export default async function MentionsLegalesPage({
               Any reproduction, representation, modification, publication or
               adaptation of any part of the website&apos;s content, by any means
               or process whatsoever, is prohibited without the prior written
-              authorisation of AutoDiag EU Sarl.
+              authorisation of AutoDiag EU.
             </p>
           </section>
 
@@ -126,14 +125,14 @@ export default async function MentionsLegalesPage({
             </h2>
             <p>
               The information provided on this website is for guidance purposes
-              only. AutoDiag EU Sarl cannot guarantee the accuracy, completeness
+              only. AutoDiag EU cannot guarantee the accuracy, completeness
               or currency of the information published. Diagnostics provided by
               the AutoDiag EU application are indicative only and do not under
               any circumstances replace the advice of a qualified professional
               mechanic.
             </p>
             <p className="mt-3">
-              AutoDiag EU Sarl shall not be liable for any direct or indirect
+              AutoDiag EU shall not be liable for any direct or indirect
               damage caused to the user&apos;s equipment when accessing the
               website or application, nor for any damage resulting from the use
               of diagnostic information provided.
@@ -145,8 +144,7 @@ export default async function MentionsLegalesPage({
               Hyperlinks
             </h2>
             <p>
-              This website may contain links to other websites. AutoDiag EU
-              Sarl exercises no control over those sites and accepts no
+              This website may contain links to other websites. AutoDiag EU exercises no control over those sites and accepts no
               responsibility for their content or data protection practices.
             </p>
           </section>
@@ -181,7 +179,7 @@ export default async function MentionsLegalesPage({
           </section>
 
           <p className="pt-4 text-sm text-secondary/60">
-            Last updated: 3 April 2026
+            Last updated: 22 December 2026
           </p>
         </div>
       </div>
@@ -202,11 +200,11 @@ export default async function MentionsLegalesPage({
           <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
             <p className="mb-2">
               <strong className="text-white">Raison sociale :</strong>{" "}
-              AutoDiag EU Sarl (en cours de creation)
+              AutoDiag EU — exploité par Reda Kaouani (société pas encore immatriculée)
             </p>
             <p className="mb-2">
               <strong className="text-white">Forme juridique :</strong>{" "}
-              Societe a responsabilite limitee de droit suisse
+              Pas encore immatriculée — création d&apos;une Sàrl de droit suisse prévue
             </p>
             <p className="mb-2">
               <strong className="text-white">Adresse :</strong> Route du Jura
@@ -231,7 +229,7 @@ export default async function MentionsLegalesPage({
             </p>
             <p>
               <strong className="text-white">Registre du commerce :</strong>{" "}
-              Canton du Jura, Suisse
+              Pas encore inscrit (canton du Jura, Suisse)
             </p>
           </div>
         </section>
@@ -269,14 +267,14 @@ export default async function MentionsLegalesPage({
           <p>
             L&apos;ensemble du contenu de ce site (textes, images, graphismes,
             logo, icones, logiciels) est la propriete exclusive d&apos;AutoDiag
-            EU Sarl ou de ses partenaires et est protege par les lois suisses
+            EU ou de ses partenaires et est protege par les lois suisses
             et internationales relatives a la propriete intellectuelle.
           </p>
           <p className="mt-3">
             Toute reproduction, representation, modification, publication ou
             adaptation de tout ou partie des elements du site, quel que soit
             le moyen ou le procede utilise, est interdite sans l&apos;autorisation
-            ecrite prealable d&apos;AutoDiag EU Sarl.
+            ecrite prealable d&apos;AutoDiag EU.
           </p>
         </section>
 
@@ -286,14 +284,14 @@ export default async function MentionsLegalesPage({
           </h2>
           <p>
             Les informations fournies sur ce site le sont a titre indicatif.
-            AutoDiag EU Sarl ne saurait garantir l&apos;exactitude, la
+            AutoDiag EU ne saurait garantir l&apos;exactitude, la
             completude ou l&apos;actualite des informations diffusees. Les
             diagnostics fournis par l&apos;application AutoDiag EU sont des
             indications et ne remplacent en aucun cas l&apos;avis d&apos;un
             mecanicien professionnel qualifie.
           </p>
           <p className="mt-3">
-            AutoDiag EU Sarl ne pourra etre tenue responsable des dommages
+            AutoDiag EU ne pourra etre tenue responsable des dommages
             directs ou indirects causes au materiel de l&apos;utilisateur lors
             de l&apos;acces au site ou a l&apos;application, ni des dommages
             resultant de l&apos;utilisation des informations de diagnostic
@@ -307,7 +305,7 @@ export default async function MentionsLegalesPage({
           </h2>
           <p>
             Le site peut contenir des liens vers d&apos;autres sites web.
-            AutoDiag EU Sarl n&apos;exerce aucun controle sur ces sites et
+            AutoDiag EU n&apos;exerce aucun controle sur ces sites et
             decline toute responsabilite quant a leur contenu ou leurs
             pratiques en matiere de protection des donnees.
           </p>
@@ -341,7 +339,7 @@ export default async function MentionsLegalesPage({
         </section>
 
         <p className="pt-4 text-sm text-secondary/60">
-          Derniere mise a jour : 3 avril 2026
+          Dernière mise à jour : 22 décembre 2026
         </p>
       </div>
     </div>

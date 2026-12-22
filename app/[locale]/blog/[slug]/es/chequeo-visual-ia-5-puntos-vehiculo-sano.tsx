@@ -137,9 +137,9 @@ export function ArticleESChequeo5Puntos() {
           El chequeo visual no es una herramienta aislada. Forma parte
           de una triada: Vision IA para el exterior, Escaneo Sonoro para
           los ruidos (ver{" "}
-          <Link href="/es/blog/11-averias-motor-detectables-analisis-sonoro">
-            las 11 averias detectables al oido
-          </Link>
+          
+          las 11 averias detectables al oido
+          
           ), escaneo OBD2 para la electronica (ver{" "}
           <Link href="/es/codes/p0171">
             codigo P0171 y codigos de mezcla pobre

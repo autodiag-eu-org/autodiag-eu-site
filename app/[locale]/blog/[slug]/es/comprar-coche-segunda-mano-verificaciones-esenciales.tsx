@@ -104,14 +104,9 @@ export function ArticleESComprarSegundaManoVerifs() {
           advertencia seria.
         </p>
 
-        <h2>Escaneo Sonoro: lo que el vendedor no puede ocultar</h2>
+        <h2>Escaneo Sonoro: una pista mas</h2>
         <p>
-          El Escaneo Sonoro es imposible de manipular. Aunque el vendedor
-          haya borrado todos los codigos, el desgaste mecanico deja su
-          firma acustica. Grabe 30 segundos al ralenti con motor caliente
-          y otros 30 a 2500&nbsp;rpm. El SVM clasifica las anomalias. Una
-          confianza superior al 70&nbsp;% en bearing, knock o tick
-          merece discusion.
+          Aunque el vendedor haya borrado los codigos de averia, el desgaste mecanico a menudo se oye. Grabe 30 segundos al ralenti con motor caliente y otros 30 a 2500&nbsp;rpm. El Escaneo Sonoro (funcion en beta) puede senalar un ruido anomalo: es una pista que debe confirmar un mecanico, no un veredicto.
         </p>
 
         <h2>Prueba de carretera metodica</h2>

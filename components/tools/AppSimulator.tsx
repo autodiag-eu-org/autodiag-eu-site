@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTranslations } from "next-intl";
+import { DOWNLOAD_URL } from '@/lib/links';
 
 /* ──────────────── Types ──────────────── */
 
@@ -560,7 +561,7 @@ export default function AppSimulator() {
       {/* ── CTA ── */}
       <div className="text-center">
         <a
-          href={process.env.NEXT_PUBLIC_PLAY_STORE_URL ?? "#"}
+          href={DOWNLOAD_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-gradient-to-r from-cyan to-green px-8 py-4 text-base font-semibold text-black transition-shadow duration-300 hover:shadow-[0_0_40px_rgba(0,229,255,0.4)]"

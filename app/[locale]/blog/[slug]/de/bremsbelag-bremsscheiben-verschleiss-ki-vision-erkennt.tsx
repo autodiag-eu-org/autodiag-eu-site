@@ -73,9 +73,9 @@ export function ArticleDEBremsbelagVerschleissKI() {
           hoeren &mdash; die App zeigt roten Alarm. Bei 2&nbsp;mm oder
           weniger ist es kritisch: Das Belagmaterial naehert sich
           gefaehrlich der Metalltraegerplatte. Das{" "}
-          <Link href="/de/blog/bremsenquietschen-normal-oder-gefahr">
-            Bremsenquietschen
-          </Link>{" "}
+          
+          Bremsenquietschen
+          {" "}
           verdient dazu einen eigenen Artikel.
         </p>
 
@@ -114,9 +114,9 @@ export function ArticleDEBremsbelagVerschleissKI() {
         <h2>Der Bezug zum Bremsgeraeusch</h2>
         <p>
           Die KI-Vision erkennt, was sichtbar ist, der{" "}
-          <Link href="/de/blog/bremsenquietschen-normal-oder-gefahr">
-            Klang-Scan der Bremsgeraeusche
-          </Link>{" "}
+          
+          Klang-Scan der Bremsgeraeusche
+          {" "}
           erkennt, was hoerbar ist. Zusammen decken beide Technologien
           95&nbsp;% der Bremsprobleme ab. Sehen Sie einen Belag bei
           4&nbsp;mm und hoeren Sie bereits ein zyklisches Quietschen, sind

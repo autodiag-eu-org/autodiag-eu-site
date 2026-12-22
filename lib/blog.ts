@@ -1,3 +1,4 @@
+import { isPublished } from "./blog-unpublished";
 /**
  * Blog utilities — Types and data for blog posts
  */
@@ -1451,20 +1452,24 @@ export const blogPosts: BlogPost[] = [
   },
 ];
 
+const publishedPosts: BlogPost[] = blogPosts.filter((post) =>
+  isPublished(post.locale, post.slug)
+);
+
 export function getBlogPost(slug: string): BlogPost | undefined {
-  return blogPosts.find((post) => post.slug === slug);
+  return publishedPosts.find((post) => post.slug === slug);
 }
 
 export function getBlogPostsByLocale(locale: string): BlogPost[] {
-  return blogPosts.filter((post) => post.locale === locale);
+  return publishedPosts.filter((post) => post.locale === locale);
 }
 
 export function getAllBlogSlugs(): string[] {
-  return blogPosts.map((post) => post.slug);
+  return publishedPosts.map((post) => post.slug);
 }
 
 export function getAllBlogParams(): { locale: string; slug: string }[] {
-  return blogPosts.map((post) => ({ locale: post.locale, slug: post.slug }));
+  return publishedPosts.map((post) => ({ locale: post.locale, slug: post.slug }));
 }
 
 /**
@@ -1709,7 +1714,12 @@ const blogTranslationGroups: Array<Record<string, string>> = [
 export function getBlogAlternates(
   slug: string
 ): Record<string, string> | undefined {
-  return blogTranslationGroups.find((group) =>
-    Object.values(group).includes(slug)
+  const group = blogTranslationGroups.find((g) =>
+    Object.values(g).includes(slug)
   );
+  if (!group) return undefined;
+  const published = Object.fromEntries(
+    Object.entries(group).filter(([locale, s]) => isPublished(locale, s))
+  );
+  return Object.keys(published).length > 0 ? published : undefined;
 }

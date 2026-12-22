@@ -101,14 +101,9 @@ export function ArticlePTComprarUsadoVerifs() {
           serio.
         </p>
 
-        <h2>Scan Sonoro: o que o vendedor nao pode ocultar</h2>
+        <h2>Scan Sonoro: mais uma pista</h2>
         <p>
-          O Scan Sonoro e impossivel de manipular. Mesmo que o vendedor
-          tenha apagado todos os codigos, o desgaste mecanico deixa a
-          sua assinatura acustica. Grave 30 segundos ao ralenti com motor
-          quente e outros 30 a 2500&nbsp;rpm. O SVM classifica as
-          anomalias. Uma confianca acima de 70&nbsp;% em bearing, knock
-          ou tick merece discussao.
+          Mesmo que o vendedor tenha apagado os codigos de erro, o desgaste mecanico ouve-se muitas vezes. Grave 30 segundos ao ralenti com motor quente e outros 30 a 2500&nbsp;rpm. O Scan Sonoro (funcao em beta) pode assinalar um ruido anomalo: e uma pista a confirmar por um mecanico, nao um veredicto.
         </p>
 
         <h2>Teste de estrada metodico</h2>

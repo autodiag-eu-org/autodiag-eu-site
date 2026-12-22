@@ -126,9 +126,9 @@ export function ArticleESConsumoExcesivoCombustible() {
           fatigado tambien produce resistencia al rodadura. Neumaticos
           de nieve dejados en verano suben el consumo en 0,5 litros.
           Vea{" "}
-          <Link href="/es/blog/ruido-rodamiento-rueda-antes-itv">
-            detectar un ruido de rodamiento
-          </Link>
+          
+          detectar un ruido de rodamiento
+          
           .
         </p>
 

@@ -102,9 +102,9 @@ export function ArticleUsurePrematureePneus() {
           en six mois. La Vision IA fait le lien automatiquement et vous
           redirige vers la bonne intervention. Vous pouvez aussi croiser avec
           une ecoute de{" "}
-          <Link href="/fr/blog/bruit-suspension-ia-identifie-amortisseur">
-            bruit de suspension
-          </Link>{" "}
+          
+          bruit de suspension
+          {" "}
           pour confirmer le diagnostic avant d&apos;aller au garage.
         </p>
 

@@ -120,9 +120,9 @@ export function ArticleDEVINScannen() {
           ersten Anlauf findet. Schluss mit Hin-und-her-Fahrten,
           Schluss mit 30-Euro-Rueckversandgebuehren. Zur regelmaessigen
           Wartung siehe auch den Artikel zur{" "}
-          <Link href="/de/blog/motorschaden-vermeiden-vorbeugende-klangdiagnose">
-            vorbeugenden Diagnose
-          </Link>
+          
+          vorbeugenden Diagnose
+          
           .
         </p>
 
