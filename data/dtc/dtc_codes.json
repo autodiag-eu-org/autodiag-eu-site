@@ -210,7 +210,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0420 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0420 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Corriger d'abord tout autre code présent (ratés d'allumage, sonde lambda, richesse) : ils abîment le catalyseur et faussent ce test.",
+        "Rechercher une fuite d'échappement avant la sonde aval (bruit de souffle, traces noires aux joints).",
+        "Comparer les deux sondes lambda moteur chaud : la sonde aval doit rester presque stable alors que la sonde amont oscille ; si elles oscillent pareil, le catalyseur ne stocke plus l'oxygène.",
+        "Si la sonde aval réagit normalement à une variation de richesse, remplacer le catalyseur ; sinon, tester ou remplacer la sonde aval d'abord."
+      ],
+      "en": [
+        "Fix any other stored code first (misfire, lambda sensor, mixture): they damage the catalyst and skew this test.",
+        "Look for an exhaust leak ahead of the downstream sensor (blowing noise, soot marks at joints).",
+        "Compare both lambda sensors with the engine warm: the downstream one should stay fairly steady while the upstream one switches; if both switch alike, the catalyst no longer stores oxygen.",
+        "If the downstream sensor responds normally to a mixture change, replace the catalyst; if not, test or replace the downstream sensor first."
+      ],
+      "de": [
+        "Zuerst alle anderen Fehler beheben (Zündaussetzer, Lambdasonde, Gemisch): Sie schädigen den Katalysator und verfälschen diesen Test.",
+        "Nach einer Undichtigkeit im Auspuff vor der hinteren Sonde suchen (Blasgeräusch, Rußspuren an Verbindungen).",
+        "Beide Lambdasonden bei warmem Motor vergleichen: Die hintere Sonde bleibt fast konstant, die vordere schwankt; schwanken beide gleich, speichert der Katalysator keinen Sauerstoff mehr.",
+        "Reagiert die hintere Sonde normal auf eine Gemischänderung, den Katalysator ersetzen; sonst zuerst die hintere Sonde prüfen oder ersetzen."
+      ],
+      "es": [
+        "Corrija primero cualquier otro código (fallos de encendido, sonda lambda, mezcla): dañan el catalizador y falsean esta prueba.",
+        "Busque una fuga de escape antes de la sonda posterior (soplido, marcas negras en las juntas).",
+        "Compare las dos sondas lambda con el motor caliente: la posterior debe mantenerse casi estable mientras la anterior oscila; si oscilan igual, el catalizador ya no almacena oxígeno.",
+        "Si la sonda posterior responde bien a un cambio de mezcla, sustituya el catalizador; si no, compruebe o cambie primero esa sonda."
+      ],
+      "pt": [
+        "Corrija primeiro qualquer outro código (falhas de ignição, sonda lambda, mistura): danificam o catalisador e falseiam este teste.",
+        "Procure uma fuga no escape antes da sonda posterior (sopro, marcas pretas nas juntas).",
+        "Compare as duas sondas lambda com o motor quente: a posterior deve manter-se quase estável enquanto a anterior oscila; se oscilam da mesma forma, o catalisador já não armazena oxigénio.",
+        "Se a sonda posterior reage bem a uma mudança de mistura, substitua o catalisador; caso contrário, teste ou troque primeiro essa sonda."
+      ]
+    }
   },
   {
     "code": "P0171",
@@ -423,7 +455,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0171 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0171 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Lire les corrections de richesse : une correction long terme au-dessus de +10 % au ralenti qui baisse en accélérant oriente vers une prise d'air.",
+        "Chercher une prise d'air : durites d'admission, tuyau de dépression du servofrein, réaspiration des vapeurs d'huile, joint du collecteur (sifflement moteur tournant).",
+        "Nettoyer le débitmètre d'air avec un nettoyant spécial et vérifier sa valeur au ralenti.",
+        "Si les corrections restent élevées en charge, contrôler la pression d'essence et le filtre."
+      ],
+      "en": [
+        "Read the fuel trims: a long-term trim above +10 % at idle that drops at higher revs points to an air leak.",
+        "Look for an air leak: intake hoses, brake servo vacuum hose, crankcase breather, manifold gasket (hissing with the engine running).",
+        "Clean the mass air flow sensor with a dedicated cleaner and check its idle reading.",
+        "If the trims stay high under load, check fuel pressure and the fuel filter."
+      ],
+      "de": [
+        "Gemischadaption auslesen: Liegt die Langzeitkorrektur im Leerlauf über +10 % und sinkt bei höherer Drehzahl, deutet das auf Falschluft hin.",
+        "Falschluft suchen: Ansaugschläuche, Unterdruckschlauch des Bremskraftverstärkers, Kurbelgehäuseentlüftung, Krümmerdichtung (Zischen bei laufendem Motor).",
+        "Luftmassenmesser mit speziellem Reiniger säubern und den Leerlaufwert prüfen.",
+        "Bleiben die Korrekturen unter Last hoch, Kraftstoffdruck und Kraftstofffilter prüfen."
+      ],
+      "es": [
+        "Lea las correcciones de mezcla: una corrección a largo plazo superior a +10 % al ralentí que baja al acelerar indica una entrada de aire.",
+        "Busque entradas de aire: manguitos de admisión, tubo de vacío del servofreno, respiradero del cárter, junta del colector (silbido con el motor en marcha).",
+        "Limpie el caudalímetro con un limpiador específico y compruebe su valor al ralentí.",
+        "Si las correcciones siguen altas con carga, compruebe la presión de combustible y el filtro."
+      ],
+      "pt": [
+        "Leia as correções de mistura: uma correção de longo prazo acima de +10 % ao ralenti que desce ao acelerar indica entrada de ar.",
+        "Procure entradas de ar: tubos de admissão, tubo de vácuo do servofreio, respiro do cárter, junta do coletor (assobio com o motor a trabalhar).",
+        "Limpe o medidor de massa de ar com um produto próprio e verifique o valor ao ralenti.",
+        "Se as correções continuarem altas em carga, verifique a pressão de combustível e o filtro."
+      ]
+    }
   },
   {
     "code": "P0172",
@@ -636,7 +700,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0172 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0172 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Lire les corrections de richesse : une correction long terme sous -10 % confirme un mélange trop riche.",
+        "Contrôler le filtre à air et le débitmètre (encrassé ou valeur trop haute).",
+        "Vérifier la pression d'essence et le régulateur (fuite ou pression trop forte).",
+        "Rechercher un injecteur qui goutte (odeur d'essence, bougie noire sur un seul cylindre) et contrôler la sonde de température moteur."
+      ],
+      "en": [
+        "Read the fuel trims: a long-term trim below -10 % confirms a rich mixture.",
+        "Check the air filter and the mass air flow sensor (dirty, or reading too high).",
+        "Check fuel pressure and the regulator (leaking or pressure too high).",
+        "Look for a dripping injector (fuel smell, one sooty spark plug) and check the coolant temperature sensor."
+      ],
+      "de": [
+        "Gemischadaption auslesen: Eine Langzeitkorrektur unter -10 % bestätigt ein zu fettes Gemisch.",
+        "Luftfilter und Luftmassenmesser prüfen (verschmutzt oder zu hoher Wert).",
+        "Kraftstoffdruck und Druckregler prüfen (undicht oder zu hoher Druck).",
+        "Nach einem tropfenden Einspritzventil suchen (Benzingeruch, eine verrußte Zündkerze) und den Kühlmitteltemperatursensor prüfen."
+      ],
+      "es": [
+        "Lea las correcciones de mezcla: una corrección a largo plazo inferior a -10 % confirma una mezcla rica.",
+        "Compruebe el filtro de aire y el caudalímetro (sucio o con valor demasiado alto).",
+        "Compruebe la presión de combustible y el regulador (fuga o presión excesiva).",
+        "Busque un inyector que gotee (olor a gasolina, una bujía negra) y revise el sensor de temperatura del motor."
+      ],
+      "pt": [
+        "Leia as correções de mistura: uma correção de longo prazo abaixo de -10 % confirma mistura rica.",
+        "Verifique o filtro de ar e o medidor de massa de ar (sujo ou com valor alto).",
+        "Verifique a pressão de combustível e o regulador (fuga ou pressão excessiva).",
+        "Procure um injetor a pingar (cheiro a gasolina, uma vela preta) e verifique o sensor de temperatura do motor."
+      ]
+    }
   },
   {
     "code": "P0300",
@@ -855,7 +951,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0300 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0300 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Si le voyant moteur clignote, réduire la vitesse et éviter les fortes charges : le catalyseur peut surchauffer.",
+        "Lire les compteurs de ratés par cylindre : s'ils touchent surtout un cylindre, traiter ce cylindre (bougie, bobine, injecteur).",
+        "S'ils touchent tous les cylindres, chercher une cause commune : bougies usées, prise d'air, pression d'essence faible, carburant de mauvaise qualité.",
+        "Si rien n'est trouvé, faire un test de compression ou de fuite de cylindres."
+      ],
+      "en": [
+        "If the engine light is flashing, slow down and avoid heavy load: the catalyst can overheat.",
+        "Read the misfire counters for each cylinder: if one cylinder dominates, work on that cylinder (plug, coil, injector).",
+        "If all cylinders are affected, look for a common cause: worn plugs, air leak, low fuel pressure, poor fuel.",
+        "If nothing is found, carry out a compression or leak-down test."
+      ],
+      "de": [
+        "Blinkt die Motorkontrollleuchte, langsamer fahren und hohe Last vermeiden: Der Katalysator kann überhitzen.",
+        "Aussetzerzähler je Zylinder auslesen: Betrifft es vor allem einen Zylinder, diesen prüfen (Zündkerze, Zündspule, Einspritzventil).",
+        "Sind alle Zylinder betroffen, eine gemeinsame Ursache suchen: verschlissene Zündkerzen, Falschluft, zu niedriger Kraftstoffdruck, schlechter Kraftstoff.",
+        "Wird nichts gefunden, eine Kompressions- oder Druckverlustprüfung machen."
+      ],
+      "es": [
+        "Si el testigo de motor parpadea, reduzca la velocidad y evite esfuerzos: el catalizador puede sobrecalentarse.",
+        "Lea los contadores de fallos por cilindro: si se concentran en uno, revise ese cilindro (bujía, bobina, inyector).",
+        "Si afectan a todos, busque una causa común: bujías gastadas, entrada de aire, presión de combustible baja, combustible de mala calidad.",
+        "Si no encuentra nada, haga una prueba de compresión o de fugas de cilindros."
+      ],
+      "pt": [
+        "Se a luz do motor piscar, reduza a velocidade e evite esforços: o catalisador pode sobreaquecer.",
+        "Leia os contadores de falhas por cilindro: se se concentram num, verifique esse cilindro (vela, bobina, injetor).",
+        "Se afetam todos, procure uma causa comum: velas gastas, entrada de ar, pressão de combustível baixa, combustível de má qualidade.",
+        "Se nada for encontrado, faça um teste de compressão ou de fugas dos cilindros."
+      ]
+    }
   },
   {
     "code": "P0301",
@@ -1311,7 +1439,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0302 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0302 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Si le voyant moteur clignote, réduire la vitesse et éviter les fortes charges : le catalyseur peut surchauffer.",
+        "Permuter la bobine du cylindre 2 avec celle d'un autre cylindre, effacer et rouler : si le raté suit la bobine, elle est en cause.",
+        "Démonter et contrôler la bougie du cylindre 2 (usure, huile, céramique fissurée).",
+        "Si bougie et bobine sont bonnes, contrôler l'injecteur puis la compression du cylindre 2."
+      ],
+      "en": [
+        "If the engine light is flashing, slow down and avoid heavy load: the catalyst can overheat.",
+        "Swap the cylinder 2 coil with another cylinder, clear the code and drive: if the misfire follows the coil, the coil is at fault.",
+        "Remove and inspect the cylinder 2 spark plug (wear, oil, cracked insulator).",
+        "If plug and coil are fine, check the injector, then the compression of cylinder 2."
+      ],
+      "de": [
+        "Blinkt die Motorkontrollleuchte, langsamer fahren und hohe Last vermeiden: Der Katalysator kann überhitzen.",
+        "Zündspule von Zylinder 2 mit einem anderen Zylinder tauschen, Fehler löschen und fahren: Wandert der Aussetzer mit, ist die Spule defekt.",
+        "Zündkerze von Zylinder 2 ausbauen und prüfen (Verschleiß, Öl, gerissene Keramik).",
+        "Sind Kerze und Spule in Ordnung, Einspritzventil und danach die Kompression von Zylinder 2 prüfen."
+      ],
+      "es": [
+        "Si el testigo de motor parpadea, reduzca la velocidad y evite esfuerzos: el catalizador puede sobrecalentarse.",
+        "Intercambie la bobina del cilindro 2 con la de otro cilindro, borre el código y circule: si el fallo sigue a la bobina, está averiada.",
+        "Desmonte y revise la bujía del cilindro 2 (desgaste, aceite, cerámica rota).",
+        "Si bujía y bobina están bien, revise el inyector y luego la compresión del cilindro 2."
+      ],
+      "pt": [
+        "Se a luz do motor piscar, reduza a velocidade e evite esforços: o catalisador pode sobreaquecer.",
+        "Troque a bobina do cilindro 2 com a de outro cilindro, apague o código e conduza: se a falha acompanhar a bobina, é ela.",
+        "Retire e verifique a vela do cilindro 2 (desgaste, óleo, cerâmica rachada).",
+        "Se vela e bobina estiverem boas, verifique o injetor e depois a compressão do cilindro 2."
+      ]
+    }
   },
   {
     "code": "P0303",
@@ -2011,7 +2171,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0128 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0128 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Vérifier le niveau de liquide de refroidissement moteur froid.",
+        "Observer la température moteur en données réelles : sur un moteur sain elle dépasse 80 °C après 10 à 15 minutes de route (95 à 97 °C relevés sur la Golf de test au ralenti).",
+        "Si elle monte lentement ou redescend sur route, le thermostat reste ouvert : c'est la cause la plus fréquente.",
+        "Si la température affichée ne correspond pas à la réalité (durites chaudes), contrôler la sonde de température et son connecteur."
+      ],
+      "en": [
+        "Check the coolant level with the engine cold.",
+        "Watch the coolant temperature in live data: on a healthy engine it passes 80 °C after 10 to 15 minutes of driving (95 to 97 °C read on our test Golf at idle).",
+        "If it rises slowly or drops while driving, the thermostat is stuck open: the most common cause.",
+        "If the reading does not match reality (hot hoses), check the temperature sensor and its connector."
+      ],
+      "de": [
+        "Kühlmittelstand bei kaltem Motor prüfen.",
+        "Kühlmitteltemperatur in den Live-Daten beobachten: Bei einem gesunden Motor liegt sie nach 10 bis 15 Minuten Fahrt über 80 °C (95 bis 97 °C am Test-Golf im Leerlauf gemessen).",
+        "Steigt sie langsam oder sinkt sie während der Fahrt, bleibt das Thermostat offen: die häufigste Ursache.",
+        "Passt der Wert nicht zur Realität (heiße Schläuche), Temperatursensor und Stecker prüfen."
+      ],
+      "es": [
+        "Compruebe el nivel de refrigerante con el motor frío.",
+        "Observe la temperatura del motor en datos en vivo: en un motor sano supera 80 °C tras 10 a 15 minutos de marcha (95 a 97 °C medidos en nuestro Golf de pruebas al ralentí).",
+        "Si sube despacio o baja en marcha, el termostato está abierto: es la causa más frecuente.",
+        "Si el valor no coincide con la realidad (manguitos calientes), revise el sensor de temperatura y su conector."
+      ],
+      "pt": [
+        "Verifique o nível do líquido de arrefecimento com o motor frio.",
+        "Observe a temperatura do motor nos dados em tempo real: num motor saudável passa os 80 °C após 10 a 15 minutos de condução (95 a 97 °C medidos no nosso Golf de teste ao ralenti).",
+        "Se sobe devagar ou desce em andamento, o termóstato está preso aberto: é a causa mais frequente.",
+        "Se o valor não corresponder à realidade (tubos quentes), verifique o sensor de temperatura e a ficha."
+      ]
+    }
   },
   {
     "code": "P0442",
@@ -2218,7 +2410,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0442 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0442 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Contrôler le bouchon de réservoir : joint abîmé ou bouchon mal serré. Le resserrer jusqu'au clic, effacer le code et rouler quelques jours.",
+        "Inspecter les durites EVAP visibles entre réservoir, canister et moteur (fissures, raccords débranchés).",
+        "Contrôler l'électrovanne de purge du canister : elle ne doit pas laisser passer d'air hors commande.",
+        "Pour une petite fuite introuvable, faire un test à la fumée en atelier."
+      ],
+      "en": [
+        "Check the fuel cap: damaged seal or not tightened. Tighten it until it clicks, clear the code and drive for a few days.",
+        "Inspect the visible EVAP hoses between tank, charcoal canister and engine (cracks, loose connections).",
+        "Check the canister purge valve: it must not let air through when it is not commanded.",
+        "For a small leak that cannot be found, have a smoke test done in a workshop."
+      ],
+      "de": [
+        "Tankdeckel prüfen: beschädigte Dichtung oder nicht fest geschlossen. Bis zum Klicken zudrehen, Fehler löschen und einige Tage fahren.",
+        "Sichtbare EVAP-Schläuche zwischen Tank, Aktivkohlebehälter und Motor prüfen (Risse, lose Verbindungen).",
+        "Tankentlüftungsventil prüfen: Es darf ohne Ansteuerung keine Luft durchlassen.",
+        "Ist ein kleines Leck nicht zu finden, in der Werkstatt einen Rauchtest machen lassen."
+      ],
+      "es": [
+        "Revise el tapón del depósito: junta dañada o mal apretado. Apriételo hasta el clic, borre el código y circule unos días.",
+        "Inspeccione los tubos EVAP visibles entre depósito, cánister y motor (grietas, conexiones sueltas).",
+        "Compruebe la electroválvula de purga del cánister: no debe dejar pasar aire sin estar activada.",
+        "Si no encuentra una fuga pequeña, pida una prueba de humo en el taller."
+      ],
+      "pt": [
+        "Verifique o tampão do depósito: junta danificada ou mal apertado. Aperte até ao clique, apague o código e conduza alguns dias.",
+        "Inspecione os tubos EVAP visíveis entre depósito, canister e motor (fissuras, ligações soltas).",
+        "Verifique a eletroválvula de purga do canister: não deve deixar passar ar sem estar ativada.",
+        "Se não encontrar uma fuga pequena, peça um teste de fumo na oficina."
+      ]
+    }
   },
   {
     "code": "P0455",
@@ -2425,7 +2649,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0455 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0455 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Vérifier que le bouchon de réservoir est présent, bien serré et que son joint est intact.",
+        "Inspecter les durites EVAP et le canister à charbon actif (tuyau débranché, canister fendu).",
+        "Contrôler l'électrovanne de purge et, si le véhicule en a une, la vanne de mise à l'air du canister.",
+        "Effacer le code et rouler : un grand défaut revient vite si la fuite n'est pas réparée."
+      ],
+      "en": [
+        "Check that the fuel cap is present, tight and that its seal is intact.",
+        "Inspect the EVAP hoses and the charcoal canister (disconnected hose, cracked canister).",
+        "Check the purge valve and, if fitted, the canister vent valve.",
+        "Clear the code and drive: a large leak code returns quickly if the leak is not fixed."
+      ],
+      "de": [
+        "Prüfen, ob der Tankdeckel vorhanden und fest geschlossen ist und die Dichtung intakt ist.",
+        "EVAP-Schläuche und Aktivkohlebehälter prüfen (abgezogener Schlauch, gerissener Behälter).",
+        "Tankentlüftungsventil und, falls vorhanden, das Belüftungsventil des Aktivkohlebehälters prüfen.",
+        "Fehler löschen und fahren: Ein großes Leck meldet sich schnell wieder, wenn es nicht behoben ist."
+      ],
+      "es": [
+        "Compruebe que el tapón del depósito está presente, bien apretado y con la junta intacta.",
+        "Inspeccione los tubos EVAP y el cánister de carbón activo (tubo suelto, cánister roto).",
+        "Revise la electroválvula de purga y, si existe, la válvula de ventilación del cánister.",
+        "Borre el código y circule: una fuga grande vuelve a aparecer enseguida si no se repara."
+      ],
+      "pt": [
+        "Confirme que o tampão do depósito existe, está bem apertado e tem a junta intacta.",
+        "Inspecione os tubos EVAP e o canister de carvão ativado (tubo solto, canister rachado).",
+        "Verifique a eletroválvula de purga e, se existir, a válvula de ventilação do canister.",
+        "Apague o código e conduza: uma fuga grande volta a ser detetada depressa se não for reparada."
+      ]
+    }
   },
   {
     "code": "P0401",
@@ -2638,7 +2894,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0401 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0401 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Lire la position commandée et la position réelle de la vanne EGR en données réelles : un écart montre une vanne grippée.",
+        "Déposer la vanne EGR et contrôler l'encrassement (calamine) de la vanne et de son conduit.",
+        "Nettoyer la vanne et le conduit, contrôler les tuyaux de dépression ou le connecteur électrique.",
+        "Si la vanne ne suit toujours pas la commande après nettoyage, la remplacer puis faire l'apprentissage si le constructeur l'exige."
+      ],
+      "en": [
+        "Compare the commanded and actual EGR valve position in live data: a gap shows a sticking valve.",
+        "Remove the EGR valve and check for carbon build-up on the valve and its passage.",
+        "Clean the valve and passage, and check the vacuum lines or the electrical connector.",
+        "If the valve still does not follow the command after cleaning, replace it, then run the adaptation if the manufacturer requires it."
+      ],
+      "de": [
+        "Soll- und Ist-Stellung des AGR-Ventils in den Live-Daten vergleichen: Eine Abweichung zeigt ein klemmendes Ventil.",
+        "AGR-Ventil ausbauen und Verkokung an Ventil und Kanal prüfen.",
+        "Ventil und Kanal reinigen, Unterdruckleitungen oder elektrischen Stecker prüfen.",
+        "Folgt das Ventil nach der Reinigung weiter nicht der Ansteuerung, ersetzen und, falls vom Hersteller verlangt, die Grundeinstellung durchführen."
+      ],
+      "es": [
+        "Compare la posición ordenada y la real de la válvula EGR en datos en vivo: una diferencia indica una válvula agarrotada.",
+        "Desmonte la válvula EGR y compruebe la carbonilla en la válvula y su conducto.",
+        "Limpie válvula y conducto, y revise los tubos de vacío o el conector eléctrico.",
+        "Si tras la limpieza la válvula sigue sin obedecer, sustitúyala y haga el aprendizaje si el fabricante lo exige."
+      ],
+      "pt": [
+        "Compare a posição pedida e a real da válvula EGR nos dados em tempo real: uma diferença indica válvula presa.",
+        "Retire a válvula EGR e verifique a carbonização da válvula e da conduta.",
+        "Limpe a válvula e a conduta, e verifique os tubos de vácuo ou a ficha elétrica.",
+        "Se após a limpeza a válvula continuar sem obedecer, substitua-a e faça a aprendizagem se o fabricante o exigir."
+      ]
+    }
   },
   {
     "code": "P0440",
@@ -3483,7 +3771,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0340 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0340 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Contrôler le connecteur et le câble du capteur d'arbre à cames (huile dans le connecteur, fil abîmé).",
+        "Mesurer l'alimentation et la masse du capteur selon le schéma du constructeur.",
+        "Remplacer le capteur si le câblage est bon et que le défaut persiste.",
+        "Si le code revient avec un capteur neuf, faire vérifier le calage de la distribution (courroie ou chaîne)."
+      ],
+      "en": [
+        "Check the camshaft sensor connector and wiring (oil in the connector, damaged wire).",
+        "Measure the sensor's supply and ground according to the manufacturer's diagram.",
+        "Replace the sensor if the wiring is good and the fault persists.",
+        "If the code returns with a new sensor, have the timing (belt or chain) checked."
+      ],
+      "de": [
+        "Stecker und Kabel des Nockenwellensensors prüfen (Öl im Stecker, beschädigte Leitung).",
+        "Versorgung und Masse des Sensors nach Herstellerplan messen.",
+        "Sensor ersetzen, wenn die Verkabelung in Ordnung ist und der Fehler bleibt.",
+        "Kommt der Fehler mit neuem Sensor zurück, die Steuerzeiten (Zahnriemen oder Kette) prüfen lassen."
+      ],
+      "es": [
+        "Revise el conector y el cable del sensor del árbol de levas (aceite en el conector, cable dañado).",
+        "Mida la alimentación y la masa del sensor según el esquema del fabricante.",
+        "Cambie el sensor si el cableado está bien y el fallo continúa.",
+        "Si el código vuelve con un sensor nuevo, haga comprobar la puesta a punto de la distribución (correa o cadena)."
+      ],
+      "pt": [
+        "Verifique a ficha e o cabo do sensor da árvore de cames (óleo na ficha, fio danificado).",
+        "Meça a alimentação e a massa do sensor segundo o esquema do fabricante.",
+        "Substitua o sensor se a cablagem estiver boa e a falha persistir.",
+        "Se o código voltar com um sensor novo, mande verificar a afinação da distribuição (correia ou corrente)."
+      ]
+    }
   },
   {
     "code": "P0335",
@@ -3695,7 +4015,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0335 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0335 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Si le moteur ne démarre pas, regarder si le compte-tours bouge au démarreur : sans signal du capteur, il reste à zéro.",
+        "Contrôler le connecteur et le câble du capteur vilebrequin (frottement, huile, broche oxydée).",
+        "Mesurer la résistance du capteur (capteur inductif) ou son alimentation (capteur à effet Hall), selon le schéma du constructeur.",
+        "Si le câblage est bon, remplacer le capteur et vérifier la cible dentée du volant ou de la poulie."
+      ],
+      "en": [
+        "If the engine will not start, watch whether the rev counter moves while cranking: with no sensor signal it stays at zero.",
+        "Check the crankshaft sensor connector and wiring (chafing, oil, corroded pin).",
+        "Measure the sensor's resistance (inductive type) or its supply voltage (Hall type), according to the manufacturer's diagram.",
+        "If the wiring is good, replace the sensor and check the toothed target on the flywheel or pulley."
+      ],
+      "de": [
+        "Springt der Motor nicht an, beim Starten auf den Drehzahlmesser achten: Ohne Sensorsignal bleibt er auf null.",
+        "Stecker und Kabel des Kurbelwellensensors prüfen (Scheuerstellen, Öl, korrodierter Kontakt).",
+        "Widerstand (induktiver Sensor) oder Versorgung (Hall-Sensor) nach Herstellerplan messen.",
+        "Ist die Verkabelung in Ordnung, Sensor ersetzen und das Geberrad an Schwungrad oder Riemenscheibe prüfen."
+      ],
+      "es": [
+        "Si el motor no arranca, mire si el cuentarrevoluciones se mueve al arrancar: sin señal del sensor se queda en cero.",
+        "Revise el conector y el cable del sensor del cigüeñal (roces, aceite, pin oxidado).",
+        "Mida la resistencia del sensor (inductivo) o su alimentación (efecto Hall) según el esquema del fabricante.",
+        "Si el cableado está bien, cambie el sensor y revise la rueda dentada del volante o la polea."
+      ],
+      "pt": [
+        "Se o motor não pegar, veja se o conta-rotações mexe ao dar à chave: sem sinal do sensor fica em zero.",
+        "Verifique a ficha e o cabo do sensor da cambota (desgaste, óleo, pino oxidado).",
+        "Meça a resistência do sensor (indutivo) ou a alimentação (efeito Hall) segundo o esquema do fabricante.",
+        "Se a cablagem estiver boa, substitua o sensor e verifique a roda dentada do volante ou da polia."
+      ]
+    }
   },
   {
     "code": "P0325",
@@ -15162,7 +15514,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0700 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0700 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Ce code indique seulement que le calculateur de boîte a enregistré un défaut : lire la mémoire du calculateur de boîte avec un outil qui y accède.",
+        "Vérifier le niveau et l'état de l'huile de boîte selon la méthode du constructeur.",
+        "Contrôler la batterie et les connecteurs de la boîte : une tension faible peut créer des défauts.",
+        "Traiter le code détaillé trouvé dans la boîte (capteur, électrovanne, glissement) avant toute réparation lourde."
+      ],
+      "en": [
+        "This code only says the transmission module has stored a fault: read the transmission module memory with a tool that can access it.",
+        "Check the transmission fluid level and condition using the manufacturer's method.",
+        "Check the battery and the transmission connectors: low voltage can set faults.",
+        "Deal with the detailed code found in the transmission (sensor, solenoid, slipping) before any major repair."
+      ],
+      "de": [
+        "Dieser Code meldet nur, dass das Getriebesteuergerät einen Fehler gespeichert hat: dessen Fehlerspeicher mit einem passenden Gerät auslesen.",
+        "Ölstand und Zustand des Getriebeöls nach Herstellervorgabe prüfen.",
+        "Batterie und Getriebestecker prüfen: Niedrige Spannung kann Fehler auslösen.",
+        "Den genauen Fehler im Getriebe (Sensor, Magnetventil, Schlupf) beheben, bevor eine große Reparatur erfolgt."
+      ],
+      "es": [
+        "Este código solo indica que la centralita del cambio ha guardado un fallo: lea su memoria con un equipo que acceda a ella.",
+        "Compruebe el nivel y el estado del aceite del cambio según el método del fabricante.",
+        "Revise la batería y los conectores del cambio: una tensión baja puede generar fallos.",
+        "Resuelva el código concreto del cambio (sensor, electroválvula, patinaje) antes de cualquier reparación importante."
+      ],
+      "pt": [
+        "Este código só indica que a centralina da caixa guardou uma falha: leia a memória dessa centralina com um equipamento que lhe aceda.",
+        "Verifique o nível e o estado do óleo da caixa segundo o método do fabricante.",
+        "Verifique a bateria e as fichas da caixa: uma tensão baixa pode criar falhas.",
+        "Resolva o código concreto da caixa (sensor, eletroválvula, patinagem) antes de qualquer reparação pesada."
+      ]
+    }
   },
   {
     "code": "P0715",
@@ -19310,7 +19694,39 @@
         }
       ]
     },
-    "motFail": "It depends on which warning lamps come on. If U0100 switches on the engine, ABS or airbag warning lamp, since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. If no warning lamp is lit, the code alone is not checked."
+    "motFail": "It depends on which warning lamps come on. If U0100 switches on the engine, ABS or airbag warning lamp, since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. If no warning lamp is lit, the code alone is not checked.",
+    "steps": {
+      "fr": [
+        "Tester la batterie et ses cosses : une tension faible au démarrage provoque souvent ce code.",
+        "Contrôler les fusibles et le relais d'alimentation du calculateur moteur.",
+        "Inspecter le connecteur du calculateur moteur et les fils du réseau CAN (oxydation, broche repoussée).",
+        "Lire les codes de tous les calculateurs : si plusieurs perdent le moteur, le défaut vient de son alimentation ou du réseau, rarement du calculateur."
+      ],
+      "en": [
+        "Test the battery and its terminals: low voltage while cranking often sets this code.",
+        "Check the engine ECU fuses and power relay.",
+        "Inspect the engine ECU connector and the CAN bus wires (corrosion, pushed-back pin).",
+        "Read the codes in every module: if several lose the engine ECU, the fault is its power supply or the network, rarely the ECU itself."
+      ],
+      "de": [
+        "Batterie und Polklemmen prüfen: Niedrige Spannung beim Starten löst diesen Code oft aus.",
+        "Sicherungen und Hauptrelais des Motorsteuergeräts prüfen.",
+        "Stecker des Motorsteuergeräts und CAN-Leitungen prüfen (Korrosion, zurückgeschobener Kontakt).",
+        "Fehlerspeicher aller Steuergeräte lesen: Verlieren mehrere das Motorsteuergerät, liegt es an dessen Versorgung oder am Netz, selten am Steuergerät selbst."
+      ],
+      "es": [
+        "Revise la batería y sus bornes: una tensión baja al arrancar provoca a menudo este código.",
+        "Compruebe los fusibles y el relé de alimentación de la centralita de motor.",
+        "Inspeccione el conector de la centralita y los cables de la red CAN (oxidación, pin desplazado).",
+        "Lea los códigos de todas las centralitas: si varias pierden la de motor, el fallo está en su alimentación o en la red, rara vez en la centralita."
+      ],
+      "pt": [
+        "Teste a bateria e os terminais: uma tensão baixa no arranque provoca muitas vezes este código.",
+        "Verifique os fusíveis e o relé de alimentação da centralina do motor.",
+        "Inspecione a ficha da centralina e os fios da rede CAN (oxidação, pino recuado).",
+        "Leia os códigos de todas as centralinas: se várias perdem a do motor, a falha está na alimentação ou na rede, raramente na centralina."
+      ]
+    }
   },
   {
     "code": "U0101",
@@ -20560,7 +20976,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0011 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0011 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Vérifier le niveau d'huile et faire la vidange si l'huile est ancienne, avec la viscosité prescrite.",
+        "Contrôler l'électrovanne de distribution variable : connecteur, résistance, crépine d'huile bouchée.",
+        "Comparer l'avance commandée et l'avance réelle de l'arbre à cames en données réelles.",
+        "Si l'écart persiste, faire contrôler le déphaseur et l'état de la chaîne de distribution."
+      ],
+      "en": [
+        "Check the oil level and change the oil if it is old, using the specified grade.",
+        "Check the variable timing solenoid valve: connector, resistance, blocked oil screen.",
+        "Compare commanded and actual camshaft advance in live data.",
+        "If the gap persists, have the phaser and the timing chain checked."
+      ],
+      "de": [
+        "Ölstand prüfen und altes Öl mit der vorgeschriebenen Viskosität wechseln.",
+        "Magnetventil der Nockenwellenverstellung prüfen: Stecker, Widerstand, verstopftes Ölsieb.",
+        "Soll- und Ist-Verstellung der Nockenwelle in den Live-Daten vergleichen.",
+        "Bleibt die Abweichung, Versteller und Steuerkette prüfen lassen."
+      ],
+      "es": [
+        "Compruebe el nivel de aceite y cámbielo si es antiguo, con la viscosidad indicada.",
+        "Revise la electroválvula de distribución variable: conector, resistencia, filtro de aceite obstruido.",
+        "Compare el avance ordenado y el real del árbol de levas en datos en vivo.",
+        "Si la diferencia persiste, haga revisar el variador y la cadena de distribución."
+      ],
+      "pt": [
+        "Verifique o nível de óleo e mude-o se for antigo, com a viscosidade indicada.",
+        "Verifique a eletroválvula da distribuição variável: ficha, resistência, filtro de óleo entupido.",
+        "Compare o avanço pedido e o real da árvore de cames nos dados em tempo real.",
+        "Se a diferença persistir, mande verificar o variador e a corrente de distribuição."
+      ]
+    }
   },
   {
     "code": "P0012",
@@ -21596,7 +22044,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0016 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0016 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Vérifier le niveau et l'âge de l'huile moteur : une huile usée ou trop basse perturbe le déphaseur d'arbre à cames.",
+        "Contrôler l'électrovanne du déphaseur (crépine bouchée, connecteur).",
+        "Comparer les signaux vilebrequin et arbre à cames avec l'outil ; contrôler les deux capteurs.",
+        "Si tout est bon, faire contrôler l'allongement de la chaîne ou le calage de la courroie : un mauvais calage peut casser le moteur."
+      ],
+      "en": [
+        "Check the engine oil level and age: old or low oil upsets the camshaft phaser.",
+        "Check the phaser solenoid valve (blocked screen, connector).",
+        "Compare the crankshaft and camshaft signals with the scan tool; check both sensors.",
+        "If all is fine, have the chain stretch or belt timing checked: wrong timing can wreck the engine."
+      ],
+      "de": [
+        "Ölstand und Alter des Motoröls prüfen: Altes oder zu wenig Öl stört den Nockenwellenversteller.",
+        "Magnetventil des Verstellers prüfen (verstopftes Sieb, Stecker).",
+        "Signale von Kurbel- und Nockenwelle mit dem Diagnosegerät vergleichen; beide Sensoren prüfen.",
+        "Ist alles in Ordnung, Kettenlängung oder Zahnriemen-Steuerzeiten prüfen lassen: Falsche Steuerzeiten können den Motor zerstören."
+      ],
+      "es": [
+        "Compruebe el nivel y la antigüedad del aceite: un aceite viejo o escaso altera el variador del árbol de levas.",
+        "Revise la electroválvula del variador (filtro obstruido, conector).",
+        "Compare las señales de cigüeñal y árbol de levas con el equipo de diagnóstico; revise ambos sensores.",
+        "Si todo está bien, haga comprobar el estiramiento de la cadena o la puesta a punto de la correa: una distribución desfasada puede romper el motor."
+      ],
+      "pt": [
+        "Verifique o nível e a idade do óleo do motor: óleo velho ou insuficiente perturba o variador da árvore de cames.",
+        "Verifique a eletroválvula do variador (filtro entupido, ficha).",
+        "Compare os sinais da cambota e da árvore de cames com o equipamento de diagnóstico; verifique os dois sensores.",
+        "Se tudo estiver bem, mande verificar o alongamento da corrente ou a afinação da correia: uma distribuição desfasada pode destruir o motor."
+      ]
+    }
   },
   {
     "code": "P0017",
@@ -22013,7 +22493,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0087 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0087 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Lire la pression de rampe demandée et mesurée : un manque de pression surtout en accélération oriente vers l'alimentation.",
+        "Remplacer le filtre à carburant s'il est ancien et vérifier le niveau réel dans le réservoir.",
+        "Contrôler la pompe basse pression (pression d'alimentation de la pompe haute pression).",
+        "Contrôler ensuite le régulateur ou la vanne de dosage, puis la pompe haute pression."
+      ],
+      "en": [
+        "Read requested and actual rail pressure: a shortfall mostly under acceleration points to the fuel supply.",
+        "Replace the fuel filter if it is old and check the real fuel level in the tank.",
+        "Check the low-pressure pump (feed pressure to the high-pressure pump).",
+        "Then check the pressure regulator or metering valve, then the high-pressure pump."
+      ],
+      "de": [
+        "Soll- und Ist-Raildruck auslesen: Fehlt Druck vor allem beim Beschleunigen, liegt es an der Kraftstoffversorgung.",
+        "Alten Kraftstofffilter ersetzen und den tatsächlichen Tankinhalt prüfen.",
+        "Niederdruckpumpe prüfen (Vordruck zur Hochdruckpumpe).",
+        "Danach Druckregler oder Mengensteuerventil und zuletzt die Hochdruckpumpe prüfen."
+      ],
+      "es": [
+        "Lea la presión de rail pedida y la medida: si falta presión sobre todo al acelerar, el problema está en la alimentación.",
+        "Cambie el filtro de combustible si es antiguo y compruebe el nivel real del depósito.",
+        "Revise la bomba de baja presión (presión de alimentación de la bomba de alta).",
+        "Después revise el regulador o la válvula dosificadora y, por último, la bomba de alta presión."
+      ],
+      "pt": [
+        "Leia a pressão da rampa pedida e a medida: se falta pressão sobretudo ao acelerar, o problema está na alimentação.",
+        "Substitua o filtro de combustível se for antigo e confirme o nível real no depósito.",
+        "Verifique a bomba de baixa pressão (pressão de alimentação da bomba de alta).",
+        "Depois verifique o regulador ou a válvula doseadora e, por fim, a bomba de alta pressão."
+      ]
+    }
   },
   {
     "code": "P0088",
@@ -22649,7 +23161,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0101 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0101 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Contrôler le filtre à air et le boîtier : un filtre bouché ou mal monté fausse la mesure.",
+        "Rechercher une prise d'air entre le débitmètre et le papillon (durite fendue, collier desserré).",
+        "Nettoyer le débitmètre avec un nettoyant spécial, sans toucher l'élément de mesure.",
+        "Comparer la valeur au ralenti et à 2 500 tr/min avec celle attendue pour le moteur ; si elle reste fausse, remplacer le débitmètre."
+      ],
+      "en": [
+        "Check the air filter and its housing: a blocked or badly fitted filter skews the reading.",
+        "Look for an air leak between the MAF sensor and the throttle (split hose, loose clamp).",
+        "Clean the MAF sensor with a dedicated cleaner, without touching the sensing element.",
+        "Compare the reading at idle and at 2,500 rpm with the value expected for the engine; if it stays wrong, replace the sensor."
+      ],
+      "de": [
+        "Luftfilter und Gehäuse prüfen: Ein verstopfter oder falsch eingebauter Filter verfälscht die Messung.",
+        "Nach Falschluft zwischen Luftmassenmesser und Drosselklappe suchen (gerissener Schlauch, lockere Schelle).",
+        "Luftmassenmesser mit speziellem Reiniger säubern, ohne das Messelement zu berühren.",
+        "Werte bei Leerlauf und 2.500 1/min mit dem Sollwert des Motors vergleichen; bleiben sie falsch, den Luftmassenmesser ersetzen."
+      ],
+      "es": [
+        "Revise el filtro de aire y su caja: un filtro obstruido o mal colocado falsea la medida.",
+        "Busque entradas de aire entre el caudalímetro y la mariposa (manguito roto, abrazadera floja).",
+        "Limpie el caudalímetro con un limpiador específico, sin tocar el elemento de medida.",
+        "Compare el valor al ralentí y a 2.500 rpm con el previsto para el motor; si sigue siendo erróneo, cambie el caudalímetro."
+      ],
+      "pt": [
+        "Verifique o filtro de ar e a caixa: um filtro entupido ou mal montado falseia a medição.",
+        "Procure entradas de ar entre o medidor e a borboleta (tubo rachado, abraçadeira solta).",
+        "Limpe o medidor de massa de ar com um produto próprio, sem tocar no elemento de medição.",
+        "Compare o valor ao ralenti e a 2500 rpm com o previsto para o motor; se continuar errado, substitua o medidor."
+      ]
+    }
   },
   {
     "code": "P0102",
@@ -24839,7 +25383,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0234 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0234 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Lever le pied : une surpression prolongée peut abîmer le moteur ; rouler doucement jusqu'au diagnostic.",
+        "Comparer la pression de suralimentation demandée et mesurée, et contrôler le capteur de pression.",
+        "Contrôler la commande de la soupape de décharge ou des ailettes variables : électrovanne, tuyaux de dépression, tige grippée.",
+        "Sur un turbo à géométrie variable, faire nettoyer ou réparer le mécanisme d'ailettes encrassé."
+      ],
+      "en": [
+        "Ease off: sustained over-boost can damage the engine; drive gently until diagnosed.",
+        "Compare requested and actual boost pressure, and check the boost pressure sensor.",
+        "Check the wastegate or variable vane control: solenoid valve, vacuum lines, seized rod.",
+        "On a variable geometry turbo, have the sooted vane mechanism cleaned or repaired."
+      ],
+      "de": [
+        "Vom Gas gehen: Anhaltender Überladedruck kann den Motor schädigen; bis zur Diagnose schonend fahren.",
+        "Soll- und Ist-Ladedruck vergleichen und den Ladedrucksensor prüfen.",
+        "Ansteuerung von Wastegate oder Leitschaufeln prüfen: Magnetventil, Unterdruckleitungen, festsitzende Stange.",
+        "Beim Turbo mit variabler Geometrie den verrußten Leitschaufelmechanismus reinigen oder instand setzen lassen."
+      ],
+      "es": [
+        "Levante el pie: un exceso de presión mantenido puede dañar el motor; circule con suavidad hasta el diagnóstico.",
+        "Compare la presión de turbo pedida y la medida, y revise el sensor de presión.",
+        "Revise el mando de la wastegate o de los álabes: electroválvula, tubos de vacío, varilla agarrotada.",
+        "En un turbo de geometría variable, haga limpiar o reparar el mecanismo de álabes con carbonilla."
+      ],
+      "pt": [
+        "Tire o pé: um excesso de pressão prolongado pode danificar o motor; conduza com suavidade até ao diagnóstico.",
+        "Compare a pressão do turbo pedida e a medida, e verifique o sensor de pressão.",
+        "Verifique o comando da wastegate ou das pás: eletroválvula, tubos de vácuo, haste presa.",
+        "Num turbo de geometria variável, mande limpar ou reparar o mecanismo das pás carbonizado."
+      ]
+    }
   },
   {
     "code": "P0299",
@@ -25050,7 +25626,39 @@
         }
       ]
     },
-    "motFail": "Yes, if P0299 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P0299 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Comparer la pression de suralimentation demandée et mesurée en accélération : un écart confirme le manque de pression.",
+        "Rechercher une fuite sur le circuit d'air pressurisé : durites, colliers, échangeur (traces d'huile, sifflement).",
+        "Contrôler la commande de la soupape de décharge ou des ailettes variables (électrovanne, tuyaux de dépression, tige libre).",
+        "Vérifier le jeu de l'axe du turbo et la présence d'huile ; un turbo usé se remplace en dernier."
+      ],
+      "en": [
+        "Compare requested and actual boost pressure under acceleration: a gap confirms under-boost.",
+        "Look for a leak in the pressurised air circuit: hoses, clamps, intercooler (oil traces, hissing).",
+        "Check the wastegate or variable vane control (solenoid valve, vacuum lines, free-moving rod).",
+        "Check the turbo shaft play and for oil; a worn turbo is replaced last."
+      ],
+      "de": [
+        "Soll- und Ist-Ladedruck beim Beschleunigen vergleichen: Eine Abweichung bestätigt zu geringen Ladedruck.",
+        "Nach einem Leck im Ladeluftsystem suchen: Schläuche, Schellen, Ladeluftkühler (Ölspuren, Zischen).",
+        "Ansteuerung des Wastegates oder der variablen Leitschaufeln prüfen (Magnetventil, Unterdruckleitungen, leichtgängige Stange).",
+        "Lagerspiel des Turboladers und Ölspuren prüfen; ein verschlissener Turbo wird zuletzt ersetzt."
+      ],
+      "es": [
+        "Compare la presión de turbo pedida y la medida al acelerar: una diferencia confirma la falta de presión.",
+        "Busque fugas en el circuito de aire a presión: manguitos, abrazaderas, intercooler (restos de aceite, silbido).",
+        "Revise el mando de la wastegate o de los álabes variables (electroválvula, tubos de vacío, varilla libre).",
+        "Compruebe la holgura del eje del turbo y si hay aceite; un turbo gastado se cambia en último lugar."
+      ],
+      "pt": [
+        "Compare a pressão do turbo pedida e a medida ao acelerar: uma diferença confirma falta de pressão.",
+        "Procure fugas no circuito de ar sob pressão: tubos, abraçadeiras, intercooler (vestígios de óleo, assobio).",
+        "Verifique o comando da wastegate ou das pás variáveis (eletroválvula, tubos de vácuo, haste livre).",
+        "Verifique a folga do eixo do turbo e a presença de óleo; um turbo gasto troca-se em último lugar."
+      ]
+    }
   },
   {
     "code": "P0305",
@@ -52638,6 +53246,38 @@
         }
       ]
     },
-    "motFail": "Yes, if P2463 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back."
+    "motFail": "Yes, if P2463 has switched on the engine warning lamp (MIL): since 20 May 2018 the DVSA MOT inspection manual treats a warning lamp that shows a malfunction as a major defect, which means a fail. Repair the fault and make sure the lamp is off before the test; clearing the code without a repair usually brings the lamp back.",
+    "steps": {
+      "fr": [
+        "Vérifier l'absence d'autres codes (capteur de pression différentielle, injection, vanne EGR) qui empêchent la régénération.",
+        "Lire la masse de suies et la pression différentielle du filtre en données réelles.",
+        "Si le filtre est encrassé mais récupérable, faire un trajet de 20 à 30 minutes sur voie rapide ou une régénération forcée avec un outil compatible.",
+        "Si la régénération échoue ou que le filtre est plein de cendres, nettoyage en atelier ou remplacement."
+      ],
+      "en": [
+        "Check for other codes (differential pressure sensor, injection, EGR valve) that prevent regeneration.",
+        "Read the soot load and the filter differential pressure in live data.",
+        "If the filter is clogged but recoverable, drive 20 to 30 minutes on a fast road or run a forced regeneration with a suitable tool.",
+        "If regeneration fails or the filter is full of ash, have it cleaned in a workshop or replaced."
+      ],
+      "de": [
+        "Auf weitere Fehler prüfen (Differenzdrucksensor, Einspritzung, AGR-Ventil), die die Regeneration verhindern.",
+        "Rußbeladung und Differenzdruck des Filters in den Live-Daten auslesen.",
+        "Ist der Filter verstopft, aber noch zu retten, 20 bis 30 Minuten auf der Schnellstraße fahren oder mit einem geeigneten Gerät eine Zwangsregeneration durchführen.",
+        "Scheitert die Regeneration oder ist der Filter voller Asche, in der Werkstatt reinigen oder ersetzen lassen."
+      ],
+      "es": [
+        "Compruebe si hay otros códigos (sensor de presión diferencial, inyección, válvula EGR) que impidan la regeneración.",
+        "Lea la carga de hollín y la presión diferencial del filtro en datos en vivo.",
+        "Si el filtro está obstruido pero es recuperable, circule 20 a 30 minutos por vía rápida o haga una regeneración forzada con un equipo compatible.",
+        "Si la regeneración falla o el filtro está lleno de cenizas, límpielo en taller o sustitúyalo."
+      ],
+      "pt": [
+        "Verifique se há outros códigos (sensor de pressão diferencial, injeção, válvula EGR) que impeçam a regeneração.",
+        "Leia a carga de fuligem e a pressão diferencial do filtro nos dados em tempo real.",
+        "Se o filtro estiver entupido mas recuperável, conduza 20 a 30 minutos em via rápida ou faça uma regeneração forçada com um equipamento compatível.",
+        "Se a regeneração falhar ou o filtro estiver cheio de cinzas, limpe-o na oficina ou substitua-o."
+      ]
+    }
   }
 ]
