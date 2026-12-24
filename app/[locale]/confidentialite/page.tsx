@@ -65,7 +65,7 @@ export default async function ConfidentialitePage({
               1. Data Controller
             </h2>
             <p>
-              AutoDiag EU — operated by Reda Kaouani (company not yet registered)
+              AutoDiag EU (company not yet registered)
               <br />
               Route du Jura 10, 2926 Boncourt, Switzerland
               <br />
@@ -77,7 +77,7 @@ export default async function ConfidentialitePage({
                 info@autodiag-eu.com
               </a>
               <br />
-              Contact person: Reda Kaouani
+              Contact: info@autodiag-eu.com
             </p>
           </section>
 
@@ -406,7 +406,7 @@ export default async function ConfidentialitePage({
             1. Responsable du traitement
           </h2>
           <p>
-            AutoDiag EU — exploité par Reda Kaouani (société pas encore immatriculée)
+            AutoDiag EU (société pas encore immatriculée)
             <br />
             Route du Jura 10, 2926 Boncourt, Suisse
             <br />
@@ -418,7 +418,7 @@ export default async function ConfidentialitePage({
               info@autodiag-eu.com
             </a>
             <br />
-            Responsable : Reda Kaouani
+            Contact : info@autodiag-eu.com
           </p>
         </section>
 

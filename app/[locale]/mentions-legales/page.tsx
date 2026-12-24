@@ -41,7 +41,7 @@ export default async function MentionsLegalesPage({
             <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
               <p className="mb-2">
                 <strong className="text-white">Company name:</strong>{" "}
-                AutoDiag EU — operated by Reda Kaouani (company not yet registered)
+                AutoDiag EU (company not yet registered)
               </p>
               <p className="mb-2">
                 <strong className="text-white">Legal form:</strong>{" "}
@@ -62,7 +62,7 @@ export default async function MentionsLegalesPage({
               </p>
               <p className="mb-2">
                 <strong className="text-white">Publication manager:</strong>{" "}
-                Reda Kaouani
+                AutoDiag EU
               </p>
               <p className="mb-2">
                 <strong className="text-white">IDE / CHE number:</strong>{" "}
@@ -200,7 +200,7 @@ export default async function MentionsLegalesPage({
           <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
             <p className="mb-2">
               <strong className="text-white">Raison sociale :</strong>{" "}
-              AutoDiag EU — exploité par Reda Kaouani (société pas encore immatriculée)
+              AutoDiag EU (société pas encore immatriculée)
             </p>
             <p className="mb-2">
               <strong className="text-white">Forme juridique :</strong>{" "}
@@ -221,7 +221,7 @@ export default async function MentionsLegalesPage({
             </p>
             <p className="mb-2">
               <strong className="text-white">Responsable de la publication :</strong>{" "}
-              Reda Kaouani
+              AutoDiag EU
             </p>
             <p className="mb-2">
               <strong className="text-white">IDE / CHE :</strong> En attente

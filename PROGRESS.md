@@ -46,7 +46,7 @@
 
 ## Phase 5 — Contenu + Legal
 - [x] 5 articles blog (FR, 1200+ mots chacun, ton ami mecanicien)
-- [x] Page A propos (texte exact Reda)
+- [x] Page A propos (texte exact le fondateur)
 - [x] Page comparaison concurrents (vs Carly/Car Scanner/OBDeleven, pas Skanyx)
 - [x] Mentions legales (impressum suisse)
 - [x] Politique confidentialite RGPD + nDSG
@@ -97,7 +97,7 @@ Derniere mise a jour : 4 avril 2026
 - /fr/garages — Carte garages
 - /fr/prix — Tarification + comparaison
 - /fr/comparaison — Concurrents detaille
-- /fr/a-propos — Histoire Reda
+- /fr/a-propos — Histoire le fondateur
 - /fr/blog — 5 articles FR
 - /fr/blog/[slug] — 5 articles SSG
 - /fr/mentions-legales — Impressum

@@ -321,7 +321,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
           <p>
             Les presentes conditions generales de vente (ci-apres
             &laquo; CGV &raquo;) regissent les relations contractuelles entre
-            AutoDiag EU — exploité par Reda Kaouani (société pas encore immatriculée), Route du Jura 10, 2926
+            AutoDiag EU (société pas encore immatriculée), Route du Jura 10, 2926
             Boncourt, Suisse (ci-apres &laquo; l&apos;Editeur &raquo;) et
             toute personne physique ou morale souhaitant souscrire a
             l&apos;offre Premium de l&apos;application AutoDiag EU (ci-apres

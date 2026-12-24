@@ -76,7 +76,7 @@ Session marathon. Trois chantiers :
 - GA4: 9 fonctions typees avec consent check
 - 5 articles blog 1200+ mots FR (OBD2, CT, bruits moteur, economies, guide)
 - Legal: mentions legales (impressum suisse), confidentialite (RGPD + nDSG), CGV
-- A propos: mots exacts de Reda (non reecrit)
+- A propos: mots exacts de le fondateur (non reecrit)
 
 ### Phase 5 — Polish (commit `9e19c1c`)
 - GarageMap placeholder + 3 garages Jura CH (pret pour Google Maps)
@@ -92,7 +92,7 @@ Session marathon. Trois chantiers :
 | `8fd10cf` | fix: domaine autodiag-eu.com (pas autodiag.eu) — 22 fichiers corriges |
 | `0ff2f96` | feat: tables Supabase beta_requests + ios_waitlist — migration SQL + RLS |
 | `1747324` | feat: Google Search Console verification file |
-| `e10d840` | feat: notification email Reda a chaque inscription beta + iOS |
+| `e10d840` | feat: notification email le fondateur a chaque inscription beta + iOS |
 | `1df73a0` | fix: Resend from address — onboarding@resend.dev (domaine non verifie) |
 | `3e16500` | fix: replace Resend SDK avec direct HTTP fetch (SDK echouait sur Vercel) |
 | `116d519` | fix: inline Resend fetch dans les API routes |
@@ -153,7 +153,7 @@ Session marathon. Trois chantiers :
 | /fr/garages | Carte garages (placeholder) |
 | /fr/prix | Tarification + concurrents |
 | /fr/comparaison | Comparaison detaillee |
-| /fr/a-propos | Histoire Reda |
+| /fr/a-propos | Histoire le fondateur |
 | /fr/blog | 5 articles |
 | /fr/blog/[slug] | 5 articles SSG |
 | /fr/mentions-legales | Impressum suisse |
@@ -259,7 +259,7 @@ Session marathon. Trois chantiers :
 | `8fd10cf` | fix: domaine autodiag-eu.com |
 | `0ff2f96` | feat: tables Supabase beta_requests + ios_waitlist |
 | `1747324` | feat: Google Search Console verification file |
-| `e10d840` | feat: notification email Reda |
+| `e10d840` | feat: notification email le fondateur |
 | `1df73a0` | fix: Resend from address |
 | `3e16500` | fix: replace Resend SDK avec fetch direct |
 | `116d519` | fix: inline Resend fetch dans API routes |

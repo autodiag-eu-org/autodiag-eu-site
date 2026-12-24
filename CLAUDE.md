@@ -7,7 +7,7 @@
 
 ## MODE DE TRAVAIL
 
-Mode autonome. Reda ne valide PAS chaque fichier individuellement.
+Mode autonome. le fondateur ne valide PAS chaque fichier individuellement.
 - Tu commit et push a chaque phase terminee
 - Si un choix est ambigu, prends la decision la plus conservatrice
 - Si une erreur bloque le build, corrige-la toi-meme
@@ -38,7 +38,7 @@ Entreprise : AutoDiag EU Sarl (en cours de creation)
 Adresse : Route du Jura 10, 2926 Boncourt, Suisse
 Email : info@autodiag.eu
 Domaine : autodiag.eu (achete)
-Fondateur : Reda Kaouani
+Fondateur : le fondateur
 
 Ton : Ami mecanicien. Pas de jargon technique inutile, pas de ton corporate.
 Exemples :
@@ -94,7 +94,7 @@ autodiag-eu-site/
 │   │   ├── quiz/page.tsx                # Quiz voiture 15 questions
 │   │   ├── garages/page.tsx             # Carte garages Google Maps
 │   │   ├── prix/page.tsx                # Pricing transparent
-│   │   ├── a-propos/page.tsx            # Histoire de Reda
+│   │   ├── a-propos/page.tsx            # Histoire de le fondateur
 │   │   ├── mentions-legales/page.tsx    # Impressum suisse
 │   │   ├── confidentialite/page.tsx     # RGPD + nDSG
 │   │   ├── cgv/page.tsx                 # Conditions de vente
@@ -227,7 +227,7 @@ Remboursement : politique Google Play (48h auto, apres sur demande a info@autodi
 
 ---
 
-## TEXTE "A PROPOS" — MOTS DE REDA (NE PAS REECRIRE)
+## TEXTE "A PROPOS" — MOTS DE DU FONDATEUR (NE PAS REECRIRE)
 
 Bloc 1 — L'histoire :
 "Etant un passionne de voitures depuis tout petit, j'ai toujours aime tout ce qui concerne les metiers de l'automobile. J'ai fait plein de metiers differents dans le monde de l'automobile. Les outils ont evolue avec le temps, la mecanique ne se fait plus comme il y a 20 ans. Or les outils permettant un diagnostic clair ne sont pas toujours bon marche et pas toujours mis a jour."
@@ -263,7 +263,7 @@ Bloc 2 — La vision :
 5. Donnees stockees dans Supabase table beta_requests
 6. Email automatique envoye via Resend avec le lien opt-in Google Play
 7. Si Resend echoue : afficher "Contactez-nous directement a info@autodiag.eu"
-8. Reda recoit une notification email pour chaque inscription
+8. le fondateur recoit une notification email pour chaque inscription
 
 Table Supabase beta_requests :
 - id (uuid PK), name (text NOT NULL), email (text NOT NULL UNIQUE)
@@ -280,7 +280,7 @@ Table Supabase ios_waitlist :
 ## MENTIONS LEGALES
 
 Impressum : AutoDiag EU Sarl (en cours de creation), Route du Jura 10, 2926 Boncourt, Suisse.
-Email : info@autodiag.eu. Responsable : Reda Kaouani. IDE/CHE : en attente.
+Email : info@autodiag.eu. Responsable : le fondateur. IDE/CHE : en attente.
 
 Politique confidentialite : Double conformite RGPD (UE) + nDSG (Suisse sept 2023).
 Donnees collectees : email/nom (formulaire beta, consentement), GA4 (navigation anonymisee, consentement cookie).
@@ -525,7 +525,7 @@ if (errors > 0) {
 
 ## Phase 5 — Contenu + Legal
 - [ ] 5 articles blog MDX (FR)
-- [ ] Page A propos (texte Reda)
+- [ ] Page A propos (texte le fondateur)
 - [ ] Page comparaison concurrents
 - [ ] Mentions legales
 - [ ] Politique confidentialite RGPD + nDSG

@@ -29,7 +29,7 @@
 - DTC JSON : 1.5 MB → 2.8 MB (250 codes × 5 langues)
 - Build : 0 erreur TSC, 0 erreur ESLint
 
-### Actions Reda effectuées
+### Actions le fondateur effectuées
 - Sitemap resoumis dans Google Search Console
 - Vérification visuelle /en, /es confirmée
 
@@ -54,13 +54,13 @@
 - BreadcrumbList sur pages DTC
 - next.config.ts : images.unoptimized retiré
 - Footer : section "Top 10 fault codes" avec liens internes
-- Sitemap resoumis dans Google Search Console par Reda
+- Sitemap resoumis dans Google Search Console par le fondateur
 
 ### Fixes multi-agent (commit 408785d)
 - Tâche fantôme 3b2cb12e : completed_at fixé
 - Tâche orpheline 1099999a : CANCELLED
 - Watchdog : domaine autodiag.eu → autodiag-eu.com
-- NSSM redémarré par Reda
+- NSSM redémarré par le fondateur
 
 ### Diagnostic crons
 - 14 crons configurés, tous fonctionnels
