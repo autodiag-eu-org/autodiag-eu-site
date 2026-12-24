@@ -78,7 +78,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           Dritte Familie: Knarzen in der Kurve. Oberes Domlager mit
           festgefahrenem Lager oder Feder, die ihre obere Windung an
           ihrer Aufnahme reibt. Signatur: durch den Lenkwinkel
-          moduliertes Dauergeraeusch.
+          moduliertes Dauergeräusch.
         </p>
 
         <h2>Scan-Protokoll im Fahren</h2>

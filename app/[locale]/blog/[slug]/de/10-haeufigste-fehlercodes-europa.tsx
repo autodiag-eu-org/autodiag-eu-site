@@ -65,7 +65,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
           mager (Bank 1)
         </h2>
         <p>
-          Das Motorsteuergeraet erkennt zu wenig Kraftstoff im Gemisch.
+          Das Motorsteuergerät erkennt zu wenig Kraftstoff im Gemisch.
           Ursachen: Falschluft am Ansaugtrakt (Schläuche, Dichtungen),
           verschmutzter Luftmassenmesser (Reinigung 15 EUR, Tausch 120 bis
           250 EUR), defekte Einspritzdüse. Typisch bei Fahrzeugen über

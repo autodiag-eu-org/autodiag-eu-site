@@ -45,7 +45,7 @@ export function ArticleDE5Motorgerausche() {
         <strong>Was tun:</strong> Nicht abwarten. Werkstatttermin innerhalb
         von 1&ndash;2 Wochen vereinbaren. Mit dem Klang-Scan von AutoDiag EU
         können Sie das Geräusch aufnehmen und die KI analysieren lassen
-        &mdash; sie erkennt Steuerkettengereraeuschen mit hoher Treffsicherheit.
+        &mdash; sie erkennt Steuerkettengeräuschen mit hoher Treffsicherheit.
       </p>
 
       <h2>2. Brummen bei höherer Geschwindigkeit &mdash; Radlager</h2>

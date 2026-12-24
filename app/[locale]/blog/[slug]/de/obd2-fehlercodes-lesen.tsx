@@ -28,7 +28,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
         seit 2001 (Benziner) bzw. 2004 (Diesel) verkauften Fahrzeugen
         vorhanden ist &mdash; in den USA sogar bereits seit 1996. Kurz gesagt:
         Ihr Auto besitzt einen Bordcomputer &mdash; das{" "}
-        <strong>Steuergeraet</strong> (ECU) &mdash; der ständig den Motor,
+        <strong>Steuergerät</strong> (ECU) &mdash; der ständig den Motor,
         das Getriebe, die Abgaswerte und viele weitere Systeme überwacht.
         Erkennt er eine Abweichung, speichert er einen{" "}
         <strong>Fehlercode</strong>, auch DTC (Diagnostic Trouble Code)
@@ -156,7 +156,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
 
       <h2>Wie liest man diese Codes mit AutoDiag EU?</h2>
       <p>
-        Frühr mussten Sie für das Auslesen des Fehlerspeichers in die
+        Früher mussten Sie für das Auslesen des Fehlerspeichers in die
         Werkstatt fahren und 25&ndash;50&nbsp;EUR bezahlen &mdash; bei einer
         Vertragswerkstatt von BMW oder Mercedes sogar 80&ndash;180&nbsp;EUR.
         Heute geht das mit Ihrem Smartphone und einem BLE-Dongle (wir

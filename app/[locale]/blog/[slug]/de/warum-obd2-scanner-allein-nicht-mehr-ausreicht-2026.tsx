@@ -6,7 +6,7 @@ export function ArticleDEOBD2Unzureichend2026() {
   const faq: FaqItem[] = [
     {
       q: "Ist OBD2 2026 noch nützlich?",
-      a: "Ja, absolut. Es ist der offizielle Zugang zum Motorsteuergeraet und bleibt unverzichtbar, um Fehlercodes zu lesen, Echtzeitwerte zu überwachen und nach Reparatur eine Leuchte zu löschen. Wir sagen nur, dass es allein nicht mehr ausreicht, um alle modernen mechanischen Ausfälle abzudecken.",
+      a: "Ja, absolut. Es ist der offizielle Zugang zum Motorsteuergerät und bleibt unverzichtbar, um Fehlercodes zu lesen, Echtzeitwerte zu überwachen und nach Reparatur eine Leuchte zu löschen. Wir sagen nur, dass es allein nicht mehr ausreicht, um alle modernen mechanischen Ausfälle abzudecken.",
     },
     {
       q: "Welcher Anteil der Pannen ist für OBD2 unsichtbar?",

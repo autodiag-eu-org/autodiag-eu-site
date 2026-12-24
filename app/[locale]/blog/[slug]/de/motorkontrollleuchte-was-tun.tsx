@@ -54,7 +54,7 @@ export function ArticleDEMotorkontrollleuchte() {
         </p>
         <p>
           <strong>Orange dauerhaft:</strong> Häufigster Fall. Das
-          Motorsteuergeraet hat eine Abweichung erkannt, die jedoch nicht
+          Motorsteuergerät hat eine Abweichung erkannt, die jedoch nicht
           unmittelbar kritisch ist. Sie können Ihre Fahrt beenden, sollten
           aber innerhalb weniger Tage einen Diagnosescan durchführen. Je
           länger Sie warten, desto teurer kann die Reparatur werden.

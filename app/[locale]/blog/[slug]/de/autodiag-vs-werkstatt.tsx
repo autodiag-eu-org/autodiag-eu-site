@@ -121,7 +121,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
       <p>
         Mit AutoDiag EU: Klang-Scan beim Kaltstart &mdash; die KI
         identifiziert mit 87&nbsp;% Konfidenz
-        &laquo;&nbsp;Steuerkettengeraeusch&nbsp;&raquo;. Gleichzeitig liest
+        &laquo;&nbsp;Steuerkettengeräusch&nbsp;&raquo;. Gleichzeitig liest
         der OBD2-Scan den Code P0016 (Nockenwellen-/Kurbelwellen-Position
         Korrelation Bank 1). Sie wissen Bescheid und können direkt einen
         Kostenvoranschlag für den Steuerkettenwechsel einholen.{" "}

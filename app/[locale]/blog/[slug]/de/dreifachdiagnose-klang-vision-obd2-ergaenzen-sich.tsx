@@ -48,7 +48,7 @@ export function ArticleDEDreifachdiagnose() {
 
         <h2>Schicht 1: OBD2, die Stimme des Steuergeräts</h2>
         <p>
-          Das Motorsteuergeraet spricht seit 2001 in Europa eine normierte
+          Das Motorsteuergerät spricht seit 2001 in Europa eine normierte
           Sprache. Über einen kleinen ELM327-BLE-Dongle unter dem Lenkrad
           kann jedes Telefon die gespeicherten Fehlercodes, die PID-Werte
           in Echtzeit (Drehzahl, Temperatur, Lambda, Zündwinkel) lesen und
