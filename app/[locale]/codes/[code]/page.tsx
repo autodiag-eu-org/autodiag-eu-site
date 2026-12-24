@@ -13,7 +13,8 @@ import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import SchemaMarkup from "@/components/shared/SchemaMarkup";
 import DTCDetail from "@/components/codes/DTCDetail";
 import { lp } from '@/lib/links';
-import { CODES_UPDATED } from '@/lib/dtcMeta';
+import { CODES_UPDATED, isManufacturerCode } from '@/lib/dtcMeta';
+import { SEARCHED_BRANDS } from '@/lib/dtcExtras';
 import { localeUrl } from '@/lib/seo';
 
 interface CodePageProps {
@@ -62,11 +63,22 @@ export async function generateMetadata({
     pt: (c, n, drive) => `Código ${c}: ${n}. Causas, sintomas, gravidade${drive ? '' : ' (não circular)'} e soluções, explicados de forma simples. Grátis, sem registo.`,
   };
   const meta = (META[locale] ?? META.en)(dtc.code, name, dtc.canDrive !== false);
+  // Marques le plus souvent tapées avec ce code dans Google (Search Console) : un code générique
+  // a le même sens sur toutes les marques, on le dit (24/12/2026).
+  const brands = !isManufacturerCode(dtc.code) ? SEARCHED_BRANDS[dtc.code] : undefined;
+  const BR: Record<string, (b: string) => string> = {
+    fr: (b) => ` Valable pour ${b} et toutes marques.`,
+    en: (b) => ` Applies to ${b} and all makes.`,
+    de: (b) => ` Gilt für ${b} und alle Marken.`,
+    es: (b) => ` Válido para ${b} y todas las marcas.`,
+    pt: (b) => ` Válido para ${b} e todas as marcas.`,
+  };
+  const metaFull = brands ? meta + (BR[locale] ?? BR.en)(brands.join(", ")) : meta;
 
   return generateDTCMetadata({
     code: dtc.code,
     title: name,
-    description: meta,
+    description: metaFull,
     locale,
   });
 }

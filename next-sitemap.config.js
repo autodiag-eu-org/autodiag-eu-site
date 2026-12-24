@@ -20,6 +20,7 @@ function localePath(locale, pagePath) {
 const staticPages = [
   '',
   '/codes',
+  '/symptomes',
   '/compatibilite',
   '/demo',
   '/economies',

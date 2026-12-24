@@ -13,6 +13,7 @@ import { getLocalised, getLocalisedArray } from "@/lib/dtc";
 import type { VehicleCompatibility } from "@/lib/vehicles";
 import { lp } from '@/lib/links';
 import { CODES_UPDATED, isManufacturerCode } from '@/lib/dtcMeta';
+import { ctCountries, CT_TITLE, PRICE_NOTE, PRICE_SOURCES, measuredFor, MEASURED_TITLE, MEASURED_CONTEXT, STEPS_TITLE, SEARCHED_BRANDS } from '@/lib/dtcExtras';
 
 interface DTCDetailProps {
   dtc: DTCCode;
@@ -48,6 +49,14 @@ function ChevronIcon({ open }: { open: boolean }) {
   );
 }
 
+const BRAND_LINE: Record<"fr" | "en" | "de" | "es" | "pt", (c: string, b: string) => string> = {
+  fr: (c, b) => `${c} est un code générique (norme SAE J2012) : il a le même sens sur ${b} et sur toutes les autres marques. Seules les causes les plus fréquentes changent d'un moteur à l'autre.`,
+  en: (c, b) => `${c} is a generic code (SAE J2012): it means the same on ${b} and every other make. Only the most common causes vary from one engine to another.`,
+  de: (c, b) => `${c} ist ein generischer Code (SAE J2012): Er bedeutet bei ${b} und allen anderen Marken dasselbe. Nur die häufigsten Ursachen unterscheiden sich je nach Motor.`,
+  es: (c, b) => `${c} es un código genérico (norma SAE J2012): significa lo mismo en ${b} y en todas las demás marcas. Solo cambian las causas más frecuentes según el motor.`,
+  pt: (c, b) => `${c} é um código genérico (norma SAE J2012): significa o mesmo em ${b} e em todas as outras marcas. Só as causas mais frequentes mudam de um motor para outro.`,
+};
+
 export default function DTCDetail({
   dtc,
   relatedDTCs,
@@ -80,6 +89,11 @@ export default function DTCDetail({
   const name = getLocalised(dtc.name, locale);
   const description = getLocalised(dtc.description, locale);
   const symptoms = getLocalisedArray(dtc.symptoms, locale);
+  const lk = (["fr", "en", "de", "es", "pt"].includes(locale) ? locale : "en") as "fr" | "en" | "de" | "es" | "pt";
+  const measured = measuredFor(dtc.code, locale);
+  const steps: string[] = (dtc.steps && (dtc.steps[lk] ?? dtc.steps.en)) || [];
+  const ct = ctCountries(locale, dtc.category, dtc.code);
+  const brandList = !isManufacturerCode(dtc.code) && SEARCHED_BRANDS[dtc.code] ? SEARCHED_BRANDS[dtc.code].join(", ") : "";
   const faqLocaleKey = locale as keyof typeof dtc.faq;
   const faqData = dtc.faq[faqLocaleKey] ?? dtc.faq.en ?? dtc.faq.fr;
 
@@ -150,7 +164,49 @@ export default function DTCDetail({
         <div className="rounded-2xl border border-border bg-glass p-6 text-secondary leading-relaxed backdrop-blur-md">
           {description}
         </div>
+        {brandList && (
+          <p className="mt-3 text-sm text-secondary">{BRAND_LINE[lk](dtc.code, brandList)}</p>
+        )}
       </section>
+
+      {/* Valeurs mesurées par AutoDiag EU sur un véhicule de test (24/12/2026) */}
+      {measured.length > 0 && (
+        <section className="mb-10" aria-labelledby="dtc-measured">
+          <div className="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-6">
+            <h3 id="dtc-measured" className="mb-3 text-lg font-bold text-emerald-400">{MEASURED_TITLE[lk]}</h3>
+            <ul className="mb-3 list-disc space-y-1 pl-5 text-secondary">
+              {measured.map((m) => (<li key={m}>{m}</li>))}
+            </ul>
+            <p className="text-sm text-secondary">{MEASURED_CONTEXT[lk]}</p>
+          </div>
+        </section>
+      )}
+
+      {/* Diagnostic pas à pas (24/12/2026) */}
+      {steps.length > 0 && (
+        <section className="mb-10" aria-labelledby="dtc-steps">
+          <h3 id="dtc-steps" className="mb-4 text-xl font-bold">{STEPS_TITLE[lk]}</h3>
+          <ol className="list-decimal space-y-3 rounded-2xl border border-border bg-glass p-6 pl-10 text-secondary backdrop-blur-md">
+            {steps.map((st, i) => (<li key={i} className="leading-relaxed">{st}</li>))}
+          </ol>
+        </section>
+      )}
+
+      {/* Contrôle technique par pays (hors anglais, qui a son bloc MOT) — 24/12/2026 */}
+      {ct.length > 0 && (
+        <section className="mb-10" aria-labelledby="dtc-ct">
+          <h3 id="dtc-ct" className="mb-4 text-xl font-bold">{CT_TITLE[lk]}</h3>
+          <div className="space-y-3">
+            {ct.map((c) => (
+              <div key={c.country} className="rounded-xl border border-amber-500/20 bg-amber-500/5 p-5">
+                <p className="mb-1 font-semibold text-amber-400">{c.country}</p>
+                <p className="text-secondary leading-relaxed">{c.text}</p>
+                <a className="mt-2 inline-block text-xs text-secondary underline hover:text-cyan" href={c.source.url} target="_blank" rel="noopener">{c.source.label}</a>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* MOT fail notice (EN only) */}
       {isEN && dtc.motFail && (
@@ -261,6 +317,14 @@ export default function DTCDetail({
           })}
         </div>
       </section>
+
+      {/* Note sur les prix : ordre de grandeur et sources (24/12/2026) */}
+      <p className="-mt-6 mb-10 text-xs text-secondary">
+        {PRICE_NOTE[lk].text}{' '}
+        {PRICE_SOURCES.map((src, i) => (
+          <span key={src.url}>{i > 0 ? ' · ' : ''}<a className="underline hover:text-cyan" href={src.url} target="_blank" rel="noopener">{src.label}</a></span>
+        ))}
+      </p>
 
       {/* Symptoms */}
       <section className="mb-10">

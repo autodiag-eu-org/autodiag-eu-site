@@ -173,7 +173,8 @@ export default async function ComparaisonPage() {
                     {t(`row_${key}`)}
                   </td>
                   <td className="border-l border-cyan/30 bg-cyan/5 px-6 py-4 text-sm">
-                    {isUnique ? (
+                    {/* Fonction en pause dans la bêta (24/12/2026) : « Bientôt », sans coche */}
+                    {isUnique && t(`row_${key}_autodiag`).startsWith('✓') ? (
                       <span className="inline-flex items-center gap-2">
                         <CheckIcon />
                         <span className="font-medium text-green">

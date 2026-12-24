@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { lp } from "@/lib/links";
 import { generateArticleMetadata } from "@/lib/seo";
 import { getBlogPost, getAllBlogParams, getBlogAlternates } from "@/lib/blog";
 import SchemaMarkup from "@/components/shared/SchemaMarkup";
@@ -38,6 +39,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const post = getBlogPost(slug);
   if (!ArticleComponent || !post) {
     notFound();
+  }
+  // Un article n'existe que dans sa langue (24/12/2026) : « /de/blog/<article français> » servait le même texte
+  // sous plusieurs adresses (208 pages « en double » dans Search Console). Redirection permanente vers sa langue.
+  if (post.locale && post.locale !== locale) {
+    permanentRedirect(lp(post.locale, `/blog/${post.slug}`));
   }
 
   const siteUrl = "https://www.autodiag-eu.com";

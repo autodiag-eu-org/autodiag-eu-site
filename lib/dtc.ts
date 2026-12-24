@@ -61,6 +61,8 @@ export interface DTCCode {
   relatedCodes: string[];
   faq: LocalisedFaq;
   motFail?: string;
+  /** Diagnostic pas à pas par langue (codes les plus consultés, 24/12/2026) */
+  steps?: Partial<Record<"fr" | "en" | "de" | "es" | "pt", string[]>>;
 }
 
 const dtcCodes: DTCCode[] = dtcCodesData as DTCCode[];

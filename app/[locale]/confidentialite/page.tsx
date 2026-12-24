@@ -139,6 +139,27 @@ export default async function ConfidentialitePage({
 
               <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
                 <h3 className="mb-2 font-semibold text-white">
+                  Vercel Web Analytics
+                </h3>
+                <p className="mb-2">
+                  <strong className="text-white">Data:</strong> aggregated page
+                  views (page, referrer, country, browser and device type). No
+                  cookie is set and no visitor is identified across sites.
+                </p>
+                <p className="mb-2">
+                  <strong className="text-white">Legal basis:</strong> legitimate
+                  interest in measuring the audience of the website (Article
+                  6(1)(f) UK GDPR / EU GDPR)
+                </p>
+                <p>
+                  <strong className="text-white">Purpose:</strong> counting
+                  visits to improve the pages. Provided free of charge by our
+                  host, Vercel.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
+                <h3 className="mb-2 font-semibold text-white">
                   Diagnostics via the mobile application
                 </h3>
                 <p className="mb-2">
@@ -475,6 +496,28 @@ export default async function ConfidentialitePage({
                 votre accord.
               </p>
             </div>
+
+              <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
+                <h3 className="mb-2 font-semibold text-white">
+                  Vercel Web Analytics
+                </h3>
+                <p className="mb-2">
+                  <strong className="text-white">Données :</strong> pages vues
+                  agrégées (page, site d&apos;origine, pays, navigateur et type
+                  d&apos;appareil). Aucun cookie n&apos;est déposé et aucun
+                  visiteur n&apos;est suivi d&apos;un site à l&apos;autre.
+                </p>
+                <p className="mb-2">
+                  <strong className="text-white">Base légale :</strong> intérêt
+                  légitime à mesurer l&apos;audience du site (article 6(1)(f)
+                  RGPD / article 31 nLPD)
+                </p>
+                <p>
+                  <strong className="text-white">Finalité :</strong> compter les
+                  visites pour améliorer les pages. Service gratuit de notre
+                  hébergeur, Vercel.
+                </p>
+              </div>
 
             <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
               <h3 className="mb-2 font-semibold text-white">

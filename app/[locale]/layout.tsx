@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { NextIntlClientProvider } from "next-intl";
@@ -96,6 +97,8 @@ export default async function LocaleLayout({
           <CookieConsent />
           <ScrollToTop />
         </NextIntlClientProvider>
+        {/* Statistiques de visite sans cookies (Vercel Web Analytics, offre gratuite) — 24/12/2026 */}
+        <Analytics />
       </body>
     </html>
   );

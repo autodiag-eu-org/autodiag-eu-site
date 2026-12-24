@@ -3,6 +3,17 @@ import { getAllCodes } from "@/lib/dtc";
 import { generatePageMetadata } from "@/lib/seo";
 import { getTranslations } from "next-intl/server";
 import DTCEncyclopediaClient from "./DTCEncyclopediaClient";
+import Link from "next/link";
+import { lp } from "@/lib/links";
+
+// Lien vers la recherche par symptôme (24/12/2026)
+const SYMPT: Record<string, string> = {
+  fr: "Vous ne connaissez pas le code ? Cherchez par symptôme",
+  en: "Don't know the code? Search by symptom",
+  de: "Code unbekannt? Nach Symptom suchen",
+  es: "¿No conoce el código? Busque por síntoma",
+  pt: "Não sabe o código? Procure por sintoma",
+};
 
 interface CodesPageProps {
   params: Promise<{ locale: string }>;
@@ -37,6 +48,9 @@ export default async function CodesPage({
         </h1>
         <p className="mt-4 text-lg text-secondary">
           {t("pageSubtitle")}
+        </p>
+        <p className="mt-3">
+          <Link href={lp(locale, "/symptomes")} className="text-cyan underline">{SYMPT[locale] ?? SYMPT.en} →</Link>
         </p>
       </div>
 
