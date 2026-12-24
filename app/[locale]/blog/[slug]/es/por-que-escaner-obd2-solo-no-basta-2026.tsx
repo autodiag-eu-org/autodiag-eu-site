@@ -21,7 +21,7 @@ export function ArticleESOBD2NoBasta2026() {
       a: "Si, las normas Euro 6 y Euro 7 han aumentado enormemente el número de sensores y por tanto de códigos. Pero en paralelo, los sistemas se han vuelto mas complejos, y la probabilidad de que un código apunte a un componente compartido entre varias funciones también ha crecido. Mas códigos no significa mas precisión.",
     },
     {
-      q: "&iquest;Debó abandonar mi escaner OBD2 actual?",
+      q: "&iquest;Debo abandonar mi escaner OBD2 actual?",
       a: "En absoluto. Guardelo y complementelo. Un lector OBD2 de 20 euros mas una app que combine sonido y visión, es hoy el combo mas eficaz para un coche europeo. Mantiene la lectura de códigos y añade las dos capas que el OBD2 no aporta.",
     },
   ];

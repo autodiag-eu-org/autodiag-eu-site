@@ -52,14 +52,14 @@ export function ArticleCheckup5Points() {
         <h2>Point 1 : le sol sous la voiture</h2>
         <p>
           Garez la voiture sur un sol clair et sec, attendez au moins deux
-          heures. Accroupissez-vous a un metre de distance et prenez une
-          photo de la zone situee sous le bloc moteur. Puis une deuxieme
-          sous la boite de vitesses. L&apos;IA cherche trois choses : une
-          tache de liquide visible, une difference avec les cliches
-          precedents, une couleur inhabituelle. Si rien n&apos;apparait,
-          vous passez au point 2 en dix secondes. Si quelque chose apparait,
-          vous avez le detail complet : liquide probable, gravite, action
-          recommandee. Cette etape est traitee en profondeur dans
+          heures. Accroupissez-vous a un mètre de distance et prenez une
+          photo de la zone située sous le bloc moteur. Puis une deuxième
+          sous la boîte de vitesses. L&apos;IA cherche trois choses : une
+          tache de liquide visible, une différence avec les clichés
+          précédents, une couleur inhabituelle. Si rien n&apos;apparaît,
+          vous passez au point 2 en dix secondes. Si quelque chose apparaît,
+          vous avez le détail complet : liquide probable, gravité, action
+          recommandée. Cette étape est traitée en profondeur dans
           l&apos;article{" "}
           <Link href="/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
             détection de fuites avec Vision IA
@@ -70,13 +70,13 @@ export function ArticleCheckup5Points() {
         <h2>Point 2 : les pneus</h2>
         <p>
           Une photo par pneu, perpendiculaire a la bande de roulement. Le
-          modele mesure la profondeur residuelle dans les sillons, detecte
-          les motifs d&apos;usure anormale (centre, epaules, bords,
+          modèle mesure la profondeur résiduelle dans les sillons, détecte
+          les motifs d&apos;usure anormale (centre, épaules, bords,
           cupping), compare avec l&apos;historique et vous alerte si un
-          pneu devie des autres. Cette etape est celle qui paie le plus
-          vite : un pneu mal gonfle decele en avance vous evite deux cent
-          euros de changement premature. Pour la methode detaillee, voyez
-          l&apos;article dedie a l&apos;{" "}
+          pneu dévié des autres. Cette étape est celle qui paie le plus
+          vite : un pneu mal gonflé décelé en avance vous évite deux cent
+          euros de changement prématuré. Pour la méthode détaillée, voyez
+          l&apos;article dédié a l&apos;{" "}
           <Link href="/blog/usure-prematuree-pneus-ia-voit-ce-que-vous-ne-remarquez-pas">
             usure prématurée des pneus
           </Link>
@@ -86,15 +86,15 @@ export function ArticleCheckup5Points() {
         <h2>Point 3 : les plaquettes à travers les rayons</h2>
         <p>
           Tournez le volant a fond pour exposer la plaquette avant droite,
-          passez le telephone entre les rayons, allumez la lampe, prenez la
-          photo. Puis pareil a gauche. La Vision IA mesure l&apos;epaisseur
-          residuelle de la garniture, detecte les traces de rainurage sur
-          le disque (aspect strie), les debuts de vitrification et les
-          marques de chauffe (teinte bleutee qui trahit une surchauffe).
-          Une plaquette a moins de 3 mm declenche une alerte rouge : vous
+          passez le téléphone entre les rayons, allumez la lampe, prenez la
+          photo. Puis pareil a gauche. La Vision IA mesure l&apos;épaisseur
+          résiduelle de la garniture, détecte les traces de rainurage sur
+          le disque (aspect strie), les débuts de vitrification et les
+          marques de chauffe (teinte bleutée qui trahit une surchauffe).
+          Une plaquette a moins de 3 mm déclenché une alerte rouge : vous
           avez environ 2000 km d&apos;autonomie restante. Une plaquette a 6
-          mm est verte. Cette mesure precise epargne les surprises pendant
-          un long trajet. Pour les details, consultez{" "}
+          mm est verte. Cette mesure précise épargné les surprises pendant
+          un long trajet. Pour les détails, consultez{" "}
           <Link href="/blog/usure-plaquettes-disques-vision-ia-detecte">
             usure des plaquettes et disques détectée par Vision IA
           </Link>
@@ -144,12 +144,12 @@ export function ArticleCheckup5Points() {
         <h2>La combinaison qui couvre 90% des cas</h2>
         <p>
           Le checkup visuel n&apos;est pas un outil isole. Il fait partie
-          d&apos;une triade : Vision IA pour l&apos;exterieur, scan sonore
+          d&apos;une triade : Vision IA pour l&apos;extérieur, scan sonore
           pour les bruits (voir{" "}
           
-          les 11 pannes detectables a l&apos;oreille
+          les 11 pannes détectables a l&apos;oreille
           
-          ), scan OBD2 pour l&apos;electronique (voir{" "}
+          ), scan OBD2 pour l&apos;électronique (voir{" "}
           <Link href="/codes/p0171">
             code P0171 et les codes de mélange pauvre
           </Link>

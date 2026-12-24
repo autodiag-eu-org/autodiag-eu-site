@@ -135,19 +135,19 @@ export function ArticleCorrosionVisionIA() {
 
         <h2>L&apos;hygiène du contrôle périodique</h2>
         <p>
-          Un controle Vision IA des zones sensibles prend dix minutes tous
-          les six mois. Huit cliches : bas de caisse droit, bas de caisse
-          gauche, passage de roue arriere droit, passage de roue arriere
-          gauche, sous le train avant, sous le train arriere, et deux
-          cliches ciblant les lignes de frein visibles. L&apos;application
-          vous guide, elle reconnait les angles et vous signale si un
-          cliche n&apos;est pas assez net. Dix minutes, deux fois par an.
-          En combinant ca avec le{" "}
+          Un contrôle Vision IA des zones sensibles prend dix minutes tous
+          les six mois. Huit clichés : bas de caisse droit, bas de caisse
+          gauche, passage de roue arrière droit, passage de roue arrière
+          gauche, sous le train avant, sous le train arrière, et deux
+          clichés ciblant les lignes de frein visibles. L&apos;application
+          vous guide, elle reconnaît les angles et vous signale si un
+          cliché n&apos;est pas assez net. Dix minutes, deux fois par an.
+          En combinant ça avec le{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             checkup visuel en cinq points
           </Link>{" "}
-          et un scan OBD2 mensuel, vous tenez votre vehicule a distance
-          totale de la casse imprevue.
+          et un scan OBD2 mensuel, vous tenez votre véhicule a distance
+          totale de la casse imprévue.
         </p>
       </ArticleLayoutV2>
     </>

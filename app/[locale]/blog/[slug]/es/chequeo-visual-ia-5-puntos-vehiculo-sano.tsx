@@ -9,7 +9,7 @@ export function ArticleESChequeo5Puntos() {
       a: "Cinco minutos si sigues el protocolo, diez si empiezas. La app te guía punto por punto, reconoce cada toma y confirma cuando la imagen es utilizable. Es menos de lo que tardas en llenar el deposito.",
     },
     {
-      q: "&iquest;Con que frecuencia debó hacerlo?",
+      q: "&iquest;Con que frecuencia debo hacerlo?",
       a: "Una vez al mes para uso diario. Cada quince dias si ruedas mucho o el vehículo tiene más de doce anos. Antes de un viaje largo es la rutina mas rentable que puedes hacer &mdash; cinco minutos para detectar un problema que te habria costado el viaje.",
     },
     {

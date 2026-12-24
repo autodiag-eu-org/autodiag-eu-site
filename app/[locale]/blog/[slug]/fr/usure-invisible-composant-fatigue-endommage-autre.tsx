@@ -51,21 +51,21 @@ export function ArticleUsureInvisibleCascade() {
         <h2>L&apos;exemple du support moteur</h2>
         <p>
           Prenons un cas concret. Un support moteur en caoutchouc et
-          metal a une duree de vie moyenne de 120 000 a 180 000 km.
+          métal a une durée de vie moyenne de 120 000 a 180 000 km.
           Quand il commence a se fendre, il laisse le bloc moteur
           bouger de quelques millimetres de plus qu&apos;a
-          l&apos;origine. A ce stade, aucun symptome pour le
-          conducteur, juste une vibration tres legere au ralenti.
+          l&apos;origine. A ce stade, aucun symptôme pour le
+          conducteur, juste une vibration très légère au ralenti.
           Cependant, cette vibration se transmet au collecteur
-          d&apos;echappement qui, etant fixe rigidement au moteur d&apos;un
-          cote et flexible au catalyseur de l&apos;autre, commence a
+          d&apos;échappement qui, étant fixe rigidement au moteur d&apos;un
+          côté et flexible au catalyseur de l&apos;autre, commence a
           fatiguer a son point de soudure. Six mois plus tard, une
-          microfissure apparait. L&apos;air froid entre dans
-          l&apos;echappement, perturbe le capteur lambda, et le moteur
-          passe en melange riche permanent. Vous voyez un voyant moteur
+          microfissure apparaît. L&apos;air froid entre dans
+          l&apos;échappement, perturbe le capteur lambda, et le moteur
+          passe en mélange riche permanent. Vous voyez un voyant moteur
           et un code{" "}
           <Link href="/codes/p0171">P0171</Link>{" "}
-          (melange pauvre) ou P0420 (catalyseur inefficace). Le
+          (mélange pauvre) ou P0420 (catalyseur inefficace). Le
           garagiste change le catalyseur — 900 euros — et le voyant
           revient deux semaines plus tard. Pourquoi ? Parce que la
           cause racine, le support moteur, est toujours la.
@@ -150,15 +150,15 @@ export function ArticleUsureInvisibleCascade() {
           <Link href="/blog/controle-preventif-son-eviter-facture-cascade">
             le scan préventif avant le CT
           </Link>{" "}
-          pour mettre en place une strategie de prevention. Cote
+          pour mettre en place une stratégie de prévention. Cote
           moteur, l&apos;article{" "}
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             prévenir la casse moteur
           </Link>{" "}
-          applique la meme philosophie a la mecanique du bloc. Pour un
+          applique la même philosophie a la mécanique du bloc. Pour un
           code{" "}
           <Link href="/codes/p0420">P0420</Link>{" "}
-          recurrent, pensez toujours a remonter a la cause racine.
+          récurrent, pensez toujours a remonter a la cause racine.
         </p>
       </ArticleLayoutV2>
     </>

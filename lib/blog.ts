@@ -227,7 +227,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "fuite-huile-liquide-frein-coolant-couleur-revele-panne",
-    title: "Fuite d'huile, de liquide de frein ou de coolant : la couleur révélé la panne",
+    title: "Fuite d'huile, de liquide de frein ou de coolant : la couleur révèle la panne",
     description:
       "Catalogue chromatique complet des liquides auto : huile brune, coolant vert/rose/orange, frein transparent, ATF rouge. Chaque couleur, chaque panne.",
     date: "2026-04-13",
@@ -1175,9 +1175,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "obd2-fehlercodes-lesen-anleitung",
-    title: "OBD2-Fehlercodes lesen — vollstandige Anleitung",
+    title: "OBD2-Fehlercodes lesen — vollständige Anleitung",
     description:
-      "Lernen Sie, OBD2-Fehlercodes Ihres Autos zu lesen und zu verstehen. P, C, B, U: Wir erklaren alles einfach und verstandlich.",
+      "Lernen Sie, OBD2-Fehlercodes Ihres Autos zu lesen und zu verstehen. P, C, B, U: Wir erklären alles einfach und verständlich.",
     date: "2026-03-15",
     author: "AutoDiag EU",
     readingTime: 8,
@@ -1186,9 +1186,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "tuv-vorbereitung-checkliste",
-    title: "TUV-Vorbereitung: Die vollstandige Checkliste",
+    title: "TUV-Vorbereitung: Die vollständige Checkliste",
     description:
-      "Vollstandige Checkliste zur Vorbereitung auf die Hauptuntersuchung (HU/TUV). Beleuchtung, Bremsen, Abgase, Reifen und mehr.",
+      "Vollständige Checkliste zur Vorbereitung auf die Hauptuntersuchung (HU/TUV). Beleuchtung, Bremsen, Abgase, Reifen und mehr.",
     date: "2026-03-10",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -1199,7 +1199,7 @@ export const blogPosts: BlogPost[] = [
     slug: "5-motorgerausche-nicht-ignorieren",
     title: "Die 5 Motorgerausche, die Sie nicht ignorieren sollten",
     description:
-      "Klappern, Brummen, Pfeifen, Klopfen, Schleifen: Erfahren Sie, was jedes Motorgerausch bedeutet und wann Sie handeln mussen.",
+      "Klappern, Brummen, Pfeifen, Klopfen, Schleifen: Erfahren Sie, was jedes Motorgerausch bedeutet und wann Sie handeln müssen.",
     date: "2026-03-05",
     author: "AutoDiag EU",
     readingTime: 7,
@@ -1210,7 +1210,7 @@ export const blogPosts: BlogPost[] = [
     slug: "obd2-verstehen-in-5-minuten",
     title: "OBD2: Alles verstehen in 5 Minuten",
     description:
-      "OBD2 einfach erklart: Geschichte, Funktionsweise, Protokolle, ELM327-Dongles und was Sie damit machen konnen.",
+      "OBD2 einfach erklärt: Geschichte, Funktionsweise, Protokolle, ELM327-Dongles und was Sie damit machen können.",
     date: "2026-02-28",
     author: "AutoDiag EU",
     readingTime: 6,

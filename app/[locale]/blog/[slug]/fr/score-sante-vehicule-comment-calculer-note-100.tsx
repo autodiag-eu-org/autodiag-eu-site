@@ -66,12 +66,12 @@ export function ArticleScoreSanteVehicule() {
           quatre niveaux :
         </p>
         <p>
-          Critique (retire 20 a 25 points) : ratees d&apos;allumage
-          multiples, temperature moteur hors plage, pression huile basse.
-          Eleve (retire 12 a 18 points) : lambda fatiguee, melange riche ou
-          pauvre prolonge, EGR bloquee. Moyen (retire 6 a 12 points) :
-          catalyseur a la limite, capteur ABS, systeme airbag. Faible
-          (retire 2 a 5 points) : defauts informatifs, voyants secondaires.
+          Critique (retire 20 a 25 points) : ratées d&apos;allumage
+          multiples, température moteur hors plage, pression huile basse.
+          Élevé (retire 12 a 18 points) : lambda fatiguée, mélange riche ou
+          pauvre prolonge, EGR bloquée. Moyen (retire 6 a 12 points) :
+          catalyseur a la limite, capteur ABS, système airbag. Faible
+          (retire 2 a 5 points) : défauts informatifs, voyants secondaires.
           Pour un exemple concret, voir{" "}
           <Link href="/codes/p0420">le code P0420</Link> qui est classe
           moyen.
@@ -110,10 +110,10 @@ export function ArticleScoreSanteVehicule() {
 
         <h2>Fusion et plafonnement</h2>
         <p>
-          La somme brute des penalites est plafonnee a 100 pour eviter les
-          scores negatifs qui ne veulent rien dire. Il y a aussi une regle
+          La somme brute des pénalités est plafonnée a 100 pour éviter les
+          scores négatifs qui ne veulent rien dire. Il y a aussi une règle
           anti-double comptage : si un code OBD2 et un scan sonore pointent
-          la meme panne (par exemple un{" "}
+          la même panne (par exemple un{" "}
           <Link href="/codes/p0300">P0300</Link> et un misfire sonore),
           on ne compte que la pénalité la plus élevée, pas les deux. Cette
           règle évite de sur-pénaliser une voiture qui a un seul problème
@@ -134,14 +134,14 @@ export function ArticleScoreSanteVehicule() {
 
         <h2>La tendance compte plus que la valeur</h2>
         <p>
-          Ce qui nous interesse le plus, ce n&apos;est pas le score
-          d&apos;aujourd&apos;hui, c&apos;est la derivee dans le temps. Si
+          Ce qui nous intéresse le plus, ce n&apos;est pas le score
+          d&apos;aujourd&apos;hui, c&apos;est la dérivée dans le temps. Si
           votre voiture perd 15 points en deux mois, quelque chose se
           passe. Si elle reste stable a 78 depuis un an, c&apos;est un
-          equilibre. Chaque scan est horodate et vous voyez la courbe.
-          C&apos;est exactement le meme principe que le suivi de tension
-          arterielle ou de glycemie en medecine : une mesure ponctuelle dit
-          peu, une serie dit tout. Pour la methode scan sonore derriere,
+          équilibre. Chaque scan est horodate et vous voyez la courbe.
+          C&apos;est exactement le même principe que le suivi de tension
+          artérielle ou de glycémie en médecine : une mesure ponctuelle dit
+          peu, une série dit tout. Pour la méthode scan sonore derrière,
           voir{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             les 11 pannes détectables par analyse sonore

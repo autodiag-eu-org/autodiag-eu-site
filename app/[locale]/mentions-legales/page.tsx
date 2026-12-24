@@ -13,10 +13,10 @@ export async function generateMetadata({
   return generatePageMetadata({
     title: isEn
       ? "Legal Notice — Impressum"
-      : "Mentions legales — Impressum",
+      : "Mentions légales — Impressum",
     description: isEn
       ? "Legal notice and impressum for AutoDiag EU, a Swiss project based in Boncourt, Canton of Jura."
-      : "Mentions legales et impressum d'AutoDiag EU, projet suisse basé à Boncourt, Canton du Jura.",
+      : "Mentions légales et impressum d'AutoDiag EU, projet suisse basé à Boncourt, Canton du Jura.",
     locale,
     path: "mentions-legales",
   });
@@ -189,13 +189,13 @@ export default async function MentionsLegalesPage({
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
       <h1 className="mb-8 text-3xl font-bold sm:text-4xl">
-        Mentions legales
+        Mentions légales
       </h1>
 
       <div className="space-y-8 text-secondary leading-relaxed">
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            Editeur du site
+            Éditeur du site
           </h2>
           <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
             <p className="mb-2">
@@ -236,15 +236,15 @@ export default async function MentionsLegalesPage({
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            Hebergement du site
+            Hébergement du site
           </h2>
           <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
             <p className="mb-2">
-              <strong className="text-white">Hebergeur :</strong> Vercel Inc.
+              <strong className="text-white">Hébergeur :</strong> Vercel Inc.
             </p>
             <p className="mb-2">
               <strong className="text-white">Adresse :</strong> 440 N Barranca
-              Ave #4133, Covina, CA 91723, Etats-Unis
+              Ave #4133, Covina, CA 91723, États-Unis
             </p>
             <p>
               <strong className="text-white">Site web :</strong>{" "}
@@ -262,39 +262,39 @@ export default async function MentionsLegalesPage({
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            Propriete intellectuelle
+            Propriété intellectuelle
           </h2>
           <p>
             L&apos;ensemble du contenu de ce site (textes, images, graphismes,
-            logo, icones, logiciels) est la propriete exclusive d&apos;AutoDiag
-            EU ou de ses partenaires et est protege par les lois suisses
-            et internationales relatives a la propriete intellectuelle.
+            logo, icônes, logiciels) est la propriété exclusive d&apos;AutoDiag
+            EU ou de ses partenaires et est protégé par les lois suisses
+            et internationales relatives à la propriété intellectuelle.
           </p>
           <p className="mt-3">
-            Toute reproduction, representation, modification, publication ou
-            adaptation de tout ou partie des elements du site, quel que soit
-            le moyen ou le procede utilise, est interdite sans l&apos;autorisation
-            ecrite prealable d&apos;AutoDiag EU.
+            Toute reproduction, représentation, modification, publication ou
+            adaptation de tout ou partie des éléments du site, quel que soit
+            le moyen ou le procède utilise, est interdite sans l&apos;autorisation
+            écrite préalable d&apos;AutoDiag EU.
           </p>
         </section>
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            Limitation de responsabilite
+            Limitation de responsabilité
           </h2>
           <p>
-            Les informations fournies sur ce site le sont a titre indicatif.
+            Les informations fournies sur ce site le sont à titre indicatif.
             AutoDiag EU ne saurait garantir l&apos;exactitude, la
-            completude ou l&apos;actualite des informations diffusees. Les
+            completude ou l&apos;actualité des informations diffusées. Les
             diagnostics fournis par l&apos;application AutoDiag EU sont des
             indications et ne remplacent en aucun cas l&apos;avis d&apos;un
-            mecanicien professionnel qualifie.
+            mécanicien professionnel qualifie.
           </p>
           <p className="mt-3">
-            AutoDiag EU ne pourra etre tenue responsable des dommages
-            directs ou indirects causes au materiel de l&apos;utilisateur lors
-            de l&apos;acces au site ou a l&apos;application, ni des dommages
-            resultant de l&apos;utilisation des informations de diagnostic
+            AutoDiag EU ne pourra être tenue responsable des dommages
+            directs ou indirects causes au matériel de l&apos;utilisateur lors
+            de l&apos;accès au site ou à l&apos;application, ni des dommages
+            résultant de l&apos;utilisation des informations de diagnostic
             fournies.
           </p>
         </section>
@@ -305,9 +305,9 @@ export default async function MentionsLegalesPage({
           </h2>
           <p>
             Le site peut contenir des liens vers d&apos;autres sites web.
-            AutoDiag EU n&apos;exerce aucun controle sur ces sites et
-            decline toute responsabilite quant a leur contenu ou leurs
-            pratiques en matiere de protection des donnees.
+            AutoDiag EU n&apos;exerce aucun contrôle sur ces sites et
+            décline toute responsabilité quant à leur contenu ou leurs
+            pratiques en matière de protection des données.
           </p>
         </section>
 
@@ -316,10 +316,10 @@ export default async function MentionsLegalesPage({
             Droit applicable et juridiction
           </h2>
           <p>
-            Les presentes mentions legales sont soumises au droit suisse. Tout
-            litige relatif a l&apos;utilisation du site sera soumis a la
-            competence exclusive des tribunaux du Canton du Jura, Suisse, sauf
-            disposition legale contraire applicable au consommateur.
+            Les présentes mentions légales sont soumises au droit suisse. Tout
+            litige relatif à l&apos;utilisation du site sera soumis à la
+            compétence exclusive des tribunaux du Canton du Jura, Suisse, sauf
+            disposition légale contraire applicable au consommateur.
           </p>
         </section>
 

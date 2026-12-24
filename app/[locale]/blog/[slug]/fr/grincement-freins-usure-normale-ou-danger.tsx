@@ -127,7 +127,7 @@ export function ArticleGrincementFreins() {
 
         <h2>Pour aller plus loin</h2>
         <p>
-          Cet article fait partie de notre serie dediee aux bruits
+          Cet article fait partie de notre série dédiée aux bruits
           d&apos;habitacle. Lisez aussi les{" "}
           <Link href="/blog/7-bruits-habitacle-jamais-ignorer">
             7 bruits à ne jamais ignorer
@@ -138,9 +138,9 @@ export function ArticleGrincementFreins() {
           </Link>
           . Cote moteur, si un code{" "}
           <Link href="/codes/p0171">P0171</Link>{" "}
-          apparait en meme temps que le grincement, pensez a verifier
-          l&apos;assistance de frein : un probleme de depression peut
-          fausser l&apos;appui et user prematurement un cote.
+          apparaît en même temps que le grincement, pensez a vérifier
+          l&apos;assistance de frein : un problème de dépression peut
+          fausser l&apos;appui et user prématurément un côté.
         </p>
       </ArticleLayoutV2>
     </>

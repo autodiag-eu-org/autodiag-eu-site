@@ -71,9 +71,9 @@ export function Article11PannesSonores() {
         <h2>3. Fuite d&apos;air d&apos;admission (air leak)</h2>
         <p>
           Un sifflement aigu, continu, souvent plus fort au ralenti qu&apos;a
-          haut regime. Une durite d&apos;admission fendue, un joint de
-          collecteur fatigue, une prise d&apos;air sur le boitier papillon.
-          Souvent correle a un code{" "}
+          haut régime. Une durite d&apos;admission fendue, un joint de
+          collecteur fatigue, une prise d&apos;air sur le boîtier papillon.
+          Souvent corrélé a un code{" "}
           <Link href="/codes/p0171">P0171 — mélange pauvre</Link>. Coût : 15
           à 200 euros si vous le détectez tôt, contre 400 à 800 euros si la
           sonde lambda finit par morfler.
@@ -82,8 +82,8 @@ export function Article11PannesSonores() {
         <h2>4. Fuite d&apos;échappement (exhaust leak)</h2>
         <p>
           Un souffle rythme sur le temps d&apos;explosion, souvent plus fort a
-          froid. Joint de collecteur, fissure de flexible, bride relachee
-          apres le catalyseur. Impact direct sur la depollution et souvent sur
+          froid. Joint de collecteur, fissure de flexible, bride relâchée
+          après le catalyseur. Impact direct sur la dépollution et souvent sur
           le code{" "}
           <Link href="/codes/p0420">P0420</Link>. Coût : 80 à 450 euros
           selon l&apos;endroit.
@@ -128,8 +128,8 @@ export function Article11PannesSonores() {
 
         <h2>9. Ratées d&apos;allumage (misfire)</h2>
         <p>
-          Un battement irregulier, le moteur qui &quot;trebuche&quot;.
-          Signature tres proche du code{" "}
+          Un battement irrégulier, le moteur qui &quot;trébuché&quot;.
+          Signature très proche du code{" "}
           <Link href="/codes/p0300">P0300</Link>. Bougies, bobines, injecteur
           mort, fuite de compression. Coût : 15 euros (une bougie) à 900 euros
           (joint de culasse).
@@ -146,13 +146,13 @@ export function Article11PannesSonores() {
 
         <h2>11. Bruit de distribution / courroie crantée</h2>
         <p>
-          Un bruit different des courroies d&apos;accessoires : plus sourd,
-          souvent masque par le reste du moteur, visible surtout par
+          Un bruit différent des courroies d&apos;accessoires : plus sourd,
+          souvent masqué par le reste du moteur, visible surtout par
           l&apos;IA qui isole la signature spectrale. Tendeur de distribution
           fatigue, courroie qui commence a saut de dent, galet de renvoi
-          grippe. C&apos;est la panne la plus chere a ignorer sur un moteur a
-          interferences : 2000 a 8000 euros si elle casse. A lire
-          imperativement :{" "}
+          grippe. C&apos;est la panne la plus chère a ignorer sur un moteur a
+          interférences : 2000 a 8000 euros si elle casse. A lire
+          impérativement :{" "}
           <Link href="/blog/courroie-distribution-usee-detecter-par-son">
             détecter une courroie de distribution usée par le son
           </Link>
@@ -161,13 +161,13 @@ export function Article11PannesSonores() {
 
         <h2>Ce qu&apos;il faut retenir</h2>
         <p>
-          Ces 11 classes couvrent environ 85% des pannes mecaniques
-          rencontrees en clientele sur des moteurs de moins de 15 ans. Le taux
-          de precision global du modele est de 91.3%. Quand vous voyez une
-          prediction au-dessus de 80%, agissez vite. Entre 60 et 80%, faites
-          un second scan dans la semaine pour confirmer. Sous 60%, le systeme
+          Ces 11 classes couvrent environ 85% des pannes mécaniques
+          rencontrées en clientèle sur des moteurs de moins de 15 ans. Le taux
+          de précision global du modèle est de 91.3%. Quand vous voyez une
+          prédiction au-dessus de 80%, agissez vite. Entre 60 et 80%, faites
+          un second scan dans la semaine pour confirmer. Sous 60%, le système
           reste prudent et affiche &quot;indicatif&quot;. Pour comprendre
-          comment fonctionne la detection en profondeur, lisez{" "}
+          comment fonctionne la détection en profondeur, lisez{" "}
           <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             la technologie derrière le scan sonore
           </Link>

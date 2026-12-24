@@ -121,26 +121,26 @@ export function ArticleCourroieDistributionSon() {
           Certains codes OBD2 alertent indirectement sur la distribution.
           Un code{" "}
           <Link href="/codes/p0011">P0011</Link>{" "}
-          (distribution variable d&apos;admission avancee) peut indiquer une
+          (distribution variable d&apos;admission avancée) peut indiquer une
           courroie qui a saut de dent. Un code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
-          de ratees d&apos;allumage generalisees peut resulter du meme
-          probleme. La couche 5 du pipeline fusionne ces informations :
-          quand un de ces codes est present ET qu&apos;un belt noise est
-          detecte au-dessus de 40%, le systeme eleve la priorite du
+          de ratées d&apos;allumage généralisées peut résulter du même
+          problème. La couche 5 du pipeline fusionne ces informations :
+          quand un de ces codes est présent ET qu&apos;un belt noise est
+          détecté au-dessus de 40%, le système élevé la priorité du
           diagnostic. C&apos;est un exemple concret de la valeur de la
           fusion audio + OBD2.
         </p>
 
         <h2>Le coût d&apos;une détection manquée</h2>
         <p>
-          Sur les moteurs a interferences les plus courants en Europe —
+          Sur les moteurs a interférences les plus courants en Europe —
           Renault 1.5 dCi, Peugeot 1.6 HDi, VW 1.6 TDI, Fiat 1.3 MultiJet,
-          BMW N47 — la casse de distribution coute regulierement entre
+          BMW N47 — la casse de distribution coûte régulièrement entre
           2500 et 5000 euros. Sur des moteurs premium ou V6, on peut
-          depasser 8000 euros. A comparer aux 450-900 euros d&apos;un
-          remplacement preventif. Meme si votre scan sonore ne vous
-          previent qu&apos;une seule fois dans la vie du vehicule, il sera
+          dépasser 8000 euros. A comparer aux 450-900 euros d&apos;un
+          remplacement préventif. Même si votre scan sonore ne vous
+          prévient qu&apos;une seule fois dans la vie du véhicule, il sera
           largement rentabilise. Pour aller plus loin, lisez notre article
           sur{" "}
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">

@@ -13,10 +13,10 @@ export async function generateMetadata({
   return generatePageMetadata({
     title: isEn
       ? "Privacy Policy — UK GDPR & Swiss nDSG"
-      : "Politique de confidentialite — RGPD et nDSG",
+      : "Politique de confidentialité — RGPD et nDSG",
     description: isEn
       ? "Privacy Policy for AutoDiag EU: compliant with UK GDPR, EU GDPR, and Swiss nDSG. Full transparency on how your personal data is processed."
-      : "Politique de confidentialite d'AutoDiag EU : double conformite RGPD (UE) et nDSG (Suisse). Transparence totale sur vos donnees.",
+      : "Politique de confidentialité d'AutoDiag EU : double conformité RGPD (UE) et nDSG (Suisse). Transparence totale sur vos données.",
     locale,
     path: "confidentialite",
   });
@@ -400,7 +400,7 @@ export default async function ConfidentialitePage({
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
       <h1 className="mb-8 text-3xl font-bold sm:text-4xl">
-        Politique de confidentialite
+        Politique de confidentialité
       </h1>
 
       <div className="space-y-8 text-secondary leading-relaxed">
@@ -409,11 +409,11 @@ export default async function ConfidentialitePage({
             <p className="text-white">
               AutoDiag EU respecte la{" "}
               <strong>
-                Loi federale suisse sur la protection des donnees (nDSG)
+                Loi fédérale suisse sur la protection des données (nDSG)
               </strong>{" "}
               entree en vigueur le 1er septembre 2023, ainsi que le{" "}
               <strong>
-                Reglement general sur la protection des donnees (RGPD)
+                Règlement général sur la protection des données (RGPD)
               </strong>{" "}
               de l&apos;Union europeenne. Cette double conformite garantit le
               plus haut niveau de protection de vos donnees personnelles, que
@@ -445,29 +445,29 @@ export default async function ConfidentialitePage({
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            2. Donnees collectees et finalites
+            2. Données collectées et finalités
           </h2>
           <p className="mb-4">
-            Nous collectons uniquement les donnees necessaires au
-            fonctionnement de nos services. Voici le detail :
+            Nous collectons uniquement les données nécessaires au
+            fonctionnement de nos services. Voici le détail :
           </p>
 
           <div className="space-y-4">
             <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
               <h3 className="mb-2 font-semibold text-white">
-                Formulaire beta-testeur
+                Formulaire bêta-testeur
               </h3>
               <p className="mb-2">
-                <strong className="text-white">Donnees :</strong> nom, adresse
-                email, vehicule (optionnel), pays
+                <strong className="text-white">Données :</strong> nom, adresse
+                email, véhicule (optionnel), pays
               </p>
               <p className="mb-2">
-                <strong className="text-white">Base legale :</strong>{" "}
+                <strong className="text-white">Base légale :</strong>{" "}
                 consentement explicite (article 6.1.a RGPD / article 31 nDSG)
               </p>
               <p>
-                <strong className="text-white">Finalite :</strong> envoi du
-                lien d&apos;acces a la version beta de l&apos;application et
+                <strong className="text-white">Finalité :</strong> envoi du
+                lien d&apos;accès à la version bêta de l&apos;application et
                 communication relative au lancement
               </p>
             </div>
@@ -477,21 +477,21 @@ export default async function ConfidentialitePage({
                 Google Analytics 4 (GA4)
               </h3>
               <p className="mb-2">
-                <strong className="text-white">Donnees :</strong> donnees de
-                navigation anonymisees (pages visitees, duree de session, type
+                <strong className="text-white">Données :</strong> données de
+                navigation anonymisees (pages visitées, durée de session, type
                 d&apos;appareil, pays)
               </p>
               <p className="mb-2">
-                <strong className="text-white">Base legale :</strong>{" "}
+                <strong className="text-white">Base légale :</strong>{" "}
                 consentement via le bandeau cookies (article 6.1.a RGPD)
               </p>
               <p className="mb-2">
-                <strong className="text-white">Finalite :</strong> analyse
-                statistique d&apos;audience pour ameliorer le site
+                <strong className="text-white">Finalité :</strong> analyse
+                statistique d&apos;audience pour améliorer le site
               </p>
               <p>
                 <strong className="text-white">Important :</strong> GA4 ne se
-                charge pas tant que vous n&apos;avez pas accepte les cookies.
+                charge pas tant que vous n&apos;avez pas accepté les cookies.
                 Le bandeau est bloquant — aucun traceur ne s&apos;active sans
                 votre accord.
               </p>
@@ -524,16 +524,16 @@ export default async function ConfidentialitePage({
                 Diagnostics via l&apos;application mobile
               </h3>
               <p className="mb-2">
-                <strong className="text-white">Donnees :</strong> donnees
-                techniques du vehicule (codes defaut, parametres moteur),
+                <strong className="text-white">Données :</strong> données
+                techniques du véhicule (codes défaut, paramètres moteur),
                 enregistrements audio moteur (si scan sonore utilise)
               </p>
               <p className="mb-2">
-                <strong className="text-white">Base legale :</strong>{" "}
+                <strong className="text-white">Base légale :</strong>{" "}
                 execution du contrat (article 6.1.b RGPD)
               </p>
               <p>
-                <strong className="text-white">Finalite :</strong> fourniture
+                <strong className="text-white">Finalité :</strong> fourniture
                 du service de diagnostic automobile
               </p>
             </div>
@@ -542,17 +542,17 @@ export default async function ConfidentialitePage({
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            3. Durees de conservation
+            3. Durées de conservation
           </h2>
           <ul className="list-inside list-disc space-y-2">
             <li>
-              <strong className="text-white">Emails et donnees beta :</strong>{" "}
+              <strong className="text-white">Emails et données bêta :</strong>{" "}
               conserves jusqu&apos;a votre desinscription ou demande de
               suppression
             </li>
             <li>
-              <strong className="text-white">Donnees GA4 :</strong> 26 mois
-              maximum (parametrage Google Analytics)
+              <strong className="text-white">Données GA4 :</strong> 26 mois
+              maximum (paramétrage Google Analytics)
             </li>
             <li>
               <strong className="text-white">Diagnostics application :</strong>{" "}
@@ -565,11 +565,11 @@ export default async function ConfidentialitePage({
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            4. Partage des donnees
+            4. Partage des données
           </h2>
           <p>
-            Nous ne vendons jamais vos donnees. Les seuls sous-traitants ayant
-            acces a certaines donnees sont :
+            Nous ne vendons jamais vos données. Les seuls sous-traitants ayant
+            accès a certaines données sont :
           </p>
           <ul className="mt-3 list-inside list-disc space-y-2">
             <li>
@@ -603,8 +603,8 @@ export default async function ConfidentialitePage({
             </li>
           </ul>
           <p className="mt-3">
-            Les transferts vers des pays tiers (USA) sont encadres par les
-            clauses contractuelles types de la Commission europeenne et le
+            Les transferts vers des pays tiers (USA) sont encadrés par les
+            clauses contractuelles types de la Commission européenne et le
             EU-US Data Privacy Framework.
           </p>
         </section>
@@ -614,12 +614,12 @@ export default async function ConfidentialitePage({
             5. Vos droits
           </h2>
           <p className="mb-3">
-            Conformement au RGPD et a la nDSG, vous disposez des droits
+            Conformément au RGPD et à la nDSG, vous disposez des droits
             suivants :
           </p>
           <ul className="list-inside list-disc space-y-2">
             <li>
-              <strong className="text-white">Droit d&apos;acces :</strong>{" "}
+              <strong className="text-white">Droit d&apos;accès :</strong>{" "}
               savoir quelles donnees nous detenons sur vous
             </li>
             <li>
@@ -631,7 +631,7 @@ export default async function ConfidentialitePage({
               demander l&apos;effacement de vos donnees
             </li>
             <li>
-              <strong className="text-white">Droit a la portabilite :</strong>{" "}
+              <strong className="text-white">Droit à la portabilité :</strong>{" "}
               recevoir vos donnees dans un format structure et lisible par
               machine
             </li>
@@ -667,49 +667,49 @@ export default async function ConfidentialitePage({
           </h2>
           <p>
             Ce site utilise uniquement les cookies de Google Analytics 4, et
-            exclusivement apres votre consentement explicite. Le bandeau de
+            exclusivement après votre consentement explicite. Le bandeau de
             consentement est bloquant : aucun cookie d&apos;analyse n&apos;est
-            depose tant que vous n&apos;avez pas clique sur
+            déposé tant que vous n&apos;avez pas clique sur
             &laquo; Accepter &raquo;.
           </p>
           <p className="mt-3">
             Aucun cookie publicitaire ou de ciblage n&apos;est utilise sur ce
-            site. Les cookies strictement necessaires au fonctionnement du
-            site (preferences de langue, session) ne necessitent pas de
+            site. Les cookies strictement nécessaires au fonctionnement du
+            site (préférences de langue, session) ne nécessitent pas de
             consentement.
           </p>
         </section>
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            7. Securite des donnees
+            7. Sécurité des données
           </h2>
           <p>
             Nous mettons en oeuvre des mesures techniques et
-            organisationnelles appropriees pour proteger vos donnees :
+            organisationnelles appropriées pour protéger vos données :
             chiffrement en transit (TLS 1.3), chiffrement au repos (AES-256),
-            authentification a deux facteurs pour les acces administrateur,
-            et journalisation des acces.
+            authentification a deux facteurs pour les accès administrateur,
+            et journalisation des accès.
           </p>
         </section>
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            8. Autorite de controle
+            8. Autorité de contrôle
           </h2>
           <p>
-            Si vous estimez que le traitement de vos donnees personnelles
+            Si vous estimez que le traitement de vos données personnelles
             constitue une violation de vos droits, vous pouvez introduire
-            une reclamation aupres de :
+            une réclamation auprès de :
           </p>
           <ul className="mt-3 list-inside list-disc space-y-2">
             <li>
               <strong className="text-white">Suisse :</strong> Préposé fédéral
-              a la protection des donnees et a la transparence (PFPDT)
+              à la protection des données et à la transparence (PFPDT)
             </li>
             <li>
               <strong className="text-white">France :</strong> Commission
-              Nationale de l&apos;Informatique et des Libertes (CNIL)
+              Nationale de l&apos;Informatique et des Libertés (CNIL)
             </li>
             <li>
               <strong className="text-white">Allemagne :</strong>{" "}
@@ -724,8 +724,8 @@ export default async function ConfidentialitePage({
             9. Modifications
           </h2>
           <p>
-            Nous nous reservons le droit de modifier cette politique de
-            confidentialite a tout moment. Toute modification sera publiee
+            Nous nous réservons le droit de modifier cette politique de
+            confidentialité à tout moment. Toute modification sera publiée
             sur cette page avec la date de mise a jour. En cas de modification
             substantielle, nous vous en informerons par email ou par une
             notification sur le site.

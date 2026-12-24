@@ -9,7 +9,7 @@ export function ArticleESVisionFugasBajoCoche() {
       a: "El modelo analiza tres senales a la vez: el color de la mancha (marrón-negro para aceite motor, verde/naranja/rosa para refrigerante), la viscosidad estimada por la forma de la aureola, y la posición bajo el vehículo. Una mancha verde flúor delante del motor = refrigerante al 95&nbsp;%. Una mancha marrón-negra en el centro = aceite motor.",
     },
     {
-      q: "&iquest;A partir de que tamaño debó preocuparme?",
+      q: "&iquest;A partir de que tamaño debo preocuparme?",
       a: "Por debajo de 2&nbsp;cm hablamos de rezumado: vigilar, no urgente. Entre 2 y 10&nbsp;cm, la junta o el manguito fatiga de verdad, prevea intervención en 15 dias. Más de 10&nbsp;cm o si la mancha reaparece en horas: no ruede, se aconseja grúa.",
     },
     {

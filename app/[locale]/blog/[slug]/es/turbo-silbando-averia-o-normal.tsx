@@ -9,7 +9,7 @@ export function ArticleESTurboSilbando() {
       a: "Si, todos los turbos hacen un ligero silbido agudo al acelerar. Es el compresor girando a muy alta velocidad (hasta 200&nbsp;000&nbsp;rpm). Mientras ese silbido sea discreto, regular y suba proporcionalmente al régimen motor, es sano. Se vuelve sospechoso cuando se amplifica, se modifica o aparece a regimenes inusuales.",
     },
     {
-      q: "&iquest;Mi turbo silba pero ningún testigo se enciende, debó preocuparme?",
+      q: "&iquest;Mi turbo silba pero ningún testigo se enciende, debo preocuparme?",
       a: "Si, el testigo motor solo se enciende cuando el calculador detecta un fallo vía sus sensores de presión o posición de wastegate. Un juego de eje mecánico no produce forzosamente un código OBD2, y sin embargo puede llevar a la destrucción del turbo y al envío de aceite a la admisión. El escaneo sonoro detecta este tipo de avería antes que el OBD2.",
     },
     {

@@ -109,10 +109,10 @@ export function ArticleVoyantESPAllume() {
 
         <h2>Scan OBD2 et codes châssis</h2>
         <p>
-          Contrairement aux codes moteur, les codes chassis commencent
+          Contrairement aux codes moteur, les codes châssis commencent
           par C. Ils ne sont pas accessibles a tous les scanners grand
           public. Il faut un outil qui dialogue avec le module ABS ESP
-          sur le CAN bus chassis. Une fois le code identifie, la cause
+          sur le CAN bus châssis. Une fois le code identifie, la cause
           est presque toujours claire. Voir{" "}
           <Link href="/blog/lire-codes-obd2-telephone">
             comment lire les codes OBD2 avec un téléphone
@@ -122,13 +122,13 @@ export function ArticleVoyantESPAllume() {
 
         <h2>Comment éviter le problème</h2>
         <p>
-          Premiere regle : jamais laver au karcher en tir direct les
+          Première règle : jamais laver au karcher en tir direct les
           capteurs de roue, vous pouvez les arracher ou faire remonter
-          l&apos;eau dans le connecteur. Deuxieme regle : un entretien
-          serieux des plaquettes et disques evite l&apos;encrassement des
-          capteurs par limaille. Troisieme regle : un controle visuel
-          regulier des faisceaux sous le vehicule detecte les rongeurs et
-          les frottements prematures. Voir{" "}
+          l&apos;eau dans le connecteur. Deuxième règle : un entretien
+          sérieux des plaquettes et disques évite l&apos;encrassement des
+          capteurs par limaille. Troisième règle : un contrôle visuel
+          régulier des faisceaux sous le véhicule détecte les rongeurs et
+          les frottements prématurés. Voir{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             le checkup visuel en 5 points
           </Link>
@@ -137,13 +137,13 @@ export function ArticleVoyantESPAllume() {
 
         <h2>Et si ça revient après réparation ?</h2>
         <p>
-          Un voyant ESP qui revient apres remplacement du capteur doit
-          faire suspecter un probleme de cablage (fil coupe dans le
-          faisceau, connecteur oxyde) ou un module ABS defaillant qui
-          continue a emettre des erreurs malgre le nouveau capteur. Le
-          diagnostic doit alors etre pousse chez un specialiste,
+          Un voyant ESP qui revient après remplacement du capteur doit
+          faire suspecter un problème de câblage (fil coupe dans le
+          faisceau, connecteur oxydé) ou un module ABS défaillant qui
+          continue a émettre des erreurs malgré le nouveau capteur. Le
+          diagnostic doit alors être poussé chez un spécialiste,
           notamment sur voitures allemandes ou les codes secondaires sont
-          plus difficiles a interpreter. Voir aussi{" "}
+          plus difficiles a interpréter. Voir aussi{" "}
           <Link href="/blog/voyant-huile-allume-rouler-ou-arreter">
             voyant huile allumé : rouler ou s&apos;arrêter
           </Link>

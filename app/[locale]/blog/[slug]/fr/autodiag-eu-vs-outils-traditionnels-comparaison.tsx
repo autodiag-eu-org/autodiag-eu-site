@@ -50,12 +50,12 @@ export function ArticleAutoDiagVsTraditionnels() {
         <h2>Torque Pro : le classique qui a démocratise l&apos;OBD2</h2>
         <p>
           Torque Pro a ouvert la porte. Avec un dongle ELM327 a 15 euros et
-          une application a 4 euros, des millions de proprietaires ont
-          decouvert qu&apos;ils pouvaient lire les codes defauts eux-memes.
+          une application a 4 euros, des millions de propriétaires ont
+          découvert qu&apos;ils pouvaient lire les codes défauts eux-mêmes.
           Son interface configurable, ses PIDs custom et ses plugins en ont
           fait un standard de fait. Ce qu&apos;il ne fait pas : aucune
           analyse sonore, aucune Vision IA, aucun checkup visuel, aucune
-          interpretation intelligente des donnees. C&apos;est un lecteur,
+          interprétation intelligente des données. C&apos;est un lecteur,
           pas un diagnostiqueur. Pour lire{" "}
           <Link href="/codes/p0420">un code P0420</Link>, Torque Pro
           suffit. Pour comprendre si votre turbo fatigue avant que le code
@@ -95,14 +95,14 @@ export function ArticleAutoDiagVsTraditionnels() {
 
         <h2>AutoDiag EU : la troisième voie</h2>
         <p>
-          Nous avons pris le probleme dans l&apos;autre sens. Au lieu de
+          Nous avons pris le problème dans l&apos;autre sens. Au lieu de
           partir du calculateur et d&apos;essayer de tout y brancher, nous
-          sommes partis du proprietaire qui a une question : est-ce que ma
-          voiture va bien ? Cette question n&apos;a pas une seule reponse
+          sommes partis du propriétaire qui a une question : est-ce que ma
+          voiture va bien ? Cette question n&apos;a pas une seule réponse
           dans l&apos;OBD2, elle a besoin de trois sources : le code
-          eventuel, le bruit qu&apos;elle fait, ce qu&apos;on voit quand on
-          regarde. Nous avons donc construit les trois couches en paralleles
-          et nous les fusionnons. Pour le detail voir{" "}
+          éventuel, le bruit qu&apos;elle fait, ce qu&apos;on voit quand on
+          regarde. Nous avons donc construit les trois couches en parallèles
+          et nous les fusionnons. Pour le détail voir{" "}
           <Link href="/blog/triple-diagnostic-son-vision-obd2-se-completent">
             triple diagnostic combinant son, vision et OBD2
           </Link>
@@ -137,12 +137,12 @@ export function ArticleAutoDiagVsTraditionnels() {
         <h2>L&apos;outil n&apos;est pas le maître</h2>
         <p>
           Aucun outil ne remplace le bon sens. Une voiture qui fume bleu, un
-          bruit metallique sourd au ralenti, un voyant huile qui clignote,
-          ce sont des alertes qu&apos;il faut prendre au serieux quel que
+          bruit métallique sourd au ralenti, un voyant huile qui clignote,
+          ce sont des alertes qu&apos;il faut prendre au sérieux quel que
           soit l&apos;outil que vous utilisez. Ce que nous essayons de
-          faire, c&apos;est de donner a chacun la capacite de poser le bon
-          diagnostic sans dependre d&apos;un devis professionnel qui peut
-          vite grimper. Pour un exemple concret d&apos;economies, voir{" "}
+          faire, c&apos;est de donner a chacun la capacité de poser le bon
+          diagnostic sans dépendre d&apos;un devis professionnel qui peut
+          vite grimper. Pour un exemple concret d&apos;économies, voir{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             comment le diagnostic préventif peut vous faire économiser
             plusieurs milliers d&apos;euros

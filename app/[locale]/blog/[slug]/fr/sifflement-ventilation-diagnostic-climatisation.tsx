@@ -124,7 +124,7 @@ export function ArticleSifflementVentilation() {
 
         <h2>Pour aller plus loin</h2>
         <p>
-          Completez votre lecture avec les{" "}
+          Complétez votre lecture avec les{" "}
           <Link href="/blog/7-bruits-habitacle-jamais-ignorer">
             7 bruits à ne jamais ignorer
           </Link>{" "}
@@ -134,10 +134,10 @@ export function ArticleSifflementVentilation() {
           </Link>
           . Si votre sifflement est accompagne d&apos;un code{" "}
           <Link href="/codes/p0128">P0128</Link>{" "}
-          (temperature moteur basse), c&apos;est possiblement le
-          thermostat qui garde le circuit trop froid, forcant la
+          (température moteur basse), c&apos;est possiblement le
+          thermostat qui garde le circuit trop froid, forçant la
           ventilation a tourner plus fort pour compenser au
-          degivrage.
+          dégivrage.
         </p>
       </ArticleLayoutV2>
     </>

@@ -67,19 +67,19 @@ export function ArticleUsurePlaquettesVision() {
         <h2>La hiérarchie des mesures</h2>
         <p>
           Une plaquette neuve fait entre 10 et 12 mm de garniture. A 6
-          mm, vous etes a mi-vie, l&apos;application affiche un indicateur
+          mm, vous êtes a mi-vie, l&apos;application affiche un indicateur
           vert. A 4 mm, l&apos;indicateur passe a orange : planifiez le
-          changement dans les 3 mois. A 3 mm, le temoin d&apos;usure
-          interne commence a toucher le disque et vous allez bientot
-          entendre un grincement caracteristique — l&apos;application
+          changement dans les 3 mois. A 3 mm, le témoin d&apos;usure
+          interne commence a toucher le disque et vous allez bientôt
+          entendre un grincement caractéristique — l&apos;application
           affiche une alerte rouge. A 2 mm ou moins, c&apos;est critique :
-          la garniture se rapproche dangereusement de la plaque metallique
+          la garniture se rapproche dangereusement de la plaque métallique
           qui, une fois en contact avec le disque, va le rayer en quelques
-          kilometres. Le{" "}
+          kilomètres. Le{" "}
           
           grincement de freins
           {" "}
-          merite son article complet a ce sujet.
+          mérite son article complet a ce sujet.
         </p>
 
         <h2>Le disque : le grand oublie</h2>
@@ -117,17 +117,17 @@ export function ArticleUsurePlaquettesVision() {
 
         <h2>Le lien avec le bruit de frein</h2>
         <p>
-          La Vision IA detecte ce qui est visible, le{" "}
+          La Vision IA détecte ce qui est visible, le{" "}
           
           scan sonore des bruits de frein
           {" "}
-          detecte ce qui est audible. Ensemble, les deux technologies
-          couvrent 95% des problemes de freinage. Si vous voyez une
-          plaquette a 4 mm et que vous entendez deja un grincement
-          cyclique, vous etes probablement au-dela du simple usage normal :
-          il y a probablement une composante etrier ou piston. Si vous
+          détecte ce qui est audible. Ensemble, les deux technologies
+          couvrent 95% des problèmes de freinage. Si vous voyez une
+          plaquette a 4 mm et que vous entendez déjà un grincement
+          cyclique, vous êtes probablement au-delà du simple usage normal :
+          il y a probablement une composante étrier ou piston. Si vous
           voyez une plaquette a 5 mm sans bruit, vous avez encore trois
-          a quatre mois devant vous pour preparer tranquillement le
+          a quatre mois devant vous pour préparer tranquillement le
           changement.
         </p>
 
@@ -147,20 +147,20 @@ export function ArticleUsurePlaquettesVision() {
 
         <h2>Les économies réelles</h2>
         <p>
-          Anticiper le changement de plaquettes fait economiser deux
-          postes. Premier poste : la depose en urgence avec immobilisation
-          du vehicule coute 30 a 60 euros de plus qu&apos;une prise de
-          rendez-vous planifiee. Deuxieme poste : si vous attendez trop
-          et que vous abimez le disque, vous passez d&apos;un train de
+          Anticiper le changement de plaquettes fait économiser deux
+          postes. Premier poste : la dépose en urgence avec immobilisation
+          du véhicule coûte 30 a 60 euros de plus qu&apos;une prise de
+          rendez-vous planifiée. Deuxième poste : si vous attendez trop
+          et que vous abîmez le disque, vous passez d&apos;un train de
           plaquettes a 100 euros a un ensemble plaquettes plus disques a
-          250 euros, plus la main d&apos;oeuvre quasi doublee. Sur quatre
+          250 euros, plus la main d&apos;oeuvre quasi doublée. Sur quatre
           ans d&apos;usage typique d&apos;une voiture en Europe, cela
-          represente 300 a 600 euros epargnes juste sur les freins. Si
+          représente 300 a 600 euros épargnés juste sur les freins. Si
           vous combinez avec la{" "}
           <Link href="/blog/preparer-controle-technique">
             préparation du contrôle technique
           </Link>{" "}
-          et un scan OBD2 regulier (surveillez le{" "}
+          et un scan OBD2 régulier (surveillez le{" "}
           <Link href="/codes/p0325">code P0325 cliquetis</Link> qui
           peut signer une chauffe anormale du système), vous avez
           l&apos;équation complete : Vision IA + scan sonore + OBD2 = un

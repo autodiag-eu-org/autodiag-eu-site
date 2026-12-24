@@ -115,18 +115,18 @@ export function ArticleScannerVIN() {
 
         <h2>La commande de pièces sans erreur</h2>
         <p>
-          Un autre usage, moins spectaculaire mais tres pratique : la
-          commande de pieces. Quand vous commandez une plaquette de frein
-          pour une Peugeot 308, il y a souvent trois ou quatre references
-          differentes selon le type de freins (diametre de disque), le
-          niveau de finition, l&apos;annee de production exacte. Le VIN
-          transmet cette info precise au vendeur qui retrouve la bonne
-          reference du premier coup. Fini les allers-retours chez le
+          Un autre usage, moins spectaculaire mais très pratique : la
+          commande de pièces. Quand vous commandez une plaquette de frein
+          pour une Peugeot 308, il y a souvent trois ou quatre références
+          différentes selon le type de freins (diamètre de disque), le
+          niveau de finition, l&apos;année de production exacte. Le VIN
+          transmet cette info précise au vendeur qui retrouve la bonne
+          référence du premier coup. Fini les allers-retours chez le
           parts dealer, finies les erreurs a 30 euros de frais de retour.
-          Pour l&apos;entretien regulier, voyez aussi l&apos;article sur
+          Pour l&apos;entretien régulier, voyez aussi l&apos;article sur
           le{" "}
           
-          diagnostic preventif
+          diagnostic préventif
           
           .
         </p>
@@ -147,17 +147,17 @@ export function ArticleScannerVIN() {
 
         <h2>Les limites et la confidentialité</h2>
         <p>
-          Le scan VIN ne donne pas tout. Les accidents non declares
+          Le scan VIN ne donne pas tout. Les accidents non déclarés
           n&apos;apparaissent pas dans les bases. Les interventions chez
-          des garages independants (non concessionnaires) ne sont pas
-          toujours remontees. La profondeur d&apos;historique depend du
+          des garages indépendants (non concessionnaires) ne sont pas
+          toujours remontées. La profondeur d&apos;historique dépend du
           pays : la France, l&apos;Allemagne et la Belgique ont des bases
           CT solides, d&apos;autres pays sont plus lacunaires. Cote
-          confidentialite, AutoDiag EU n&apos;associe pas le VIN scanne
-          a votre compte personnel, et les requetes sont purgees au bout
-          de sept jours. Vous consultez, vous decidez, vous oubliez. Pour
-          completer avec une verification electronique, passez par un
-          scan OBD2 qui revele les codes en memoire comme le{" "}
+          confidentialité, AutoDiag EU n&apos;associe pas le VIN scanne
+          a votre compte personnel, et les requêtes sont purgées au bout
+          de sept jours. Vous consultez, vous décidez, vous oubliez. Pour
+          compléter avec une vérification électronique, passez par un
+          scan OBD2 qui révèle les codes en mémoire comme le{" "}
           <Link href="/codes/p0011">P0011</Link> souvent lié à un
           entretien négligé de la distribution.
         </p>

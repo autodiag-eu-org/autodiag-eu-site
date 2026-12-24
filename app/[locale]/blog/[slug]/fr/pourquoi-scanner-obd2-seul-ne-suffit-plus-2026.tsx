@@ -49,13 +49,13 @@ export function ArticlePourquoiOBD2Insuffisant() {
 
         <h2>Ce que l&apos;OBD2 voit très bien</h2>
         <p>
-          Commencons par rendre a Cesar ce qui lui appartient. L&apos;OBD2
-          reste imbattable pour : lire les codes defauts stockes et
-          intermittents, surveiller les lambda avant et apres catalyseur, lire
-          les valeurs temps reel de regime et charge, effectuer les tests de
-          readiness requis au controle technique, et naturellement effacer les
-          codes une fois la reparation faite. Pour un voyant moteur qui
-          s&apos;allume et un{" "}
+          Commençons par rendre a Cesar ce qui lui appartient. L&apos;OBD2
+          reste imbattable pour : lire les codes défauts stockes et
+          intermittents, surveiller les lambda avant et après catalyseur, lire
+          les valeurs temps réel de régime et charge, effectuer les tests de
+          readiness requis au contrôle technique, et naturellement effacer les
+          codes une fois la réparation faite. Pour un voyant moteur qui
+          s&apos;allumé et un{" "}
           <Link href="/codes/p0420">code P0420</Link> qui apparaît, le
           dongle fait son travail à la perfection.
         </p>
@@ -78,7 +78,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
 
         <h2>L&apos;illusion du code unique</h2>
         <p>
-          Meme quand un code apparait, il est rarement suffisant. Prenez le{" "}
+          Même quand un code apparaît, il est rarement suffisant. Prenez le{" "}
           <Link href="/codes/p0171">P0171</Link>, mélange pauvre banque 1.
           Il vous dit qu&apos;il y a trop d&apos;air ou pas assez
           d&apos;essence. D&apos;accord, mais pourquoi ? La réponse peut être
@@ -132,11 +132,11 @@ export function ArticlePourquoiOBD2Insuffisant() {
 
         <h2>Le bon réflexe en 2026</h2>
         <p>
-          Gardez votre dongle ELM327, il ne coute presque rien et reste
+          Gardez votre dongle ELM327, il ne coûte presque rien et reste
           essentiel. Mais quand il vous donne un code ou ne vous donne rien
           et que vous sentez que quelque chose ne va pas, lancez aussi un
           scan sonore et un checkup visuel. Les trois ensemble mettent fin
-          aux reponses ambigues et aux reparations au hasard. Pour aller plus
+          aux réponses ambiguës et aux réparations au hasard. Pour aller plus
           loin, voir{" "}
           <Link href="/blog/autodiag-eu-vs-outils-traditionnels-comparaison">
             AutoDiag EU face aux outils traditionnels

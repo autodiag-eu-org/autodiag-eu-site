@@ -105,13 +105,13 @@ export function ArticleCommentFonctionneSVM() {
 
         <h2>Couche 5 : fusion OBD2</h2>
         <p>
-          Si un dongle OBD2 est connecte au moment du scan, le systeme
-          recupere les codes defaut actifs et les donnees live (regime,
-          charge, temperature, tensions de sondes). Ces informations sont
-          croisees avec la prediction audio par un systeme de regles
+          Si un dongle OBD2 est connecté au moment du scan, le système
+          récupéré les codes défaut actifs et les données live (régime,
+          charge, température, tensions de sondes). Ces informations sont
+          croisées avec la prédiction audio par un système de regles
           expertes : un code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
-          renforce une prediction misfire, un{" "}
+          renforce une prédiction misfire, un{" "}
           <Link href="/codes/p0420">P0420</Link>{" "}
           renforce exhaust leak, un{" "}
           <Link href="/codes/p0325">P0325</Link>{" "}
@@ -153,11 +153,11 @@ export function ArticleCommentFonctionneSVM() {
           de notre dataset (3963 est confortable pour un SVM, juste
           pour un CNN), la contrainte de latence (30 ms pour le SVM,
           plusieurs centaines de ms pour un CNN classique), et
-          l&apos;interpretabilite (on peut remonter aux frequences
+          l&apos;interpretabilite (on peut remonter aux fréquences
           influentes avec un SVM, c&apos;est plus difficile avec un
-          reseau profond). Le SVM est un choix pragmatique, pas une
-          limitation. Quand notre dataset atteindra 15 000 echantillons,
-          nous passerons probablement a un modele hybride CNN + SVM,
+          réseau profond). Le SVM est un choix pragmatique, pas une
+          limitation. Quand notre dataset atteindra 15 000 échantillons,
+          nous passerons probablement a un modèle hybride CNN + SVM,
           mais l&apos;architecture en 7 couches restera. Pour aller plus
           loin, lisez{" "}
           <Link href="/blog/sons-inaudibles-ia-detecte-ce-que-oreille-ne-peut-pas">

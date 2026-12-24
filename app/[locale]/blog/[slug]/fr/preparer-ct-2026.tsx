@@ -74,7 +74,7 @@ export function ArticlePreparerCT2026() {
           ce qui est refuse par le CT.
         </p>
         <p>
-          Les codes a surveiller en priorite sont :{" "}
+          Les codes a surveiller en priorité sont :{" "}
           <Link href="/codes/p0420">P0420</Link>,{" "}
           <Link href="/codes/p0430">P0430</Link>,{" "}
           <Link href="/codes/p0401">P0401</Link>,{" "}
@@ -87,8 +87,8 @@ export function ArticlePreparerCT2026() {
 
         <h2>Checklist 3 semaines avant</h2>
         <p>
-          A trois semaines du CT, vous faites un tour complet du vehicule
-          pour reperer tous les petits defauts visibles. Commencez par{" "}
+          A trois semaines du CT, vous faites un tour complet du véhicule
+          pour repérer tous les petits défauts visibles. Commencez par{" "}
           <strong>l&apos;éclairage</strong> : feux de croisement, feux de
           route, feux de position, clignotants avant et arrière, feux de
           stop (demandez a quelqu&apos;un d&apos;appuyer pendant que vous
@@ -110,8 +110,8 @@ export function ArticlePreparerCT2026() {
         <p>
           A une semaine du CT, vous vérifiez les éléments qui demandent
           plus d&apos;attention. <strong>Le freinage</strong> : faites un
-          test a 50 km/h sur route degagee, la voiture ne doit pas tirer
-          d&apos;un cote. Verifiez que la pedale n&apos;est pas spongieuse
+          test a 50 km/h sur route dégagée, la voiture ne doit pas tirer
+          d&apos;un côté. Vérifiez que la pédale n&apos;est pas spongieuse
           et que le frein a main tient sur une pente. Si vos plaquettes
           sifflent ou grincent, faites-les changer.{" "}
           <strong>La direction</strong> : pas de jeu excessif dans le

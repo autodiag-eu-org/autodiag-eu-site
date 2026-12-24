@@ -103,14 +103,14 @@ export function ArticleRoulementMoteurFatigue() {
 
         <h2>Détection précoce : la différence entre 500 et 5000 euros</h2>
         <p>
-          Un coussinet detecte au stade d&apos;usure initiale (premiers 10%
-          du jeu anormal) se remplace lors d&apos;une operation bielles,
-          pour 400 a 900 euros selon le vehicule et la main-d&apos;oeuvre.
-          Le meme coussinet ignore jusqu&apos;a la casse detruit la
+          Un coussinet détecte au stade d&apos;usure initiale (premiers 10%
+          du jeu anormal) se remplace lors d&apos;une opération bielles,
+          pour 400 a 900 euros selon le véhicule et la main-d&apos;oeuvre.
+          Le même coussinet ignore jusqu&apos;a la casse détruit la
           manivelle, rayure les paliers, envoie des particules partout, et
           impose un remplacement moteur complet pour 3500 a 6000 euros.
-          Cette asymetrie brutale est la raison principale pour laquelle
-          le scan sonore preventif existe. Lisez aussi{" "}
+          Cette asymétrie brutale est la raison principale pour laquelle
+          le scan sonore préventif existe. Lisez aussi{" "}
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             le diagnostic sonore préventif
           </Link>{" "}
@@ -133,16 +133,16 @@ export function ArticleRoulementMoteurFatigue() {
         <h2>Que faire quand le scan alerte</h2>
         <p>
           Si votre scan indique bearing noise avec plus de 60% de
-          confiance : primo, verifiez le niveau d&apos;huile. Secondo,
-          regardez sa couleur. Tertio, evitez les forts regimes et les
-          charges elevees jusqu&apos;a diagnostic. Quarto, prenez
+          confiance : primo, vérifiez le niveau d&apos;huile. Secondo,
+          regardez sa couleur. Tertio, évitez les forts régimes et les
+          charges élevées jusqu&apos;a diagnostic. Quarto, prenez
           rendez-vous dans la semaine. Un roulement qui commence a
-          marquer n&apos;est jamais stable : il s&apos;aggrave. La fenetre
+          marquer n&apos;est jamais stable : il s&apos;aggrave. La fenêtre
           d&apos;intervention utile est de quelques semaines a quelques
-          mois selon l&apos;intensite. Si vous voyez un code{" "}
+          mois selon l&apos;intensité. Si vous voyez un code{" "}
           <Link href="/codes/p0011">P0011</Link>{" "}
-          en plus du scan, la priorite est encore plus haute. Pour
-          l&apos;ensemble des pannes detectables, voyez la{" "}
+          en plus du scan, la priorité est encore plus haute. Pour
+          l&apos;ensemble des pannes détectables, voyez la{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             liste des 11 classes
           </Link>

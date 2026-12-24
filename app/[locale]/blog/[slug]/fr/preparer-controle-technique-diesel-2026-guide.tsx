@@ -70,29 +70,29 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>Préparer le FAP avant le CT</h2>
         <p>
-          Le FAP se regenere en phase active (passive a plus de 60 km/h) et
-          en phase forcee (post-injection, temperature 600 degres). Si vous
-          roulez majoritairement en ville, le FAP ne se regenere pas
-          completement et finit par se boucher. Deux semaines avant le CT,
+          Le FAP se régénère en phase active (passive a plus de 60 km/h) et
+          en phase forcée (post-injection, température 600 degrés). Si vous
+          roulez majoritairement en ville, le FAP ne se régénère pas
+          complètement et finit par se boucher. Deux semaines avant le CT,
           prenez l&apos;autoroute pour deux trajets de 30 minutes minimum a
-          un regime superieur a 2500 tr/min. Cela force plusieurs cycles de
-          regeneration et nettoie les suies accumulees. Pour aller plus
+          un régime supérieur a 2500 tr/min. Cela force plusieurs cycles de
+          régénération et nettoie les suies accumulées. Pour aller plus
           loin, voir{" "}
           
-            le guide general CT 2026
+            le guide général CT 2026
           
           .
         </p>
 
         <h2>AdBlue et SCR : le piège des Euro 6</h2>
         <p>
-          Les diesel Euro 6 utilisent l&apos;AdBlue pour reduire les NOx via
-          un catalyseur SCR. Si le systeme defaille, le calculateur passe en
-          mode degrade et finit par bloquer le demarrage apres un certain
-          nombre de redemarrages. Les causes frequentes : capteur NOx aval
-          en fin de vie (200 a 450 euros), injecteur AdBlue encrasse (180 a
-          350 euros), cristallisation du reservoir en hiver, ou pompe
-          AdBlue fatiguee (350 a 600 euros). Un code{" "}
+          Les diesel Euro 6 utilisent l&apos;AdBlue pour réduire les NOx via
+          un catalyseur SCR. Si le système défaille, le calculateur passe en
+          mode dégradé et finit par bloquer le démarrage après un certain
+          nombre de redémarrages. Les causes fréquentes : capteur NOx aval
+          en fin de vie (200 a 450 euros), injecteur AdBlue encrassé (180 a
+          350 euros), cristallisation du réservoir en hiver, ou pompe
+          AdBlue fatiguée (350 a 600 euros). Un code{" "}
           <Link href="/codes/p0420">P0420</Link> associe a des codes
           P229F, P20EE ou P2BAD est typique. Scannez avant de passer le CT.
         </p>
@@ -100,28 +100,28 @@ export function ArticlePreparerCTDiesel2026() {
         <h2>Fuites d&apos;échappement : le silencieux pointe du doigt</h2>
         <p>
           Une fuite avant le catalyseur ou avant le FAP fausse les mesures
-          et degrade l&apos;efficacite de depollution. Le technicien
+          et dégrade l&apos;efficacité de dépollution. Le technicien
           inspecte visuellement et teste avec son opacimetre. Les fuites
-          frequentes se trouvent au collecteur (joint fatigue), au flexible
-          inox apres turbo (fissuration), ou sur le corps du silencieux
-          arriere (corrosion). Une petite reparation par soudure coute 80 a
-          150 euros. Un remplacement de ligne arriere complete entre 400 et
-          900 euros. Le scan sonore detecte les fuites par leur signature
+          fréquentes se trouvent au collecteur (joint fatigue), au flexible
+          inox après turbo (fissuration), ou sur le corps du silencieux
+          arrière (corrosion). Une petite réparation par soudure coûte 80 a
+          150 euros. Un remplacement de ligne arrière complete entre 400 et
+          900 euros. Le scan sonore détecte les fuites par leur signature
           typique — voir{" "}
           
-          le controle preventif par le son
+          le contrôle préventif par le son
           
           .
         </p>
 
         <h2>Contrôles visuels supplémentaires</h2>
         <p>
-          Au-dela de la mecanique pure, le technicien verifie aussi :
-          coulures d&apos;huile sous le moteur, etat des durites de
-          turbo, absence de voyants allumes (moteur, ABS, airbag,
-          AdBlue), fonctionnement des feux, etat des pneus, jeux dans
-          les rotules et silentblocs. Un pre-controle visuel avec notre
-          methode en{" "}
+          Au-delà de la mécanique pure, le technicien vérifié aussi :
+          coulures d&apos;huile sous le moteur, état des durites de
+          turbo, absence de voyants allumés (moteur, ABS, airbag,
+          AdBlue), fonctionnement des feux, état des pneus, jeux dans
+          les rotules et silentblocs. Un pre-contrôle visuel avec notre
+          méthode en{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             cinq points
           </Link>{" "}
@@ -154,13 +154,13 @@ export function ArticlePreparerCTDiesel2026() {
         <h2>Si la contre-visite tombe</h2>
         <p>
           Pas de panique. La contre-visite a lieu dans les deux mois et ne
-          remesure que les points refuses. Priorite : identifier
-          precisement le point bloquant grace au proces-verbal, corriger
+          remesure que les points refuses. Priorité : identifier
+          précisément le point bloquant grâce au procès-verbal, corriger
           vite, et repasser. Pour un FAP refuse, envisagez un nettoyage
-          professionnel plutot qu&apos;un remplacement. Pour une fuite
-          d&apos;echappement, une soudure ciblee est souvent suffisante.
-          Pour un probleme AdBlue, scannez d&apos;abord pour identifier
-          exactement le composant avant de depenser. Voir aussi{" "}
+          professionnel plutôt qu&apos;un remplacement. Pour une fuite
+          d&apos;échappement, une soudure ciblée est souvent suffisante.
+          Pour un problème AdBlue, scannez d&apos;abord pour identifier
+          exactement le composant avant de dépenser. Voir aussi{" "}
           <Link href="/codes/p0300">le code P0300</Link> qui accompagne
           souvent les défauts de combustion diesel.
         </p>

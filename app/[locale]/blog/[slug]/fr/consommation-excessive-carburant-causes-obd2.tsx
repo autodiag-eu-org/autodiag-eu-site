@@ -62,12 +62,12 @@ export function ArticleConsommationExcessiveCarburant() {
         <h2>Le scan OBD2 : fuel trims avant tout</h2>
         <p>
           Les fuel trims sont les indicateurs les plus parlants. STFT
-          (short term) est la correction instantanee, LTFT (long term)
+          (short term) est la correction instantanée, LTFT (long term)
           est la moyenne apprise. Normalement les deux sont entre -5% et
-          +5%. Si LTFT depasse +10% durablement, le calculateur enrichit
+          +5%. Si LTFT dépassé +10% durablement, le calculateur enrichit
           pour compenser quelque chose. Cherchez : prise d&apos;air non
-          mesuree (durite, collecteur, joint d&apos;admission), capteur
-          MAF sous-lisant, sonde lambda amont fatiguee, pression de
+          mesurée (durite, collecteur, joint d&apos;admission), capteur
+          MAF sous-lisant, sonde lambda amont fatiguée, pression de
           carburant basse. Voir le code{" "}
           <Link href="/codes/p0171">P0171</Link> qui accompagne
           typiquement ces derives.
@@ -88,15 +88,15 @@ export function ArticleConsommationExcessiveCarburant() {
 
         <h2>Sondes lambda : le relais de la régulation</h2>
         <p>
-          La sonde amont pilote la regulation du melange a chaque
-          seconde. Une sonde fatiguee (plus de 150000 km) reagit
-          lentement, le calculateur regule moins bien, la consommation
-          derive. Le remplacement coute 80 a 200 euros la piece plus
-          pose. Les sondes universelles (NTK, Bosch) sont aussi
-          performantes que les pieces constructeur a prix divise par
+          La sonde amont pilote la régulation du mélange a chaque
+          seconde. Une sonde fatiguée (plus de 150000 km) réagit
+          lentement, le calculateur régulé moins bien, la consommation
+          dérive. Le remplacement coûte 80 a 200 euros la pièce plus
+          posé. Les sondes universelles (NTK, Bosch) sont aussi
+          performantes que les pièces constructeur a prix divisé par
           deux. Voir{" "}
           
-            le cout reparation catalyseur P0420
+            le coût réparation catalyseur P0420
           {" "}
           qui discute aussi des lambdas.
         </p>
@@ -125,14 +125,14 @@ export function ArticleConsommationExcessiveCarburant() {
 
         <h2>Pneus, freins et train roulant</h2>
         <p>
-          Un etrier grippe qui laisse trainer la plaquette sur le disque
-          cree une resistance permanente — chauffe excessive d&apos;un
-          cote, usure inegale, consommation en hausse. Un roulement tres
-          fatigue produit aussi de la resistance au roulement. Des
-          pneus-neige laisses en ete font monter la conso de 0.5 litre.
+          Un étrier grippe qui laisse traîner la plaquette sur le disque
+          créé une résistance permanente — chauffe excessive d&apos;un
+          côté, usure inegale, consommation en hausse. Un roulement très
+          fatigue produit aussi de la résistance au roulement. Des
+          pneus-neige laisses en été font monter la conso de 0.5 litre.
           Voir{" "}
           
-          detecter un bruit de roulement
+          détecter un bruit de roulement
           
           .
         </p>
@@ -142,10 +142,10 @@ export function ArticleConsommationExcessiveCarburant() {
           Avant de chercher une panne, interrogez-vous sur vos
           habitudes. Avez-vous change de trajet ? De conditions ?
           Faites-vous plus de courts trajets ? L&apos;eco-conduite
-          economise facilement 15% sur un meme vehicule. Anticiper,
-          lever le pied a temps, rouler a 110 plutot que 130, couper le
-          moteur a l&apos;arret prolonge, tout ca cumule fait une vraie
-          difference. Voir aussi{" "}
+          économise facilement 15% sur un même véhicule. Anticiper,
+          lever le pied a temps, rouler a 110 plutôt que 130, couper le
+          moteur a l&apos;arrêt prolonge, tout ça cumule fait une vraie
+          différence. Voir aussi{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             le diagnostic préventif et ses économies concrètes
           </Link>

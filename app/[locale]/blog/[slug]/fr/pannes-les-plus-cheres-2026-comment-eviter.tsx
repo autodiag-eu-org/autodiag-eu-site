@@ -80,9 +80,9 @@ export function ArticlePannesPlusCheres2026() {
 
         <h2>4 — Vanne EGR et système de dépollution</h2>
         <p>
-          Fourchette : 400 a 1200 euros. La vanne EGR se bloque par
+          Fourchette : 400 a 1200 euros. La vanne EGR se bloqué par
           encrassement sur les diesel faisant principalement de la ville.
-          Les symptomes : a-coups, fumee noire, perte de puissance, code{" "}
+          Les symptômes : a-coups, fumée noire, perte de puissance, code{" "}
           <Link href="/codes/p0420">P0420</Link> associe. Un nettoyage
           professionnel coûte 150 à 300 euros, un remplacement complet
           800 à 1200 euros.
@@ -101,12 +101,12 @@ export function ArticlePannesPlusCheres2026() {
         <h2>6 — Catalyseur</h2>
         <p>
           Fourchette : 800 a 2500 euros. Le catalyseur meurt rarement
-          seul : c&apos;est presque toujours la consequence d&apos;une
-          lambda fatiguee, d&apos;un melange riche prolonge, ou d&apos;une
-          consommation d&apos;huile qui empoisonne les metaux precieux.
+          seul : c&apos;est presque toujours la conséquence d&apos;une
+          lambda fatiguée, d&apos;un mélange riche prolonge, ou d&apos;une
+          consommation d&apos;huile qui empoisonne les métaux précieux.
           Voir{" "}
           
-            le cout detaille de la reparation catalyseur P0420
+            le coût détaillé de la réparation catalyseur P0420
           
           .
         </p>
@@ -133,12 +133,12 @@ export function ArticlePannesPlusCheres2026() {
 
         <h2>9 — Calculateur airbag ou ABS</h2>
         <p>
-          Fourchette : 600 a 2000 euros. Un calculateur defaillant demande
-          souvent un codage dedie apres remplacement, ce qui necessite un
-          outil constructeur. Les reparations electroniques specialisees
+          Fourchette : 600 a 2000 euros. Un calculateur défaillant demande
+          souvent un codage dédié après remplacement, ce qui nécessite un
+          outil constructeur. Les réparations électroniques spécialisées
           (300 a 800 euros) sont une bonne alternative quand elles sont
-          possibles. Un code ABS ou airbag persistant au scan doit etre
-          pris au serieux — voir{" "}
+          possibles. Un code ABS ou airbag persistant au scan doit être
+          pris au sérieux — voir{" "}
           <Link href="/blog/voyant-esp-allume-causes-cout-reparation">
             voyant ESP allumé
           </Link>
@@ -157,9 +157,9 @@ export function ArticlePannesPlusCheres2026() {
 
         <h2>Anticipation : votre meilleur allie</h2>
         <p>
-          Neuf de ces dix pannes donnent des signaux faibles detectables
+          Neuf de ces dix pannes donnent des signaux faibles détectables
           bien avant la casse complete. Un scan combine son-OBD2-vision
-          une fois par mois pendant 5 minutes attrape la majorite de ces
+          une fois par mois pendant 5 minutes attrape la majorité de ces
           signaux avant qu&apos;ils ne deviennent des factures a quatre
           chiffres. Voir{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">

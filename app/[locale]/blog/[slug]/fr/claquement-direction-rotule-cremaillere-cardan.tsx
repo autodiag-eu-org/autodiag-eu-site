@@ -136,8 +136,8 @@ export function ArticleClaquementDirection() {
           <Link href="/blog/bruit-roulement-roue-detecter-usure-avant-ct">
             roulement de roue
           </Link>{" "}
-          (qui peut imiter une rotule). Pour un probleme electrique de
-          direction assistee, un code{" "}
+          (qui peut imiter une rotule). Pour un problème électrique de
+          direction assistée, un code{" "}
           <Link href="/codes/p0171">P0171</Link>{" "}
           couple a une pompe hydraulique bruyante peut orienter vers une
           fuite d&apos;air moteur qui fausse le ralenti.

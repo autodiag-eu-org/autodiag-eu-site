@@ -142,10 +142,10 @@ export function ArticleBruitSuspension() {
           <Link href="/blog/bruit-roulement-roue-detecter-usure-avant-ct">
             roulement de roue avant le contrôle technique
           </Link>
-          . Pour les codes OBD2 qui peuvent apparaitre en parallele d&apos;une
+          . Pour les codes OBD2 qui peuvent apparaître en parallèle d&apos;une
           suspension morte, voyez notre page{" "}
           <Link href="/codes/p0325">P0325</Link>{" "}
-          : un capteur de cliquetis peut etre perturbe par des vibrations
+          : un capteur de cliquetis peut être perturbé par des vibrations
           de suspension trop importantes.
         </p>
       </ArticleLayoutV2>

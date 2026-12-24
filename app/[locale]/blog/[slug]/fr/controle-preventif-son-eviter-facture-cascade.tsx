@@ -141,24 +141,24 @@ export function ArticleControlePreventifSon() {
 
         <h2>Pour aller plus loin</h2>
         <p>
-          Cette strategie de prevention est detaillee aussi dans notre
+          Cette stratégie de prévention est détaillée aussi dans notre
           article{" "}
           <Link href="/blog/usure-invisible-composant-fatigue-endommage-autre">
             sur l&apos;usure invisible et l&apos;effet cascade
           </Link>
-          . Pour le detail des bruits cibles, voyez les{" "}
+          . Pour le détail des bruits cibles, voyez les{" "}
           <Link href="/blog/7-bruits-habitacle-jamais-ignorer">
             7 bruits à ne jamais ignorer
           </Link>
-          . Pour une approche moteur complementaire, lisez{" "}
+          . Pour une approche moteur complémentaire, lisez{" "}
           <Link href="/blog/preparer-controle-technique-2026">
             préparer son contrôle technique 2026
           </Link>
           . Et si un code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
-          apparait pendant votre preparation, traitez-le en priorite :
-          les ratees d&apos;allumage sont un motif de refus immediat
-          dans la plupart des pays europeens.
+          apparaît pendant votre préparation, traitez-le en priorité :
+          les ratées d&apos;allumage sont un motif de refus immédiat
+          dans la plupart des pays européens.
         </p>
       </ArticleLayoutV2>
     </>

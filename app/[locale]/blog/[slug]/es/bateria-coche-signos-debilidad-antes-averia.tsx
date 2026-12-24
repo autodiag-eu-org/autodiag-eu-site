@@ -17,7 +17,7 @@ export function ArticleESBateriaDebilidad() {
       a: "Un simple multimetro da una primera indicación. Tensión en reposo tras 2&nbsp;h de parada: debe ser superior a 12,6&nbsp;V (100&nbsp;% carga). Por debajo de 12,4&nbsp;V la batería esta al 75&nbsp;%. Bajo 12,2&nbsp;V esta al 50&nbsp;% y ya degradada. Durante el arranque, la tensión no debe bajar nunca de 10&nbsp;V. Para un test real de capacidad hace falta un tester de carga o CCA (20 a 60&nbsp;EUR).",
     },
     {
-      q: "&iquest;Debó elegir plomo o AGM?",
+      q: "&iquest;Debo elegir plomo o AGM?",
       a: "Depende del coche. Un coche sin Start/Stop y poca electrónica acepta una plomo clásica de 80 a 150&nbsp;EUR. Un coche con Start/Stop exige AGM o EFB (130 a 300&nbsp;EUR) &mdash; una plomo clásica no aguantara 18 meses. Nunca ponga una plomo clásica en un coche concebido para AGM, danaria también el alternador.",
     },
     {

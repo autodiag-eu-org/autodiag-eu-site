@@ -138,7 +138,7 @@ export function Article7BruitsHabitacle() {
 
         <h2>Pour aller plus loin</h2>
         <p>
-          Plongez dans le detail de chaque bruit dans nos articles dedies :
+          Plongez dans le détail de chaque bruit dans nos articles dédiés :
           le{" "}
           <Link href="/blog/grincement-freins-usure-normale-ou-danger">
             grincement de frein explique
@@ -151,13 +151,13 @@ export function Article7BruitsHabitacle() {
           <Link href="/blog/bruit-roulement-roue-detecter-usure-avant-ct">
             roulement de roue avant le CT
           </Link>
-          . Pour l&apos;equivalent cote moteur, voyez{" "}
+          . Pour l&apos;équivalent cote moteur, voyez{" "}
           <Link href="/blog/5-bruits-moteur-a-ne-pas-ignorer">
             les 5 bruits moteur à ne pas ignorer
           </Link>
           . Et si un code{" "}
           <Link href="/codes/p0325">P0325</Link>{" "}
-          (capteur de cliquetis) apparait apres un scan, c&apos;est que la
+          (capteur de cliquetis) apparaît après un scan, c&apos;est que la
           cause remonte plus profond que la suspension.
         </p>
       </ArticleLayoutV2>

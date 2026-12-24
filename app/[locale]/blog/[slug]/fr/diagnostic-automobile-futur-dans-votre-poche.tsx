@@ -74,14 +74,14 @@ export function ArticleDiagnosticFuturPoche() {
         <h2>Le scan sonore : 56 caractéristiques à chaque seconde</h2>
         <p>
           Quand vous enregistrez quelques secondes de bruit moteur, le
-          pipeline audio extrait 40 coefficients MFCC et 16 caracteristiques
-          spectrales supplementaires. Ces 56 nombres decrivent le timbre du
-          moteur avec une precision que votre oreille ne peut pas atteindre.
-          Un SVM a kernel RBF, entraine sur 3963 fichiers etiquetes,
-          classifie ensuite parmi 11 categories. Le tout en 30 millisecondes
-          sur un serveur standard. Resultat : un diagnostic audio plus
-          rapide et plus fiable que ce qu&apos;un mecanicien peut produire a
-          l&apos;oreille. Pour les details de la methode, voir{" "}
+          pipeline audio extrait 40 coefficients MFCC et 16 caractéristiques
+          spectrales supplémentaires. Ces 56 nombres décrivent le timbre du
+          moteur avec une précision que votre oreille ne peut pas atteindre.
+          Un SVM a kernel RBF, entraîné sur 3963 fichiers étiquetés,
+          classifie ensuite parmi 11 catégories. Le tout en 30 millisecondes
+          sur un serveur standard. Résultat : un diagnostic audio plus
+          rapide et plus fiable que ce qu&apos;un mécanicien peut produire a
+          l&apos;oreille. Pour les détails de la méthode, voir{" "}
           <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             comment fonctionne la technologie SVM
           </Link>
@@ -103,10 +103,10 @@ export function ArticleDiagnosticFuturPoche() {
 
         <h2>L&apos;OBD2 devient une couche parmi d&apos;autres</h2>
         <p>
-          Avec un dongle BLE, le telephone recupere les codes et les valeurs
-          temps reel. Mais ce flux n&apos;est plus le coeur du diagnostic,
-          c&apos;est une source supplementaire qui vient confirmer ou
-          infirmer ce que le son et la vision ont deja vu. Cette bascule
+          Avec un dongle BLE, le téléphone récupéré les codes et les valeurs
+          temps réel. Mais ce flux n&apos;est plus le coeur du diagnostic,
+          c&apos;est une source supplémentaire qui vient confirmer ou
+          infirmer ce que le son et la vision ont déjà vu. Cette bascule
           philosophique est fondamentale : l&apos;OBD2 passe d&apos;outil
           principal a couche parmi d&apos;autres. Voir{" "}
           <Link href="/blog/pourquoi-scanner-obd2-seul-ne-suffit-plus-2026">
@@ -131,18 +131,18 @@ export function ArticleDiagnosticFuturPoche() {
 
         <h2>Ce que ça change concrètement</h2>
         <p>
-          Un proprietaire qui entend un bruit suspect n&apos;a plus besoin
+          Un propriétaire qui entend un bruit suspect n&apos;a plus besoin
           d&apos;aller au garage pour un diagnostic payant. Il lance un scan,
-          il lit le verdict, il decide. Un acheteur d&apos;occasion verifie
+          il lit le verdict, il décide. Un acheteur d&apos;occasion vérifié
           une voiture en trente minutes : scan sonore, checkup visuel,
           lecture OBD2, Drive Test court. Le vendeur peut difficilement
-          mentir face a quatre sources de donnees independantes. Voir{" "}
+          mentir face a quatre sources de données indépendantes. Voir{" "}
           <Link href="/codes/p0011">le code P0011</Link> pour un exemple
           de ce que l&apos;OBD2 peut dire sur la distribution variable, et{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             le checkup visuel en 5 points
           </Link>{" "}
-          pour la methode complete.
+          pour la méthode complete.
         </p>
 
         <h2>Un tournant plutôt qu&apos;une mode</h2>

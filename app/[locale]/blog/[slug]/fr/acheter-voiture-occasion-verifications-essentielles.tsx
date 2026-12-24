@@ -6,7 +6,7 @@ export function ArticleAcheterOccasionVerifs() {
   const faq: FaqItem[] = [
     {
       q: "Quelle est la vérification la plus importante avant d&apos;acheter ?",
-      a: "Le scan OBD2 complet, suivi immédiatement d&apos;un scan sonore moteur. Le premier révélé les codes caches et les valeurs de vieillissement (lambda, catalyseur, fuel trims). Le second détecte les usures mécaniques que le vendeur ne peut pas masquer même en effaçant les codes. A eux deux, ils donnent une photo fiable de la santé réelle du véhicule en moins de dix minutes.",
+      a: "Le scan OBD2 complet, suivi immédiatement d&apos;un scan sonore moteur. Le premier révèle les codes cachés et les valeurs de vieillissement (lambda, catalyseur, fuel trims). Le second détecte les usures mécaniques que le vendeur ne peut pas masquer même en effaçant les codes. A eux deux, ils donnent une photo fiable de la santé réelle du véhicule en moins de dix minutes.",
     },
     {
       q: "Peut-on effacer un voyant juste avant la vente ?",
@@ -50,11 +50,11 @@ export function ArticleAcheterOccasionVerifs() {
         <h2>Avant même de se déplacer</h2>
         <p>
           Scannez la plaque d&apos;immatriculation ou le VIN par OCR depuis
-          l&apos;annonce pour verifier la conformite de base : marque,
-          modele, annee, carburant, motorisation. Un vendeur qui se trompe
+          l&apos;annonce pour vérifier la conformité de base : marque,
+          modèle, année, carburant, motorisation. Un vendeur qui se trompe
           sur sa propre voiture est un signal. Consultez Histovec (France),
-          Car-Pass (Belgique), TUV Report (Allemagne) ou equivalent pour
-          verifier l&apos;historique de kilometrage, les sinistres declares
+          Car-Pass (Belgique), TUV Report (Allemagne) ou équivalent pour
+          vérifier l&apos;historique de kilométrage, les sinistres déclarés
           et les rappels constructeur. Voir{" "}
           <Link href="/blog/scanner-vin-decoder-historique-complet-voiture">
             scanner le VIN pour décoder l&apos;historique
@@ -77,13 +77,13 @@ export function ArticleAcheterOccasionVerifs() {
 
         <h2>Sous la voiture : les fuites qui parlent</h2>
         <p>
-          Regardez le sol ou la voiture est stationnee. Une tache fraiche
+          Regardez le sol ou la voiture est stationnée. Une tache fraîche
           brune signale une fuite d&apos;huile. Verte, rose ou orange :
-          c&apos;est du liquide de refroidissement. Rouge : ATF de boite
+          c&apos;est du liquide de refroidissement. Rouge : ATF de boîte
           automatique. Transparente : liquide de frein ou condensat
-          climatisation (benin). Les couleurs parlent. Voir{" "}
+          climatisation (bénin). Les couleurs parlent. Voir{" "}
           <Link href="/blog/fuite-huile-liquide-frein-coolant-couleur-revele-panne">
-            la couleur des fluides révélé la panne
+            la couleur des fluides révèle la panne
           </Link>
           .
         </p>
@@ -102,12 +102,12 @@ export function ArticleAcheterOccasionVerifs() {
         <h2>Scan OBD2 : la sincérité du calculateur</h2>
         <p>
           Branchez votre dongle ELM327 et lancez un scan complet. Trois
-          choses a verifier absolument. Un : les codes actifs et en
+          choses a vérifier absolument. Un : les codes actifs et en
           attente. Deux : les monitors OBD2 (readiness tests) — ils
-          doivent etre majoritairement a ready, signe que la voiture
+          doivent être majoritairement a ready, signe que la voiture
           roule normalement depuis assez longtemps pour que le
-          calculateur ait teste tous ses systemes. Trois : les
-          kilometrages remontes par certains calculateurs (ABS, boite)
+          calculateur ait teste tous ses systèmes. Trois : les
+          kilométrages remontes par certains calculateurs (ABS, boîte)
           pour recouper avec le compteur. Un code{" "}
           <Link href="/codes/p0300">P0300</Link> en attente est un
           avertissement sérieux.
@@ -132,9 +132,9 @@ export function ArticleAcheterOccasionVerifs() {
         <h2>Vérifier les documents</h2>
         <p>
           Carte grise originale au nom du vendeur, certificat de non-gage
-          de moins de 15 jours, controle technique de moins de 6 mois
-          (ou vierge si vehicule exempte), carnet d&apos;entretien
-          coherent avec le kilometrage, factures des interventions
+          de moins de 15 jours, contrôle technique de moins de 6 mois
+          (ou vierge si véhicule exempte), carnet d&apos;entretien
+          cohérent avec le kilométrage, factures des interventions
           importantes. Pour les voitures de plus de 5 ans, la facture de
           distribution est capitale. Voir aussi{" "}
           <Link href="/codes/p0420">le code P0420</Link> qui est un
@@ -143,7 +143,7 @@ export function ArticleAcheterOccasionVerifs() {
 
         <h2>Négocier sur des bases factuelles</h2>
         <p>
-          Si l&apos;inspection révélé des défauts, négociez sur chiffres
+          Si l&apos;inspection révèle des défauts, négociez sur chiffres
           : devis de réparation, coût de remise en état, décote du
           véhicule. Un vendeur sérieux accepte une négociation
           documentée. Un vendeur qui s&apos;agite pour un devis de 400

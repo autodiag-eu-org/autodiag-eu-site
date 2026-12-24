@@ -49,12 +49,12 @@ export function ArticleDiagnosticPreventifEconomies() {
 
         <h2>La règle d&apos;or : détecter avant la casse</h2>
         <p>
-          Un roulement de roue qui commence a marquer coute 150 euros a
-          remplacer. Laisse en place trop longtemps, il detruit son moyeu
-          (400 euros), abime le disque par echauffement (120 euros), use un
-          pneu en biais (180 euros) et peut meme fragiliser le porte-fusee
-          (250 euros). La meme panne, detectee tot, coute 150 euros.
-          Detectee tard, elle coute 900 euros. Le scan sonore detecte la
+          Un roulement de roue qui commence a marquer coûte 150 euros a
+          remplacer. Laisse en place trop longtemps, il détruit son moyeu
+          (400 euros), abîmé le disque par échauffement (120 euros), use un
+          pneu en biais (180 euros) et peut même fragiliser le porte-fusée
+          (250 euros). La même panne, détectée tôt, coûte 150 euros.
+          Détectée tard, elle coûte 900 euros. Le scan sonore détecte la
           signature bearing noise des 5% d&apos;usure anormale, bien avant
           que vous ne l&apos;entendiez. Voir{" "}
           
@@ -65,9 +65,9 @@ export function ArticleDiagnosticPreventifEconomies() {
 
         <h2>Cas n 1 : la sonde lambda fatiguée</h2>
         <p>
-          Une sonde lambda amont a une duree de vie typique de 150000 km.
-          Quand elle commence a fatiguer, elle envoie des valeurs biaisees
-          au calculateur qui compense en enrichissant le melange. Consommation
+          Une sonde lambda amont a une durée de vie typique de 150000 km.
+          Quand elle commence a fatiguer, elle envoie des valeurs biaisées
+          au calculateur qui compense en enrichissant le mélange. Consommation
           en hausse, catalyseur sursollicite, puis un{" "}
           <Link href="/codes/p0420">code P0420</Link> qui apparaît quand
           le catalyseur est attaque. Réparer la lambda à temps : 80 à 150
@@ -78,16 +78,16 @@ export function ArticleDiagnosticPreventifEconomies() {
 
         <h2>Cas n 2 : la courroie de distribution</h2>
         <p>
-          Le scenario catastrophe par excellence. Sur un moteur dit a
-          interference (la majorite des moteurs modernes), une rupture de
-          distribution casse les soupapes sur les pistons. Resultat :
-          refection complete voire remplacement moteur, 3500 a 6000 euros.
-          Une distribution changee a temps (entre 100000 et 160000 km selon
-          modele) coute entre 500 et 1200 euros. Le scan sonore identifie
+          Le scénario catastrophé par excellence. Sur un moteur dit a
+          interférence (la majorité des moteurs modernes), une rupture de
+          distribution casse les soupapes sur les pistons. Résultat :
+          réfection complete voire remplacement moteur, 3500 a 6000 euros.
+          Une distribution changée a temps (entre 100000 et 160000 km selon
+          modèle) coûte entre 500 et 1200 euros. Le scan sonore identifie
           les signatures de desserrage ou tension anormale avant la casse.
           Voir{" "}
           
-          detecter une courroie de distribution usee par le son
+          détecter une courroie de distribution usée par le son
           
           .
         </p>
@@ -145,17 +145,17 @@ export function ArticleDiagnosticPreventifEconomies() {
 
         <h2>Le paradoxe de la prévention</h2>
         <p>
-          Le probleme de la prevention, c&apos;est qu&apos;on ne voit
-          jamais les catastrophes qu&apos;elle a evitees. On voit seulement
-          le prix des petites reparations qu&apos;on a faites. C&apos;est
-          pour cette raison que beaucoup de proprietaires negligent le
-          diagnostic preventif : ils n&apos;ont pas le reflexe de comparer
-          le cout reel des interventions faites avec le cout qu&apos;elles
-          auraient atteint sans intervention. Le score de sante, historise
+          Le problème de la prévention, c&apos;est qu&apos;on ne voit
+          jamais les catastrophes qu&apos;elle a évitées. On voit seulement
+          le prix des petites réparations qu&apos;on a faites. C&apos;est
+          pour cette raison que beaucoup de propriétaires négligent le
+          diagnostic préventif : ils n&apos;ont pas le réflexe de comparer
+          le coût réel des interventions faites avec le coût qu&apos;elles
+          auraient atteint sans intervention. Le score de santé, historise
           dans l&apos;application, rend ce comparatif visible et concret.
           Voir{" "}
           
-          comment le score de sante est calcule
+          comment le score de santé est calculé
           
           .
         </p>

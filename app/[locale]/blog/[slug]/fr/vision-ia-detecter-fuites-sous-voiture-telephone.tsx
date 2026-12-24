@@ -102,24 +102,24 @@ export function ArticleVisionFuitesSousVoiture() {
 
         <h2>Quand rouler, quand remorquer</h2>
         <p>
-          Le systeme donne une recommandation claire a la fin de l&apos;analyse.
-          Suintement leger : vous pouvez rouler normalement et passer chez
-          votre garagiste dans la semaine. Fuite lente : verifiez le niveau
-          avant chaque trajet, reparation sous quinze jours. Fuite moderee :
-          limitez vos trajets au strict necessaire, reparation sous
+          Le système donne une recommandation claire a la fin de l&apos;analyse.
+          Suintement léger : vous pouvez rouler normalement et passer chez
+          votre garagiste dans la semaine. Fuite lente : vérifiez le niveau
+          avant chaque trajet, réparation sous quinze jours. Fuite modérée :
+          limitez vos trajets au strict nécessaire, réparation sous
           quarante-huit heures. Fuite critique de liquide de frein ou de
           liquide de refroidissement important : ne roulez plus, remorquage
-          obligatoire. C&apos;est la meme logique que le{" "}
+          obligatoire. C&apos;est la même logique que le{" "}
           <Link href="/codes/p0128">code P0128</Link> qui signale un
           thermostat défaillant — anticiper coûte toujours moins cher.
         </p>
 
         <h2>Ce que la photo ne peut pas faire</h2>
         <p>
-          La Vision IA identifie le liquide et la gravite, mais elle ne
-          remplace pas un diagnostic mecanique complet. Elle ne vous dit pas
-          quel joint precisement est en cause — il faudra une inspection sur
-          pont. Elle ne detecte pas les fuites internes qui ne sortent pas au
+          La Vision IA identifie le liquide et la gravité, mais elle ne
+          remplace pas un diagnostic mécanique complet. Elle ne vous dit pas
+          quel joint précisément est en cause — il faudra une inspection sur
+          pont. Elle ne détecte pas les fuites internes qui ne sortent pas au
           sol, comme un joint de culasse qui envoie du coolant dans
           l&apos;huile. Pour ces cas, le{" "}
           
@@ -145,13 +145,13 @@ export function ArticleVisionFuitesSousVoiture() {
 
         <h2>A combiner avec le checkup mensuel</h2>
         <p>
-          La detection de fuites est la premiere etape d&apos;un{" "}
+          La détection de fuites est la première étape d&apos;un{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             checkup visuel en cinq points
           </Link>{" "}
           que vous pouvez faire en cinq minutes chaque mois. Les autres
           points : usure des pneus, plaquettes a travers les rayons de jante,
-          niveaux sous le capot, eclairage exterieur. Si vous avez en plus
+          niveaux sous le capot, éclairage extérieur. Si vous avez en plus
           un dongle OBD2 connecte, pensez aussi au{" "}
           <Link href="/codes/p0420">code P0420</Link> qui accompagne
           souvent une fuite d&apos;huile qui a atteint le catalyseur. Les

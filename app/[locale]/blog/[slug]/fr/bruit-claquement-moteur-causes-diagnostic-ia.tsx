@@ -49,12 +49,12 @@ export function ArticleClaquementMoteur() {
 
         <h2>Les trois grandes familles de claquement</h2>
         <p>
-          Premiere famille : le cliquetis de combustion, ou knock. Un son
-          metallique aigu, qui arrive quand vous appuyez sur
-          l&apos;accelerateur, souvent en cote ou en reprise. La cause est
-          une auto-allumage du carburant avant l&apos;etincelle de la bougie,
+          Première famille : le cliquetis de combustion, ou knock. Un son
+          métallique aigu, qui arrive quand vous appuyez sur
+          l&apos;accélérateur, souvent en cote ou en reprise. La cause est
+          une auto-allumage du carburant avant l&apos;étincelle de la bougie,
           typiquement a cause d&apos;un indice d&apos;octane trop bas, d&apos;un
-          allumage trop avance, ou d&apos;une sonde cliquetis defaillante
+          allumage trop avance, ou d&apos;une sonde cliquetis défaillante
           (code{" "}
           <Link href="/codes/p0325">P0325</Link>
           ). Deuxième famille : le claquement mécanique, ou piston slap. Un
@@ -95,14 +95,14 @@ export function ArticleClaquementMoteur() {
         <h2>Le rôle de l&apos;OBD2 dans le diagnostic</h2>
         <p>
           Si vous avez un dongle connecte, la couche 5 du pipeline enrichit la
-          prediction avec les donnees OBD2. Un code{" "}
+          prédiction avec les données OBD2. Un code{" "}
           <Link href="/codes/p0325">P0325</Link>{" "}
-          actif renforce la probabilite qu&apos;un claquement de combustion
-          soit reel. Un code{" "}
+          actif renforce la probabilité qu&apos;un claquement de combustion
+          soit réel. Un code{" "}
           <Link href="/codes/p0011">P0011</Link>{" "}
           sur la distribution variable d&apos;admission peut masquer ou
           amplifier certains claquements selon l&apos;angle de calage. Cette
-          fusion augmente la precision effective de 91.3% a plus de 94%
+          fusion augmente la précision effective de 91.3% a plus de 94%
           quand les deux sources concordent.
         </p>
 
@@ -133,21 +133,21 @@ export function ArticleClaquementMoteur() {
 
         <h2>Ce qu&apos;il faut faire</h2>
         <p>
-          Si vous entendez quelque chose, lancez un scan sonore. Si le systeme
+          Si vous entendez quelque chose, lancez un scan sonore. Si le système
           indique knock avec plus de 60% de confiance, contrastez avec un
           scan moteur froid et un scan moteur chaud. Si la confiance reste
-          elevee, passez en garage rapidement, meme sans voyant moteur
-          allume. Pour comprendre plus largement les 11 classes de pannes
-          detectees,{" "}
+          élevée, passez en garage rapidement, même sans voyant moteur
+          allumé. Pour comprendre plus largement les 11 classes de pannes
+          détectées,{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             voyez notre liste complete
           </Link>
-          . Et si vous voulez savoir comment detecter une panne avant qu&apos;elle
+          . Et si vous voulez savoir comment détecter une panne avant qu&apos;elle
           n&apos;arrive,{" "}
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             notre guide sur le diagnostic préventif
           </Link>{" "}
-          explique la methode.
+          explique la méthode.
         </p>
       </ArticleLayoutV2>
     </>

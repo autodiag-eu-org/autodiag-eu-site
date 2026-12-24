@@ -13,10 +13,10 @@ export async function generateMetadata({
   return generatePageMetadata({
     title: isEn
       ? "Terms and Conditions"
-      : "Conditions generales de vente",
+      : "Conditions générales de vente",
     description: isEn
       ? "Terms and Conditions for AutoDiag EU: Premium subscription at £42/year, 7-day free trial, Google Play Billing, 14-day cooling-off period."
-      : "Conditions generales de vente d'AutoDiag EU : abonnement Premium 49 CHF/an, essai gratuit 7 jours, facturation Google Play.",
+      : "Conditions générales de vente d'AutoDiag EU : abonnement Premium 49 CHF/an, essai gratuit 7 jours, facturation Google Play.",
     locale,
     path: "cgv",
   });
@@ -310,27 +310,27 @@ export default async function CGVPage({ params }: CGVPageProps) {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
       <h1 className="mb-8 text-3xl font-bold sm:text-4xl">
-        Conditions generales de vente
+        Conditions générales de vente
       </h1>
 
       <div className="space-y-8 text-secondary leading-relaxed">
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            1. Preambule
+            1. Préambule
           </h2>
           <p>
-            Les presentes conditions generales de vente (ci-apres
-            &laquo; CGV &raquo;) regissent les relations contractuelles entre
+            Les présentes conditions générales de vente (ci-après
+            &laquo; CGV &raquo;) régissent les relations contractuelles entre
             AutoDiag EU (société pas encore immatriculée), Route du Jura 10, 2926
-            Boncourt, Suisse (ci-apres &laquo; l&apos;Editeur &raquo;) et
-            toute personne physique ou morale souhaitant souscrire a
-            l&apos;offre Premium de l&apos;application AutoDiag EU (ci-apres
+            Boncourt, Suisse (ci-après &laquo; l&apos;Éditeur &raquo;) et
+            toute personne physique ou morale souhaitant souscrire à
+            l&apos;offre Premium de l&apos;application AutoDiag EU (ci-après
             &laquo; l&apos;Utilisateur &raquo;).
           </p>
           <p className="mt-3">
-            En souscrivant a l&apos;offre Premium, l&apos;Utilisateur declare
-            avoir pris connaissance des presentes CGV et les accepter sans
-            reserve.
+            En souscrivant à l&apos;offre Premium, l&apos;Utilisateur déclaré
+            avoir pris connaissance des présentes CGV et les accepter sans
+            réserve.
           </p>
         </section>
 
@@ -346,16 +346,16 @@ export default async function CGVPage({ params }: CGVPageProps) {
           <ul className="mt-3 list-inside list-disc space-y-2">
             <li>
               <strong className="text-white">Version gratuite :</strong> lecture
-              illimitee des codes defaut, 4 PIDs en temps reel, 1 scan audio
+              illimitée des codes défaut, 4 PIDs en temps réel, 1 scan audio
               moteur et 1 scan audio habitacle par semaine, 3 questions IA
               par jour, historique 7 jours
             </li>
             <li>
               <strong className="text-white">Version Premium :</strong> toutes
-              les fonctionnalites en illimite — scans audio, PIDs, effacement
-              de codes, devis reparation, pre-controle technique 5 pays,
-              export PDF, IA mecanicien illimitee,
-              historique illimite
+              les fonctionnalités en illimité — scans audio, PIDs, effacement
+              de codes, devis réparation, pré-contrôle technique 5 pays,
+              export PDF, IA mécanicien illimitée,
+              historique illimité
             </li>
           </ul>
         </section>
@@ -370,8 +370,8 @@ export default async function CGVPage({ params }: CGVPageProps) {
             </p>
             <p>
               Prix toutes taxes comprises. La TVA suisse de 8,1% est incluse
-              dans le prix affiche. Le prix peut varier legerement selon votre
-              pays de residence en raison des politiques tarifaires de Google
+              dans le prix affiche. Le prix peut varier légèrement selon votre
+              pays de résidence en raison des politiques tarifaires de Google
               Play.
             </p>
           </div>
@@ -382,17 +382,17 @@ export default async function CGVPage({ params }: CGVPageProps) {
             4. Essai gratuit
           </h2>
           <p>
-            L&apos;Utilisateur beneficie d&apos;un essai gratuit de 7 jours
-            pour la version Premium. Pendant cette periode, toutes les
-            fonctionnalites Premium sont accessibles sans restriction. Aucune
+            L&apos;Utilisateur bénéficie d&apos;un essai gratuit de 7 jours
+            pour la version Premium. Pendant cette période, toutes les
+            fonctionnalités Premium sont accessibles sans restriction. Aucune
             carte bancaire n&apos;est requise pour commencer l&apos;essai.
           </p>
           <p className="mt-3">
-            A l&apos;issue de la periode d&apos;essai, l&apos;Utilisateur sera
-            invite a souscrire un abonnement Premium. Sans souscription,
-            l&apos;acces revient automatiquement a la version gratuite, sans
-            perte des diagnostics precedemment effectues (dans la limite de
-            la duree de retention du plan gratuit).
+            A l&apos;issue de la période d&apos;essai, l&apos;Utilisateur sera
+            invité à souscrire un abonnement Premium. Sans souscription,
+            l&apos;accès revient automatiquement à la version gratuite, sans
+            perte des diagnostics précédemment effectues (dans la limite de
+            la durée de rétention du plan gratuit).
           </p>
         </section>
 
@@ -403,8 +403,8 @@ export default async function CGVPage({ params }: CGVPageProps) {
           <p>
             La facturation est geree exclusivement par{" "}
             <strong className="text-white">Google Play Billing</strong>.
-            L&apos;Editeur n&apos;a pas acces a vos informations de paiement
-            (carte bancaire, compte Google Pay). Le paiement est debite via
+            L&apos;Éditeur n&apos;a pas accès à vos informations de paiement
+            (carte bancaire, compte Google Pay). Le paiement est débité via
             le compte Google Play de l&apos;Utilisateur.
           </p>
         </section>
@@ -414,9 +414,9 @@ export default async function CGVPage({ params }: CGVPageProps) {
             6. Renouvellement automatique
           </h2>
           <p>
-            L&apos;abonnement Premium est renouvele automatiquement a chaque
-            echeance annuelle. L&apos;Utilisateur est notifie par Google Play
-            avant chaque renouvellement. Le montant est debite au tarif en
+            L&apos;abonnement Premium est renouvelé automatiquement à chaque
+            échéance annuelle. L&apos;Utilisateur est notifié par Google Play
+            avant chaque renouvellement. Le montant est débité au tarif en
             vigueur au moment du renouvellement.
           </p>
         </section>
@@ -433,17 +433,17 @@ export default async function CGVPage({ params }: CGVPageProps) {
           <ol className="mt-3 list-inside list-decimal space-y-2">
             <li>Ouvrir le Google Play Store sur votre appareil Android</li>
             <li>
-              Appuyer sur votre photo de profil en haut a droite, puis sur
+              Appuyer sur votre photo de profil en haut à droite, puis sur
               &laquo; Paiements et abonnements &raquo;
             </li>
-            <li>Selectionner &laquo; Abonnements &raquo;</li>
-            <li>Selectionner AutoDiag EU</li>
+            <li>Sélectionner &laquo; Abonnements &raquo;</li>
+            <li>Sélectionner AutoDiag EU</li>
             <li>Appuyer sur &laquo; Annuler l&apos;abonnement &raquo;</li>
           </ol>
           <p className="mt-3">
-            L&apos;annulation prend effet a la fin de la periode de
-            facturation en cours. L&apos;Utilisateur conserve l&apos;acces
-            Premium jusqu&apos;a cette date.
+            L&apos;annulation prend effet à la fin de la période de
+            facturation en cours. L&apos;Utilisateur conserve l&apos;accès
+            Premium jusqu&apos;à cette date.
           </p>
         </section>
 
@@ -461,7 +461,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
               necessaire
             </li>
             <li>
-              <strong className="text-white">Apres 48 heures :</strong>{" "}
+              <strong className="text-white">Après 48 heures :</strong>{" "}
               remboursement sur demande motivee aupres de notre service client
               a{" "}
               <a
@@ -470,20 +470,20 @@ export default async function CGVPage({ params }: CGVPageProps) {
               >
                 info@autodiag-eu.com
               </a>
-              . Chaque demande est examinee individuellement.
+              . Chaque demande est examinée individuellement.
             </li>
           </ul>
         </section>
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            9. Droit de retractation (UE)
+            9. Droit de rétractation (UE)
           </h2>
           <p>
             Conformement a la directive europeenne 2011/83/UE relative aux
             droits des consommateurs, les Utilisateurs residents de l&apos;Union
             europeenne disposent d&apos;un droit de retractation de{" "}
-            <strong className="text-white">14 jours</strong> a compter de la
+            <strong className="text-white">14 jours</strong> à compter de la
             date de souscription de l&apos;abonnement.
           </p>
           <p className="mt-3">
@@ -503,29 +503,29 @@ export default async function CGVPage({ params }: CGVPageProps) {
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            10. Age minimum
+            10. Âge minimum
           </h2>
           <p>
             L&apos;utilisation de l&apos;application AutoDiag EU et la
-            souscription a l&apos;offre Premium sont reservees aux personnes
-            agees de <strong className="text-white">18 ans et plus</strong>.
-            En souscrivant, l&apos;Utilisateur declare avoir atteint cet age
+            souscription à l&apos;offre Premium sont réservées aux personnes
+            âgées de <strong className="text-white">18 ans et plus</strong>.
+            En souscrivant, l&apos;Utilisateur déclaré avoir atteint cet âge
             minimum.
           </p>
         </section>
 
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">
-            11. Limitation de responsabilite
+            11. Limitation de responsabilité
           </h2>
           <p>
             L&apos;application AutoDiag EU fournit des informations de
-            diagnostic a titre indicatif. Ces informations ne remplacent en
-            aucun cas l&apos;avis d&apos;un mecanicien professionnel qualifie.
-            L&apos;Editeur ne saurait etre tenu responsable des decisions
-            prises par l&apos;Utilisateur sur la base des diagnostics fournis
+            diagnostic à titre indicatif. Ces informations ne remplacent en
+            aucun cas l&apos;avis d&apos;un mécanicien professionnel qualifie.
+            L&apos;Éditeur ne saurait être tenu responsable des décisions
+            prisés par l&apos;Utilisateur sur la base des diagnostics fournis
             par l&apos;application, ni des dommages directs ou indirects qui
-            pourraient en resulter.
+            pourraient en résulter.
           </p>
         </section>
 
@@ -534,11 +534,11 @@ export default async function CGVPage({ params }: CGVPageProps) {
             12. Modification des CGV
           </h2>
           <p>
-            L&apos;Editeur se reserve le droit de modifier les presentes CGV
-            a tout moment. Les modifications prennent effet des leur
-            publication sur le site. L&apos;Utilisateur sera informe de toute
+            L&apos;Éditeur se réserve le droit de modifier les présentes CGV
+            à tout moment. Les modifications prennent effet des leur
+            publication sur le site. L&apos;Utilisateur sera informé de toute
             modification substantielle par email ou notification dans
-            l&apos;application au moins 30 jours avant l&apos;entree en
+            l&apos;application au moins 30 jours avant l&apos;entrée en
             vigueur des nouvelles conditions.
           </p>
         </section>
@@ -554,8 +554,8 @@ export default async function CGVPage({ params }: CGVPageProps) {
             <strong className="text-white">
               tribunaux du Canton du Jura, Suisse
             </strong>
-            , sous reserve des dispositions imperatives de protection du
-            consommateur applicables dans le pays de residence de
+            , sous réserve des dispositions impératives de protection du
+            consommateur applicables dans le pays de résidence de
             l&apos;Utilisateur.
           </p>
         </section>

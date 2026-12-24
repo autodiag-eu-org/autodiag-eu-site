@@ -107,14 +107,14 @@ export function ArticleVoyantHuileAllume() {
         <h2>La consommation d&apos;huile, signe avant-coureur</h2>
         <p>
           Une voiture qui consomme plus d&apos;un demi-litre aux 1000 km
-          est en train de vous dire quelque chose. Les causes frequentes :
+          est en train de vous dire quelque chose. Les causes fréquentes :
           segments de piston uses, joints de queue de soupape, turbo qui
           fuit vers l&apos;admission, joint de culasse naissant. Une
-          verification niveau mensuelle previent les surprises. Le scan
-          sonore peut detecter certaines de ces usures avant qu&apos;elles
+          vérification niveau mensuelle prévient les surprises. Le scan
+          sonore peut détecter certaines de ces usures avant qu&apos;elles
           ne deviennent visibles. Voir{" "}
           
-          les 11 pannes detectables par analyse sonore
+          les 11 pannes détectables par analyse sonore
           
           .
         </p>
@@ -122,13 +122,13 @@ export function ArticleVoyantHuileAllume() {
         <h2>Prévention active</h2>
         <p>
           Respectez les intervalles de vidange constructeur. Utilisez une
-          huile conforme aux specifications (ACEA, API, approbations
-          constructeur). Verifiez le niveau au moins une fois par mois,
+          huile conforme aux spécifications (ACEA, API, approbations
+          constructeur). Vérifiez le niveau au moins une fois par mois,
           davantage en cas de long trajet. Gardez un bidon d&apos;huile
-          du bon grade dans le coffre — ca peut sauver un moteur. Voir
+          du bon grade dans le coffre — ça peut sauver un moteur. Voir
           aussi{" "}
           
-            voyant moteur allume : que faire
+            voyant moteur allumé : que faire
           {" "}
           et{" "}
           <Link href="/codes/p0011">le code P0011</Link> sur les

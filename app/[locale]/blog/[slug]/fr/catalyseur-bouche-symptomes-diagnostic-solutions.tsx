@@ -63,15 +63,15 @@ export function ArticleCatalyseurBouche() {
         <p>
           Il faut absolument distinguer les deux. Un code{" "}
           <Link href="/codes/p0420">P0420</Link> classique signale
-          une efficacite en baisse : le catalyseur n&apos;epure plus
+          une efficacité en baisse : le catalyseur n&apos;épure plus
           assez mais le passage est libre. Voir{" "}
           
-            le cout reparation catalyseur P0420
+            le coût réparation catalyseur P0420
           
-          . Un catalyseur physiquement bouche ne declenche pas
-          forcement ce code — il ralentit l&apos;echappement et cree
-          une contre-pression qui etouffe le moteur. Ce sont deux
-          problemes cousins mais distincts.
+          . Un catalyseur physiquement bouché ne déclenche pas
+          forcement ce code — il ralentit l&apos;échappement et créé
+          une contre-pression qui étouffe le moteur. Ce sont deux
+          problèmes cousins mais distincts.
         </p>
 
         <h2>Les symptômes du catalyseur bouché</h2>
@@ -102,7 +102,7 @@ export function ArticleCatalyseurBouche() {
 
         <h2>Avant de blâmer le catalyseur</h2>
         <p>
-          Verifiez toujours l&apos;amont avant de declarer le
+          Vérifiez toujours l&apos;amont avant de déclarer le
           catalyseur coupable. Une prise d&apos;air ou un injecteur qui
           fuit chronique peut envoyer de l&apos;essence dans le
           catalyseur et le tuer en quelques mois. Une bougie morte
@@ -129,12 +129,12 @@ export function ArticleCatalyseurBouche() {
         <h2>FAP diesel : cousin du catalyseur</h2>
         <p>
           Sur diesel, le filtre a particules FAP peut aussi se boucher,
-          avec des symptomes tres similaires : perte de puissance,
-          chaleur, consommation en hausse. Le FAP se regenere
+          avec des symptômes très similaires : perte de puissance,
+          chaleur, consommation en hausse. Le FAP se régénère
           normalement en roulant a vitesse soutenue (plus de 60 km/h
           pendant 20 minutes). Un usage urbain exclusif finit par le
-          boucher. Le diagnostic et le traitement different mais le
-          principe d&apos;inspection est le meme. Voir{" "}
+          boucher. Le diagnostic et le traitement différent mais le
+          principe d&apos;inspection est le même. Voir{" "}
           <Link href="/blog/preparer-controle-technique-diesel-2026-guide">
             préparer le CT diesel 2026
           </Link>
@@ -156,10 +156,10 @@ export function ArticleCatalyseurBouche() {
         <h2>Prévention : une affaire d&apos;entretien</h2>
         <p>
           Un catalyseur bien entretenu dure 200000 km voire plus. Les
-          cles : entretien lambda aux intervalles (changement preventif
-          vers 150000 km), qualite des bougies d&apos;allumage sur
-          essence, reglage moteur correct, carburant de qualite, et
-          surtout reparation rapide de tout melange trop riche ou trop
+          clés : entretien lambda aux intervalles (changement préventif
+          vers 150000 km), qualité des bougies d&apos;allumage sur
+          essence, réglage moteur correct, carburant de qualité, et
+          surtout réparation rapide de tout mélange trop riche ou trop
           pauvre. Voir aussi{" "}
           <Link href="/blog/consommation-excessive-carburant-causes-obd2">
             consommation excessive de carburant

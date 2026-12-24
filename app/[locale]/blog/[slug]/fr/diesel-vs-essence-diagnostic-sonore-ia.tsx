@@ -119,27 +119,27 @@ export function ArticleDieselVsEssenceSon() {
 
         <h2>Les codes OBD2 qui changent de signification</h2>
         <p>
-          Un meme code n&apos;a pas toujours la meme implication en
+          Un même code n&apos;a pas toujours la même implication en
           diesel et en essence. Le code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
-          de ratees d&apos;allumage existe sur diesel mais indique
-          plutot un probleme d&apos;injection ou de compression, pas de
+          de ratées d&apos;allumage existe sur diesel mais indique
+          plutôt un problème d&apos;injection ou de compression, pas de
           bougies. Le code{" "}
           <Link href="/codes/p0420">P0420</Link>{" "}
-          d&apos;efficacite catalyseur est different sur diesel
+          d&apos;efficacité catalyseur est différent sur diesel
           (DPF/SCR) et essence (trois voies). La couche 5 de fusion OBD2
-          tient compte de ces differences quand elle enrichit la
-          prediction audio.
+          tient compte de ces différences quand elle enrichit la
+          prédiction audio.
         </p>
 
         <h2>Précision comparée</h2>
         <p>
-          Sur le jeu de test, la precision moyenne du modele est de
-          91.3%. Detaillee par type de moteur, elle est d&apos;environ
-          92% sur essence et 90% sur diesel. L&apos;ecart est leger et
-          s&apos;explique par la difficulte intrinseque a detecter des
-          anomalies sur un moteur deja bruyant. On compense cette
-          difficulte en collectant progressivement plus de donnees
+          Sur le jeu de test, la précision moyenne du modèle est de
+          91.3%. Détaillée par type de moteur, elle est d&apos;environ
+          92% sur essence et 90% sur diesel. L&apos;écart est léger et
+          s&apos;expliqué par la difficulté intrinsèque a détecter des
+          anomalies sur un moteur déjà bruyant. On compense cette
+          difficulté en collectant progressivement plus de données
           diesel avec des labels fins. Pour aller plus loin,
           consultez{" "}
           <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">

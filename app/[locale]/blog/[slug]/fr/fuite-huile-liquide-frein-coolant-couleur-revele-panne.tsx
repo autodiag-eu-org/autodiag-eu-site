@@ -31,7 +31,7 @@ export function ArticleFuiteCouleurRevele() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Fuite d&apos;huile, de liquide de frein ou de coolant : la couleur révélé la panne"
+        title="Fuite d&apos;huile, de liquide de frein ou de coolant : la couleur révèle la panne"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
@@ -101,14 +101,14 @@ export function ArticleFuiteCouleurRevele() {
 
         <h2>La transmission automatique : le rouge qui devient brun</h2>
         <p>
-          L&apos;ATF (Automatic Transmission Fluid) est teinte rouge cerise
-          quand il est neuf, specialement pour etre reconnaissable.
-          Contamine, use, ou trop chauffe, il fonce vers un brun rougeatre
-          peu appetissant. L&apos;odeur devient alors brulee — signe clair
+          L&apos;ATF (Automatic Transmission Fluid) est teinté rouge cerise
+          quand il est neuf, spécialement pour être reconnaissable.
+          Contamine, use, ou trop chauffé, il fonce vers un brun rougeâtre
+          peu appétissant. L&apos;odeur devient alors brûlée — signe clair
           que votre convertisseur de couple a chauffe. Une fuite d&apos;ATF
-          est rare mais severe : boite qui broute, passages de rapport
-          lents, a-coups. Cout : remplacer un joint de boite 300 a 600
-          euros, une vidange 150 a 250 euros, une boite complete 2500 a
+          est rare mais sévère : boîte qui broute, passages de rapport
+          lents, a-coups. Coût : remplacer un joint de boîte 300 a 600
+          euros, une vidange 150 a 250 euros, une boîte complete 2500 a
           4500 euros. Voir aussi comment le{" "}
           <Link href="/blog/autodiag-vs-garage">
             diagnostic autonome se compare au garage
@@ -132,36 +132,36 @@ export function ArticleFuiteCouleurRevele() {
 
         <h2>Les autres : lave-glace, GPL, AdBlue</h2>
         <p>
-          Le lave-glace est bleu clair ou rose selon la saison, tres
-          fluide, odeur citronnee ou alcoolisee. Inoffensif sauf pour
-          votre porte monnaie si le reservoir percute quelque chose.
+          Le lave-glace est bleu clair ou rose selon la saison, très
+          fluide, odeur citronnee ou alcoolisée. Inoffensif sauf pour
+          votre porte monnaie si le réservoir percute quelque chose.
           L&apos;AdBlue, sur les diesels Euro 6, est transparent mais
-          laisse des traces blanches en sechant (c&apos;est de
-          l&apos;uree). Une fuite d&apos;AdBlue provoque le{" "}
+          laisse des traces blanches en séchant (c&apos;est de
+          l&apos;urée). Une fuite d&apos;AdBlue provoque le{" "}
           <Link href="/codes/p0300">
             code P0300 et parfois un P0420
           </Link>{" "}
-          quand le catalyseur SCR perd en efficacite. Le GPL fuit en
+          quand le catalyseur SCR perd en efficacité. Le GPL fuit en
           phase gazeuse et n&apos;est pas visible au sol — la Vision IA
-          ne le detectera pas, il faut un detecteur olfactif ou un
-          controle en atelier.
+          ne le détectera pas, il faut un détecteur olfactif ou un
+          contrôle en atelier.
         </p>
 
         <h2>Le protocole du doute</h2>
         <p>
-          Quand vous hesitez entre deux liquides, la Vision IA utilise un
-          arbre de decision. Premiere question : quelle est la couleur
+          Quand vous hésitez entre deux liquides, la Vision IA utilise un
+          arbre de décision. Première question : quelle est la couleur
           dominante ? Brun-noir = huile presque sure. Rouge = ATF ou
           direction. Vert/orange/rose = coolant presque sur. Transparent =
-          frein ou lave-glace. Deuxieme question : ou se trouve la tache
-          sous le vehicule ? Centre = boite ou direction. Bloc = moteur.
-          Roue = frein. Avant bas = radiateur. Troisieme question : depuis
-          combien de temps le vehicule est-il gare ? Cette donnee calcule
-          le debit. Les trois reponses convergent vers un diagnostic avec
+          frein ou lave-glace. Deuxième question : ou se trouve la tache
+          sous le véhicule ? Centre = boîte ou direction. Bloc = moteur.
+          Roue = frein. Avant bas = radiateur. Troisième question : depuis
+          combien de temps le véhicule est-il gare ? Cette donnée calcule
+          le débit. Les trois réponses convergent vers un diagnostic avec
           un indice de confiance. Au-dessus de 85%, l&apos;IA affirme.
-          Entre 60% et 85%, elle propose deux hypotheses et vous demande
-          de preciser (odeur, texture au toucher). En dessous de 60%, elle
-          vous oriente vers le garage directement. Pour completer, lisez
+          Entre 60% et 85%, elle propose deux hypothèses et vous demande
+          de préciser (odeur, texture au toucher). En dessous de 60%, elle
+          vous oriente vers le garage directement. Pour compléter, lisez
           aussi{" "}
           <Link href="/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
             détection de fuites sous voiture

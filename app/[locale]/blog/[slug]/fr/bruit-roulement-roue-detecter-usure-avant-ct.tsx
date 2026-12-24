@@ -137,8 +137,8 @@ export function ArticleRoulementRoue() {
           </Link>
           . Si un code{" "}
           <Link href="/codes/p0011">P0011</Link>{" "}
-          ou un probleme d&apos;ABS apparait en meme temps, c&apos;est
-          possiblement le capteur de vitesse de roue perturbe par le jeu
+          ou un problème d&apos;ABS apparaît en même temps, c&apos;est
+          possiblement le capteur de vitesse de roue perturbé par le jeu
           du roulement. L&apos;OBD2 seul ne dira pas laquelle des deux
           est la cause racine.
         </p>

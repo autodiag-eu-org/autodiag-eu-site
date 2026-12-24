@@ -103,13 +103,13 @@ export function ArticleScannerPlaque() {
         <h2>Le cas du propriétaire</h2>
         <p>
           Si vous scannez la plaque de votre propre voiture, l&apos;application
-          peut creer automatiquement un profil vehicule : marque, modele,
-          annee, carburant pre-remplis. Vous gagnez cinq minutes de saisie
+          peut créer automatiquement un profil véhicule : marque, modèle,
+          année, carburant pre-remplis. Vous gagnez cinq minutes de saisie
           manuelle. Ce profil sert ensuite pour personnaliser les diagnostics
           OBD2, orienter le{" "}
           <Link href="/blog/preparer-ct-2026">contrôle technique</Link>{" "}
           et adapter les conseils d&apos;entretien. Le scan est une porte
-          d&apos;entree, pas une simple curiosite.
+          d&apos;entrée, pas une simple curiosité.
         </p>
 
         <h2>Quand le scan échoué</h2>
@@ -126,15 +126,15 @@ export function ArticleScannerPlaque() {
 
         <h2>La combinaison gagnante plaque + VIN + OBD2</h2>
         <p>
-          Pour une verification complete avant achat, le protocole AutoDiag
-          EU combine trois couches. Premiere couche : le scan de plaque en
-          dix secondes pour verifier la coherence de base. Deuxieme couche :
+          Pour une vérification complete avant achat, le protocole AutoDiag
+          EU combine trois couches. Première couche : le scan de plaque en
+          dix secondes pour vérifier la cohérence de base. Deuxième couche :
           le{" "}
           <Link href="/blog/scanner-vin-decoder-historique-complet-voiture">
             scan VIN
           </Link>{" "}
-          pour recuperer l&apos;historique (accidents, kilometrage,
-          entretien). Troisieme couche : la connexion OBD2 si un dongle est
+          pour récupérer l&apos;historique (accidents, kilométrage,
+          entretien). Troisième couche : la connexion OBD2 si un dongle est
           disponible, pour lire les codes stockes et les codes en attente.
           Avec ces trois couches, vous voyez en quinze minutes ce
           qu&apos;une inspection traditionnelle met une heure a trouver.

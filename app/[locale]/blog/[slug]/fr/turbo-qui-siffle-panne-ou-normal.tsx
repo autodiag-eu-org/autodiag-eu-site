@@ -72,7 +72,7 @@ export function ArticleTurboQuiSiffle() {
           turbo. L&apos;arbre qui porte turbine et compresseur prend du
           jeu dans ses bagues, ce qui modifie la signature et ajoute une
           composante basse fréquence. Cause 3 : un wastegate qui fuit ou
-          qui vibre. La soupape qui régulé la pression de suralimentation
+          qui vibre. La soupape qui régule la pression de suralimentation
           claque ou siffle de façon intermittente. Cause 4 : le filtre a
           air saturé ou une prise d&apos;air en amont du turbo, ce qui
           fait travailler le compresseur dans des conditions anormales.
@@ -96,13 +96,13 @@ export function ArticleTurboQuiSiffle() {
         <p>
           Un turbo qui commence a avoir du jeu d&apos;axe finit par
           envoyer de l&apos;huile dans l&apos;admission. Cette huile
-          encrasse l&apos;intercooler, reduit les performances, pollue
-          les sondes lambda, et finit dans les cylindres ou elle brule
+          encrassé l&apos;intercooler, réduit les performances, pollue
+          les sondes lambda, et finit dans les cylindres ou elle brûle
           avec le carburant. Un code{" "}
           <Link href="/codes/p0420">P0420</Link>{" "}
-          sur le catalyseur peut apparaitre en consequence directe. Vous
-          avez alors deux pannes a payer au lieu d&apos;une. Detection
-          precoce : 400-700 euros de remise en etat. Detection tardive :
+          sur le catalyseur peut apparaître en conséquence directe. Vous
+          avez alors deux pannes a payer au lieu d&apos;une. Détection
+          précoce : 400-700 euros de remise en état. Détection tardive :
           1500-2500 euros de turbo plus potentiellement le catalyseur et
           les sondes.
         </p>
@@ -125,12 +125,12 @@ export function ArticleTurboQuiSiffle() {
           Si vous entendez un changement dans le son de votre turbo,
           lancez un scan sonore avec le moteur chaud, d&apos;abord au
           ralenti puis en maintenant 2500 tr/min pendant quelques secondes
-          (en toute securite, vehicule a l&apos;arret, frein a main
-          serre, point mort). Si la prediction turbo whistle depasse 60%,
-          verifiez l&apos;huile et le niveau. Si elle depasse 80%, passez
+          (en toute sécurité, véhicule a l&apos;arrêt, frein a main
+          serre, point mort). Si la prédiction turbo whistle dépassé 60%,
+          vérifiez l&apos;huile et le niveau. Si elle dépasse 80%, passez
           en garage rapidement. Ne poussez pas le moteur en attendant :
-          chaque acceleration aggrave le jeu d&apos;axe si c&apos;est la
-          cause. Pour comprendre toutes les classes detectees, lisez{" "}
+          chaque accélération aggrave le jeu d&apos;axe si c&apos;est la
+          cause. Pour comprendre toutes les classes détectées, lisez{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             les 11 pannes détectables
           </Link>
@@ -140,7 +140,7 @@ export function ArticleTurboQuiSiffle() {
           </Link>
           . Si un code{" "}
           <Link href="/codes/p0171">P0171</Link>{" "}
-          apparait en parallele, la fuite est probablement confirmee cote
+          apparaît en parallèle, la fuite est probablement confirmée cote
           admission.
         </p>
       </ArticleLayoutV2>

@@ -127,10 +127,10 @@ export function ArticleSonsInaudibles() {
         <h2>La signature ne ment jamais</h2>
         <p>
           Un son peut vous sembler anodin mais contenir une signature
-          accablante. C&apos;est tout l&apos;interet du scan sonore : vous
+          accablante. C&apos;est tout l&apos;intérêt du scan sonore : vous
           offrir une oreille qui ne fatigue pas, ne s&apos;habitue pas, et
-          compare chaque enregistrement a un referentiel statistique. Pour
-          aller plus loin, decouvrez{" "}
+          compare chaque enregistrement a un référentiel statistique. Pour
+          aller plus loin, découvrez{" "}
           <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             comment le SVM traite les données en interne
           </Link>
@@ -141,7 +141,7 @@ export function ArticleSonsInaudibles() {
           . Si vous voyez un code{" "}
           <Link href="/codes/p0325">P0325</Link>{" "}
           (circuit de sonde cliquetis), un scan sonore confirme souvent la
-          presence d&apos;un veritable claquement avant que le capteur ne le
+          présence d&apos;un véritable claquement avant que le capteur ne le
           voie.
         </p>
       </ArticleLayoutV2>

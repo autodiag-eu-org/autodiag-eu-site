@@ -140,12 +140,12 @@ export function ArticleSonMoteurParle() {
 
         <h2>Pour aller plus loin</h2>
         <p>
-          Si vous voulez comprendre en detail quelles pannes le systeme
-          detecte, lisez notre article dedie :{" "}
+          Si vous voulez comprendre en détail quelles pannes le système
+          détecte, lisez notre article dédié :{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             11 pannes détectables par analyse sonore
           </Link>
-          . Pour la partie scientifique — frequences, filtres, mathematiques —
+          . Pour la partie scientifique — fréquences, filtres, mathématiques —
           voyez{" "}
           <Link href="/blog/sons-inaudibles-ia-detecte-ce-que-oreille-ne-peut-pas">
             les sons que l&apos;oreille humaine rate

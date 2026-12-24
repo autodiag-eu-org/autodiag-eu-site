@@ -126,14 +126,14 @@ export function ArticlePreventionCasseMoteur() {
 
         <h2>Les limites du préventif</h2>
         <p>
-          Soyons honnetes : un scan sonore ne detecte pas tout. Les
-          pannes electroniques (calculateur defaillant, capteur mort) ne
+          Soyons honnêtes : un scan sonore ne détecte pas tout. Les
+          pannes électroniques (calculateur défaillant, capteur mort) ne
           laissent pas de signature audio. Les pannes hydrauliques
-          (circuit de freinage, direction assistee) non plus. Pour ces
-          cas-la, l&apos;OBD2 et les verifications visuelles restent
-          indispensables. Le scan sonore couvre les pannes mecaniques et
-          acoustiques, ce qui represente environ 40% du total des
-          interventions mais la majorite des plus cheres. Pour
+          (circuit de freinage, direction assistée) non plus. Pour ces
+          cas-la, l&apos;OBD2 et les vérifications visuelles restent
+          indispensables. Le scan sonore couvre les pannes mécaniques et
+          acoustiques, ce qui représente environ 40% du total des
+          interventions mais la majorité des plus chères. Pour
           approfondir, lisez{" "}
           <Link href="/blog/roulement-moteur-fatigue-ia-entend">
             comment détecter un roulement fatigue par le son
@@ -144,7 +144,7 @@ export function ArticlePreventionCasseMoteur() {
           </Link>
           . Si vous voyez un code{" "}
           <Link href="/codes/p0128">P0128</Link>{" "}
-          (thermostat), notez que le scan sonore detecte aussi les derives
+          (thermostat), notez que le scan sonore détecte aussi les derives
           thermiques via la signature du ventilateur.
         </p>
       </ArticleLayoutV2>

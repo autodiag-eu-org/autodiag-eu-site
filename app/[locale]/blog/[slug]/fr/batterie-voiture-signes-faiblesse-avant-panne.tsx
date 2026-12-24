@@ -126,13 +126,13 @@ export function ArticleBatterieFaiblesse() {
         <p>
           Une batterie qui ne tient pas la charge peut cacher un
           alternateur fatigue. Moteur tournant au ralenti, la tension
-          aux bornes doit etre entre 13.8 et 14.4V. Plus basse : charge
+          aux bornes doit être entre 13.8 et 14.4V. Plus basse : charge
           insuffisante, l&apos;alternateur est fatigue. Plus haute
-          (au-dessus de 15V) : regulateur fou qui surcharge et tue la
-          batterie prematurement. Le scan sonore peut detecter un
+          (au-dessus de 15V) : régulateur fou qui surcharge et tue la
+          batterie prématurément. Le scan sonore peut détecter un
           alternateur qui commence a siffler. Voir{" "}
           
-          les 11 pannes detectables par analyse sonore
+          les 11 pannes détectables par analyse sonore
           
           .
         </p>
@@ -151,17 +151,17 @@ export function ArticleBatterieFaiblesse() {
         <h2>Remplacer au bon moment</h2>
         <p>
           Ne pas attendre la panne totale. Une batterie qui montre
-          deux ou trois signes ci-dessus doit etre changee dans le
-          mois. Comptez 80 a 300 euros selon type et capacite, plus
-          une pose par un pro si votre voiture necessite un codage
-          (BMW, Mercedes, Audi recentes). N&apos;oubliez jamais de
+          deux ou trois signes ci-dessus doit être changée dans le
+          mois. Comptez 80 a 300 euros selon type et capacité, plus
+          une posé par un pro si votre voiture nécessite un codage
+          (BMW, Mercedes, Audi récentes). N&apos;oubliez jamais de
           coder la nouvelle batterie sur ces marques, sinon
           l&apos;alternateur la charge mal et elle meurt vite. Voir
           aussi{" "}
           <Link href="/blog/voyant-huile-allume-rouler-ou-arreter">
             voyant huile allumé : rouler ou s&apos;arrêter
           </Link>{" "}
-          pour un autre reflexe securite essentiel.
+          pour un autre réflexe sécurité essentiel.
         </p>
       </ArticleLayoutV2>
     </>

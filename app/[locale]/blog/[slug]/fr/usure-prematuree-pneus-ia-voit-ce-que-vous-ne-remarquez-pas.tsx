@@ -93,15 +93,15 @@ export function ArticleUsurePrematureePneus() {
 
         <h2>Le lien avec la suspension</h2>
         <p>
-          Le cupping merite sa section. C&apos;est l&apos;aveu que la
+          Le cupping mérite sa section. C&apos;est l&apos;aveu que la
           suspension n&apos;amortit plus correctement : la roue rebondit, le
-          pneu frotte irregulierement, le motif en vaguelettes apparait. Si
-          vous voyez du cupping, le probleme n&apos;est pas le pneu, c&apos;est
+          pneu frotte irrégulièrement, le motif en vaguelettes apparaît. Si
+          vous voyez du cupping, le problème n&apos;est pas le pneu, c&apos;est
           l&apos;amortisseur. Changer le pneu sans toucher a la suspension,
-          c&apos;est garantir que le nouveau pneu reproduira le meme motif
+          c&apos;est garantir que le nouveau pneu reproduira le même motif
           en six mois. La Vision IA fait le lien automatiquement et vous
-          redirige vers la bonne intervention. Vous pouvez aussi croiser avec
-          une ecoute de{" "}
+          redirigé vers la bonne intervention. Vous pouvez aussi croiser avec
+          une écoute de{" "}
           
           bruit de suspension
           {" "}
@@ -110,7 +110,7 @@ export function ArticleUsurePrematureePneus() {
 
         <h2>Le timing qui change tout</h2>
         <p>
-          Un pneu se joue a deux semaines pres au moment du{" "}
+          Un pneu se joue a deux semaines près au moment du{" "}
           <Link href="/blog/preparer-controle-technique">
             contrôle technique
           </Link>
@@ -139,14 +139,14 @@ export function ArticleUsurePrematureePneus() {
         <h2>La routine recommandée</h2>
         <p>
           Tous les deux mois, prenez quatre photos : une par pneu,
-          perpendiculaire a la bande, au meme endroit a chaque fois (repere
+          perpendiculaire a la bande, au même endroit a chaque fois (repéré
           sur la valve par exemple). L&apos;historique s&apos;affiche en
           graphique dans l&apos;application et vous voyez la courbe de
-          profondeur residuelle descendre. Quand une roue prend du retard sur
+          profondeur résiduelle descendre. Quand une roue prend du retard sur
           les autres, l&apos;alerte tombe. Vous intervenez avant que le
-          probleme se propage. C&apos;est la meme philosophie que pour le{" "}
+          problème se propage. C&apos;est la même philosophie que pour le{" "}
           <Link href="/codes/p0300">code P0300 de ratées d&apos;allumage</Link>
-          {" "}: detecter tot pour payer peu.
+          {" "}: détecter tôt pour payer peu.
         </p>
       </ArticleLayoutV2>
     </>

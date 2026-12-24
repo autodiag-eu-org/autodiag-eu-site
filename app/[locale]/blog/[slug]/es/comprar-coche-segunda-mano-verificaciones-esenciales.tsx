@@ -17,7 +17,7 @@ export function ArticleESComprarSegundaManoVerifs() {
       a: "Cruce tres fuentes: el libro de mantenimiento con fechas y kilometrajes, el historial ITV o equivalente, y el kilometraje real medido por el escaner OBD2 en ciertas centralitas (ABS, caja). Una diferencia de más de 5000&nbsp;km entre fuentes es una señal clara. Las manipulaciones mas grandes superan los 50000&nbsp;km.",
     },
     {
-      q: "&iquest;Debó pagar una precompra en un mecánico?",
+      q: "&iquest;Debo pagar una precompra en un mecánico?",
       a: "Para un coche de más de 10000&nbsp;EUR, si es buena idea, cuente 100 a 200&nbsp;EUR. Por debajo, un escaneo completo con la app mas una prueba atenta cubre el 85&nbsp;% de los casos. Si tiene una duda concreta (embrague, caja), pasar por un taller especialista de la marca sigue siendo tranquilizador.",
     },
     {

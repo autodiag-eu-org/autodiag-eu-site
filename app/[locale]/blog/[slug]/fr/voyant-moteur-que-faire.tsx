@@ -113,8 +113,8 @@ export function ArticleVoyantMoteurQueFaire() {
         <ul>
           <li>
             <Link href="/codes/p0420">P0420 — efficacité catalyseur</Link>{" "}
-            : tres frequent sur les voitures de plus de 8 ans, lie a la
-            sonde lambda ou au catalyseur lui-meme.
+            : très fréquent sur les voitures de plus de 8 ans, lie a la
+            sonde lambda ou au catalyseur lui-même.
           </li>
           <li>
             <Link href="/codes/p0171">P0171 — mélange pauvre</Link> :
@@ -123,7 +123,7 @@ export function ArticleVoyantMoteurQueFaire() {
           </li>
           <li>
             <Link href="/codes/p0300">P0300 — ratés d&apos;allumage</Link>{" "}
-            : bougies ou bobines usees dans la majorite des cas.
+            : bougies ou bobines usées dans la majorité des cas.
           </li>
           <li>
             <Link href="/codes/p0442">P0442 — petite fuite EVAP</Link> :

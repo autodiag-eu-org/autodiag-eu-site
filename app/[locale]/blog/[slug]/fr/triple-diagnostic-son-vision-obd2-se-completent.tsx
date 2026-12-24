@@ -49,11 +49,11 @@ export function ArticleTripleDiagnostic() {
 
         <h2>Couche 1 : l&apos;OBD2, la voix du calculateur</h2>
         <p>
-          Le calculateur moteur parle une langue normalisee depuis 2001 en
+          Le calculateur moteur parle une langue normalisée depuis 2001 en
           Europe. Via un petit dongle ELM327 BLE branche sous le volant,
-          n&apos;importe quel telephone peut lire les codes defauts stockes,
-          les valeurs PID en temps reel (regime, temperature, lambda, avance a
-          l&apos;allumage) et declencher des tests specifiques. C&apos;est
+          n&apos;importe quel téléphone peut lire les codes défauts stockes,
+          les valeurs PID en temps réel (régime, température, lambda, avance a
+          l&apos;allumage) et déclencher des tests spécifiques. C&apos;est
           rapide, c&apos;est chirurgical, et un code comme{" "}
           <Link href="/codes/p0420">P0420</Link> vous dit tout de suite que
           le catalyseur est en bout de course.
@@ -81,8 +81,8 @@ export function ArticleTripleDiagnostic() {
         </p>
         <p>
           Le scan sonore comble l&apos;angle mort de l&apos;OBD2 : il entend
-          l&apos;usure mecanique avant que le calculateur ne declenche le
-          moindre code. Pour le detail de la methode SVM, voir{" "}
+          l&apos;usure mécanique avant que le calculateur ne déclenche le
+          moindre code. Pour le détail de la méthode SVM, voir{" "}
           <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             comment fonctionne notre technologie SVM
           </Link>
@@ -130,12 +130,12 @@ export function ArticleTripleDiagnostic() {
         <h2>Une philosophie plutôt qu&apos;un gadget</h2>
         <p>
           Cette triple approche n&apos;est pas un argument marketing, c&apos;est
-          une necessite technique. Trop d&apos;applications se contentent de
+          une nécessite technique. Trop d&apos;applications se contentent de
           lire des codes OBD2 et de les traduire — c&apos;est utile mais
           incomplet. Trop d&apos;autres proposent des quiz audio sans vraie
-          intelligence derriere. Nous avons construit les trois couches en
-          parallele parce que c&apos;est la seule facon honnete de pretendre
-          diagnostiquer une voiture avec un telephone. Pour aller plus loin,
+          intelligence derrière. Nous avons construit les trois couches en
+          parallèle parce que c&apos;est la seule façon honnête de prétendre
+          diagnostiquer une voiture avec un téléphone. Pour aller plus loin,
           voir{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             les 11 pannes détectables par analyse sonore
