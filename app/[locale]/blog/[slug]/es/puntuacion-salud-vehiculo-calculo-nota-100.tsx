@@ -33,7 +33,7 @@ export function ArticleESPuntuacionSaludVehiculo() {
         locale="es"
         title="Puntuacion de salud del vehiculo: como calculamos su nota sobre 100"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Tecnologia"
       >

@@ -98,7 +98,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     );
   }
 
-  // Notify Reda (non-blocking, inlined fetch)
+  // Notify the admin (non-blocking, inlined fetch)
   const apiKey = process.env.RESEND_API_KEY;
   if (apiKey) {
     try {

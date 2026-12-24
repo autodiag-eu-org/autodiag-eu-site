@@ -33,7 +33,7 @@ export function ArticleDEESPLeuchte() {
         locale="de"
         title="ESP-Leuchte an: Ursachen, Diagnose und Reparaturkosten"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnose"
       >
@@ -114,9 +114,9 @@ export function ArticleDEESPLeuchte() {
           ein Geraet, das mit dem ABS-ESP-Modul auf dem Fahrwerks-CAN-Bus
           kommuniziert. Einmal der Code identifiziert, ist die Ursache
           fast immer klar. Siehe{" "}
-          <Link href="/de/blog/lire-codes-obd2-telephone">
+          
             wie man OBD2-Codes mit einem Smartphone liest
-          </Link>
+          
           .
         </p>
 
@@ -129,9 +129,9 @@ export function ArticleDEESPLeuchte() {
           durch Abrieb. Dritte Regel: Regelmaessige Sichtkontrolle der
           Kabelstraenge unter dem Fahrzeug erkennt Nagetiere und
           vorzeitige Scheuerstellen. Siehe{" "}
-          <Link href="/de/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          
             den visuellen Checkup in 5 Punkten
-          </Link>
+          
           .
         </p>
 
@@ -144,9 +144,9 @@ export function ArticleDEESPLeuchte() {
           Diagnose muss dann bei einem Spezialisten vertieft werden,
           besonders bei deutschen Autos, wo Sekundaercodes schwieriger
           zu interpretieren sind. Siehe auch{" "}
-          <Link href="/de/blog/voyant-huile-allume-rouler-ou-arreter">
+          
             Oelleuchte an: weiterfahren oder stoppen
-          </Link>
+          
           .
         </p>
       </ArticleLayoutV2>

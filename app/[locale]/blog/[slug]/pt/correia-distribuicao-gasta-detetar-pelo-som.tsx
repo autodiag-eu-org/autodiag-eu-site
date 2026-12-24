@@ -33,7 +33,7 @@ export function ArticlePTCorreiaDistribuicaoSom() {
         locale="pt"
         title="Correia de distribuicao gasta: deteta-la pelo som antes da rotura"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevencao"
       >

@@ -33,7 +33,7 @@ export function ArticleVoyantMoteurQueFaire() {
       locale="fr"
         title="Voyant moteur allume : que faire ?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Guide pratique"
       >
@@ -112,25 +112,25 @@ export function ArticleVoyantMoteurQueFaire() {
         </p>
         <ul>
           <li>
-            <Link href="/fr/codes/p0420">P0420 — efficacite catalyseur</Link>{" "}
+            <Link href="/codes/p0420">P0420 — efficacite catalyseur</Link>{" "}
             : tres frequent sur les voitures de plus de 8 ans, lie a la
             sonde lambda ou au catalyseur lui-meme.
           </li>
           <li>
-            <Link href="/fr/codes/p0171">P0171 — melange pauvre</Link> :
+            <Link href="/codes/p0171">P0171 — melange pauvre</Link> :
             souvent une prise d&apos;air au collecteur ou un capteur MAF
             encrasse.
           </li>
           <li>
-            <Link href="/fr/codes/p0300">P0300 — rates d&apos;allumage</Link>{" "}
+            <Link href="/codes/p0300">P0300 — rates d&apos;allumage</Link>{" "}
             : bougies ou bobines usees dans la majorite des cas.
           </li>
           <li>
-            <Link href="/fr/codes/p0442">P0442 — petite fuite EVAP</Link> :
+            <Link href="/codes/p0442">P0442 — petite fuite EVAP</Link> :
             souvent juste un bouchon de reservoir mal visse.
           </li>
           <li>
-            <Link href="/fr/codes/p0128">P0128 — thermostat</Link> : moteur
+            <Link href="/codes/p0128">P0128 — thermostat</Link> : moteur
             qui ne monte pas en temperature, thermostat bloque ouvert.
           </li>
         </ul>

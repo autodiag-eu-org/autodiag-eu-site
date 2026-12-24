@@ -33,7 +33,7 @@ export function ArticleGrincementFreins() {
         locale="fr"
         title="Grincement de freins : usure normale ou vrai danger ?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Securite"
       >
@@ -129,15 +129,15 @@ export function ArticleGrincementFreins() {
         <p>
           Cet article fait partie de notre serie dediee aux bruits
           d&apos;habitacle. Lisez aussi les{" "}
-          <Link href="/fr/blog/7-bruits-habitacle-jamais-ignorer">
+          <Link href="/blog/7-bruits-habitacle-jamais-ignorer">
             7 bruits a ne jamais ignorer
           </Link>
           {" "}et la{" "}
-          <Link href="/fr/blog/controle-preventif-son-eviter-facture-cascade">
+          <Link href="/blog/controle-preventif-son-eviter-facture-cascade">
             methode de scan preventif avant le CT
           </Link>
           . Cote moteur, si un code{" "}
-          <Link href="/fr/codes/p0171">P0171</Link>{" "}
+          <Link href="/codes/p0171">P0171</Link>{" "}
           apparait en meme temps que le grincement, pensez a verifier
           l&apos;assistance de frein : un probleme de depression peut
           fausser l&apos;appui et user prematurement un cote.

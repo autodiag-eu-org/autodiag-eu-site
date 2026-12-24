@@ -146,10 +146,6 @@ export function buildOrganizationSchema(locale: string): OrganizationSchema {
       addressCountry: 'CH',
     },
     email: 'info@autodiag-eu.com',
-    founder: {
-      '@type': 'Person',
-      name: 'Reda Kaouani',
-    },
     sameAs: APP_PUBLISHED ? [PLAY_STORE_URL] : [],
   };
 }

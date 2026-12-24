@@ -6,7 +6,7 @@ export function ArticlePTCodigosErroOBD2() {
       locale="pt"
       title="Como ler um codigo de erro OBD2 &mdash; guia completo"
       date="2026-03-15"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Tutorial"
     >

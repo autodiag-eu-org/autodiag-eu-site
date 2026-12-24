@@ -33,7 +33,7 @@ export function ArticleESOBD2NoBasta2026() {
         locale="es"
         title="Por que un escaner OBD2 solo ya no basta en 2026"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Estrategia"
       >

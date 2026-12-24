@@ -33,7 +33,7 @@ export function ArticleRoulementRoue() {
         locale="fr"
         title="Bruit de roulement de roue : detecter l&apos;usure avant le CT"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevention"
       >
@@ -128,15 +128,15 @@ export function ArticleRoulementRoue() {
         <h2>Pour aller plus loin</h2>
         <p>
           Lisez aussi{" "}
-          <Link href="/fr/blog/controle-preventif-son-eviter-facture-cascade">
+          <Link href="/blog/controle-preventif-son-eviter-facture-cascade">
             le scan preventif avant le CT
           </Link>{" "}
           et{" "}
-          <Link href="/fr/blog/usure-invisible-composant-fatigue-endommage-autre">
+          <Link href="/blog/usure-invisible-composant-fatigue-endommage-autre">
             comment une piece fatiguee en endommage d&apos;autres
           </Link>
           . Si un code{" "}
-          <Link href="/fr/codes/p0011">P0011</Link>{" "}
+          <Link href="/codes/p0011">P0011</Link>{" "}
           ou un probleme d&apos;ABS apparait en meme temps, c&apos;est
           possiblement le capteur de vitesse de roue perturbe par le jeu
           du roulement. L&apos;OBD2 seul ne dira pas laquelle des deux

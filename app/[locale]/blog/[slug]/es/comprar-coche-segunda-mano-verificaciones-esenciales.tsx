@@ -33,7 +33,7 @@ export function ArticleESComprarSegundaManoVerifs() {
         locale="es"
         title="Comprar coche de segunda mano: las verificaciones esenciales en 2026"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Compra segunda mano"
       >

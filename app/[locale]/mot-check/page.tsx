@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { generatePageMetadata } from "@/lib/seo";
 import SchemaMarkup from "@/components/shared/SchemaMarkup";
 import MOTChecklist from "@/components/tools/MOTChecklist";
+import { lp } from '@/lib/links';
 
 interface MOTPageProps {
   params: Promise<{ locale: string }>;
@@ -25,7 +26,7 @@ export default async function MOTCheckPage({ params }: MOTPageProps) {
   const { locale } = await params;
 
   if (locale !== "en") {
-    redirect(`/${locale}/controle-technique`);
+    redirect(lp(locale, `/controle-technique`));
   }
 
   const faqSchema = {

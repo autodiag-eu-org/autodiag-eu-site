@@ -33,7 +33,7 @@ export function ArticlePTComoFuncionaSVM() {
         locale="pt"
         title="Como funciona o nosso SVM: a tecnologia por tras do Scan Sonoro"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Tecnologia"
       >

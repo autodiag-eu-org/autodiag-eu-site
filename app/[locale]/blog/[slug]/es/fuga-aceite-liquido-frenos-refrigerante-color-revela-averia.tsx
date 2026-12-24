@@ -33,7 +33,7 @@ export function ArticleESFugaColorRevela() {
         locale="es"
         title="Fuga de aceite, liquido de frenos o refrigerante: el color revela la averia"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico visual"
       >
@@ -102,9 +102,9 @@ export function ArticleESFugaColorRevela() {
           patina, cambios lentos, tirones. Coste: junta de caja 300 a
           600&nbsp;EUR, cambio de aceite 150 a 250&nbsp;EUR, caja
           completa 2500 a 4500&nbsp;EUR. Ver tambien como el{" "}
-          <Link href="/es/blog/autodiag-vs-taller-ahorros">
+          
             diagnostico autonomo se compara al taller
-          </Link>
+          
           .
         </p>
 

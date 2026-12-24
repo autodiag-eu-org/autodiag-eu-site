@@ -33,7 +33,7 @@ export function ArticleOBD2AloneNotEnough() {
         locale="en"
         title="Why an OBD2 scanner alone is not enough in 2026"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Strategy"
       >

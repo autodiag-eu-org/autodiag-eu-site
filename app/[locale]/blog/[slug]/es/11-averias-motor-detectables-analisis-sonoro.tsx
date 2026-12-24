@@ -33,7 +33,7 @@ export function ArticleES11AveriasSonoras() {
         locale="es"
         title="11 averias de motor detectables por analisis sonoro IA"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico"
       >

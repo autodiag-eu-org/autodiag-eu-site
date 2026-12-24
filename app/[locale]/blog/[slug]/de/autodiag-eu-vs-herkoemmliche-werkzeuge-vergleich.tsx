@@ -33,7 +33,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
         locale="de"
         title="AutoDiag EU gegen herkoemmliche Werkzeuge: ehrlicher Vergleich"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Vergleich"
       >

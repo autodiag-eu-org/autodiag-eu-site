@@ -6,7 +6,7 @@ export function ArticlePT5RuidosMotor() {
       locale="pt"
       title="Os 5 ruidos do motor que nao deve ignorar"
       date="2026-03-05"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={7}
       category="Diagnostico"
     >

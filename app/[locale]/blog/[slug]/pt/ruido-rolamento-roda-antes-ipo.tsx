@@ -33,7 +33,7 @@ export function ArticlePTRolamentoRoda() {
         locale="pt"
         title="Ruido de rolamento de roda: detetar o desgaste antes da IPO"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevencao"
       >

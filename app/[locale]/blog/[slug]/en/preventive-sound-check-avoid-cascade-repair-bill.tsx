@@ -33,7 +33,7 @@ export function ArticlePreventiveSoundCheck() {
         locale="en"
         title="Preventive sound check: avoiding the cascade repair bill before the MOT"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevention"
       >

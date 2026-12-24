@@ -33,7 +33,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
         locale="en"
         title="Preventive diagnostics: how to save thousands of pounds per year"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Savings"
       >

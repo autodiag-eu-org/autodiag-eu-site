@@ -33,7 +33,7 @@ export function ArticlePTVisaoIAFugasSobCarro() {
         locale="pt"
         title="Visao IA: detetar fugas sob o seu carro com um telemovel"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Visao IA"
       >
@@ -115,9 +115,9 @@ export function ArticlePTVisaoIAFugasSobCarro() {
           elevador. Nao deteta fugas internas que nao saem ao chao,
           como uma junta de cabeca que manda refrigerante para o oleo.
           Para esses casos, o{" "}
-          <Link href="/pt/blog/o-seu-motor-fala-detecao-avarias-pelo-som">
+          
             Scan Sonoro motor
-          </Link>{" "}
+          {" "}
           toma o testemunho.
         </p>
 

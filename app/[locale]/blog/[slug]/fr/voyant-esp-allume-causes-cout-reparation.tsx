@@ -33,7 +33,7 @@ export function ArticleVoyantESPAllume() {
         locale="fr"
         title="Voyant ESP allume : causes, diagnostic et cout de reparation"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
@@ -114,7 +114,7 @@ export function ArticleVoyantESPAllume() {
           public. Il faut un outil qui dialogue avec le module ABS ESP
           sur le CAN bus chassis. Une fois le code identifie, la cause
           est presque toujours claire. Voir{" "}
-          <Link href="/fr/blog/lire-codes-obd2-telephone">
+          <Link href="/blog/lire-codes-obd2-telephone">
             comment lire les codes OBD2 avec un telephone
           </Link>
           .
@@ -129,7 +129,7 @@ export function ArticleVoyantESPAllume() {
           capteurs par limaille. Troisieme regle : un controle visuel
           regulier des faisceaux sous le vehicule detecte les rongeurs et
           les frottements prematures. Voir{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             le checkup visuel en 5 points
           </Link>
           .
@@ -144,7 +144,7 @@ export function ArticleVoyantESPAllume() {
           diagnostic doit alors etre pousse chez un specialiste,
           notamment sur voitures allemandes ou les codes secondaires sont
           plus difficiles a interpreter. Voir aussi{" "}
-          <Link href="/fr/blog/voyant-huile-allume-rouler-ou-arreter">
+          <Link href="/blog/voyant-huile-allume-rouler-ou-arreter">
             voyant huile allume : rouler ou s&apos;arreter
           </Link>
           .

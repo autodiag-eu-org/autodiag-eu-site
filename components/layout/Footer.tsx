@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getTranslations, getLocale } from 'next-intl/server';
+import { lp } from '@/lib/links';
 
 const LANG_OPTIONS = [
   { code: "fr", label: "Francais", flag: "\uD83C\uDDEB\uD83C\uDDF7", hrefLang: "fr" },
@@ -37,7 +38,7 @@ export default async function Footer() {
           {/* Column 1: Logo + tagline */}
           <div>
             <Link
-              href={`/${locale}`}
+              href={lp(locale, `/`)}
               className="text-xl font-bold"
               aria-label="AutoDiag EU"
             >
@@ -52,7 +53,7 @@ export default async function Footer() {
             <ul className="space-y-3" aria-label={locale === 'en' ? 'Legal links' : 'Liens juridiques'}>
               <li>
                 <Link
-                  href={`/${locale}/mentions-legales`}
+                  href={lp(locale, `/mentions-legales`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('legalNotice')}
@@ -60,7 +61,7 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
-                  href={`/${locale}/confidentialite`}
+                  href={lp(locale, `/confidentialite`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('privacy')}
@@ -68,7 +69,7 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
-                  href={`/${locale}/cgv`}
+                  href={lp(locale, `/cgv`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('terms')}
@@ -82,7 +83,7 @@ export default async function Footer() {
             <ul className="space-y-3" aria-label={locale === 'en' ? 'Site links' : 'Liens du site'}>
               <li>
                 <Link
-                  href={`/${locale}/blog`}
+                  href={lp(locale, `/blog`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('blog')}
@@ -90,7 +91,7 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
-                  href={`/${locale}/a-propos`}
+                  href={lp(locale, `/a-propos`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('about')}
@@ -98,7 +99,7 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
-                  href={`/${locale}/contact`}
+                  href={lp(locale, `/contact`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('contact')}
@@ -106,7 +107,7 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
-                  href={`/${locale}/compatibilite`}
+                  href={lp(locale, `/compatibilite`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('compatibility')}
@@ -114,7 +115,7 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
-                  href={`/${locale}/garages`}
+                  href={lp(locale, `/garages`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('garages')}
@@ -122,7 +123,7 @@ export default async function Footer() {
               </li>
               <li>
                 <Link
-                  href={`/${locale}/comparaison`}
+                  href={lp(locale, `/comparaison`)}
                   className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                 >
                   {t('comparison')}
@@ -140,7 +141,7 @@ export default async function Footer() {
               {TOP_DTC_CODES.map((code) => (
                 <li key={code}>
                   <Link
-                    href={`/${locale}/codes/${code}`}
+                    href={lp(locale, `/codes/${code}`)}
                     className="text-sm text-secondary transition-colors duration-200 hover:text-white"
                   >
                     {code.toUpperCase()}

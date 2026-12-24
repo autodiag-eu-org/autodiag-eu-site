@@ -22,7 +22,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Seuils opacimetrie, FAP, AdBlue, fuites echappement : checklist complete en 14 jours pour eviter la contre-visite diesel en 2026. Couts reparation inclus.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Guide pratique",
     locale: "fr",
@@ -33,7 +33,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Top 10 des pannes a 4 chiffres : turbo, FAP, DSG, EGR, distribution, catalyseur, joint culasse, batterie HV, ABS, clim. Fourchettes de prix et prevention.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Couts reparation",
     locale: "fr",
@@ -44,7 +44,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Checklist complete : historique VIN, inspection visuelle, scan OBD2, scan sonore, essai routier. 30 minutes qui evitent 80% des mauvaises affaires.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Achat occasion",
     locale: "fr",
@@ -55,7 +55,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Capteur vitesse roue, angle volant, lacet, contacteur stop, bloc hydraulique : les 5 causes d'un voyant ESP avec fourchettes de prix et codes OBD2.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "fr",
@@ -66,7 +66,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Voyant rouge = arret immediat, voyant orange = rappel vidange. La regle qui sauve les moteurs. Procedure d'urgence en 5 etapes et causes typiques detaillees.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "fr",
@@ -77,7 +77,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Fuel trims, MAF, lambda, injecteurs, EGR, FAP, style de conduite : checklist complete pour identifier la cause d'une surconsommation en moins d'une heure.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "fr",
@@ -88,7 +88,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Catalyseur bouche vs inefficace, test de contre-pression, causes amont, nettoyage ou remplacement : guide complet pour distinguer et resoudre.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "fr",
@@ -99,7 +99,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Demarrage lent, Start/Stop HS, horloge qui saute, tension basse : 5 signes avant-coureurs et la methode pour tester votre batterie avec un simple multimetre.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "fr",
@@ -110,7 +110,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Le scan sonore entend ce que l'OBD2 ignore, la Vision IA voit ce que le son rate, le code defaut confirme ce que les deux autres suspectent. Trois sources, une verite.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Technologie",
     locale: "fr",
@@ -121,7 +121,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "35 a 45% des pannes mecaniques modernes ne declenchent aucun code defaut. Roulements, suspension, fuites turbo : tout ce que le calculateur ne voit pas.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Strategie",
     locale: "fr",
@@ -132,7 +132,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Microphone, camera, accelerometre, GPS : six capteurs que votre smartphone possede deja et qui, avec les bons algorithmes, remplacent un outil de diagnostic professionnel.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Technologie",
     locale: "fr",
@@ -143,7 +143,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Torque Pro, Car Scanner, EOBD Facile, Bosch KTS, Launch X431 : ce que chacun fait bien et ce que seul AutoDiag EU propose (scan sonore SVM et Vision IA).",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Comparaison",
     locale: "fr",
@@ -154,7 +154,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "100 points au depart, penalites pondereees par confiance et gravite, fusion OBD2 plus son plus vision, historisation dans le temps. Transparence totale sur l'algorithme.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Technologie",
     locale: "fr",
@@ -165,7 +165,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "5 cas reels chiffres : lambda, distribution, turbo, amortisseurs, injecteurs. Bilan annuel concret : 760 euros depenses, 3650 euros economises, marge 2890 euros.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Economies",
     locale: "fr",
@@ -176,7 +176,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Photographiez une tache au sol, la Vision IA identifie le liquide (huile, coolant, frein, ATF), mesure la gravite et vous dit si vous pouvez rouler ou non.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Vision IA",
     locale: "fr",
@@ -187,7 +187,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Usure centrale, epaules, cupping, carrossage : 5 motifs d'usure et leur cause mecanique. La Vision IA mesure la profondeur residuelle via photo.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic visuel",
     locale: "fr",
@@ -198,7 +198,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "OCR plaque en 2 secondes : marque, modele, annee, carburant, Euro. Parfait pour verifier une annonce d'occasion avant de se deplacer.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Achat occasion",
     locale: "fr",
@@ -209,7 +209,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "4 niveaux de rouille classes par l'IA : superficielle, active, perforation imminente, structurelle. Anticiper le CT 6 mois avant, economie jusqu'a 1200 euros.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Prevention",
     locale: "fr",
@@ -220,7 +220,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Routine mensuelle de 5 minutes : sol, pneus, plaquettes, sous le capot, eclairage. La Vision IA guide chaque cliche et genere un rapport complet.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Prevention",
     locale: "fr",
@@ -231,7 +231,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Catalogue chromatique complet des liquides auto : huile brune, coolant vert/rose/orange, frein transparent, ATF rouge. Chaque couleur, chaque panne.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic visuel",
     locale: "fr",
@@ -242,7 +242,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "OCR VIN 17 caracteres : constructeur, annee, motorisation, historique kilometrique, rappels constructeur, entretien. Detecter un compteur trafique en 3 secondes.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Achat occasion",
     locale: "fr",
@@ -253,7 +253,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Mesure d'epaisseur de plaquette a travers les rayons, detection de disque scored, bleuissement et vitrification. Anticiper le changement pour 300 a 600 euros economises.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Vision IA",
     locale: "fr",
@@ -264,7 +264,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Grincement, claquement, grondement, sifflement : 7 bruits d'habitacle et ce qu'ils annoncent. Le SVM 7 classes 75.05% detecte ce que votre oreille ne percoit plus.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Scan sonore habitacle",
     locale: "fr",
@@ -275,7 +275,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Temoin d'usure, vitrification, corrosion, etrier colle : 4 causes de grincement de frein. Comment le Scan Sonore les distingue et coupe l'effet cascade disque-etrier.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Securite",
     locale: "fr",
@@ -286,7 +286,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Claquement, rebond, grincement : l'IA separe les 3 familles de bruits de suspension. Detection precoce d'amortisseur pour eviter la cascade pneu-geometrie-cremaillere.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "fr",
@@ -297,7 +297,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Cardan a basse vitesse, rotule sur bosse, cremaillere en ligne droite : identifier l'origine d'un claquement de direction avec le scan sonore habitacle.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Securite",
     locale: "fr",
@@ -308,7 +308,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Grondement qui monte avec la vitesse, modulation en virage : les signes d'un roulement fatigue. Protocole de scan et detection preventive deux semaines avant le controle technique.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Prevention",
     locale: "fr",
@@ -319,7 +319,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Filtre habitacle, roulement de soufflante, embrayage compresseur clim : 4 causes de sifflement de ventilation. Detection precoce et economie jusqu'a 900 euros.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Scan sonore habitacle",
     locale: "fr",
@@ -330,7 +330,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Effet cascade mecanique explique : support moteur qui fissure le collecteur, amortisseur qui tue la cremaillere. Comment le scan sonore coupe la chaine a la racine.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Prevention",
     locale: "fr",
@@ -341,7 +341,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Protocole complet de scan sonore deux semaines avant le CT, TUV, MOT, ITV ou IPO. 5 enregistrements cibles, grille d'interpretation et economie moyenne de 150 euros par cycle.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Prevention",
     locale: "fr",
@@ -352,7 +352,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Comment l'IA AutoDiag EU decode les sons de votre moteur. SVM 91.3%, 56 caracteristiques, 11 classes de pannes, pipeline en 7 couches explique simplement.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Scan sonore",
     locale: "fr",
@@ -363,7 +363,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Liste complete des 11 classes de pannes detectees par scan sonore AutoDiag EU. Signatures, risques, couts de reparation et retour sur investissement preventif.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "fr",
@@ -374,7 +374,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Pourquoi un micro de smartphone capte bien plus que votre oreille. Ultrasons, infrasons, harmoniques subtiles : l'IA voit ce que vous n'entendez pas.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Technologie",
     locale: "fr",
@@ -385,7 +385,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Les trois familles de claquement moteur : knock, piston slap, rod knock. Signatures spectrales, risques et comment l'IA les distingue avec 91.3% de precision.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "fr",
@@ -396,7 +396,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "70% des casses moteur donnent des signes detectables trois mois avant. Methode complete pour mettre en place un suivi sonore mensuel et eviter les grosses factures.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Prevention",
     locale: "fr",
@@ -407,7 +407,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Pourquoi une distribution qui casse coute 2000 a 8000 euros et comment le scan sonore detecte les signes d'usure avant la casse. Les 3 phases de degradation.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Prevention",
     locale: "fr",
@@ -418,7 +418,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Coussinets de bielle, vilebrequin, arbre a cames : signatures spectrales et detection precoce. La difference entre 500 et 5000 euros de reparation.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "fr",
@@ -429,7 +429,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Comment distinguer un sifflement turbo normal d'un signe de panne. Les 4 causes anormales, signatures spectrales et cout de detection precoce vs tardive.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Diagnostic",
     locale: "fr",
@@ -440,7 +440,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Plongee technique dans le pipeline AutoDiag EU : 7 couches, 56 caracteristiques, SVM kernel RBF, 91.3% de precision. Pourquoi un SVM et pas un reseau de neurones.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Technologie",
     locale: "fr",
@@ -451,7 +451,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Signatures spectrales opposees, pannes specifiques, codes OBD2 differents : comment l'IA adapte son analyse selon le type de carburant de votre moteur.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "fr",
@@ -462,7 +462,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Grille de prix reelle 2026 pour la reparation d'un code P0420 : sonde lambda, catalyseur adaptable, constructeur, main d'oeuvre et pieges a eviter.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Couts reparation",
     locale: "fr",
@@ -473,7 +473,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tutoriel complet pour lire les codes defaut OBD2 de votre voiture avec un smartphone et un dongle ELM327 a 25 euros. Etape par etape.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Tutoriel",
     locale: "fr",
@@ -484,7 +484,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Top 10 des codes defaut OBD2 rencontres en Europe : P0420, P0171, P0300 et 7 autres. Causes, couts de reparation et solutions concretes.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Codes defaut",
     locale: "fr",
@@ -495,7 +495,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Checklist 2026 pour reussir votre controle technique du premier coup : pre-diagnostic OBD, emissions diesel, freinage, eclairage et contre-visites.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Controle technique",
     locale: "fr",
@@ -506,7 +506,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Guide complet pour reagir face a un voyant moteur allume : couleurs, codes defaut, reflexes immediats et cas ou aller au garage.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Guide pratique",
     locale: "fr",
@@ -517,7 +517,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Apprenez a lire et comprendre les codes defaut OBD2 de votre voiture. P, C, B, U : on vous explique tout simplement.",
     date: "2026-03-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Tutoriel",
     locale: "fr",
@@ -528,7 +528,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Checklist complete pour preparer votre CT, TUV ou MFK. Eclairage, freinage, emissions, pneus et plus encore.",
     date: "2026-03-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Guide pratique",
     locale: "fr",
@@ -539,7 +539,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Cliquetis, grondement, sifflement, claquement, grincement : decouvrez ce que chaque bruit moteur signifie et quand agir.",
     date: "2026-03-05",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 7,
     category: "Diagnostic",
     locale: "fr",
@@ -550,7 +550,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "L'OBD2 explique simplement : histoire, fonctionnement, protocoles, dongles ELM327 et ce que vous pouvez faire avec.",
     date: "2026-02-28",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 6,
     category: "Tutoriel",
     locale: "fr",
@@ -561,7 +561,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Comparaison detaillee des couts de diagnostic automobile entre AutoDiag EU et les garages en France, Allemagne et Suisse.",
     date: "2026-02-20",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Economies",
     locale: "fr",
@@ -573,7 +573,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Emissions, DPF, EGR, AdBlue: the checklist to pass your diesel MOT first time in 2026. Real costs and OBD2 pre-checks at home.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Practical Guide",
     locale: "en",
@@ -584,7 +584,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "The top 10 ruinous faults of 2026, their early warning signs, and how preventive diagnostics catch 80% of them before the invoice explodes.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Repair Costs",
     locale: "en",
@@ -595,7 +595,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "The full 30-minute inspection checklist before handing over cash. OBD2, sound scan, paperwork, bodywork, tyres and test drive.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Used Car Buying",
     locale: "en",
@@ -606,7 +606,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Wheel speed, yaw, steering angle, hydraulic block: the 5 causes of an ESP warning light and real 2026 repair cost bands.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "en",
@@ -617,7 +617,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Red vs amber: the only warning light where colour decides between a 80 GBP service and a 6000 GBP rebuild. The 5-step emergency procedure.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "en",
@@ -628,7 +628,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Fuel trims, MAF, lambda, EGR, tyres, driving style: the complete OBD2 method to find overconsumption in under an hour.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "en",
@@ -639,7 +639,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Back-pressure measurement, root causes, cleaning attempts and replacement cost. How to tell a clogged cat from a dead cat and fix the real problem.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "en",
@@ -650,7 +650,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Slow crank, dim lights, erratic electronics: the 8 weak-battery signals plus simple multimeter tests to anticipate failure before it happens.",
     date: "2026-04-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "en",
@@ -661,7 +661,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Sound scanning hears what OBD2 ignores, Vision AI sees what sound misses, fault codes confirm what the other two suspect. Three sources, one truth.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Technology",
     locale: "en",
@@ -672,7 +672,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "35 to 45% of modern mechanical faults never trigger a DTC. Bearings, suspension, turbo leaks: everything the ECU does not see.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Strategy",
     locale: "en",
@@ -683,7 +683,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Microphone, camera, accelerometer, GPS: six sensors your smartphone already has and which, with the right algorithms, replace a professional diagnostic tool.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Technology",
     locale: "en",
@@ -694,7 +694,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Torque Pro, Car Scanner, EOBD Facile, Bosch KTS, Launch X431: what each does well and what only AutoDiag EU offers (SVM sound scanning and Vision AI).",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Comparison",
     locale: "en",
@@ -705,7 +705,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Start at 100, confidence-weighted penalties, OBD2 plus sound plus vision fusion, timeline archived. Full transparency on the algorithm.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Technology",
     locale: "en",
@@ -716,7 +716,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "5 priced real cases: lambda, timing, turbo, shocks, injectors. Concrete yearly ledger: 650 GBP spent, 3220 GBP saved, net margin 2570 GBP.",
     date: "2026-04-14",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Savings",
     locale: "en",
@@ -727,7 +727,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Photograph a stain on the ground, Vision AI identifies the fluid (oil, coolant, brake, ATF), grades severity and tells you whether it is safe to drive.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Vision AI",
     locale: "en",
@@ -738,7 +738,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Centre, shoulder, cupping, camber: 5 wear patterns and their mechanical root cause. Vision AI measures residual depth from a single photo.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Visual Diagnostic",
     locale: "en",
@@ -749,7 +749,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Plate OCR in 2 seconds: make, model, year, fuel, Euro standard. Perfect for vetting a used-car advert before you even drive there.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Used Car Buying",
     locale: "en",
@@ -760,7 +760,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "4 rust levels graded by AI: surface, active, imminent perforation, structural. Anticipate the MOT 6 months ahead and save up to 1000 GBP.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Prevention",
     locale: "en",
@@ -771,7 +771,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "A 5-minute monthly routine: ground, tyres, pads, under the bonnet, lights. Vision AI guides every shot and generates a single report.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Prevention",
     locale: "en",
@@ -782,7 +782,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Complete colour catalogue of car fluids: brown oil, green/pink/orange coolant, clear brake, red ATF. Each colour, each fault.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Visual Diagnostic",
     locale: "en",
@@ -793,7 +793,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "17-character VIN OCR: maker, year, engine, mileage history, manufacturer recalls, service. Spot a clocked odometer in 3 seconds.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Used Car Buying",
     locale: "en",
@@ -804,7 +804,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Pad thickness measurement through the spokes, detection of scored discs, blueing and glazing. Plan the change and save 250 to 500 GBP.",
     date: "2026-04-13",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Vision AI",
     locale: "en",
@@ -815,7 +815,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Squeal, clunk, drone, whistle: 7 cabin noises and what each one predicts. The 7-class SVM at 75.05% catches what your ear no longer notices.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Cabin Sound Scan",
     locale: "en",
@@ -826,7 +826,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Wear indicator, glazing, corrosion, sticky caliper: 4 causes of brake squeal. How Cabin Sound Scan separates them and stops the disc-caliper cascade.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Safety",
     locale: "en",
@@ -837,7 +837,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Knock, rebound, creak: AI separates the 3 families of suspension noise. Early shock detection to stop the tyre-alignment-rack cascade.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "en",
@@ -848,7 +848,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "CV at low speed, ball joint over bumps, rack in a straight line: pinpointing the source of a steering clunk with cabin sound scan.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Safety",
     locale: "en",
@@ -859,7 +859,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Drone that rises with speed, side-load modulation: the signs of a tired bearing. Scan protocol and preventive detection two weeks before your MOT.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Prevention",
     locale: "en",
@@ -870,7 +870,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Cabin filter, blower bearing, AC compressor clutch: 4 causes of HVAC whistling. Early catch and savings up to 800 pounds.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Cabin Sound Scan",
     locale: "en",
@@ -881,7 +881,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "The mechanical cascade effect explained: engine mount that cracks the manifold, shock that kills the rack. How sound scan cuts the chain at the root.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Prevention",
     locale: "en",
@@ -892,7 +892,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Complete sound scan protocol two weeks before MOT, CT, TUV, ITV or IPO. 5 targeted recordings, interpretation grid and average 120-pound savings per cycle.",
     date: "2026-04-12",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Prevention",
     locale: "en",
@@ -903,7 +903,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "How AutoDiag EU's AI decodes the sounds your engine makes. 91.3% SVM accuracy, 56 features, 11 fault classes and a 7-layer pipeline explained simply.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Sound Scan",
     locale: "en",
@@ -914,7 +914,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Complete list of the 11 fault classes detected by AutoDiag EU sound scan. Signatures, risks, repair costs and early-detection ROI.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Diagnostic",
     locale: "en",
@@ -925,7 +925,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Why a smartphone mic captures far more than your ear. Ultrasounds, infrasounds, subtle harmonics: AI sees what you cannot hear.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Technology",
     locale: "en",
@@ -936,7 +936,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "The three families of engine knock: combustion knock, piston slap, rod knock. Spectral signatures, risks and how AI distinguishes them with 91.3% precision.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "en",
@@ -947,7 +947,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "70% of engine failures show detectable signs three months before. Full method for monthly sound monitoring to avoid the expensive bills.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Prevention",
     locale: "en",
@@ -958,7 +958,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Why a snapped timing belt costs GBP 1700-6500 and how sound scan detects wear before failure. The 3 detectable degradation phases explained.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Prevention",
     locale: "en",
@@ -969,7 +969,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Rod, main and cam bearings: spectral signatures and early detection. The difference between a GBP 500 and a GBP 5000 repair.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "en",
@@ -980,7 +980,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "How to tell a normal turbo whistle from a fault sign. The 4 abnormal causes, spectral fingerprints and early vs late detection cost.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Diagnostic",
     locale: "en",
@@ -991,7 +991,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Deep technical dive into the AutoDiag EU pipeline: 7 layers, 56 features, RBF-kernel SVM, 91.3% accuracy. Why an SVM and not a deep neural network.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Technology",
     locale: "en",
@@ -1002,7 +1002,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Opposite spectral signatures, specific faults, different OBD2 codes: how the AI adapts its analysis to the fuel type of your engine.",
     date: "2026-04-11",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Diagnostic",
     locale: "en",
@@ -1013,7 +1013,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Real 2026 UK price grid for a P0420 repair: lambda sensor, aftermarket catalyst, OEM, labour and traps to avoid when quoted.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Repair Costs",
     locale: "en",
@@ -1024,7 +1024,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Complete tutorial to read OBD2 fault codes with a smartphone and a GBP 22 ELM327 Bluetooth adapter. Step by step, no technical skill needed.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Tutorial",
     locale: "en",
@@ -1035,7 +1035,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "The top 10 OBD2 fault codes seen on European cars: P0420, P0171, P0300 and 7 more. Causes, repair costs and concrete solutions.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Fault Codes",
     locale: "en",
@@ -1046,7 +1046,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Step-by-step 2026 MOT preparation guide: OBD pre-scan, diesel emissions, brakes, lighting and how to avoid costly retests.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "MOT Guide",
     locale: "en",
@@ -1057,7 +1057,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Step-by-step guide to reacting to a check engine light: colours, fault codes, immediate checks, and when to visit a garage.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Practical Guide",
     locale: "en",
@@ -1068,7 +1068,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "The most common reasons cars fail their MOT in the UK, based on real DVSA statistics. Repair costs, prevention tips, and how AutoDiag EU helps.",
     date: "2026-04-01",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 12,
     category: "MOT Guide",
     locale: "en",
@@ -1079,7 +1079,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "A week-by-week MOT preparation guide with a complete checklist. Everything the tester checks and how to get it right first time.",
     date: "2026-03-28",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "MOT Guide",
     locale: "en",
@@ -1090,7 +1090,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Comparing Torque Pro, Car Scanner, Carly, OBDeleven, and AutoDiag EU. Honest pros and cons for UK drivers in 2026.",
     date: "2026-03-20",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Comparison",
     locale: "en",
@@ -1101,7 +1101,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "What OBD2 fault codes mean, how they are structured, where to find your OBD2 port, and how to read them yourself. Includes MOT relevance.",
     date: "2026-03-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Tutorial",
     locale: "en",
@@ -1112,7 +1112,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "An honest cost comparison between using AutoDiag EU and visiting a garage for diagnostics. Annual savings breakdown in GBP.",
     date: "2026-03-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Savings",
     locale: "en",
@@ -1124,7 +1124,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Schritt-fuer-Schritt Anleitung bei leuchtender Motorkontrollleuchte: Farben, Fehlercodes, Sofortmassnahmen und wann Sie in die Werkstatt muessen.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Ratgeber",
     locale: "de",
@@ -1135,7 +1135,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Checkliste 2026 fuer die Hauptuntersuchung: OBD-Vordiagnose, Abgasuntersuchung, Bremsen, Beleuchtung und wie Sie teure Nachpruefungen vermeiden.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "TUeV-Ratgeber",
     locale: "de",
@@ -1146,7 +1146,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Top 10 OBD2-Fehlercodes auf europaeischen Fahrzeugen: P0420, P0171, P0300 und 7 weitere. Ursachen, Reparaturkosten und konkrete Loesungen.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Fehlercodes",
     locale: "de",
@@ -1157,7 +1157,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Vollstaendige Anleitung zum Auslesen von OBD2-Fehlercodes mit einem Smartphone und einem ELM327-Bluetooth-Adapter fuer 25 Euro. Schritt fuer Schritt.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Anleitung",
     locale: "de",
@@ -1168,7 +1168,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Echte Preistabelle 2026 fuer eine P0420-Reparatur in Deutschland: Lambdasonde, Nachruest-Katalysator, Original, Arbeitszeit und Fallen beim Kostenvoranschlag.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Reparaturkosten",
     locale: "de",
@@ -1179,7 +1179,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Lernen Sie, OBD2-Fehlercodes Ihres Autos zu lesen und zu verstehen. P, C, B, U: Wir erklaren alles einfach und verstandlich.",
     date: "2026-03-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Anleitung",
     locale: "de",
@@ -1190,7 +1190,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Vollstandige Checkliste zur Vorbereitung auf die Hauptuntersuchung (HU/TUV). Beleuchtung, Bremsen, Abgase, Reifen und mehr.",
     date: "2026-03-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Ratgeber",
     locale: "de",
@@ -1201,7 +1201,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Klappern, Brummen, Pfeifen, Klopfen, Schleifen: Erfahren Sie, was jedes Motorgerausch bedeutet und wann Sie handeln mussen.",
     date: "2026-03-05",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 7,
     category: "Diagnose",
     locale: "de",
@@ -1212,7 +1212,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "OBD2 einfach erklart: Geschichte, Funktionsweise, Protokolle, ELM327-Dongles und was Sie damit machen konnen.",
     date: "2026-02-28",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 6,
     category: "Anleitung",
     locale: "de",
@@ -1223,7 +1223,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Detaillierter Kostenvergleich zwischen AutoDiag EU und Werkstattdiagnose in Deutschland, Frankreich und der Schweiz.",
     date: "2026-02-20",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Ersparnisse",
     locale: "de",
@@ -1235,7 +1235,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Guia paso a paso ante el testigo del motor encendido: colores, codigos de averia, reflejos inmediatos y cuando ir al taller.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Guia practica",
     locale: "es",
@@ -1246,7 +1246,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Checklist 2026 para pasar la ITV a la primera: pre-diagnostico OBD, emisiones diesel, frenado, iluminacion y contra-inspecciones.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Guia ITV",
     locale: "es",
@@ -1257,7 +1257,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Top 10 de codigos de averia OBD2 en coches europeos: P0420, P0171, P0300 y 7 mas. Causas, costes de reparacion y soluciones concretas.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Codigos averia",
     locale: "es",
@@ -1268,7 +1268,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tutorial completo para leer los codigos de averia OBD2 de tu coche con un smartphone y un adaptador ELM327 de 25 euros. Paso a paso.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Tutorial",
     locale: "es",
@@ -1279,7 +1279,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tabla de precios real 2026 para reparar un codigo P0420 en Espana: sonda lambda, catalizador adaptable, original, mano de obra y trampas a evitar.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Costes reparacion",
     locale: "es",
@@ -1290,7 +1290,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Aprende a leer y entender los codigos de fallo OBD2 de tu coche. P, C, B, U: te lo explicamos todo de forma sencilla.",
     date: "2026-03-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Tutorial",
     locale: "es",
@@ -1301,7 +1301,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Lista completa para preparar tu ITV. Iluminacion, frenado, emisiones, neumaticos y mucho mas.",
     date: "2026-03-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Guia practica",
     locale: "es",
@@ -1312,7 +1312,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Traqueteo, zumbido, silbido, golpeteo, chirrido: descubre lo que cada ruido del motor significa y cuando actuar.",
     date: "2026-03-05",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 7,
     category: "Diagnostico",
     locale: "es",
@@ -1323,7 +1323,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "El OBD2 explicado de forma sencilla: historia, funcionamiento, protocolos, dongles ELM327 y lo que puedes hacer con el.",
     date: "2026-02-28",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 6,
     category: "Tutorial",
     locale: "es",
@@ -1334,7 +1334,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Comparacion detallada de costes de diagnostico entre AutoDiag EU y talleres en Espana, Francia y Alemania.",
     date: "2026-02-20",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Ahorros",
     locale: "es",
@@ -1346,7 +1346,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Guia passo a passo para a luz do motor acesa: cores, codigos de erro, reflexos imediatos e quando levar a oficina.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Guia pratico",
     locale: "pt",
@@ -1357,7 +1357,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Checklist 2026 para passar a IPO a primeira: pre-diagnostico OBD, emissoes diesel, travagem, iluminacao e reinspeccoes.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 10,
     category: "Guia IPO",
     locale: "pt",
@@ -1368,7 +1368,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Top 10 codigos de erro OBD2 em carros europeus: P0420, P0171, P0300 e mais 7. Causas, custos de reparacao e solucoes concretas.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 11,
     category: "Codigos erro",
     locale: "pt",
@@ -1379,7 +1379,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tutorial completo para ler os codigos de erro OBD2 do seu carro com um smartphone e um adaptador ELM327 de 25 euros. Passo a passo.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Tutorial",
     locale: "pt",
@@ -1390,7 +1390,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tabela de precos real 2026 para reparar um codigo P0420 em Portugal: sonda lambda, catalisador adaptavel, original, mao-de-obra e armadilhas a evitar.",
     date: "2026-04-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Custos reparacao",
     locale: "pt",
@@ -1401,7 +1401,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Aprenda a ler e compreender os codigos de erro OBD2 do seu carro. P, C, B, U: explicamos tudo de forma simples.",
     date: "2026-03-15",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Tutorial",
     locale: "pt",
@@ -1412,7 +1412,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Lista completa para preparar a sua IPO. Iluminacao, travagem, emissoes, pneus e muito mais.",
     date: "2026-03-10",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 9,
     category: "Guia pratico",
     locale: "pt",
@@ -1423,7 +1423,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Estalido, ronco, assobio, pancada, rangido: descubra o que cada ruido do motor significa e quando agir.",
     date: "2026-03-05",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 7,
     category: "Diagnostico",
     locale: "pt",
@@ -1434,7 +1434,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "O OBD2 explicado de forma simples: historia, funcionamento, protocolos, dongles ELM327 e o que pode fazer com ele.",
     date: "2026-02-28",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 6,
     category: "Tutorial",
     locale: "pt",
@@ -1445,7 +1445,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Comparacao detalhada de custos de diagnostico entre AutoDiag EU e oficinas em Portugal, Franca e Alemanha.",
     date: "2026-02-20",
-    author: "Reda Kaouani",
+    author: "AutoDiag EU",
     readingTime: 8,
     category: "Poupancas",
     locale: "pt",

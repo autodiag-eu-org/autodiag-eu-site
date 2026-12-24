@@ -33,7 +33,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
         locale="de"
         title="Hoher Kraftstoffverbrauch: Ursachen und OBD2-Diagnose"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnose"
       >

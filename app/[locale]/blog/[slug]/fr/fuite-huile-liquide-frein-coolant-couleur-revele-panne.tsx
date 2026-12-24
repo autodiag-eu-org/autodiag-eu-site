@@ -33,7 +33,7 @@ export function ArticleFuiteCouleurRevele() {
         locale="fr"
         title="Fuite d&apos;huile, de liquide de frein ou de coolant : la couleur revele la panne"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic visuel"
       >
@@ -110,7 +110,7 @@ export function ArticleFuiteCouleurRevele() {
           lents, a-coups. Cout : remplacer un joint de boite 300 a 600
           euros, une vidange 150 a 250 euros, une boite complete 2500 a
           4500 euros. Voir aussi comment le{" "}
-          <Link href="/fr/blog/autodiag-vs-garage">
+          <Link href="/blog/autodiag-vs-garage">
             diagnostic autonome se compare au garage
           </Link>
           .
@@ -138,7 +138,7 @@ export function ArticleFuiteCouleurRevele() {
           L&apos;AdBlue, sur les diesels Euro 6, est transparent mais
           laisse des traces blanches en sechant (c&apos;est de
           l&apos;uree). Une fuite d&apos;AdBlue provoque le{" "}
-          <Link href="/fr/codes/p0300">
+          <Link href="/codes/p0300">
             code P0300 et parfois un P0420
           </Link>{" "}
           quand le catalyseur SCR perd en efficacite. Le GPL fuit en
@@ -163,7 +163,7 @@ export function ArticleFuiteCouleurRevele() {
           de preciser (odeur, texture au toucher). En dessous de 60%, elle
           vous oriente vers le garage directement. Pour completer, lisez
           aussi{" "}
-          <Link href="/fr/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
+          <Link href="/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
             detection de fuites sous voiture
           </Link>
           .

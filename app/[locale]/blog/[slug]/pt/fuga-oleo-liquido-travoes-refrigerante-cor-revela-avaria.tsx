@@ -33,7 +33,7 @@ export function ArticlePTFugaCorRevela() {
         locale="pt"
         title="Fuga de oleo, liquido de travoes ou refrigerante: a cor revela a avaria"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico visual"
       >
@@ -106,9 +106,9 @@ export function ArticlePTFugaCorRevela() {
           Custo: junta de caixa 300 a 600&nbsp;EUR, troca de oleo
           150 a 250&nbsp;EUR, caixa completa 2500 a 4500&nbsp;EUR.
           Ver tambem como o{" "}
-          <Link href="/pt/blog/autodiag-vs-oficina-poupancas">
+          
             diagnostico autonomo se compara a oficina
-          </Link>
+          
           .
         </p>
 

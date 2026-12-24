@@ -33,7 +33,7 @@ export function ArticleESCorreaDistribucionSonido() {
         locale="es"
         title="Correa de distribucion desgastada: detectarla por el sonido antes de la rotura"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevencion"
       >

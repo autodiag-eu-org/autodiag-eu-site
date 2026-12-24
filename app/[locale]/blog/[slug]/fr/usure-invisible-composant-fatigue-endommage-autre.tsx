@@ -33,7 +33,7 @@ export function ArticleUsureInvisibleCascade() {
         locale="fr"
         title="Usure invisible : quand une piece fatiguee en endommage une autre"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevention"
       >
@@ -64,7 +64,7 @@ export function ArticleUsureInvisibleCascade() {
           l&apos;echappement, perturbe le capteur lambda, et le moteur
           passe en melange riche permanent. Vous voyez un voyant moteur
           et un code{" "}
-          <Link href="/fr/codes/p0171">P0171</Link>{" "}
+          <Link href="/codes/p0171">P0171</Link>{" "}
           (melange pauvre) ou P0420 (catalyseur inefficace). Le
           garagiste change le catalyseur — 900 euros — et le voyant
           revient deux semaines plus tard. Pourquoi ? Parce que la
@@ -143,21 +143,21 @@ export function ArticleUsureInvisibleCascade() {
         <h2>Pour aller plus loin</h2>
         <p>
           Lisez{" "}
-          <Link href="/fr/blog/bruit-suspension-ia-identifie-amortisseur">
+          <Link href="/blog/bruit-suspension-ia-identifie-amortisseur">
             l&apos;article sur le bruit de suspension
           </Link>{" "}
           pour un exemple concret de cascade, et{" "}
-          <Link href="/fr/blog/controle-preventif-son-eviter-facture-cascade">
+          <Link href="/blog/controle-preventif-son-eviter-facture-cascade">
             le scan preventif avant le CT
           </Link>{" "}
           pour mettre en place une strategie de prevention. Cote
           moteur, l&apos;article{" "}
-          <Link href="/fr/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
+          <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             prevenir la casse moteur
           </Link>{" "}
           applique la meme philosophie a la mecanique du bloc. Pour un
           code{" "}
-          <Link href="/fr/codes/p0420">P0420</Link>{" "}
+          <Link href="/codes/p0420">P0420</Link>{" "}
           recurrent, pensez toujours a remonter a la cause racine.
         </p>
       </ArticleLayoutV2>

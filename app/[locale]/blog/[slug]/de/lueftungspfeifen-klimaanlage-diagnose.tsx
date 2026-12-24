@@ -33,7 +33,7 @@ export function ArticleDELueftungspfeifen() {
         locale="de"
         title="Pfeifen der Lueftung: Diagnose der Klimaanlagengeraeusche"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Innenraum Klang-Scan"
       >

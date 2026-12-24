@@ -33,7 +33,7 @@ export function ArticlePTLuzOleoAcesa() {
         locale="pt"
         title="Luz de oleo acesa: continuar ou parar imediatamente?"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >
@@ -112,9 +112,9 @@ export function ArticlePTLuzOleoAcesa() {
           conforme as especificacoes (ACEA, API, aprovacoes do
           fabricante). Verifique o nivel pelo menos uma vez por mes,
           mais em viagem longa. Guarde um bidao na mala. Ver tambem{" "}
-          <Link href="/pt/blog/luz-motor-acesa-o-que-fazer">
+          
             luz de motor acesa: o que fazer
-          </Link>
+          
           .
         </p>
 

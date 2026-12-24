@@ -33,7 +33,7 @@ export function ArticleESTestigoESP() {
         locale="es"
         title="Testigo ESP encendido: causas, diagnostico y coste de reparacion"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >
@@ -115,9 +115,9 @@ export function ArticleESTestigoESP() {
           consumo. Se necesita una herramienta que dialogue con el
           modulo ABS ESP en el bus CAN de chasis. Una vez identificado
           el codigo, la causa casi siempre esta clara. Ver{" "}
-          <Link href="/es/blog/lire-codes-obd2-telephone">
+          
             como leer codigos OBD2 con un telefono
-          </Link>
+          
           .
         </p>
 
@@ -130,9 +130,9 @@ export function ArticleESTestigoESP() {
           limaduras. Tercera regla: un control visual regular de los
           cableados bajo el vehiculo detecta roedores y rozamientos
           prematuros. Ver{" "}
-          <Link href="/es/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          
             el checkup visual en 5 puntos
-          </Link>
+          
           .
         </p>
 
@@ -145,9 +145,9 @@ export function ArticleESTestigoESP() {
           entonces profundizarse en un especialista, sobre todo en
           coches alemanes donde los codigos secundarios son mas
           dificiles de interpretar. Ver tambien{" "}
-          <Link href="/es/blog/voyant-huile-allume-rouler-ou-arreter">
+          
             testigo de aceite encendido: rodar o parar
-          </Link>
+          
           .
         </p>
       </ArticleLayoutV2>

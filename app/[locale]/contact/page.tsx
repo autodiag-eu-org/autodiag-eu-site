@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
+import { lp } from '@/lib/links';
 
 const CONTACT_EMAIL = "info@autodiag-eu.com";
 
@@ -50,7 +51,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
         <div className="rounded-2xl border border-border bg-glass p-8 backdrop-blur-md">
           <h2 className="text-lg font-semibold text-white">{t("postalTitle")}</h2>
           <p className="mt-2 text-sm text-secondary">
-            AutoDiag EU — Reda Kaouani
+            AutoDiag EU
             <br />
             Route du Jura 10
             <br />
@@ -60,7 +61,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
 
         <p className="text-center text-sm text-secondary">
           {t("legalHint")}{" "}
-          <Link href={`/${locale}/mentions-legales`} className="text-cyan hover:underline">
+          <Link href={lp(locale, `/mentions-legales`)} className="text-cyan hover:underline">
             {t("legalLink")}
           </Link>
         </p>

@@ -5,7 +5,7 @@ export function ArticleAutodiagVsGarage() {
     <ArticleLayout
       title="AutoDiag EU vs garage : combien vous economisez vraiment"
       date="2026-02-20"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Economies"
     >

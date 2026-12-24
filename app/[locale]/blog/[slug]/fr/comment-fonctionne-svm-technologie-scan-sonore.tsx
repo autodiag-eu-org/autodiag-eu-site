@@ -33,7 +33,7 @@ export function ArticleCommentFonctionneSVM() {
         locale="fr"
         title="Comment fonctionne notre SVM : la technologie derriere le scan sonore"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Technologie"
       >
@@ -110,11 +110,11 @@ export function ArticleCommentFonctionneSVM() {
           charge, temperature, tensions de sondes). Ces informations sont
           croisees avec la prediction audio par un systeme de regles
           expertes : un code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link>{" "}
+          <Link href="/codes/p0300">P0300</Link>{" "}
           renforce une prediction misfire, un{" "}
-          <Link href="/fr/codes/p0420">P0420</Link>{" "}
+          <Link href="/codes/p0420">P0420</Link>{" "}
           renforce exhaust leak, un{" "}
-          <Link href="/fr/codes/p0325">P0325</Link>{" "}
+          <Link href="/codes/p0325">P0325</Link>{" "}
           renforce knock, etc. La fusion peut augmenter la confiance
           finale de plusieurs points quand les deux sources concordent,
           ou la baisser quand elles divergent.
@@ -160,11 +160,11 @@ export function ArticleCommentFonctionneSVM() {
           nous passerons probablement a un modele hybride CNN + SVM,
           mais l&apos;architecture en 7 couches restera. Pour aller plus
           loin, lisez{" "}
-          <Link href="/fr/blog/sons-inaudibles-ia-detecte-ce-que-oreille-ne-peut-pas">
+          <Link href="/blog/sons-inaudibles-ia-detecte-ce-que-oreille-ne-peut-pas">
             les sons inaudibles que l&apos;IA capte
           </Link>{" "}
           et la{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             liste des 11 classes detectables
           </Link>
           .

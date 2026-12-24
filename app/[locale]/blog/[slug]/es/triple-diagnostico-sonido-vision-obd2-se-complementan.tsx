@@ -33,7 +33,7 @@ export function ArticleESTripleDiagnostico() {
         locale="es"
         title="Triple diagnostico: como sonido, vision y OBD2 se complementan"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Tecnologia"
       >

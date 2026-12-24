@@ -33,7 +33,7 @@ export function ArticleClaquementMoteur() {
         locale="fr"
         title="Claquement moteur : causes, risques et diagnostic par IA"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
@@ -56,7 +56,7 @@ export function ArticleClaquementMoteur() {
           typiquement a cause d&apos;un indice d&apos;octane trop bas, d&apos;un
           allumage trop avance, ou d&apos;une sonde cliquetis defaillante
           (code{" "}
-          <Link href="/fr/codes/p0325">P0325</Link>
+          <Link href="/codes/p0325">P0325</Link>
           ). Deuxieme famille : le claquement mecanique, ou piston slap. Un
           son plus sourd, present surtout a froid, qui vient d&apos;un jeu
           excessif entre piston et chemise. Troisieme famille : le knock de
@@ -96,10 +96,10 @@ export function ArticleClaquementMoteur() {
         <p>
           Si vous avez un dongle connecte, la couche 5 du pipeline enrichit la
           prediction avec les donnees OBD2. Un code{" "}
-          <Link href="/fr/codes/p0325">P0325</Link>{" "}
+          <Link href="/codes/p0325">P0325</Link>{" "}
           actif renforce la probabilite qu&apos;un claquement de combustion
           soit reel. Un code{" "}
-          <Link href="/fr/codes/p0011">P0011</Link>{" "}
+          <Link href="/codes/p0011">P0011</Link>{" "}
           sur la distribution variable d&apos;admission peut masquer ou
           amplifier certains claquements selon l&apos;angle de calage. Cette
           fusion augmente la precision effective de 91.3% a plus de 94%
@@ -139,12 +139,12 @@ export function ArticleClaquementMoteur() {
           elevee, passez en garage rapidement, meme sans voyant moteur
           allume. Pour comprendre plus largement les 11 classes de pannes
           detectees,{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             voyez notre liste complete
           </Link>
           . Et si vous voulez savoir comment detecter une panne avant qu&apos;elle
           n&apos;arrive,{" "}
-          <Link href="/fr/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
+          <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             notre guide sur le diagnostic preventif
           </Link>{" "}
           explique la methode.

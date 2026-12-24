@@ -33,7 +33,7 @@ export function ArticlePTCustoCatalisadorP0420() {
         locale="pt"
         title="Custo de reparacao catalisador P0420"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Custos reparacao"
       >

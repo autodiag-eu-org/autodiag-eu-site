@@ -33,7 +33,7 @@ export function Article7BruitsHabitacle() {
         locale="fr"
         title="7 bruits d&apos;habitacle a ne jamais ignorer"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Scan sonore habitacle"
       >
@@ -140,23 +140,23 @@ export function Article7BruitsHabitacle() {
         <p>
           Plongez dans le detail de chaque bruit dans nos articles dedies :
           le{" "}
-          <Link href="/fr/blog/grincement-freins-usure-normale-ou-danger">
+          <Link href="/blog/grincement-freins-usure-normale-ou-danger">
             grincement de frein explique
           </Link>
           , le{" "}
-          <Link href="/fr/blog/bruit-suspension-ia-identifie-amortisseur">
+          <Link href="/blog/bruit-suspension-ia-identifie-amortisseur">
             diagnostic d&apos;amortisseur par l&apos;IA
           </Link>
           , et le{" "}
-          <Link href="/fr/blog/bruit-roulement-roue-detecter-usure-avant-ct">
+          <Link href="/blog/bruit-roulement-roue-detecter-usure-avant-ct">
             roulement de roue avant le CT
           </Link>
           . Pour l&apos;equivalent cote moteur, voyez{" "}
-          <Link href="/fr/blog/5-bruits-moteur-a-ne-pas-ignorer">
+          <Link href="/blog/5-bruits-moteur-a-ne-pas-ignorer">
             les 5 bruits moteur a ne pas ignorer
           </Link>
           . Et si un code{" "}
-          <Link href="/fr/codes/p0325">P0325</Link>{" "}
+          <Link href="/codes/p0325">P0325</Link>{" "}
           (capteur de cliquetis) apparait apres un scan, c&apos;est que la
           cause remonte plus profond que la suspension.
         </p>

@@ -33,7 +33,7 @@ export function ArticleMostExpensiveRepairs2026() {
         locale="en"
         title="Most expensive car repairs in 2026 and how to avoid them"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Repair Costs"
       >
@@ -101,9 +101,9 @@ export function ArticleMostExpensiveRepairs2026() {
           almost always the consequence of a tired lambda, a
           prolonged rich mixture, or oil consumption poisoning the
           precious metals. See{" "}
-          <Link href="/en/blog/p0420-catalytic-converter-cost">
+          
             the detailed P0420 catalytic converter cost article
-          </Link>
+          
           .
         </p>
 

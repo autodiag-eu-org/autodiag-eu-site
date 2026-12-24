@@ -33,7 +33,7 @@ export function ArticleDE11PannenKlang() {
         locale="de"
         title="11 Motorpannen, die durch KI-Klanganalyse erkennbar sind"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnose"
       >

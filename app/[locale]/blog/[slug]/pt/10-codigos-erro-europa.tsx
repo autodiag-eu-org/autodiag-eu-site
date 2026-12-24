@@ -33,7 +33,7 @@ export function ArticlePT10CodigosErroEuropa() {
         locale="pt"
         title="Os 10 codigos de erro OBD2 mais frequentes na Europa"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Codigos erro"
       >

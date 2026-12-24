@@ -33,7 +33,7 @@ export function ArticleESPrepararITV2026() {
         locale="es"
         title="Preparar la ITV 2026: guia completa"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Guia ITV"
       >

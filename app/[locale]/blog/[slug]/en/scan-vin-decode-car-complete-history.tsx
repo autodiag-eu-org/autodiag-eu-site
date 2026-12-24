@@ -33,7 +33,7 @@ export function ArticleScanVIN() {
         locale="en"
         title="Scan the VIN: decode a car's complete history"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Used Car Buying"
       >

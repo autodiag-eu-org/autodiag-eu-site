@@ -33,7 +33,7 @@ export function ArticlePreventEngineFailure() {
         locale="en"
         title="Prevent engine failure with preventive sound diagnosis"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevention"
       >

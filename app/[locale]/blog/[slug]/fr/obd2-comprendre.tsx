@@ -5,7 +5,7 @@ export function ArticleOBD2Comprendre() {
     <ArticleLayout
       title="OBD2 : tout comprendre en 5 minutes"
       date="2026-02-28"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={6}
       category="Tutoriel"
     >

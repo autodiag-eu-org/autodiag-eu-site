@@ -33,7 +33,7 @@ export function ArticleRoulementMoteurFatigue() {
         locale="fr"
         title="Roulement moteur fatigue : ce que l&apos;IA entend avant vous"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
@@ -111,7 +111,7 @@ export function ArticleRoulementMoteurFatigue() {
           impose un remplacement moteur complet pour 3500 a 6000 euros.
           Cette asymetrie brutale est la raison principale pour laquelle
           le scan sonore preventif existe. Lisez aussi{" "}
-          <Link href="/fr/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
+          <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             le diagnostic sonore preventif
           </Link>{" "}
           pour comprendre la logique globale.
@@ -140,10 +140,10 @@ export function ArticleRoulementMoteurFatigue() {
           marquer n&apos;est jamais stable : il s&apos;aggrave. La fenetre
           d&apos;intervention utile est de quelques semaines a quelques
           mois selon l&apos;intensite. Si vous voyez un code{" "}
-          <Link href="/fr/codes/p0011">P0011</Link>{" "}
+          <Link href="/codes/p0011">P0011</Link>{" "}
           en plus du scan, la priorite est encore plus haute. Pour
           l&apos;ensemble des pannes detectables, voyez la{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             liste des 11 classes
           </Link>
           .

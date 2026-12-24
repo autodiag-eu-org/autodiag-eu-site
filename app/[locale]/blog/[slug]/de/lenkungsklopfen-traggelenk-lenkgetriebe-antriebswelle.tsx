@@ -33,7 +33,7 @@ export function ArticleDELenkungsklopfen() {
         locale="de"
         title="Klopfen in der Lenkung: Traggelenk, Lenkgetriebe oder Antriebswelle?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Sicherheit"
       >

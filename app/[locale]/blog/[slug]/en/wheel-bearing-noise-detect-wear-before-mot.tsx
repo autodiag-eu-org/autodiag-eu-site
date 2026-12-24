@@ -33,7 +33,7 @@ export function ArticleWheelBearingNoise() {
         locale="en"
         title="Wheel bearing noise: detect the wear before your MOT"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevention"
       >

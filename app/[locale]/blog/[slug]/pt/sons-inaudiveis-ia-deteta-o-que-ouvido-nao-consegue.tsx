@@ -33,7 +33,7 @@ export function ArticlePTSonsInaudiveis() {
         locale="pt"
         title="Sons inaudiveis: o que a IA deteta e o seu ouvido nao percebe"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Tecnologia"
       >

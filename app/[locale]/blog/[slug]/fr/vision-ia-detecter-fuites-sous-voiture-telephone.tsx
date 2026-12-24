@@ -33,7 +33,7 @@ export function ArticleVisionFuitesSousVoiture() {
         locale="fr"
         title="Vision IA : detecter les fuites sous votre voiture avec un telephone"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Vision IA"
       >
@@ -110,7 +110,7 @@ export function ArticleVisionFuitesSousVoiture() {
           quarante-huit heures. Fuite critique de liquide de frein ou de
           liquide de refroidissement important : ne roulez plus, remorquage
           obligatoire. C&apos;est la meme logique que le{" "}
-          <Link href="/fr/codes/p0128">code P0128</Link> qui signale un
+          <Link href="/codes/p0128">code P0128</Link> qui signale un
           thermostat defaillant — anticiper coute toujours moins cher.
         </p>
 
@@ -146,14 +146,14 @@ export function ArticleVisionFuitesSousVoiture() {
         <h2>A combiner avec le checkup mensuel</h2>
         <p>
           La detection de fuites est la premiere etape d&apos;un{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             checkup visuel en cinq points
           </Link>{" "}
           que vous pouvez faire en cinq minutes chaque mois. Les autres
           points : usure des pneus, plaquettes a travers les rayons de jante,
           niveaux sous le capot, eclairage exterieur. Si vous avez en plus
           un dongle OBD2 connecte, pensez aussi au{" "}
-          <Link href="/fr/codes/p0420">code P0420</Link> qui accompagne
+          <Link href="/codes/p0420">code P0420</Link> qui accompagne
           souvent une fuite d&apos;huile qui a atteint le catalyseur. Les
           deux technologies — Vision et Scan Sonore — se completent.
         </p>

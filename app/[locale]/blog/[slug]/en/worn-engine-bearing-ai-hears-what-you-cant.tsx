@@ -33,7 +33,7 @@ export function ArticleBearingWearAI() {
         locale="en"
         title="Worn engine bearing: what AI hears before you can"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >

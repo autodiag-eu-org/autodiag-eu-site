@@ -33,7 +33,7 @@ export function ArticleESSilbidoVentilacion() {
         locale="es"
         title="Silbido de ventilacion: diagnostico de los ruidos de climatizacion"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Escaneo sonoro habitaculo"
       >

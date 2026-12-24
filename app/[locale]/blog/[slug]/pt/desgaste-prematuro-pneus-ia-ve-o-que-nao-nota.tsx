@@ -32,7 +32,7 @@ export function ArticlePTDesgastePrematuroPneus() {
         locale="pt"
         title="Desgaste prematuro dos pneus: a IA ve o que voce nao nota"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Pneus e geometria"
       >

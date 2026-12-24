@@ -33,7 +33,7 @@ export function ArticleDESonsInaudibles() {
         locale="de"
         title="Unhoerbare Geraeusche: was die KI erkennt und Ihr Ohr verpasst"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technologie"
       >

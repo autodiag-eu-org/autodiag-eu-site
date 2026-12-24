@@ -33,7 +33,7 @@ export function ArticleVisualCheckup5Points() {
         locale="en"
         title="AI visual checkup in five points: keeping your vehicle healthy"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Prevention"
       >

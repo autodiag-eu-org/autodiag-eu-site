@@ -33,7 +33,7 @@ export function ArticlePTScanearVIN() {
         locale="pt"
         title="Scanear o VIN: descodificar o historico completo de um carro"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Compra de usado"
       >

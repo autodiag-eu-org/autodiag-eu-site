@@ -5,7 +5,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
     <ArticleLayout
       title="Comment lire un code defaut OBD2 — guide complet"
       date="2026-03-15"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Tutoriel"
     >

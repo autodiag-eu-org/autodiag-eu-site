@@ -33,7 +33,7 @@ export function ArticlePTChiarTravoes() {
         locale="pt"
         title="Chiar dos travoes: desgaste normal ou perigo real?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Seguranca"
       >

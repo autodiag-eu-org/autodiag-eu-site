@@ -33,7 +33,7 @@ export function ArticleCheckup5Points() {
         locale="fr"
         title="Checkup visuel IA en cinq points : garder votre vehicule en bonne sante"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Prevention"
       >
@@ -61,7 +61,7 @@ export function ArticleCheckup5Points() {
           vous avez le detail complet : liquide probable, gravite, action
           recommandee. Cette etape est traitee en profondeur dans
           l&apos;article{" "}
-          <Link href="/fr/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
+          <Link href="/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
             detection de fuites avec Vision IA
           </Link>
           .
@@ -77,7 +77,7 @@ export function ArticleCheckup5Points() {
           vite : un pneu mal gonfle decele en avance vous evite deux cent
           euros de changement premature. Pour la methode detaillee, voyez
           l&apos;article dedie a l&apos;{" "}
-          <Link href="/fr/blog/usure-prematuree-pneus-ia-voit-ce-que-vous-ne-remarquez-pas">
+          <Link href="/blog/usure-prematuree-pneus-ia-voit-ce-que-vous-ne-remarquez-pas">
             usure prematuree des pneus
           </Link>
           .
@@ -95,7 +95,7 @@ export function ArticleCheckup5Points() {
           avez environ 2000 km d&apos;autonomie restante. Une plaquette a 6
           mm est verte. Cette mesure precise epargne les surprises pendant
           un long trajet. Pour les details, consultez{" "}
-          <Link href="/fr/blog/usure-plaquettes-disques-vision-ia-detecte">
+          <Link href="/blog/usure-plaquettes-disques-vision-ia-detecte">
             usure des plaquettes et disques detectee par Vision IA
           </Link>
           .
@@ -150,7 +150,7 @@ export function ArticleCheckup5Points() {
           les 11 pannes detectables a l&apos;oreille
           
           ), scan OBD2 pour l&apos;electronique (voir{" "}
-          <Link href="/fr/codes/p0171">
+          <Link href="/codes/p0171">
             code P0171 et les codes de melange pauvre
           </Link>
           ). Les trois ensemble couvrent plus de 90% des pannes courantes

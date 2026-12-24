@@ -33,7 +33,7 @@ export function ArticleInaudibleSounds() {
         locale="en"
         title="Inaudible sounds: what AI catches that your ear misses"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technology"
       >

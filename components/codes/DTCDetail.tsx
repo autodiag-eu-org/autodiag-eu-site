@@ -11,6 +11,7 @@ import VehicleSelector from "@/components/tools/VehicleSelector";
 import type { DTCCode } from "@/lib/dtc";
 import { getLocalised, getLocalisedArray } from "@/lib/dtc";
 import type { VehicleCompatibility } from "@/lib/vehicles";
+import { lp } from '@/lib/links';
 
 interface DTCDetailProps {
   dtc: DTCCode;
@@ -319,7 +320,7 @@ export default function DTCDetail({
             {relatedDTCs.map((related) => (
               <Link
                 key={related.code}
-                href={`/${locale}/codes/${related.code.toLowerCase()}`}
+                href={lp(locale, `/codes/${related.code.toLowerCase()}`)}
                 className="rounded-lg border border-border bg-glass px-4 py-2.5 backdrop-blur-md transition-all hover:border-cyan/30 hover:text-cyan"
               >
                 <span className="font-bold text-gradient">{related.code}</span>
@@ -386,7 +387,7 @@ export default function DTCDetail({
             {sameCategoryDTCs.map((entry) => (
               <Link
                 key={entry.code}
-                href={`/${locale}/codes/${entry.code.toLowerCase()}`}
+                href={lp(locale, `/codes/${entry.code.toLowerCase()}`)}
                 className="group flex items-center gap-3 rounded-xl border border-border bg-glass p-4 backdrop-blur-md transition-all hover:border-cyan/30 hover:bg-cyan/5"
               >
                 <span className="font-bold text-gradient">{entry.code}</span>

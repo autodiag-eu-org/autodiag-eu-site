@@ -33,7 +33,7 @@ export function ArticleCatalyseurBouche() {
         locale="fr"
         title="Catalyseur bouche : symptomes, diagnostic et solutions"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >
@@ -62,12 +62,12 @@ export function ArticleCatalyseurBouche() {
         <h2>Catalyseur bouche vs catalyseur efficace en berne</h2>
         <p>
           Il faut absolument distinguer les deux. Un code{" "}
-          <Link href="/fr/codes/p0420">P0420</Link> classique signale
+          <Link href="/codes/p0420">P0420</Link> classique signale
           une efficacite en baisse : le catalyseur n&apos;epure plus
           assez mais le passage est libre. Voir{" "}
-          <Link href="/fr/blog/cout-reparation-catalyseur-p0420">
+          
             le cout reparation catalyseur P0420
-          </Link>
+          
           . Un catalyseur physiquement bouche ne declenche pas
           forcement ce code — il ralentit l&apos;echappement et cree
           une contre-pression qui etouffe le moteur. Ce sont deux
@@ -108,7 +108,7 @@ export function ArticleCatalyseurBouche() {
           catalyseur et le tuer en quelques mois. Une bougie morte
           laisse passer du carburant qui s&apos;enflamme dans le
           catalyseur (post-combustion). Un code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link> de ratees
+          <Link href="/codes/p0300">P0300</Link> de ratees
           d&apos;allumage accompagne souvent ces scenarios. Reparer la
           cause AVANT le catalyseur est essentiel, sinon le nouveau
           catalyseur ne tiendra pas longtemps.
@@ -135,7 +135,7 @@ export function ArticleCatalyseurBouche() {
           pendant 20 minutes). Un usage urbain exclusif finit par le
           boucher. Le diagnostic et le traitement different mais le
           principe d&apos;inspection est le meme. Voir{" "}
-          <Link href="/fr/blog/preparer-controle-technique-diesel-2026-guide">
+          <Link href="/blog/preparer-controle-technique-diesel-2026-guide">
             preparer le CT diesel 2026
           </Link>
           .
@@ -161,7 +161,7 @@ export function ArticleCatalyseurBouche() {
           essence, reglage moteur correct, carburant de qualite, et
           surtout reparation rapide de tout melange trop riche ou trop
           pauvre. Voir aussi{" "}
-          <Link href="/fr/blog/consommation-excessive-carburant-causes-obd2">
+          <Link href="/blog/consommation-excessive-carburant-causes-obd2">
             consommation excessive de carburant
           </Link>{" "}
           qui traite les causes amont.

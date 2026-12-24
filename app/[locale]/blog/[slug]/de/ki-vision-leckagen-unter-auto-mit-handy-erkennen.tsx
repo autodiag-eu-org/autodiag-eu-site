@@ -33,7 +33,7 @@ export function ArticleDEKIVisionLeckagen() {
         locale="de"
         title="KI-Vision: Leckagen unter dem Auto mit dem Handy erkennen"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="KI-Vision"
       >
@@ -116,9 +116,9 @@ export function ArticleDEKIVisionLeckagen() {
           eine Inspektion auf der Buehne. Interne Lecks, die nicht zum
           Boden kommen (z.&nbsp;B. Kopfdichtung, die Coolant ins Oel
           schickt), erkennt sie nicht. Fuer diese Faelle uebernimmt der{" "}
-          <Link href="/de/blog/ihr-motor-spricht-panne-durch-klang-erkennen">
+          
             Motor-Klang-Scan
-          </Link>
+          
           : er hoert die Mikro-Klappergeraeusche, die interne Leckagen
           an den Lagern erzeugen.
         </p>
@@ -139,9 +139,9 @@ export function ArticleDEKIVisionLeckagen() {
         <h2>Mit dem monatlichen Checkup kombinieren</h2>
         <p>
           Leckerkennung ist der erste Schritt eines{" "}
-          <Link href="/de/blog/visueller-ki-checkup-5-punkte-gesundes-auto">
+          
             visuellen 5-Punkte-Checkups
-          </Link>
+          
           , den Sie monatlich in fuenf Minuten machen koennen. Weitere
           Punkte: Reifenabnutzung, Belaege durch die Felge, Stand unter
           der Haube, Aussenbeleuchtung. Wenn Sie zusaetzlich einen

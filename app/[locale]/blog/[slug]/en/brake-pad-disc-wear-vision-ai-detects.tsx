@@ -33,7 +33,7 @@ export function ArticleBrakePadDiscWearVision() {
         locale="en"
         title="Brake pad and disc wear: what Vision AI detects through the spokes"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Vision AI"
       >

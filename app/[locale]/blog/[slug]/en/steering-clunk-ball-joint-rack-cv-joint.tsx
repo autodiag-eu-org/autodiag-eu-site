@@ -33,7 +33,7 @@ export function ArticleSteeringClunk() {
         locale="en"
         title="Steering clunk: ball joint, rack or CV joint?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Safety"
       >

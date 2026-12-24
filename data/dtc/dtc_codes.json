@@ -2,7 +2,7 @@
   {
     "code": "P0420",
     "name": {
-      "fr": "Efficacite du catalyseur sous le seuil (banque 1)",
+      "fr": "Efficacité du catalyseur sous le seuil (banque 1)",
       "en": "Catalytic converter efficiency below threshold (bank 1)",
       "de": "Katalysatorwirkungsgrad unter Schwellwert (Bank 1)",
       "es": "Eficiencia del catalizador por debajo del umbral (banco 1)",
@@ -215,7 +215,7 @@
   {
     "code": "P0171",
     "name": {
-      "fr": "Melange trop pauvre (banque 1)",
+      "fr": "Mélange trop pauvre (banque 1)",
       "en": "Fuel mixture too lean (bank 1)",
       "de": "Gemisch zu mager (Bank 1)",
       "es": "Mezcla demasiado pobre (banco 1)",
@@ -428,7 +428,7 @@
   {
     "code": "P0172",
     "name": {
-      "fr": "Melange trop riche (banque 1)",
+      "fr": "Mélange trop riche (banque 1)",
       "en": "Fuel mixture too rich (bank 1)",
       "de": "Gemisch zu fett (Bank 1)",
       "es": "Mezcla demasiado rica (banco 1)",
@@ -641,7 +641,7 @@
   {
     "code": "P0300",
     "name": {
-      "fr": "Rates d'allumage multiples detectes",
+      "fr": "Ratés d'allumage multiples détectés",
       "en": "Multiple misfires detected",
       "de": "Mehrere Zündaussetzer erkannt",
       "es": "Fallos de encendido múltiples detectados",
@@ -860,7 +860,7 @@
   {
     "code": "P0301",
     "name": {
-      "fr": "Rate d'allumage detecte — cylindre 1",
+      "fr": "Raté d'allumage détecté — cylindre 1",
       "en": "Misfire detected — cylinder 1",
       "de": "Zündaussetzer erkannt — Zylinder 1",
       "es": "Fallo de encendido detectado — cilindro 1",
@@ -1072,7 +1072,7 @@
   {
     "code": "P0302",
     "name": {
-      "fr": "Rate d'allumage detecte — cylindre 2",
+      "fr": "Raté d'allumage détecté — cylindre 2",
       "en": "Misfire detected — cylinder 2",
       "de": "Zündaussetzer erkannt — Zylinder 2",
       "es": "Fallo de encendido detectado — cilindro 2",
@@ -1284,7 +1284,7 @@
   {
     "code": "P0303",
     "name": {
-      "fr": "Rate d'allumage detecte — cylindre 3",
+      "fr": "Raté d'allumage détecté — cylindre 3",
       "en": "Misfire detected — cylinder 3",
       "de": "Zündaussetzer erkannt — Zylinder 3",
       "es": "Fallo de encendido detectado — cilindro 3",
@@ -1496,7 +1496,7 @@
   {
     "code": "P0304",
     "name": {
-      "fr": "Rate d'allumage detecte — cylindre 4",
+      "fr": "Raté d'allumage détecté — cylindre 4",
       "en": "Misfire detected — cylinder 4",
       "de": "Zündaussetzer erkannt — Zylinder 4",
       "es": "Fallo de encendido detectado — cilindro 4",
@@ -1708,7 +1708,7 @@
   {
     "code": "P0128",
     "name": {
-      "fr": "Temperature du liquide de refroidissement sous le seuil",
+      "fr": "Température du liquide de refroidissement sous le seuil",
       "en": "Coolant temperature below thermostat regulating range",
       "de": "Kühlmitteltemperatur unter Schwellenwert",
       "es": "Temperatura del refrigerante por debajo del umbral",
@@ -1920,7 +1920,7 @@
   {
     "code": "P0442",
     "name": {
-      "fr": "Petite fuite detectee dans le systeme EVAP",
+      "fr": "Petite fuite détectée dans le système EVAP",
       "en": "Small leak detected in EVAP system",
       "de": "Kleine Leckage im EVAP-System erkannt",
       "es": "Pequeña fuga detectada en el sistema EVAP",
@@ -2127,7 +2127,7 @@
   {
     "code": "P0455",
     "name": {
-      "fr": "Grande fuite detectee dans le systeme EVAP",
+      "fr": "Grande fuite détectée dans le système EVAP",
       "en": "Large leak detected in EVAP system",
       "de": "Große Leckage im EVAP-System erkannt",
       "es": "Gran fuga detectada en el sistema EVAP",
@@ -2334,7 +2334,7 @@
   {
     "code": "P0401",
     "name": {
-      "fr": "Debit EGR insuffisant",
+      "fr": "Débit EGR insuffisant",
       "en": "EGR flow insufficient",
       "de": "Unzureichender AGR-Durchfluss",
       "es": "Flujo EGR insuficiente",
@@ -2547,7 +2547,7 @@
   {
     "code": "P0440",
     "name": {
-      "fr": "Dysfonctionnement du systeme EVAP",
+      "fr": "Dysfonctionnement du système EVAP",
       "en": "EVAP system malfunction",
       "de": "Fehlfunktion des EVAP-Systems",
       "es": "Avería del sistema EVAP",
@@ -2755,7 +2755,7 @@
   {
     "code": "P0507",
     "name": {
-      "fr": "Regime de ralenti superieur au seuil",
+      "fr": "Régime de ralenti supérieur au seuil",
       "en": "Idle speed higher than expected",
       "de": "Leerlaufdrehzahl über Schwellenwert",
       "es": "Régimen de ralentí superior al umbral",
@@ -2967,7 +2967,7 @@
   {
     "code": "P0505",
     "name": {
-      "fr": "Dysfonctionnement du systeme de controle du ralenti",
+      "fr": "Dysfonctionnement du système de contrôle du ralenti",
       "en": "Idle control system malfunction",
       "de": "Fehlfunktion des Leerlaufregelsystems",
       "es": "Disfunción del sistema de control de ralentí",
@@ -3179,7 +3179,7 @@
   {
     "code": "P0340",
     "name": {
-      "fr": "Capteur de position d'arbre a cames — circuit defaillant",
+      "fr": "Capteur de position d'arbre à cames — circuit défaillant",
       "en": "Camshaft position sensor — circuit fault",
       "de": "Nockenwellenpositionssensor — Stromkreisfehler",
       "es": "Sensor de posición del árbol de levas — circuito averiado",
@@ -3392,7 +3392,7 @@
   {
     "code": "P0335",
     "name": {
-      "fr": "Capteur de position du vilebrequin — circuit defaillant",
+      "fr": "Capteur de position du vilebrequin — circuit défaillant",
       "en": "Crankshaft position sensor — circuit fault",
       "de": "Kurbelwellenpositionssensor — Stromkreisfehler",
       "es": "Sensor de posición del cigüeñal — circuito averiado",
@@ -3604,7 +3604,7 @@
   {
     "code": "P0325",
     "name": {
-      "fr": "Capteur de cliquetis — circuit defaillant (banque 1)",
+      "fr": "Capteur de cliquetis — circuit défaillant (banque 1)",
       "en": "Knock sensor — circuit fault (bank 1)",
       "de": "Klopfsensor — Stromkreisfehler (Bank 1)",
       "es": "Sensor de picado — circuito averiado (banco 1)",
@@ -3816,7 +3816,7 @@
   {
     "code": "P0136",
     "name": {
-      "fr": "Sonde lambda aval — circuit defaillant (banque 1)",
+      "fr": "Sonde lambda aval — circuit défaillant (banque 1)",
       "en": "Downstream lambda sensor — circuit fault (bank 1)",
       "de": "Nachgeschaltete Lambdasonde — Stromkreisfehler (Bank 1)",
       "es": "Sonda lambda posterior — fallo de circuito (banco 1)",
@@ -4025,7 +4025,7 @@
   {
     "code": "P0141",
     "name": {
-      "fr": "Chauffage sonde lambda aval — circuit defaillant (banque 1)",
+      "fr": "Chauffage sonde lambda aval — circuit défaillant (banque 1)",
       "en": "Downstream lambda sensor heater — circuit fault (bank 1)",
       "de": "Heizkreis der nachgeschalteten Lambdasonde — Stromkreisfehler (Bank 1)",
       "es": "Calentamiento sonda lambda posterior — fallo de circuito (banco 1)",
@@ -4445,7 +4445,7 @@
   {
     "code": "P0135",
     "name": {
-      "fr": "Chauffage sonde lambda amont — circuit defaillant (banque 1)",
+      "fr": "Chauffage sonde lambda amont — circuit défaillant (banque 1)",
       "en": "Upstream lambda sensor heater — circuit fault (bank 1)",
       "de": "Heizkreis der vorgeschalteten Lambdasonde — Stromkreisfehler (Bank 1)",
       "es": "Calentamiento sonda lambda anterior — fallo de circuito (banco 1)",
@@ -4658,7 +4658,7 @@
   {
     "code": "P0174",
     "name": {
-      "fr": "Melange trop pauvre (banque 2)",
+      "fr": "Mélange trop pauvre (banque 2)",
       "en": "Fuel mixture too lean (bank 2)",
       "de": "Gemisch zu mager (Bank 2)",
       "es": "Mezcla demasiado pobre (banco 2)",
@@ -4870,7 +4870,7 @@
   {
     "code": "P0175",
     "name": {
-      "fr": "Melange trop riche (banque 2)",
+      "fr": "Mélange trop riche (banque 2)",
       "en": "Fuel mixture too rich (bank 2)",
       "de": "Gemisch zu fett (Bank 2)",
       "es": "Mezcla demasiado rica (banco 2)",
@@ -5082,7 +5082,7 @@
   {
     "code": "P0220",
     "name": {
-      "fr": "Capteur de position du papillon B — circuit defaillant",
+      "fr": "Capteur de position du papillon B — circuit défaillant",
       "en": "Throttle position sensor B — circuit fault",
       "de": "Drosselklappenpositionssensor B — Stromkreisfehler",
       "es": "Sensor de posición de la mariposa B — circuito averiado",
@@ -5508,7 +5508,7 @@
   {
     "code": "P0113",
     "name": {
-      "fr": "Capteur de temperature d'air d'admission — tension haute",
+      "fr": "Capteur de température d'air d'admission — tension haute",
       "en": "Intake air temperature sensor — high voltage",
       "de": "Ansauglufttemperatursensor — hohe Spannung",
       "es": "Sensor de temperatura del aire de admisión — tensión alta",
@@ -5720,7 +5720,7 @@
   {
     "code": "P0112",
     "name": {
-      "fr": "Capteur de temperature d'air d'admission — tension basse",
+      "fr": "Capteur de température d'air d'admission — tension basse",
       "en": "Intake air temperature sensor — low voltage",
       "de": "Ansauglufttemperatursensor — niedrige Spannung",
       "es": "Sensor de temperatura del aire de admisión — tensión baja",
@@ -5932,7 +5932,7 @@
   {
     "code": "P0117",
     "name": {
-      "fr": "Capteur de temperature du liquide de refroidissement — tension basse",
+      "fr": "Capteur de température du liquide de refroidissement — tension basse",
       "en": "Coolant temperature sensor — low voltage",
       "de": "Kühlmitteltemperatursensor — niedrige Spannung",
       "es": "Sensor de temperatura del refrigerante — tensión baja",
@@ -6144,7 +6144,7 @@
   {
     "code": "P0118",
     "name": {
-      "fr": "Capteur de temperature du liquide de refroidissement — tension haute",
+      "fr": "Capteur de température du liquide de refroidissement — tension haute",
       "en": "Coolant temperature sensor — high voltage",
       "de": "Kühlmitteltemperatursensor — hohe Spannung",
       "es": "Sensor de temperatura del refrigerante — tensión alta",
@@ -6781,7 +6781,7 @@
   {
     "code": "P0130",
     "name": {
-      "fr": "Sonde lambda amont — circuit defaillant (banque 1)",
+      "fr": "Sonde lambda amont — circuit défaillant (banque 1)",
       "en": "Upstream lambda sensor — circuit fault (bank 1)",
       "de": "Vorgeschaltete Lambdasonde — Stromkreisfehler (Bank 1)",
       "es": "Sonda lambda anterior — fallo de circuito (banco 1)",
@@ -6994,7 +6994,7 @@
   {
     "code": "P0133",
     "name": {
-      "fr": "Sonde lambda amont — reponse lente (banque 1)",
+      "fr": "Sonde lambda amont — réponse lente (banque 1)",
       "en": "Upstream lambda sensor — slow response (bank 1)",
       "de": "Vorgeschaltete Lambdasonde — langsame Reaktion (Bank 1)",
       "es": "Sonda lambda anterior — respuesta lenta (banco 1)",
@@ -7206,7 +7206,7 @@
   {
     "code": "P0134",
     "name": {
-      "fr": "Sonde lambda amont — aucune activite detectee (banque 1)",
+      "fr": "Sonde lambda amont — aucune activité détectée (banque 1)",
       "en": "Upstream lambda sensor — no activity detected (bank 1)",
       "de": "Vorgeschaltete Lambdasonde — keine Aktivität erkannt (Bank 1)",
       "es": "Sonda lambda anterior — sin actividad detectada (banco 1)",
@@ -7834,7 +7834,7 @@
   {
     "code": "P0139",
     "name": {
-      "fr": "Sonde lambda aval — reponse lente (banque 1)",
+      "fr": "Sonde lambda aval — réponse lente (banque 1)",
       "en": "Downstream lambda sensor — slow response (bank 1)",
       "de": "Nachgeschaltete Lambdasonde — langsame Reaktion (Bank 1)",
       "es": "Sonda lambda posterior — respuesta lenta (banco 1)",
@@ -8042,7 +8042,7 @@
   {
     "code": "P0140",
     "name": {
-      "fr": "Sonde lambda aval — aucune activite (banque 1)",
+      "fr": "Sonde lambda aval — aucune activité (banque 1)",
       "en": "Downstream lambda sensor — no activity (bank 1)",
       "de": "Nachgeschaltete Lambdasonde — keine Aktivität (Bank 1)",
       "es": "Sonda lambda posterior — sin actividad (banco 1)",
@@ -8250,7 +8250,7 @@
   {
     "code": "P0190",
     "name": {
-      "fr": "Capteur de pression de rampe carburant — circuit defaillant",
+      "fr": "Capteur de pression de rampe carburant — circuit défaillant",
       "en": "Fuel rail pressure sensor — circuit fault",
       "de": "Kraftstoffdrucksensor der Common Rail — Stromkreisfehler",
       "es": "Sensor de presión del raíl de combustible — circuito averiado",
@@ -9311,7 +9311,7 @@
   {
     "code": "P0201",
     "name": {
-      "fr": "Injecteur cylindre 1 — circuit defaillant",
+      "fr": "Injecteur cylindre 1 — circuit défaillant",
       "en": "Fuel injector cylinder 1 — circuit fault",
       "de": "Einspritzventil Zylinder 1 – Stromkreis defekt",
       "es": "Inyector cilindro 1 – circuito defectuoso",
@@ -9524,7 +9524,7 @@
   {
     "code": "P0202",
     "name": {
-      "fr": "Injecteur cylindre 2 — circuit defaillant",
+      "fr": "Injecteur cylindre 2 — circuit défaillant",
       "en": "Fuel injector cylinder 2 — circuit fault",
       "de": "Einspritzventil Zylinder 2 – Stromkreis defekt",
       "es": "Inyector cilindro 2 – circuito defectuoso",
@@ -9737,7 +9737,7 @@
   {
     "code": "P0203",
     "name": {
-      "fr": "Injecteur cylindre 3 — circuit defaillant",
+      "fr": "Injecteur cylindre 3 — circuit défaillant",
       "en": "Fuel injector cylinder 3 — circuit fault",
       "de": "Einspritzventil Zylinder 3 – Stromkreis defekt",
       "es": "Inyector cilindro 3 – circuito defectuoso",
@@ -9950,7 +9950,7 @@
   {
     "code": "P0204",
     "name": {
-      "fr": "Injecteur cylindre 4 — circuit defaillant",
+      "fr": "Injecteur cylindre 4 — circuit défaillant",
       "en": "Fuel injector cylinder 4 — circuit fault",
       "de": "Einspritzventil Zylinder 4 – Stromkreis defekt",
       "es": "Inyector cilindro 4 – circuito defectuoso",
@@ -10163,7 +10163,7 @@
   {
     "code": "P0230",
     "name": {
-      "fr": "Circuit primaire de la pompe a carburant — dysfonctionnement",
+      "fr": "Circuit primaire de la pompe à carburant — dysfonctionnement",
       "en": "Fuel pump primary circuit — malfunction",
       "de": "Primärstromkreis der Kraftstoffpumpe – Fehlfunktion",
       "es": "Circuito primario de la bomba de combustible – disfunción",
@@ -10373,7 +10373,7 @@
   {
     "code": "P0243",
     "name": {
-      "fr": "Electrovanne de suralimentation A — dysfonctionnement",
+      "fr": "Électrovanne de suralimentation A — dysfonctionnement",
       "en": "Boost pressure solenoid A — malfunction",
       "de": "Ladedruck-Magnetventil A – Fehlfunktion",
       "es": "Electroválvula de sobrealimentación A – disfunción",
@@ -10585,7 +10585,7 @@
   {
     "code": "P0421",
     "name": {
-      "fr": "Efficacite catalyseur sous le seuil — prechauffage (banque 1)",
+      "fr": "Efficacité catalyseur sous le seuil — préchauffage (banque 1)",
       "en": "Catalytic converter efficiency below threshold — warm-up (bank 1)",
       "de": "Katalysatorwirkungsgrad unter Schwellwert — Aufwärmphase (Bank 1)",
       "es": "Eficiencia del catalizador por debajo del umbral — calentamiento (banco 1)",
@@ -10791,7 +10791,7 @@
   {
     "code": "P0430",
     "name": {
-      "fr": "Efficacite catalyseur sous le seuil (banque 2)",
+      "fr": "Efficacité catalyseur sous le seuil (banque 2)",
       "en": "Catalytic converter efficiency below threshold (bank 2)",
       "de": "Katalysatorwirkungsgrad unter Schwellwert (Bank 2)",
       "es": "Eficiencia del catalizador por debajo del umbral (banco 2)",
@@ -10998,7 +10998,7 @@
   {
     "code": "P0431",
     "name": {
-      "fr": "Efficacite catalyseur sous le seuil — prechauffage (banque 2)",
+      "fr": "Efficacité catalyseur sous le seuil — préchauffage (banque 2)",
       "en": "Catalytic converter efficiency below threshold — warm-up (bank 2)",
       "de": "Katalysatorwirkungsgrad unter Schwellwert — Aufwärmphase (Bank 2)",
       "es": "Eficiencia del catalizador por debajo del umbral — calentamiento (banco 2)",
@@ -11204,7 +11204,7 @@
   {
     "code": "P0441",
     "name": {
-      "fr": "Systeme EVAP — debit de purge incorrect",
+      "fr": "Système EVAP — débit de purge incorrect",
       "en": "EVAP system — incorrect purge flow",
       "de": "EVAP-System — falscher Spüldurchfluss",
       "es": "Sistema EVAP — caudal de purga incorrecto",
@@ -11411,7 +11411,7 @@
   {
     "code": "P0443",
     "name": {
-      "fr": "Vanne de purge EVAP — circuit defaillant",
+      "fr": "Vanne de purge EVAP — circuit défaillant",
       "en": "EVAP purge valve — circuit fault",
       "de": "EVAP-Spülventil — Schaltkreisfehler",
       "es": "Válvula de purga EVAP — fallo de circuito",
@@ -11613,7 +11613,7 @@
   {
     "code": "P0446",
     "name": {
-      "fr": "Systeme EVAP — circuit de ventilation defaillant",
+      "fr": "Système EVAP — circuit de ventilation défaillant",
       "en": "EVAP system — vent circuit fault",
       "de": "EVAP-System — Entlüftungsschaltkreis defekt",
       "es": "Sistema EVAP — circuito de ventilación defectuoso",
@@ -11815,7 +11815,7 @@
   {
     "code": "P0456",
     "name": {
-      "fr": "Petite fuite detectee dans le systeme EVAP (tres petite)",
+      "fr": "Petite fuite détectée dans le système EVAP (très petite)",
       "en": "Very small leak detected in EVAP system",
       "de": "Sehr kleines Leck im EVAP-System erkannt",
       "es": "Fuga muy pequeña detectada en el sistema EVAP",
@@ -12016,7 +12016,7 @@
   {
     "code": "P0400",
     "name": {
-      "fr": "Recirculation des gaz d'echappement — debit",
+      "fr": "Recirculation des gaz d'échappement — débit",
       "en": "Exhaust gas recirculation — flow issue",
       "de": "Abgasrückführung — Durchflussproblem",
       "es": "Recirculación de gases de escape — problema de caudal",
@@ -12228,7 +12228,7 @@
   {
     "code": "P0402",
     "name": {
-      "fr": "Debit EGR excessif",
+      "fr": "Débit EGR excessif",
       "en": "EGR flow excessive",
       "de": "AGR-Durchfluss übermäßig",
       "es": "Caudal EGR excesivo",
@@ -12440,7 +12440,7 @@
   {
     "code": "P0403",
     "name": {
-      "fr": "Circuit de recirculation EGR — dysfonctionnement electrique",
+      "fr": "Circuit de recirculation EGR — dysfonctionnement électrique",
       "en": "EGR recirculation circuit — electrical malfunction",
       "de": "AGR-Rückführungsschaltkreis — elektrische Fehlfunktion",
       "es": "Circuito de recirculación EGR — disfunción eléctrica",
@@ -13062,7 +13062,7 @@
   {
     "code": "P0500",
     "name": {
-      "fr": "Capteur de vitesse vehicule — dysfonctionnement",
+      "fr": "Capteur de vitesse véhicule — dysfonctionnement",
       "en": "Vehicle speed sensor — malfunction",
       "de": "Fahrzeuggeschwindigkeitssensor – Fehlfunktion",
       "es": "Sensor de velocidad del vehículo – disfunción",
@@ -13273,7 +13273,7 @@
   {
     "code": "P0501",
     "name": {
-      "fr": "Capteur de vitesse vehicule — plage/performance",
+      "fr": "Capteur de vitesse véhicule — plage/performance",
       "en": "Vehicle speed sensor — range/performance",
       "de": "Fahrzeuggeschwindigkeitssensor – Bereich/Leistung",
       "es": "Sensor de velocidad del vehículo – rango/rendimiento",
@@ -13479,7 +13479,7 @@
   {
     "code": "P0506",
     "name": {
-      "fr": "Systeme de controle du ralenti — regime inferieur au seuil",
+      "fr": "Système de contrôle du ralenti — régime inférieur au seuil",
       "en": "Idle control system — RPM lower than expected",
       "de": "Leerlaufregelsystem – Drehzahl unter Schwellwert",
       "es": "Sistema de control del ralentí – régimen inferior al umbral",
@@ -13690,7 +13690,7 @@
   {
     "code": "P0508",
     "name": {
-      "fr": "Systeme de controle du ralenti — circuit tension basse",
+      "fr": "Système de contrôle du ralenti — circuit tension basse",
       "en": "Idle control system — low voltage circuit",
       "de": "Leerlaufregelsystem – Stromkreis niedrige Spannung",
       "es": "Sistema de control del ralentí – circuito tensión baja",
@@ -13896,7 +13896,7 @@
   {
     "code": "P0562",
     "name": {
-      "fr": "Tension du systeme electrique — basse",
+      "fr": "Tension du système électrique — basse",
       "en": "System voltage — low",
       "de": "Bordspannung — niedrig",
       "es": "Voltaje del sistema electrico — bajo",
@@ -14107,7 +14107,7 @@
   {
     "code": "P0563",
     "name": {
-      "fr": "Tension du systeme electrique — haute",
+      "fr": "Tension du système électrique — haute",
       "en": "System voltage — high",
       "de": "Bordspannung — hoch",
       "es": "Voltaje del sistema electrico — alto",
@@ -14317,7 +14317,7 @@
   {
     "code": "P0600",
     "name": {
-      "fr": "Liaison serie — bus CAN interne calculateur",
+      "fr": "Liaison série — bus CAN interne calculateur",
       "en": "Serial communication link — internal ECU CAN bus",
       "de": "Serielle Verbindung — interner CAN-Bus des Steuergeraets",
       "es": "Enlace de comunicacion serie — bus CAN interno de la centralita",
@@ -14529,7 +14529,7 @@
   {
     "code": "P0601",
     "name": {
-      "fr": "Calculateur moteur — erreur de memoire",
+      "fr": "Calculateur moteur — erreur de mémoire",
       "en": "Engine ECU — memory error",
       "de": "Motorsteuergeraet — Speicherfehler",
       "es": "Centralita del motor — error de memoria",
@@ -14736,7 +14736,7 @@
   {
     "code": "P0700",
     "name": {
-      "fr": "Systeme de transmission — code defaut present",
+      "fr": "Système de transmission — code défaut présent",
       "en": "Gearbox system — fault code present",
       "de": "Getriebesystem — Fehlercode vorhanden",
       "es": "Sistema de transmision — codigo de averia presente",
@@ -14943,7 +14943,7 @@
   {
     "code": "P0715",
     "name": {
-      "fr": "Capteur de regime en entree de transmission — circuit defaillant",
+      "fr": "Capteur de régime en entrée de transmission — circuit défaillant",
       "en": "Gearbox input speed sensor — circuit fault",
       "de": "Eingangsdrehzahlsensor Getriebe — Schaltkreisstoeung",
       "es": "Sensor de regimen de entrada de transmision — circuito defectuoso",
@@ -15153,7 +15153,7 @@
   {
     "code": "P0720",
     "name": {
-      "fr": "Capteur de regime en sortie de transmission — circuit defaillant",
+      "fr": "Capteur de régime en sortie de transmission — circuit défaillant",
       "en": "Gearbox output speed sensor — circuit fault",
       "de": "Ausgangsdrehzahlsensor Getriebe — Schaltkreisstoerung",
       "es": "Sensor de regimen de salida de transmision — circuito defectuoso",
@@ -15568,7 +15568,7 @@
   {
     "code": "P0740",
     "name": {
-      "fr": "Embrayage convertisseur de couple — circuit defaillant",
+      "fr": "Embrayage convertisseur de couple — circuit défaillant",
       "en": "Torque converter clutch — circuit fault",
       "de": "Drehmomentwandler-Kupplung — Schaltkreisstoerung",
       "es": "Embrague del convertidor de par — circuito defectuoso",
@@ -15778,7 +15778,7 @@
   {
     "code": "P0750",
     "name": {
-      "fr": "Electrovanne de passage A — dysfonctionnement",
+      "fr": "Électrovanne de passage A — dysfonctionnement",
       "en": "Shift solenoid A — malfunction",
       "de": "Schaltmagnet A — Fehlfunktion",
       "es": "Solenoide de cambio A — mal funcionamiento",
@@ -15983,7 +15983,7 @@
   {
     "code": "C0035",
     "name": {
-      "fr": "Capteur de vitesse de roue avant gauche — circuit defaillant",
+      "fr": "Capteur de vitesse de roue avant gauche — circuit défaillant",
       "en": "Front left wheel speed sensor — circuit fault",
       "de": "Raddrehzahlsensor vorne links — Schaltkreisstoerung",
       "es": "Sensor de velocidad de rueda delantera izquierda — circuito defectuoso",
@@ -16195,7 +16195,7 @@
   {
     "code": "C0040",
     "name": {
-      "fr": "Capteur de vitesse de roue avant droite — circuit defaillant",
+      "fr": "Capteur de vitesse de roue avant droite — circuit défaillant",
       "en": "Front right wheel speed sensor — circuit fault",
       "de": "Raddrehzahlsensor vorne rechts — Schaltkreisstoerung",
       "es": "Sensor de velocidad de rueda delantera derecha — circuito defectuoso",
@@ -16401,7 +16401,7 @@
   {
     "code": "C0045",
     "name": {
-      "fr": "Capteur de vitesse de roue arriere gauche — circuit defaillant",
+      "fr": "Capteur de vitesse de roue arrière gauche — circuit défaillant",
       "en": "Rear left wheel speed sensor — circuit fault",
       "de": "Raddrehzahlsensor hinten links — Schaltkreisstoerung",
       "es": "Sensor de velocidad de rueda trasera izquierda — circuito defectuoso",
@@ -16607,7 +16607,7 @@
   {
     "code": "C0050",
     "name": {
-      "fr": "Capteur de vitesse de roue arriere droite — circuit defaillant",
+      "fr": "Capteur de vitesse de roue arrière droite — circuit défaillant",
       "en": "Rear right wheel speed sensor — circuit fault",
       "de": "Raddrehzahlsensor hinten rechts — Schaltkreisstoerung",
       "es": "Sensor de velocidad de rueda trasera derecha — circuito defectuoso",
@@ -16813,7 +16813,7 @@
   {
     "code": "C0060",
     "name": {
-      "fr": "Bloc hydraulique ABS — electrovanne defaillante",
+      "fr": "Bloc hydraulique ABS — électrovanne défaillante",
       "en": "ABS hydraulic unit — solenoid fault",
       "de": "ABS-Hydraulikblock — Magnetventil defekt",
       "es": "Bloque hidraulico ABS — solenoide defectuoso",
@@ -17019,7 +17019,7 @@
   {
     "code": "C0065",
     "name": {
-      "fr": "Pompe de retour ABS — circuit defaillant",
+      "fr": "Pompe de retour ABS — circuit défaillant",
       "en": "ABS return pump — circuit fault",
       "de": "ABS-Rueckfoerderpumpe — Schaltkreisstoerung",
       "es": "Bomba de retorno ABS — circuito defectuoso",
@@ -17224,7 +17224,7 @@
   {
     "code": "B0001",
     "name": {
-      "fr": "Module airbag conducteur — resistance hors plage",
+      "fr": "Module airbag conducteur — résistance hors plage",
       "en": "Driver airbag module — resistance out of range",
       "de": "Fahrer-Airbagmodul — Widerstand ausserhalb des Bereichs",
       "es": "Modulo airbag del conductor — resistencia fuera de rango",
@@ -17430,7 +17430,7 @@
   {
     "code": "B0002",
     "name": {
-      "fr": "Module airbag passager — resistance hors plage",
+      "fr": "Module airbag passager — résistance hors plage",
       "en": "Passenger airbag module — resistance out of range",
       "de": "Beifahrer-Airbagmodul — Widerstand ausserhalb des Bereichs",
       "es": "Modulo airbag del pasajero — resistencia fuera de rango",
@@ -17631,7 +17631,7 @@
   {
     "code": "B0003",
     "name": {
-      "fr": "Pretensionneur de ceinture conducteur — circuit defaillant",
+      "fr": "Prétensionneur de ceinture conducteur — circuit défaillant",
       "en": "Driver seatbelt pretensioner — circuit fault",
       "de": "Gurtstraffer Fahrer — Stromkreis defekt",
       "es": "Pretensor del cinturon del conductor — circuito defectuoso",
@@ -17832,7 +17832,7 @@
   {
     "code": "B0010",
     "name": {
-      "fr": "Airbag lateral conducteur — circuit defaillant",
+      "fr": "Airbag latéral conducteur — circuit défaillant",
       "en": "Driver side airbag — circuit fault",
       "de": "Seitenairbag Fahrer — Stromkreis defekt",
       "es": "Airbag lateral del conductor — circuito defectuoso",
@@ -18038,7 +18038,7 @@
   {
     "code": "B1420",
     "name": {
-      "fr": "Capteur de temperature interieure — circuit defaillant",
+      "fr": "Capteur de température intérieure — circuit défaillant",
       "en": "Interior temperature sensor — circuit fault",
       "de": "Innenraumtemperatursensor — Stromkreis defekt",
       "es": "Sensor de temperatura interior — circuito defectuoso",
@@ -18240,7 +18240,7 @@
   {
     "code": "B1440",
     "name": {
-      "fr": "Capteur de temperature exterieure — circuit defaillant",
+      "fr": "Capteur de température extérieure — circuit défaillant",
       "en": "Exterior temperature sensor — circuit fault",
       "de": "Aussentemperatursensor — Stromkreis defekt",
       "es": "Sensor de temperatura exterior — circuito defectuoso",
@@ -18444,7 +18444,7 @@
   {
     "code": "B1450",
     "name": {
-      "fr": "Compresseur de climatisation — circuit defaillant",
+      "fr": "Compresseur de climatisation — circuit défaillant",
       "en": "A/C compressor — circuit fault",
       "de": "Klimakompressor — Stromkreis defekt",
       "es": "Compresor del aire acondicionado — circuito defectuoso",
@@ -19887,7 +19887,7 @@
   {
     "code": "P0010",
     "name": {
-      "fr": "Actuateur position arbre a cames A — circuit (banque 1)",
+      "fr": "Actuateur position arbre à cames A — circuit (banque 1)",
       "en": "Camshaft position actuator A — circuit (bank 1)",
       "de": "Nockenwellen-Positionssteller A – Stromkreis (Bank 1)",
       "es": "Actuador de posición del árbol de levas A – circuito (banco 1)",
@@ -20098,7 +20098,7 @@
   {
     "code": "P0011",
     "name": {
-      "fr": "Calage arbre a cames A — en avance ou performance (banque 1)",
+      "fr": "Calage arbre à cames A — en avance ou performance (banque 1)",
       "en": "Camshaft timing A — over-advanced or performance (bank 1)",
       "de": "Nockenwellen-Steuerzeit A – zu früh oder Leistung (Bank 1)",
       "es": "Distribución árbol de levas A – adelantada o rendimiento (banco 1)",
@@ -20309,7 +20309,7 @@
   {
     "code": "P0012",
     "name": {
-      "fr": "Calage arbre a cames A — en retard ou performance (banque 1)",
+      "fr": "Calage arbre à cames A — en retard ou performance (banque 1)",
       "en": "Camshaft timing A — retarded or performance (bank 1)",
       "de": "Nockenwellen-Steuerzeit A – zu spät oder Leistung (Bank 1)",
       "es": "Distribución árbol de levas A – retrasada o rendimiento (banco 1)",
@@ -20515,7 +20515,7 @@
   {
     "code": "P0013",
     "name": {
-      "fr": "Actuateur position arbre a cames B — circuit (banque 1)",
+      "fr": "Actuateur position arbre à cames B — circuit (banque 1)",
       "en": "Camshaft position actuator B — circuit (bank 1)",
       "de": "Nockenwellen-Positionssteller B – Stromkreis (Bank 1)",
       "es": "Actuador de posición del árbol de levas B – circuito (banco 1)",
@@ -20721,7 +20721,7 @@
   {
     "code": "P0014",
     "name": {
-      "fr": "Calage arbre a cames B — en avance (banque 1)",
+      "fr": "Calage arbre à cames B — en avance (banque 1)",
       "en": "Camshaft timing B — over-advanced (bank 1)",
       "de": "Nockenwellen-Steuerzeit B – zu früh (Bank 1)",
       "es": "Distribución árbol de levas B – adelantada (banco 1)",
@@ -20927,7 +20927,7 @@
   {
     "code": "P0015",
     "name": {
-      "fr": "Calage arbre a cames B — en retard (banque 1)",
+      "fr": "Calage arbre à cames B — en retard (banque 1)",
       "en": "Camshaft timing B — retarded (bank 1)",
       "de": "Nockenwellen-Steuerzeit B — verzögert (Bank 1)",
       "es": "Distribución del árbol de levas B — retrasada (banco 1)",
@@ -21133,7 +21133,7 @@
   {
     "code": "P0016",
     "name": {
-      "fr": "Correlation vilebrequin/arbre a cames — banque 1 capteur A",
+      "fr": "Corrélation vilebrequin/arbre à cames — banque 1 capteur A",
       "en": "Crankshaft/camshaft correlation — bank 1 sensor A",
       "de": "Kurbelwelle/Nockenwelle-Korrelation — Bank 1 Sensor A",
       "es": "Correlación cigüeñal/árbol de levas — banco 1 sensor A",
@@ -21345,7 +21345,7 @@
   {
     "code": "P0017",
     "name": {
-      "fr": "Correlation vilebrequin/arbre a cames — banque 1 capteur B",
+      "fr": "Corrélation vilebrequin/arbre à cames — banque 1 capteur B",
       "en": "Crankshaft/camshaft correlation — bank 1 sensor B",
       "de": "Kurbelwelle/Nockenwelle-Korrelation — Bank 1 Sensor B",
       "es": "Correlación cigüeñal/árbol de levas — banco 1 sensor B",
@@ -21973,7 +21973,7 @@
   {
     "code": "P0100",
     "name": {
-      "fr": "Debitmetre d'air (MAF) — circuit defaillant",
+      "fr": "Débitmètre d'air (MAF) — circuit défaillant",
       "en": "Mass air flow sensor (MAF) — circuit fault",
       "de": "Luftmassenmesser (MAF) — Schaltkreisfehler",
       "es": "Caudalímetro de aire (MAF) — fallo de circuito",
@@ -22185,7 +22185,7 @@
   {
     "code": "P0101",
     "name": {
-      "fr": "Debitmetre d'air (MAF) — plage/performance",
+      "fr": "Débitmètre d'air (MAF) — plage/performance",
       "en": "Mass air flow sensor (MAF) — range/performance",
       "de": "Luftmassenmesser (MAF) — Bereich/Leistung",
       "es": "Caudalímetro de aire (MAF) — rango/rendimiento",
@@ -22398,7 +22398,7 @@
   {
     "code": "P0102",
     "name": {
-      "fr": "Debitmetre d'air (MAF) — tension basse",
+      "fr": "Débitmètre d'air (MAF) — tension basse",
       "en": "Mass air flow sensor (MAF) — low voltage",
       "de": "Luftmassenmesser (MAF) — niedrige Spannung",
       "es": "Caudalímetro de aire (MAF) — tensión baja",
@@ -22610,7 +22610,7 @@
   {
     "code": "P0103",
     "name": {
-      "fr": "Debitmetre d'air (MAF) — tension haute",
+      "fr": "Débitmètre d'air (MAF) — tension haute",
       "en": "Mass air flow sensor (MAF) — high voltage",
       "de": "Luftmassenmesser (MAF) — hohe Spannung",
       "es": "Caudalímetro de aire (MAF) — tensión alta",
@@ -23450,7 +23450,7 @@
   {
     "code": "P0110",
     "name": {
-      "fr": "Capteur de temperature d'air d'admission — circuit defaillant",
+      "fr": "Capteur de température d'air d'admission — circuit défaillant",
       "en": "Intake air temperature sensor — circuit fault",
       "de": "Ansauglufttemperatursensor — Schaltkreisfehler",
       "es": "Sensor de temperatura del aire de admisión — fallo de circuito",
@@ -23656,7 +23656,7 @@
   {
     "code": "P0116",
     "name": {
-      "fr": "Capteur temperature liquide refroidissement — plage/performance",
+      "fr": "Capteur température liquide refroidissement — plage/performance",
       "en": "Coolant temperature sensor — range/performance",
       "de": "Kühlmitteltemperatursensor — Bereich/Leistung",
       "es": "Sensor de temperatura del refrigerante — rango/rendimiento",
@@ -23863,7 +23863,7 @@
   {
     "code": "P0125",
     "name": {
-      "fr": "Temperature liquide de refroidissement insuffisante pour boucle fermee",
+      "fr": "Température liquide de refroidissement insuffisante pour boucle fermée",
       "en": "Insufficient coolant temperature for closed-loop operation",
       "de": "Kühlmitteltemperatur unzureichend für geschlossenen Regelkreis",
       "es": "Temperatura del refrigerante insuficiente para bucle cerrado",
@@ -24069,7 +24069,7 @@
   {
     "code": "P0217",
     "name": {
-      "fr": "Surchauffe moteur detectee",
+      "fr": "Surchauffe moteur détectée",
       "en": "Engine overheating detected",
       "de": "Motorüberhitzung erkannt",
       "es": "Sobrecalentamiento del motor detectado",
@@ -24280,7 +24280,7 @@
   {
     "code": "P0234",
     "name": {
-      "fr": "Surpression turbocompresseur detectee",
+      "fr": "Surpression turbocompresseur détectée",
       "en": "Turbocharger over-boost detected",
       "de": "Turbolader-Überdruck erkannt",
       "es": "Sobrepresión del turbocompresor detectada",
@@ -24492,7 +24492,7 @@
   {
     "code": "P0299",
     "name": {
-      "fr": "Sous-pression turbo detectee",
+      "fr": "Sous-pression turbo détectée",
       "en": "Turbocharger under-boost detected",
       "de": "Turbolader-Unterdruck erkannt",
       "es": "Subpresión del turbocompresor detectada",
@@ -24703,7 +24703,7 @@
   {
     "code": "P0305",
     "name": {
-      "fr": "Rate d'allumage detecte — cylindre 5",
+      "fr": "Raté d'allumage détecté — cylindre 5",
       "en": "Misfire detected — cylinder 5",
       "de": "Zündaussetzer erkannt — Zylinder 5",
       "es": "Fallo de encendido detectado — cilindro 5",
@@ -24909,7 +24909,7 @@
   {
     "code": "P0306",
     "name": {
-      "fr": "Rate d'allumage detecte — cylindre 6",
+      "fr": "Raté d'allumage détecté — cylindre 6",
       "en": "Misfire detected — cylinder 6",
       "de": "Zündaussetzer erkannt — Zylinder 6",
       "es": "Fallo de encendido detectado — cilindro 6",
@@ -25321,7 +25321,7 @@
   {
     "code": "P0018",
     "name": {
-      "fr": "Correlation vilebrequin/arbre cames banque 2 capteur A",
+      "fr": "Corrélation vilebrequin/arbre cames banque 2 capteur A",
       "en": "Crankshaft/camshaft correlation — bank 2 sensor A",
       "de": "Kurbelwelle/Nockenwelle-Korrelation Bank 2 Sensor A",
       "es": "Correlación cigüeñal/árbol de levas banco 2 sensor A",
@@ -25527,7 +25527,7 @@
   {
     "code": "P0019",
     "name": {
-      "fr": "Correlation vilebrequin/arbre cames banque 2 capteur B",
+      "fr": "Corrélation vilebrequin/arbre cames banque 2 capteur B",
       "en": "Crankshaft/camshaft correlation — bank 2 sensor B",
       "de": "Kurbelwelle/Nockenwelle-Korrelation Bank 2 Sensor B",
       "es": "Correlación cigüeñal/árbol de levas banco 2 sensor B",
@@ -28190,7 +28190,7 @@
   {
     "code": "P0215",
     "name": {
-      "fr": "Electrovanne d'arret moteur dysfonctionnement",
+      "fr": "Électrovanne d'arrêt moteur dysfonctionnement",
       "en": "Engine shut-off solenoid — malfunction",
       "de": "Fehlfunktion des Motorabstellmagneten",
       "es": "Fallo del solenoide de parada del motor",
@@ -28398,7 +28398,7 @@
   {
     "code": "P0216",
     "name": {
-      "fr": "Avance injection hors specification",
+      "fr": "Avance injection hors spécification",
       "en": "Injection timing out of specification",
       "de": "Fehlfunktion der Einspritzzeitsteuerung",
       "es": "Fallo del control de tiempo de inyección",
@@ -30938,7 +30938,7 @@
   {
     "code": "P0341",
     "name": {
-      "fr": "Capteur arbre a cames plage/performance",
+      "fr": "Capteur arbre à cames plage/performance",
       "en": "Camshaft position sensor — range/performance",
       "de": "Nockenwellenpositionssensor A Kreis Bereichs-/Leistungsproblem Bank 1",
       "es": "Sensor de posición del árbol de levas A bancada 1 problema de rango",
@@ -31151,7 +31151,7 @@
   {
     "code": "P0342",
     "name": {
-      "fr": "Capteur arbre a cames tension basse",
+      "fr": "Capteur arbre à cames tension basse",
       "en": "Camshaft position sensor — low voltage",
       "de": "Nockenwellenpositionssensor A Kreis niedriger Eingang Bank 1",
       "es": "Sensor de posición del árbol de levas A bancada 1 entrada baja",
@@ -31361,7 +31361,7 @@
   {
     "code": "P0343",
     "name": {
-      "fr": "Capteur arbre a cames tension haute",
+      "fr": "Capteur arbre à cames tension haute",
       "en": "Camshaft position sensor — high voltage",
       "de": "Nockenwellenpositionssensor A Kreis hoher Eingang Bank 1",
       "es": "Sensor de posición del árbol de levas A bancada 1 entrada alta",
@@ -32603,7 +32603,7 @@
   {
     "code": "P0411",
     "name": {
-      "fr": "Debit injection air secondaire incorrect",
+      "fr": "Débit injection air secondaire incorrect",
       "en": "Secondary air injection — incorrect flow",
       "de": "Sekundärlufteinblasung — falscher Durchfluss",
       "es": "Caudal de inyección de aire secundario incorrecto",
@@ -33615,7 +33615,7 @@
   {
     "code": "P0491",
     "name": {
-      "fr": "Circuit air secondaire banque 1 debit insuffisant",
+      "fr": "Circuit air secondaire banque 1 débit insuffisant",
       "en": "Secondary air injection bank 1 — insufficient flow",
       "de": "Sekundärluftschaltkreis Bank 1 — unzureichender Durchfluss",
       "es": "Circuito de aire secundario banco 1 — caudal insuficiente",
@@ -33816,7 +33816,7 @@
   {
     "code": "P0492",
     "name": {
-      "fr": "Circuit air secondaire banque 2 debit insuffisant",
+      "fr": "Circuit air secondaire banque 2 débit insuffisant",
       "en": "Secondary air injection bank 2 — insufficient flow",
       "de": "Sekundärluftschaltkreis Bank 2 — unzureichender Durchfluss",
       "es": "Circuito de aire secundario banco 2 — caudal insuficiente",
@@ -34218,7 +34218,7 @@
   {
     "code": "P0530",
     "name": {
-      "fr": "Capteur pression refrigerant climatisation",
+      "fr": "Capteur pression réfrigérant climatisation",
       "en": "A/C refrigerant pressure sensor",
       "de": "Drucksensor Kaeltemittel Klimaanlage",
       "es": "Sensor de presion del refrigerante del aire acondicionado",
@@ -34420,7 +34420,7 @@
   {
     "code": "P0560",
     "name": {
-      "fr": "Tension systeme electrique",
+      "fr": "Tension système électrique",
       "en": "System voltage",
       "de": "Bordspannung",
       "es": "Voltaje del sistema electrico",
@@ -34827,7 +34827,7 @@
   {
     "code": "P0603",
     "name": {
-      "fr": "Calculateur moteur erreur memoire KAM",
+      "fr": "Calculateur moteur erreur mémoire KAM",
       "en": "Engine ECU — KAM memory error",
       "de": "Motorsteuergeraet — KAM-Speicherfehler",
       "es": "Centralita del motor — error de memoria KAM",
@@ -35033,7 +35033,7 @@
   {
     "code": "P0604",
     "name": {
-      "fr": "Calculateur moteur erreur memoire RAM",
+      "fr": "Calculateur moteur erreur mémoire RAM",
       "en": "Engine ECU — RAM memory error",
       "de": "Motorsteuergeraet — RAM-Speicherfehler",
       "es": "Centralita del motor — error de memoria RAM",
@@ -36055,7 +36055,7 @@
   {
     "code": "P0751",
     "name": {
-      "fr": "Electrovanne passage A performance",
+      "fr": "Électrovanne passage A performance",
       "en": "Shift solenoid A — performance",
       "de": "Schaltmagnet A — Leistung",
       "es": "Solenoide de cambio A — rendimiento",
@@ -36666,7 +36666,7 @@
   {
     "code": "P2187",
     "name": {
-      "fr": "Melange trop pauvre au ralenti banque 1",
+      "fr": "Mélange trop pauvre au ralenti banque 1",
       "en": "Fuel mixture too lean at idle — bank 1",
       "de": "Gemisch zu mager im Leerlauf — Bank 1",
       "es": "Mezcla demasiado pobre en ralentí — banco 1",
@@ -36872,7 +36872,7 @@
   {
     "code": "P2188",
     "name": {
-      "fr": "Melange trop riche au ralenti banque 1",
+      "fr": "Mélange trop riche au ralenti banque 1",
       "en": "Fuel mixture too rich at idle — bank 1",
       "de": "Gemisch zu fett im Leerlauf — Bank 1",
       "es": "Mezcla demasiado rica en ralentí — banco 1",
@@ -37480,7 +37480,7 @@
   {
     "code": "C0242",
     "name": {
-      "fr": "Module electronique freinage — tension basse",
+      "fr": "Module électronique freinage — tension basse",
       "en": "Electronic braking module — low voltage",
       "de": "Elektronisches Bremsmodul — Unterspannung",
       "es": "Modulo electronico de frenado — tension baja",
@@ -37681,7 +37681,7 @@
   {
     "code": "B0011",
     "name": {
-      "fr": "Airbag lateral passager circuit defaillant",
+      "fr": "Airbag latéral passager circuit défaillant",
       "en": "Passenger side airbag — circuit fault",
       "de": "Seitenairbag Beifahrer — Stromkreis defekt",
       "es": "Airbag lateral del pasajero — circuito defectuoso",
@@ -37881,7 +37881,7 @@
   {
     "code": "B0028",
     "name": {
-      "fr": "Airbag rideau gauche circuit defaillant",
+      "fr": "Airbag rideau gauche circuit défaillant",
       "en": "Left curtain airbag — circuit fault",
       "de": "Kopfairbag links (Curtain-Airbag) — Stromkreis defekt",
       "es": "Airbag de cortina izquierdo — circuito defectuoso",
@@ -38081,7 +38081,7 @@
   {
     "code": "B0029",
     "name": {
-      "fr": "Airbag rideau droit circuit defaillant",
+      "fr": "Airbag rideau droit circuit défaillant",
       "en": "Right curtain airbag — circuit fault",
       "de": "Kopfairbag rechts (Curtain-Airbag) — Stromkreis defekt",
       "es": "Airbag de cortina derecho — circuito defectuoso",
@@ -38281,7 +38281,7 @@
   {
     "code": "U0073",
     "name": {
-      "fr": "Bus CAN A deconnecte",
+      "fr": "Bus CAN A déconnecté",
       "en": "CAN bus A disconnected",
       "de": "CAN-Bus A getrennt",
       "es": "Bus CAN A desconectado",
@@ -38482,7 +38482,7 @@
   {
     "code": "U0028",
     "name": {
-      "fr": "Bus CAN vehicule deconnecte",
+      "fr": "Bus CAN véhicule déconnecté",
       "en": "Vehicle CAN bus disconnected",
       "de": "Fahrzeug-CAN-Bus getrennt",
       "es": "Bus CAN del vehiculo desconectado",
@@ -39090,7 +39090,7 @@
   {
     "code": "U0300",
     "name": {
-      "fr": "Incompatibilite logicielle entre modules",
+      "fr": "Incompatibilité logicielle entre modules",
       "en": "Software incompatibility between modules",
       "de": "Software-Inkompatibilitaet zwischen Steuergeraeten",
       "es": "Incompatibilidad de software entre modulos",
@@ -39291,7 +39291,7 @@
   {
     "code": "P2135",
     "name": {
-      "fr": "Capteur position papillon correlation A/B",
+      "fr": "Capteur position papillon corrélation A/B",
       "en": "Throttle position sensor A/B correlation",
       "de": "Drosselklappenstellungssensor A/B — Korrelation",
       "es": "Sensor de posición de la mariposa — correlación A/B",
@@ -39497,7 +39497,7 @@
   {
     "code": "P2138",
     "name": {
-      "fr": "Capteur position pedale accelerateur correlation D/E",
+      "fr": "Capteur position pédale accélérateur corrélation D/E",
       "en": "Accelerator pedal position sensor D/E correlation",
       "de": "Fahrpedalstellungssensor D/E — Korrelation",
       "es": "Sensor de posición del pedal del acelerador — correlación D/E",
@@ -39907,7 +39907,7 @@
   {
     "code": "P2177",
     "name": {
-      "fr": "Melange trop pauvre hors ralenti banque 1",
+      "fr": "Mélange trop pauvre hors ralenti banque 1",
       "en": "Fuel mixture too lean off-idle — bank 1",
       "de": "Gemisch zu mager außerhalb des Leerlaufs — Bank 1",
       "es": "Mezcla demasiado pobre fuera de ralentí — banco 1",
@@ -40113,7 +40113,7 @@
   {
     "code": "P2178",
     "name": {
-      "fr": "Melange trop riche hors ralenti banque 1",
+      "fr": "Mélange trop riche hors ralenti banque 1",
       "en": "Fuel mixture too rich off-idle — bank 1",
       "de": "Gemisch zu fett außerhalb des Leerlaufs — Bank 1",
       "es": "Mezcla demasiado rica fuera de ralentí — banco 1",
@@ -41123,7 +41123,7 @@
   {
     "code": "P0105",
     "name": {
-      "fr": "Capteur MAP circuit defaillant",
+      "fr": "Capteur MAP circuit défaillant",
       "en": "MAP sensor — circuit fault",
       "de": "MAP-Sensor — Schaltkreisfehler",
       "es": "Sensor MAP — fallo de circuito",
@@ -41530,7 +41530,7 @@
   {
     "code": "P0115",
     "name": {
-      "fr": "Capteur temperature liquide refroidissement circuit",
+      "fr": "Capteur température liquide refroidissement circuit",
       "en": "Coolant temperature sensor — circuit",
       "de": "Kühlmitteltemperatursensor — Schaltkreis",
       "es": "Sensor de temperatura del líquido refrigerante — circuito",
@@ -42153,7 +42153,7 @@
   {
     "code": "P0205",
     "name": {
-      "fr": "Injecteur cylindre 5 circuit defaillant",
+      "fr": "Injecteur cylindre 5 circuit défaillant",
       "en": "Fuel injector cylinder 5 — circuit fault",
       "de": "Einspritzventil Zylinder 5 — Schaltkreisfehler",
       "es": "Inyector cilindro 5 — fallo de circuito",
@@ -42359,7 +42359,7 @@
   {
     "code": "P0206",
     "name": {
-      "fr": "Injecteur cylindre 6 circuit defaillant",
+      "fr": "Injecteur cylindre 6 circuit défaillant",
       "en": "Fuel injector cylinder 6 — circuit fault",
       "de": "Einspritzventil Zylinder 6 — Schaltkreisfehler",
       "es": "Inyector cilindro 6 — fallo de circuito",
@@ -44990,7 +44990,7 @@
   {
     "code": "P0502",
     "name": {
-      "fr": "Capteur vitesse vehicule tension basse",
+      "fr": "Capteur vitesse véhicule tension basse",
       "en": "Vehicle speed sensor — low voltage",
       "de": "Geschwindigkeitssensor — niedrige Spannung",
       "es": "Sensor de velocidad del vehículo — tensión baja",
@@ -45196,7 +45196,7 @@
   {
     "code": "P0503",
     "name": {
-      "fr": "Capteur vitesse vehicule signal intermittent",
+      "fr": "Capteur vitesse véhicule signal intermittent",
       "en": "Vehicle speed sensor — intermittent signal",
       "de": "Geschwindigkeitssensor — intermittierendes Signal",
       "es": "Sensor de velocidad del vehículo — señal intermitente",
@@ -45995,7 +45995,7 @@
   {
     "code": "P0531",
     "name": {
-      "fr": "Capteur pression refrigerant clim plage/performance",
+      "fr": "Capteur pression réfrigérant clim plage/performance",
       "en": "A/C refrigerant pressure sensor — range/performance",
       "de": "Drucksensor Kaeltemittel Klimaanlage — Bereich/Leistung",
       "es": "Sensor de presion del refrigerante de climatizacion — rango/rendimiento",
@@ -46196,7 +46196,7 @@
   {
     "code": "P0532",
     "name": {
-      "fr": "Capteur pression refrigerant clim tension basse",
+      "fr": "Capteur pression réfrigérant clim tension basse",
       "en": "A/C refrigerant pressure sensor — low voltage",
       "de": "Drucksensor Kaeltemittel Klimaanlage — Spannung niedrig",
       "es": "Sensor de presion del refrigerante de climatizacion — tension baja",
@@ -46397,7 +46397,7 @@
   {
     "code": "P0533",
     "name": {
-      "fr": "Capteur pression refrigerant clim tension haute",
+      "fr": "Capteur pression réfrigérant clim tension haute",
       "en": "A/C refrigerant pressure sensor — high voltage",
       "de": "Drucksensor Kaeltemittel Klimaanlage — Spannung hoch",
       "es": "Sensor de presion del refrigerante de climatizacion — tension alta",
@@ -46598,7 +46598,7 @@
   {
     "code": "P0561",
     "name": {
-      "fr": "Tension systeme instable",
+      "fr": "Tension système instable",
       "en": "System voltage — unstable",
       "de": "Bordspannung — instabil",
       "es": "Voltaje del sistema — inestable",
@@ -48435,7 +48435,7 @@
   {
     "code": "P0069",
     "name": {
-      "fr": "Capteur pression absolue collecteur correlation papillon",
+      "fr": "Capteur pression absolue collecteur corrélation papillon",
       "en": "MAP sensor/throttle position correlation",
       "de": "MAP-Sensor/Drosselklappenposition — Korrelation",
       "es": "Sensor MAP/posición de la mariposa — correlación",
@@ -48640,7 +48640,7 @@
   {
     "code": "P0089",
     "name": {
-      "fr": "Regulateur pression carburant performance",
+      "fr": "Régulateur pression carburant performance",
       "en": "Fuel pressure regulator — performance",
       "de": "Kraftstoffdruckregler — Leistung",
       "es": "Regulador de presión de combustible — rendimiento",
@@ -49246,7 +49246,7 @@
   {
     "code": "P0207",
     "name": {
-      "fr": "Injecteur cylindre 7 circuit defaillant",
+      "fr": "Injecteur cylindre 7 circuit défaillant",
       "en": "Fuel injector cylinder 7 — circuit fault",
       "de": "Einspritzventil Zylinder 7 — Schaltkreisfehler",
       "es": "Inyector cilindro 7 — fallo de circuito",
@@ -49451,7 +49451,7 @@
   {
     "code": "P0208",
     "name": {
-      "fr": "Injecteur cylindre 8 circuit defaillant",
+      "fr": "Injecteur cylindre 8 circuit défaillant",
       "en": "Fuel injector cylinder 8 — circuit fault",
       "de": "Einspritzventil Zylinder 8 — Schaltkreisfehler",
       "es": "Inyector cilindro 8 — fallo de circuito",
@@ -49656,7 +49656,7 @@
   {
     "code": "P0263",
     "name": {
-      "fr": "Injecteur cylindre 2 contribution desequilibree",
+      "fr": "Injecteur cylindre 2 contribution déséquilibrée",
       "en": "Fuel injector cylinder 2 — imbalanced contribution",
       "de": "Einspritzventil Zylinder 2 — ungleichmäßiger Beitrag",
       "es": "Inyector cilindro 2 — contribución desequilibrada",
@@ -49856,7 +49856,7 @@
   {
     "code": "P0266",
     "name": {
-      "fr": "Injecteur cylindre 3 contribution desequilibree",
+      "fr": "Injecteur cylindre 3 contribution déséquilibrée",
       "en": "Fuel injector cylinder 3 — imbalanced contribution",
       "de": "Einspritzventil Zylinder 3 — ungleichmäßiger Beitrag",
       "es": "Inyector cilindro 3 — contribución desequilibrada",
@@ -50056,7 +50056,7 @@
   {
     "code": "P0269",
     "name": {
-      "fr": "Injecteur cylindre 4 contribution desequilibree",
+      "fr": "Injecteur cylindre 4 contribution déséquilibrée",
       "en": "Fuel injector cylinder 4 — imbalanced contribution",
       "de": "Einspritzventil Zylinder 4 — ungleichmäßiger Beitrag",
       "es": "Inyector cilindro 4 — contribución desequilibrada",
@@ -50256,7 +50256,7 @@
   {
     "code": "P0380",
     "name": {
-      "fr": "Bougie prechauffage circuit A",
+      "fr": "Bougie préchauffage circuit A",
       "en": "Glow plug circuit A",
       "de": "Glühkerzen-Schaltkreis A",
       "es": "Circuito de calentadores A",
@@ -50460,7 +50460,7 @@
   {
     "code": "P0381",
     "name": {
-      "fr": "Voyant prechauffage circuit",
+      "fr": "Voyant préchauffage circuit",
       "en": "Glow plug warning light circuit",
       "de": "Vorglühkontrollleuchte — Schaltkreis",
       "es": "Testigo de precalentamiento — circuito",
@@ -50654,7 +50654,7 @@
   {
     "code": "P0545",
     "name": {
-      "fr": "Capteur temperature gaz echappement circuit banque 1",
+      "fr": "Capteur température gaz échappement circuit banque 1",
       "en": "Exhaust gas temperature sensor circuit — bank 1",
       "de": "Abgastemperatursensor Schaltkreis Bank 1",
       "es": "Sensor de temperatura de gases de escape circuito banco 1",
@@ -50859,7 +50859,7 @@
   {
     "code": "P0546",
     "name": {
-      "fr": "Capteur temperature gaz echappement tension basse",
+      "fr": "Capteur température gaz échappement tension basse",
       "en": "Exhaust gas temperature sensor — low voltage",
       "de": "Abgastemperatursensor — niedrige Spannung",
       "es": "Sensor de temperatura de gases de escape — tensión baja",
@@ -51064,7 +51064,7 @@
   {
     "code": "C0710",
     "name": {
-      "fr": "Module direction assistee electrique circuit",
+      "fr": "Module direction assistée électrique circuit",
       "en": "Electric power steering module — circuit",
       "de": "Elektronisches Servolenkungsmodul — Schaltkreis",
       "es": "Modulo de direccion asistida electrica — circuito",
@@ -51268,7 +51268,7 @@
   {
     "code": "B1600",
     "name": {
-      "fr": "Capteur presence passager circuit airbag",
+      "fr": "Capteur présence passager circuit airbag",
       "en": "Passenger presence sensor — airbag circuit",
       "de": "Beifahrer-Anwesenheitssensor — Airbag-Stromkreis",
       "es": "Sensor de presencia del pasajero — circuito airbag",
@@ -51473,7 +51473,7 @@
   {
     "code": "P2463",
     "name": {
-      "fr": "Filtre a particules encrassement excessif",
+      "fr": "Filtre à particules encrassement excessif",
       "en": "Diesel particulate filter — excessive clogging",
       "de": "Dieselpartikelfilter — übermäßige Verstopfung",
       "es": "Filtro de partículas — obstrucción excesiva",

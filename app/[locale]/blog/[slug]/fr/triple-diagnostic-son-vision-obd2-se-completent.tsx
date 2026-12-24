@@ -33,7 +33,7 @@ export function ArticleTripleDiagnostic() {
         locale="fr"
         title="Triple diagnostic : comment le son, la vision et l&apos;OBD2 se completent"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Technologie"
       >
@@ -55,7 +55,7 @@ export function ArticleTripleDiagnostic() {
           les valeurs PID en temps reel (regime, temperature, lambda, avance a
           l&apos;allumage) et declencher des tests specifiques. C&apos;est
           rapide, c&apos;est chirurgical, et un code comme{" "}
-          <Link href="/fr/codes/p0420">P0420</Link> vous dit tout de suite que
+          <Link href="/codes/p0420">P0420</Link> vous dit tout de suite que
           le catalyseur est en bout de course.
         </p>
         <p>
@@ -83,7 +83,7 @@ export function ArticleTripleDiagnostic() {
           Le scan sonore comble l&apos;angle mort de l&apos;OBD2 : il entend
           l&apos;usure mecanique avant que le calculateur ne declenche le
           moindre code. Pour le detail de la methode SVM, voir{" "}
-          <Link href="/fr/blog/comment-fonctionne-svm-technologie-scan-sonore">
+          <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             comment fonctionne notre technologie SVM
           </Link>
           .
@@ -137,11 +137,11 @@ export function ArticleTripleDiagnostic() {
           parallele parce que c&apos;est la seule facon honnete de pretendre
           diagnostiquer une voiture avec un telephone. Pour aller plus loin,
           voir{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             les 11 pannes detectables par analyse sonore
           </Link>{" "}
           et{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             le checkup visuel IA en 5 points
           </Link>
           .

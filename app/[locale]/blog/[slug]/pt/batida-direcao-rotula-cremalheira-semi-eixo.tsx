@@ -33,7 +33,7 @@ export function ArticlePTBatidaDirecao() {
         locale="pt"
         title="Batida na direcao: rotula, cremalheira ou semi-eixo?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Seguranca"
       >

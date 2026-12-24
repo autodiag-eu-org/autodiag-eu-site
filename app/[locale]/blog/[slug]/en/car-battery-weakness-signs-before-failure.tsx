@@ -33,7 +33,7 @@ export function ArticleCarBatteryWeaknessSigns() {
         locale="en"
         title="Car battery: weakness signs to spot before it strands you"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >

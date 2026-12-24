@@ -33,7 +33,7 @@ export function ArticleClaquementDirection() {
         locale="fr"
         title="Claquement dans la direction : rotule, cremaillere ou cardan ?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Securite"
       >
@@ -129,16 +129,16 @@ export function ArticleClaquementDirection() {
         <h2>Pour aller plus loin</h2>
         <p>
           Lisez aussi notre article sur le{" "}
-          <Link href="/fr/blog/bruit-suspension-ia-identifie-amortisseur">
+          <Link href="/blog/bruit-suspension-ia-identifie-amortisseur">
             bruit de suspension
           </Link>{" "}
           (souvent confondu avec la direction) et sur le{" "}
-          <Link href="/fr/blog/bruit-roulement-roue-detecter-usure-avant-ct">
+          <Link href="/blog/bruit-roulement-roue-detecter-usure-avant-ct">
             roulement de roue
           </Link>{" "}
           (qui peut imiter une rotule). Pour un probleme electrique de
           direction assistee, un code{" "}
-          <Link href="/fr/codes/p0171">P0171</Link>{" "}
+          <Link href="/codes/p0171">P0171</Link>{" "}
           couple a une pompe hydraulique bruyante peut orienter vers une
           fuite d&apos;air moteur qui fausse le ralenti.
         </p>

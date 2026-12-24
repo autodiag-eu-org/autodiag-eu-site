@@ -33,7 +33,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
         locale="de"
         title="Fahrzeug-Gesundheitsscore: so berechnen wir Ihre Note auf 100"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technologie"
       >

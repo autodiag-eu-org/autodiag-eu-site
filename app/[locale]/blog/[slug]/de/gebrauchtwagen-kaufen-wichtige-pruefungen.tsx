@@ -33,7 +33,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
         locale="de"
         title="Gebrauchtwagen kaufen: die wichtigen Pruefungen in 2026"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Gebrauchtwagenkauf"
       >
@@ -57,7 +57,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
           (Deutschland), Car-Pass (Belgien) oder Aequivalent, um
           Kilometerhistorie, gemeldete Unfaelle und Rueckrufe zu pruefen.
           Siehe{" "}
-          <Link href="/fr/blog/scanner-vin-decoder-historique-complet-voiture">
+          <Link href="/blog/scanner-vin-decoder-historique-complet-voiture">
             die VIN scannen, um die Historie zu dekodieren
           </Link>
           .

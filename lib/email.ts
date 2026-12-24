@@ -94,7 +94,7 @@ export async function sendBetaWelcomeEmail(
 }
 
 /**
- * Notify Reda of a new beta signup.
+ * Notify the admin of a new beta signup.
  */
 export async function notifyRedaBeta(
   name: string,
@@ -111,7 +111,7 @@ export async function notifyRedaBeta(
 }
 
 /**
- * Notify Reda of a new iOS waitlist signup.
+ * Notify the admin of a new iOS waitlist signup.
  */
 export async function notifyRedaIOSWaitlist(email: string): Promise<void> {
   await notifyReda("Nouvelle inscription iOS waitlist", [

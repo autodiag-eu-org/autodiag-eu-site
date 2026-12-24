@@ -33,12 +33,12 @@ export function ArticleCoutReparationCatalyseurP0420() {
       locale="fr"
         title="Combien coute une reparation catalyseur P0420 ?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Couts reparation"
       >
         <p>
-          Vous avez un code <Link href="/fr/codes/p0420">P0420</Link> qui
+          Vous avez un code <Link href="/codes/p0420">P0420</Link> qui
           s&apos;affiche sur votre app de diagnostic et vous vous demandez
           combien la facture va vous couter. Question legitime : les
           fourchettes trouvees sur internet vont de 80 euros a 3 000 euros,
@@ -179,7 +179,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
 
         <h2>En resume</h2>
         <p>
-          Un code <Link href="/fr/codes/p0420">P0420</Link> ne veut pas
+          Un code <Link href="/codes/p0420">P0420</Link> ne veut pas
           forcement dire &laquo; catalyseur a 1 500 euros &raquo;. Dans
           40% des cas, c&apos;est juste une sonde a 100 euros. Dans la
           majorite des cas restants, un catalyseur adaptable a 500 euros

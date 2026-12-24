@@ -33,7 +33,7 @@ export function ArticleScanNumberPlate() {
         locale="en"
         title="Scan a number plate: instant vehicle identification"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Used Car Buying"
       >

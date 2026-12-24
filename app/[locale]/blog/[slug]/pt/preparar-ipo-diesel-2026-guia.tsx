@@ -33,7 +33,7 @@ export function ArticlePTPrepararIPODiesel2026() {
         locale="pt"
         title="Preparar a IPO diesel 2026: guia completo"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Guia pratico"
       >

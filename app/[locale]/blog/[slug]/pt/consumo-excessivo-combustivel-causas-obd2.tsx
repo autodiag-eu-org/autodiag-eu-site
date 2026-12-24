@@ -33,7 +33,7 @@ export function ArticlePTConsumoExcessivoCombustivel() {
         locale="pt"
         title="Consumo excessivo de combustivel: causas e diagnostico OBD2"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico"
       >
@@ -89,9 +89,9 @@ export function ArticlePTConsumoExcessivoCombustivel() {
           custa 80 a 200&nbsp;EUR a peca mais mao de obra. As
           universais (NTK, Bosch) sao tao eficazes como as do
           fabricante a metade do preco. Veja{" "}
-          <Link href="/pt/blog/custo-reparacao-catalisador-p0420">
+          
             o custo reparacao catalisador P0420
-          </Link>
+          
           .
         </p>
 

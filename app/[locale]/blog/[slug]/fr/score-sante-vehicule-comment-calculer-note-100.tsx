@@ -33,7 +33,7 @@ export function ArticleScoreSanteVehicule() {
         locale="fr"
         title="Score de sante vehicule : comment on calcule votre note sur 100"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technologie"
       >
@@ -73,7 +73,7 @@ export function ArticleScoreSanteVehicule() {
           catalyseur a la limite, capteur ABS, systeme airbag. Faible
           (retire 2 a 5 points) : defauts informatifs, voyants secondaires.
           Pour un exemple concret, voir{" "}
-          <Link href="/fr/codes/p0420">le code P0420</Link> qui est classe
+          <Link href="/codes/p0420">le code P0420</Link> qui est classe
           moyen.
         </p>
 
@@ -114,7 +114,7 @@ export function ArticleScoreSanteVehicule() {
           scores negatifs qui ne veulent rien dire. Il y a aussi une regle
           anti-double comptage : si un code OBD2 et un scan sonore pointent
           la meme panne (par exemple un{" "}
-          <Link href="/fr/codes/p0300">P0300</Link> et un misfire sonore),
+          <Link href="/codes/p0300">P0300</Link> et un misfire sonore),
           on ne compte que la penalite la plus elevee, pas les deux. Cette
           regle evite de sur-penaliser une voiture qui a un seul probleme
           reel detecte par deux sources.
@@ -143,11 +143,11 @@ export function ArticleScoreSanteVehicule() {
           arterielle ou de glycemie en medecine : une mesure ponctuelle dit
           peu, une serie dit tout. Pour la methode scan sonore derriere,
           voir{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             les 11 pannes detectables par analyse sonore
           </Link>{" "}
           et{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             le checkup visuel IA en 5 points
           </Link>
           .

@@ -33,7 +33,7 @@ export function ArticlePreventionCasseMoteur() {
         locale="fr"
         title="Prevenir la casse moteur grace au diagnostic sonore preventif"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevention"
       >
@@ -135,15 +135,15 @@ export function ArticlePreventionCasseMoteur() {
           acoustiques, ce qui represente environ 40% du total des
           interventions mais la majorite des plus cheres. Pour
           approfondir, lisez{" "}
-          <Link href="/fr/blog/roulement-moteur-fatigue-ia-entend">
+          <Link href="/blog/roulement-moteur-fatigue-ia-entend">
             comment detecter un roulement fatigue par le son
           </Link>{" "}
           ou{" "}
-          <Link href="/fr/blog/courroie-distribution-usee-detecter-par-son">
+          <Link href="/blog/courroie-distribution-usee-detecter-par-son">
             reconnaitre une courroie de distribution usee
           </Link>
           . Si vous voyez un code{" "}
-          <Link href="/fr/codes/p0128">P0128</Link>{" "}
+          <Link href="/codes/p0128">P0128</Link>{" "}
           (thermostat), notez que le scan sonore detecte aussi les derives
           thermiques via la signature du ventilateur.
         </p>

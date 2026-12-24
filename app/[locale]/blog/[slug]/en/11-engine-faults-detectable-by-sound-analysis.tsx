@@ -33,7 +33,7 @@ export function Article11EngineFaultsSound() {
         locale="en"
         title="11 engine faults detectable by AI sound analysis"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >

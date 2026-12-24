@@ -6,7 +6,7 @@ export function ArticleTop10MOTFailureReasons() {
       locale="en"
       title="Top 10 MOT Failure Reasons in 2026 &mdash; And How to Avoid Them"
       date="2026-04-01"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={12}
       category="MOT Guide"
     >

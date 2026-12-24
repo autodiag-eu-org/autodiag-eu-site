@@ -33,7 +33,7 @@ export function ArticleESRuidoSuspension() {
         locale="es"
         title="Ruido de suspension: como la IA identifica el amortiguador fatigado"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico"
       >

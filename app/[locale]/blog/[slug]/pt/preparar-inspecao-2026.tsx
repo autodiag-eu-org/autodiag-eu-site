@@ -33,7 +33,7 @@ export function ArticlePTPrepararInspecao2026() {
         locale="pt"
         title="Preparar a inspecao 2026: guia completo"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Guia IPO"
       >

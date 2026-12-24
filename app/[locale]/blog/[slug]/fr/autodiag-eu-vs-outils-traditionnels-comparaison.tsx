@@ -33,7 +33,7 @@ export function ArticleAutoDiagVsTraditionnels() {
         locale="fr"
         title="AutoDiag EU face aux outils traditionnels : comparaison honnete"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Comparaison"
       >
@@ -57,7 +57,7 @@ export function ArticleAutoDiagVsTraditionnels() {
           analyse sonore, aucune Vision IA, aucun checkup visuel, aucune
           interpretation intelligente des donnees. C&apos;est un lecteur,
           pas un diagnostiqueur. Pour lire{" "}
-          <Link href="/fr/codes/p0420">un code P0420</Link>, Torque Pro
+          <Link href="/codes/p0420">un code P0420</Link>, Torque Pro
           suffit. Pour comprendre si votre turbo fatigue avant que le code
           n&apos;apparaisse, il n&apos;aide pas.
         </p>
@@ -103,7 +103,7 @@ export function ArticleAutoDiagVsTraditionnels() {
           eventuel, le bruit qu&apos;elle fait, ce qu&apos;on voit quand on
           regarde. Nous avons donc construit les trois couches en paralleles
           et nous les fusionnons. Pour le detail voir{" "}
-          <Link href="/fr/blog/triple-diagnostic-son-vision-obd2-se-completent">
+          <Link href="/blog/triple-diagnostic-son-vision-obd2-se-completent">
             triple diagnostic combinant son, vision et OBD2
           </Link>
           .
@@ -143,7 +143,7 @@ export function ArticleAutoDiagVsTraditionnels() {
           faire, c&apos;est de donner a chacun la capacite de poser le bon
           diagnostic sans dependre d&apos;un devis professionnel qui peut
           vite grimper. Pour un exemple concret d&apos;economies, voir{" "}
-          <Link href="/fr/blog/diagnostic-preventif-economiser-milliers-euros">
+          <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             comment le diagnostic preventif peut vous faire economiser
             plusieurs milliers d&apos;euros
           </Link>

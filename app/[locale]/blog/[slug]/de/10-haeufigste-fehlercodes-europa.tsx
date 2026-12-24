@@ -33,7 +33,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
         locale="de"
         title="Die 10 haeufigsten OBD2-Fehlercodes in Europa"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Fehlercodes"
       >

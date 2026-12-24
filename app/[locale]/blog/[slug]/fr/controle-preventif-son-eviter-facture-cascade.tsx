@@ -33,7 +33,7 @@ export function ArticleControlePreventifSon() {
         locale="fr"
         title="Controle preventif sonore : eviter la facture en cascade avant le CT"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevention"
       >
@@ -143,19 +143,19 @@ export function ArticleControlePreventifSon() {
         <p>
           Cette strategie de prevention est detaillee aussi dans notre
           article{" "}
-          <Link href="/fr/blog/usure-invisible-composant-fatigue-endommage-autre">
+          <Link href="/blog/usure-invisible-composant-fatigue-endommage-autre">
             sur l&apos;usure invisible et l&apos;effet cascade
           </Link>
           . Pour le detail des bruits cibles, voyez les{" "}
-          <Link href="/fr/blog/7-bruits-habitacle-jamais-ignorer">
+          <Link href="/blog/7-bruits-habitacle-jamais-ignorer">
             7 bruits a ne jamais ignorer
           </Link>
           . Pour une approche moteur complementaire, lisez{" "}
-          <Link href="/fr/blog/preparer-controle-technique-2026">
+          <Link href="/blog/preparer-controle-technique-2026">
             preparer son controle technique 2026
           </Link>
           . Et si un code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link>{" "}
+          <Link href="/codes/p0300">P0300</Link>{" "}
           apparait pendant votre preparation, traitez-le en priorite :
           les ratees d&apos;allumage sont un motif de refus immediat
           dans la plupart des pays europeens.

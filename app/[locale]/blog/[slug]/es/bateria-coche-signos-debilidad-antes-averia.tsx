@@ -33,7 +33,7 @@ export function ArticleESBateriaDebilidad() {
         locale="es"
         title="Bateria de coche: signos de debilidad antes de la averia total"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >

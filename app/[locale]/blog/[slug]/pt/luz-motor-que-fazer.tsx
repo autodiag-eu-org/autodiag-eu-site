@@ -33,7 +33,7 @@ export function ArticlePTLuzMotorQueFazer() {
         locale="pt"
         title="Luz do motor acesa: o que fazer?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Guia pratico"
       >

@@ -6,7 +6,7 @@ export function ArticlePTPrepararIPO() {
       locale="pt"
       title="Preparar a IPO: a lista de verificacao completa"
       date="2026-03-10"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={9}
       category="Guia pratico"
     >

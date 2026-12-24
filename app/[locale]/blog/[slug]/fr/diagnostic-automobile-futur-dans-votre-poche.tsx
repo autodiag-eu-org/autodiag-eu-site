@@ -33,7 +33,7 @@ export function ArticleDiagnosticFuturPoche() {
         locale="fr"
         title="Le futur du diagnostic automobile est deja dans votre poche"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technologie"
       >
@@ -82,7 +82,7 @@ export function ArticleDiagnosticFuturPoche() {
           sur un serveur standard. Resultat : un diagnostic audio plus
           rapide et plus fiable que ce qu&apos;un mecanicien peut produire a
           l&apos;oreille. Pour les details de la methode, voir{" "}
-          <Link href="/fr/blog/comment-fonctionne-svm-technologie-scan-sonore">
+          <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             comment fonctionne la technologie SVM
           </Link>
           .
@@ -109,7 +109,7 @@ export function ArticleDiagnosticFuturPoche() {
           infirmer ce que le son et la vision ont deja vu. Cette bascule
           philosophique est fondamentale : l&apos;OBD2 passe d&apos;outil
           principal a couche parmi d&apos;autres. Voir{" "}
-          <Link href="/fr/blog/pourquoi-scanner-obd2-seul-ne-suffit-plus-2026">
+          <Link href="/blog/pourquoi-scanner-obd2-seul-ne-suffit-plus-2026">
             pourquoi un scanner OBD2 seul ne suffit plus
           </Link>
           .
@@ -137,9 +137,9 @@ export function ArticleDiagnosticFuturPoche() {
           une voiture en trente minutes : scan sonore, checkup visuel,
           lecture OBD2, Drive Test court. Le vendeur peut difficilement
           mentir face a quatre sources de donnees independantes. Voir{" "}
-          <Link href="/fr/codes/p0011">le code P0011</Link> pour un exemple
+          <Link href="/codes/p0011">le code P0011</Link> pour un exemple
           de ce que l&apos;OBD2 peut dire sur la distribution variable, et{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             le checkup visuel en 5 points
           </Link>{" "}
           pour la methode complete.

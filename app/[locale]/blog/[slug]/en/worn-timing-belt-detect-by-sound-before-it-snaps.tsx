@@ -33,7 +33,7 @@ export function ArticleTimingBeltSound() {
         locale="en"
         title="Worn timing belt: detect it by sound before it snaps"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevention"
       >

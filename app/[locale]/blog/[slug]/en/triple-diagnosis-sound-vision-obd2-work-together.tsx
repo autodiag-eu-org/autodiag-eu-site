@@ -33,7 +33,7 @@ export function ArticleTripleDiagnosisTech() {
         locale="en"
         title="Triple diagnosis: how sound, vision and OBD2 work together"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Technology"
       >

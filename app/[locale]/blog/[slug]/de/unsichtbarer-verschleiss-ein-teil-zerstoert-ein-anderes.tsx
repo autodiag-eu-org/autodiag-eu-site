@@ -33,7 +33,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         locale="de"
         title="Unsichtbarer Verschleiss: wenn ein ermuedetes Teil ein anderes zerstoert"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Praevention"
       >

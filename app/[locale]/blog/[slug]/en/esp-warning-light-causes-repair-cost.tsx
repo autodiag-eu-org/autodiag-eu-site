@@ -33,7 +33,7 @@ export function ArticleESPWarningLight() {
         locale="en"
         title="ESP warning light: causes, diagnosis and repair cost"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >

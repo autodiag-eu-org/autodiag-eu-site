@@ -33,7 +33,7 @@ export function ArticleBruitSuspension() {
         locale="fr"
         title="Bruit de suspension : comment l&apos;IA identifie l&apos;amortisseur fatigue"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >
@@ -135,16 +135,16 @@ export function ArticleBruitSuspension() {
         <h2>Pour aller plus loin</h2>
         <p>
           Continuez la lecture avec l&apos;article sur l&apos;{" "}
-          <Link href="/fr/blog/usure-invisible-composant-fatigue-endommage-autre">
+          <Link href="/blog/usure-invisible-composant-fatigue-endommage-autre">
             usure invisible et l&apos;effet cascade
           </Link>
           {" "}et le{" "}
-          <Link href="/fr/blog/bruit-roulement-roue-detecter-usure-avant-ct">
+          <Link href="/blog/bruit-roulement-roue-detecter-usure-avant-ct">
             roulement de roue avant le controle technique
           </Link>
           . Pour les codes OBD2 qui peuvent apparaitre en parallele d&apos;une
           suspension morte, voyez notre page{" "}
-          <Link href="/fr/codes/p0325">P0325</Link>{" "}
+          <Link href="/codes/p0325">P0325</Link>{" "}
           : un capteur de cliquetis peut etre perturbe par des vibrations
           de suspension trop importantes.
         </p>

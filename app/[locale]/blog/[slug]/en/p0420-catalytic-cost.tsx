@@ -33,7 +33,7 @@ export function ArticleP0420CatalyticConverterCost() {
       locale="en"
         title="P0420 catalytic converter repair cost"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Repair Costs"
       >

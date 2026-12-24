@@ -33,7 +33,7 @@ export function ArticlePannesPlusCheres2026() {
         locale="fr"
         title="Les pannes automobiles les plus cheres en 2026 et comment les eviter"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Couts reparation"
       >
@@ -83,7 +83,7 @@ export function ArticlePannesPlusCheres2026() {
           Fourchette : 400 a 1200 euros. La vanne EGR se bloque par
           encrassement sur les diesel faisant principalement de la ville.
           Les symptomes : a-coups, fumee noire, perte de puissance, code{" "}
-          <Link href="/fr/codes/p0420">P0420</Link> associe. Un nettoyage
+          <Link href="/codes/p0420">P0420</Link> associe. Un nettoyage
           professionnel coute 150 a 300 euros, un remplacement complet
           800 a 1200 euros.
         </p>
@@ -105,9 +105,9 @@ export function ArticlePannesPlusCheres2026() {
           lambda fatiguee, d&apos;un melange riche prolonge, ou d&apos;une
           consommation d&apos;huile qui empoisonne les metaux precieux.
           Voir{" "}
-          <Link href="/fr/blog/cout-reparation-catalyseur-p0420">
+          
             le cout detaille de la reparation catalyseur P0420
-          </Link>
+          
           .
         </p>
 
@@ -139,7 +139,7 @@ export function ArticlePannesPlusCheres2026() {
           (300 a 800 euros) sont une bonne alternative quand elles sont
           possibles. Un code ABS ou airbag persistant au scan doit etre
           pris au serieux — voir{" "}
-          <Link href="/fr/blog/voyant-esp-allume-causes-cout-reparation">
+          <Link href="/blog/voyant-esp-allume-causes-cout-reparation">
             voyant ESP allume
           </Link>
           .
@@ -162,7 +162,7 @@ export function ArticlePannesPlusCheres2026() {
           une fois par mois pendant 5 minutes attrape la majorite de ces
           signaux avant qu&apos;ils ne deviennent des factures a quatre
           chiffres. Voir{" "}
-          <Link href="/fr/blog/diagnostic-preventif-economiser-milliers-euros">
+          <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             le diagnostic preventif et ses economies concretes
           </Link>
           .

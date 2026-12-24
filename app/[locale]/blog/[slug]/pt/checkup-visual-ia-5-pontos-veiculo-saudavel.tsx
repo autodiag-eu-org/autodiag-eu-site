@@ -33,7 +33,7 @@ export function ArticlePTCheckup5Pontos() {
         locale="pt"
         title="Check-up visual IA em cinco pontos: manter o seu veiculo saudavel"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Prevencao"
       >

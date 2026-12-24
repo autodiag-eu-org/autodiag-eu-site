@@ -33,7 +33,7 @@ export function ArticleDEZahnriemenKlang() {
         locale="de"
         title="Verschlissener Zahnriemen: Am Klang erkennen, bevor er reisst"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Praevention"
       >

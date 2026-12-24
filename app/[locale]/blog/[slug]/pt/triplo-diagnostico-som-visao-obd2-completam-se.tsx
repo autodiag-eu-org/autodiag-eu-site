@@ -33,7 +33,7 @@ export function ArticlePTTriploDiagnostico() {
         locale="pt"
         title="Triplo diagnostico: como som, visao e OBD2 se completam"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Tecnologia"
       >

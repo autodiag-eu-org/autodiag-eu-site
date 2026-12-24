@@ -33,7 +33,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
         locale="de"
         title="Die Zukunft der Kfz-Diagnose liegt bereits in Ihrer Tasche"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technologie"
       >

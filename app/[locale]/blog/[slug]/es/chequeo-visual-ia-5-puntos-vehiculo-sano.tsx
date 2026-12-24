@@ -33,7 +33,7 @@ export function ArticleESChequeo5Puntos() {
         locale="es"
         title="Chequeo visual IA en cinco puntos: mantener tu vehiculo sano"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Prevencion"
       >

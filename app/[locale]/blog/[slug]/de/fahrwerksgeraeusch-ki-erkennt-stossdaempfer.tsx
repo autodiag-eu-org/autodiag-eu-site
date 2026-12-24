@@ -33,7 +33,7 @@ export function ArticleDEFahrwerksgeraeusch() {
         locale="de"
         title="Fahrwerksgeraeusch: wie die KI den ermuedeten Stossdaempfer erkennt"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnose"
       >

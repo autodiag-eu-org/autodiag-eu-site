@@ -33,7 +33,7 @@ export function ArticleESTestigoAceite() {
         locale="es"
         title="Testigo de aceite encendido: &iquest;seguir o parar inmediatamente?"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >
@@ -113,9 +113,9 @@ export function ArticleESTestigoAceite() {
           conforme a las especificaciones (ACEA, API, aprobaciones del
           fabricante). Revisa el nivel al menos una vez al mes, mas en
           viaje largo. Guarda un bidon en el maletero. Ver tambien{" "}
-          <Link href="/es/blog/testigo-motor-encendido-que-hacer">
+          
             testigo de motor encendido: que hacer
-          </Link>
+          
           .
         </p>
 

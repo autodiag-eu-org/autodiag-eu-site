@@ -33,7 +33,7 @@ export function ArticlePTCorrosaoVisaoIA() {
         locale="pt"
         title="Detetar corrosao com Visao IA antes da IPO"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevencao"
       >

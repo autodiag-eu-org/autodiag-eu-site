@@ -33,7 +33,7 @@ export function ArticleESRodamientoRueda() {
         locale="es"
         title="Ruido de rodamiento de rueda: detectar el desgaste antes de la ITV"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevencion"
       >

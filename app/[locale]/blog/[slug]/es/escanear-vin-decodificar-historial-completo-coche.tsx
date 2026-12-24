@@ -33,7 +33,7 @@ export function ArticleESEscanearVIN() {
         locale="es"
         title="Escanear el VIN: decodificar el historial completo de un coche"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Compra de ocasion"
       >

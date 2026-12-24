@@ -33,7 +33,7 @@ export function ArticleSifflementVentilation() {
         locale="fr"
         title="Sifflement de ventilation : diagnostic des bruits de climatisation"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Scan sonore habitacle"
       >
@@ -125,15 +125,15 @@ export function ArticleSifflementVentilation() {
         <h2>Pour aller plus loin</h2>
         <p>
           Completez votre lecture avec les{" "}
-          <Link href="/fr/blog/7-bruits-habitacle-jamais-ignorer">
+          <Link href="/blog/7-bruits-habitacle-jamais-ignorer">
             7 bruits a ne jamais ignorer
           </Link>{" "}
           et le{" "}
-          <Link href="/fr/blog/controle-preventif-son-eviter-facture-cascade">
+          <Link href="/blog/controle-preventif-son-eviter-facture-cascade">
             scan preventif avant facture en cascade
           </Link>
           . Si votre sifflement est accompagne d&apos;un code{" "}
-          <Link href="/fr/codes/p0128">P0128</Link>{" "}
+          <Link href="/codes/p0128">P0128</Link>{" "}
           (temperature moteur basse), c&apos;est possiblement le
           thermostat qui garde le circuit trop froid, forcant la
           ventilation a tourner plus fort pour compenser au

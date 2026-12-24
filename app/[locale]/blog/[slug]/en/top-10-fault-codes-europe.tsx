@@ -33,7 +33,7 @@ export function ArticleTop10CommonFaultCodesEurope() {
       locale="en"
         title="Top 10 most common OBD2 fault codes in Europe"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Fault Codes"
       >

@@ -33,7 +33,7 @@ export function ArticleESDiagnosticoPreventivo() {
         locale="es"
         title="Diagnostico preventivo: como ahorrar varios miles de euros al ano"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Ahorro"
       >

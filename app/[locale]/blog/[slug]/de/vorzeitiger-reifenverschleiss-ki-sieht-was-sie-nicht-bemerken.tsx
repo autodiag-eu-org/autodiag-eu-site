@@ -33,7 +33,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
         locale="de"
         title="Vorzeitiger Reifenverschleiss: die KI sieht, was Sie nicht bemerken"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Visuelle Diagnose"
       >
@@ -107,9 +107,9 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
         <h2>Das Timing, das alles aendert</h2>
         <p>
           Ein Reifen entscheidet sich auf zwei Wochen beim{" "}
-          <Link href="/de/blog/tuv-vorbereitung-checkliste">
+          
             TUeV
-          </Link>
+          
           . Fahren Sie den Termin mit 1,8&nbsp;mm, haben Sie fast sicher
           eine Nachpruefung, sobald eine Seitenungleichheit ein paar Zehntel
           ueberschreitet. Mit der Vision-KI koennen Sie zwei Monate im

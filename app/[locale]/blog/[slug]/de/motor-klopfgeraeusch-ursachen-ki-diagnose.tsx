@@ -33,7 +33,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
         locale="de"
         title="Motor-Klopfgeraeusch: Ursachen, Risiken und KI-Diagnose"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnose"
       >

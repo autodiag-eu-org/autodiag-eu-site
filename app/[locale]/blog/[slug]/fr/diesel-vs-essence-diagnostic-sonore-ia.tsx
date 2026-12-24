@@ -33,7 +33,7 @@ export function ArticleDieselVsEssenceSon() {
         locale="fr"
         title="Diesel vs essence : pourquoi leur diagnostic sonore est different"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
@@ -121,11 +121,11 @@ export function ArticleDieselVsEssenceSon() {
         <p>
           Un meme code n&apos;a pas toujours la meme implication en
           diesel et en essence. Le code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link>{" "}
+          <Link href="/codes/p0300">P0300</Link>{" "}
           de ratees d&apos;allumage existe sur diesel mais indique
           plutot un probleme d&apos;injection ou de compression, pas de
           bougies. Le code{" "}
-          <Link href="/fr/codes/p0420">P0420</Link>{" "}
+          <Link href="/codes/p0420">P0420</Link>{" "}
           d&apos;efficacite catalyseur est different sur diesel
           (DPF/SCR) et essence (trois voies). La couche 5 de fusion OBD2
           tient compte de ces differences quand elle enrichit la
@@ -142,15 +142,15 @@ export function ArticleDieselVsEssenceSon() {
           difficulte en collectant progressivement plus de donnees
           diesel avec des labels fins. Pour aller plus loin,
           consultez{" "}
-          <Link href="/fr/blog/comment-fonctionne-svm-technologie-scan-sonore">
+          <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             la technologie derriere le scan sonore
           </Link>{" "}
           et notre article sur{" "}
-          <Link href="/fr/blog/bruit-claquement-moteur-causes-diagnostic-ia">
+          <Link href="/blog/bruit-claquement-moteur-causes-diagnostic-ia">
             le claquement moteur
           </Link>
           . Un code{" "}
-          <Link href="/fr/codes/p0128">P0128</Link>{" "}
+          <Link href="/codes/p0128">P0128</Link>{" "}
           sur un diesel peut aussi biaiser le scan via un ventilateur
           qui tourne anormalement.
         </p>

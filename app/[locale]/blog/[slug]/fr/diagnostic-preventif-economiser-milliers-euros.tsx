@@ -33,7 +33,7 @@ export function ArticleDiagnosticPreventifEconomies() {
         locale="fr"
         title="Diagnostic preventif : comment economiser plusieurs milliers d&apos;euros par an"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Economies"
       >
@@ -69,7 +69,7 @@ export function ArticleDiagnosticPreventifEconomies() {
           Quand elle commence a fatiguer, elle envoie des valeurs biaisees
           au calculateur qui compense en enrichissant le melange. Consommation
           en hausse, catalyseur sursollicite, puis un{" "}
-          <Link href="/fr/codes/p0420">code P0420</Link> qui apparait quand
+          <Link href="/codes/p0420">code P0420</Link> qui apparait quand
           le catalyseur est attaque. Reparer la lambda a temps : 80 a 150
           euros. Reparer la lambda plus le catalyseur : 1200 a 2000 euros.
           Detection preventive : le scan OBD2 voit les derives de lambda

@@ -33,7 +33,7 @@ export function ArticleVisionLeaksUnderCar() {
         locale="en"
         title="Vision AI: spot the leak under your car with just a phone"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Vision AI"
       >

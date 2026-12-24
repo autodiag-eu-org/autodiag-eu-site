@@ -33,7 +33,7 @@ export function ArticleCorrosionVisionAI() {
         locale="en"
         title="Detect corrosion with Vision AI before your MOT"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevention"
       >

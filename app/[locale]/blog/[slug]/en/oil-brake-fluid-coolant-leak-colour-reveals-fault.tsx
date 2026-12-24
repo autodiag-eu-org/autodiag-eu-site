@@ -33,7 +33,7 @@ export function ArticleFluidColourReveals() {
         locale="en"
         title="Oil, brake fluid or coolant leak: the colour reveals the fault"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Visual Diagnostic"
       >

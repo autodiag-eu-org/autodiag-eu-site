@@ -33,7 +33,7 @@ export function ArticleLireCodesOBD2Telephone() {
       locale="fr"
         title="Comment lire les codes OBD2 avec son telephone"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Tutoriel"
       >
@@ -119,11 +119,11 @@ export function ArticleLireCodesOBD2Telephone() {
         </p>
         <p>
           Si vous tombez sur un{" "}
-          <Link href="/fr/codes/p0420">P0420</Link>, un{" "}
-          <Link href="/fr/codes/p0171">P0171</Link>, un{" "}
-          <Link href="/fr/codes/p0300">P0300</Link>, un{" "}
-          <Link href="/fr/codes/p0442">P0442</Link> ou un{" "}
-          <Link href="/fr/codes/p0128">P0128</Link>, vous etes dans les
+          <Link href="/codes/p0420">P0420</Link>, un{" "}
+          <Link href="/codes/p0171">P0171</Link>, un{" "}
+          <Link href="/codes/p0300">P0300</Link>, un{" "}
+          <Link href="/codes/p0442">P0442</Link> ou un{" "}
+          <Link href="/codes/p0128">P0128</Link>, vous etes dans les
           cinq codes les plus frequents en Europe — ce qui est plutot une
           bonne nouvelle car les causes sont bien connues et les
           reparations souvent abordables.

@@ -33,7 +33,7 @@ export function ArticleScannerVIN() {
         locale="fr"
         title="Scanner le VIN : decoder l&apos;historique complet d&apos;une voiture"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Achat occasion"
       >
@@ -158,7 +158,7 @@ export function ArticleScannerVIN() {
           de sept jours. Vous consultez, vous decidez, vous oubliez. Pour
           completer avec une verification electronique, passez par un
           scan OBD2 qui revele les codes en memoire comme le{" "}
-          <Link href="/fr/codes/p0011">P0011</Link> souvent lie a un
+          <Link href="/codes/p0011">P0011</Link> souvent lie a un
           entretien neglige de la distribution.
         </p>
       </ArticleLayoutV2>

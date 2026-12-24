@@ -33,7 +33,7 @@ export function ArticlePTAssobioVentilacao() {
         locale="pt"
         title="Assobio de ventilacao: diagnostico dos ruidos de climatizacao"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Scan Sonoro habitaculo"
       >

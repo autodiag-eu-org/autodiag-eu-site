@@ -33,7 +33,7 @@ export function ArticleSuspensionNoise() {
         locale="en"
         title="Suspension noise: how AI identifies a failing shock absorber"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >

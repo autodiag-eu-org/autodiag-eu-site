@@ -33,7 +33,7 @@ export function ArticleScannerPlaque() {
         locale="fr"
         title="Scanner une plaque d&apos;immatriculation : identification instantanee du vehicule"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Achat occasion"
       >
@@ -107,7 +107,7 @@ export function ArticleScannerPlaque() {
           annee, carburant pre-remplis. Vous gagnez cinq minutes de saisie
           manuelle. Ce profil sert ensuite pour personnaliser les diagnostics
           OBD2, orienter le{" "}
-          <Link href="/fr/blog/preparer-ct-2026">controle technique</Link>{" "}
+          <Link href="/blog/preparer-ct-2026">controle technique</Link>{" "}
           et adapter les conseils d&apos;entretien. Le scan est une porte
           d&apos;entree, pas une simple curiosite.
         </p>
@@ -130,7 +130,7 @@ export function ArticleScannerPlaque() {
           EU combine trois couches. Premiere couche : le scan de plaque en
           dix secondes pour verifier la coherence de base. Deuxieme couche :
           le{" "}
-          <Link href="/fr/blog/scanner-vin-decoder-historique-complet-voiture">
+          <Link href="/blog/scanner-vin-decoder-historique-complet-voiture">
             scan VIN
           </Link>{" "}
           pour recuperer l&apos;historique (accidents, kilometrage,
@@ -139,7 +139,7 @@ export function ArticleScannerPlaque() {
           Avec ces trois couches, vous voyez en quinze minutes ce
           qu&apos;une inspection traditionnelle met une heure a trouver.
           C&apos;est le pouvoir de l&apos;{" "}
-          <Link href="/fr/blog/autodiag-vs-garage">
+          <Link href="/blog/autodiag-vs-garage">
             autodiagnostic compare a la visite garage
           </Link>
           .

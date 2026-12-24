@@ -33,7 +33,7 @@ export function ArticlePTAvariasMaisCaras2026() {
         locale="pt"
         title="As avarias mais caras de 2026 e como evita-las"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Custos de reparacao"
       >

@@ -33,7 +33,7 @@ export function ArticleInvisibleWearCascade() {
         locale="en"
         title="Invisible wear: when a tired component damages another"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevention"
       >

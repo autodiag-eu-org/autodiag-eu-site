@@ -33,7 +33,7 @@ export function ArticlePTMotorFala() {
         locale="pt"
         title="O seu motor fala: como a IA traduz os seus ruidos em diagnostico"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Scan Sonoro"
       >

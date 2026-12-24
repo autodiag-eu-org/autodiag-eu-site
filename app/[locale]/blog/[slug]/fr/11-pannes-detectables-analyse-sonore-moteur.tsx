@@ -33,7 +33,7 @@ export function Article11PannesSonores() {
         locale="fr"
         title="11 pannes moteur detectables par analyse sonore IA"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >
@@ -74,7 +74,7 @@ export function Article11PannesSonores() {
           haut regime. Une durite d&apos;admission fendue, un joint de
           collecteur fatigue, une prise d&apos;air sur le boitier papillon.
           Souvent correle a un code{" "}
-          <Link href="/fr/codes/p0171">P0171 — melange pauvre</Link>. Cout : 15
+          <Link href="/codes/p0171">P0171 — melange pauvre</Link>. Cout : 15
           a 200 euros si vous le detectez tot, contre 400 a 800 euros si la
           sonde lambda finit par morfler.
         </p>
@@ -85,7 +85,7 @@ export function Article11PannesSonores() {
           froid. Joint de collecteur, fissure de flexible, bride relachee
           apres le catalyseur. Impact direct sur la depollution et souvent sur
           le code{" "}
-          <Link href="/fr/codes/p0420">P0420</Link>. Cout : 80 a 450 euros
+          <Link href="/codes/p0420">P0420</Link>. Cout : 80 a 450 euros
           selon l&apos;endroit.
         </p>
 
@@ -130,7 +130,7 @@ export function Article11PannesSonores() {
         <p>
           Un battement irregulier, le moteur qui &quot;trebuche&quot;.
           Signature tres proche du code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link>. Bougies, bobines, injecteur
+          <Link href="/codes/p0300">P0300</Link>. Bougies, bobines, injecteur
           mort, fuite de compression. Cout : 15 euros (une bougie) a 900 euros
           (joint de culasse).
         </p>
@@ -153,7 +153,7 @@ export function Article11PannesSonores() {
           grippe. C&apos;est la panne la plus chere a ignorer sur un moteur a
           interferences : 2000 a 8000 euros si elle casse. A lire
           imperativement :{" "}
-          <Link href="/fr/blog/courroie-distribution-usee-detecter-par-son">
+          <Link href="/blog/courroie-distribution-usee-detecter-par-son">
             detecter une courroie de distribution usee par le son
           </Link>
           .
@@ -168,7 +168,7 @@ export function Article11PannesSonores() {
           un second scan dans la semaine pour confirmer. Sous 60%, le systeme
           reste prudent et affiche &quot;indicatif&quot;. Pour comprendre
           comment fonctionne la detection en profondeur, lisez{" "}
-          <Link href="/fr/blog/comment-fonctionne-svm-technologie-scan-sonore">
+          <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             la technologie derriere le scan sonore
           </Link>
           .

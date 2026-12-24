@@ -33,7 +33,7 @@ export function ArticleSonsInaudibles() {
         locale="fr"
         title="Les sons inaudibles : ce que l&apos;IA detecte que votre oreille rate"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technologie"
       >
@@ -131,15 +131,15 @@ export function ArticleSonsInaudibles() {
           offrir une oreille qui ne fatigue pas, ne s&apos;habitue pas, et
           compare chaque enregistrement a un referentiel statistique. Pour
           aller plus loin, decouvrez{" "}
-          <Link href="/fr/blog/comment-fonctionne-svm-technologie-scan-sonore">
+          <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             comment le SVM traite les donnees en interne
           </Link>
           , ou la liste complete des{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             11 pannes detectables
           </Link>
           . Si vous voyez un code{" "}
-          <Link href="/fr/codes/p0325">P0325</Link>{" "}
+          <Link href="/codes/p0325">P0325</Link>{" "}
           (circuit de sonde cliquetis), un scan sonore confirme souvent la
           presence d&apos;un veritable claquement avant que le capteur ne le
           voie.

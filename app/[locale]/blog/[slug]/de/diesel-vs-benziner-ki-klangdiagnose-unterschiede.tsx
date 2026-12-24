@@ -33,7 +33,7 @@ export function ArticleDEDieselVsBenziner() {
         locale="de"
         title="Diesel vs. Benziner: Warum ihre Klangdiagnose unterschiedlich ist"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnose"
       >

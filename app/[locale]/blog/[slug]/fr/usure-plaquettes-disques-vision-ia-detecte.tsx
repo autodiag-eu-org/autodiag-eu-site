@@ -33,7 +33,7 @@ export function ArticleUsurePlaquettesVision() {
         locale="fr"
         title="Usure des plaquettes et disques : ce que la Vision IA detecte a travers les rayons"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Vision IA"
       >
@@ -157,11 +157,11 @@ export function ArticleUsurePlaquettesVision() {
           ans d&apos;usage typique d&apos;une voiture en Europe, cela
           represente 300 a 600 euros epargnes juste sur les freins. Si
           vous combinez avec la{" "}
-          <Link href="/fr/blog/preparer-controle-technique">
+          <Link href="/blog/preparer-controle-technique">
             preparation du controle technique
           </Link>{" "}
           et un scan OBD2 regulier (surveillez le{" "}
-          <Link href="/fr/codes/p0325">code P0325 cliquetis</Link> qui
+          <Link href="/codes/p0325">code P0325 cliquetis</Link> qui
           peut signer une chauffe anormale du systeme), vous avez
           l&apos;equation complete : Vision IA + scan sonore + OBD2 = un
           vehicule sans mauvaise surprise.

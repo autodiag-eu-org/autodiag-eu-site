@@ -33,7 +33,7 @@ export function ArticleDETurboPfeift() {
         locale="de"
         title="Pfeifender Turbo: bevorstehender Defekt oder normales Geraeusch?"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Diagnose"
       >

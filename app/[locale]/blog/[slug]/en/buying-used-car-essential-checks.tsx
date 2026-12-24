@@ -33,7 +33,7 @@ export function ArticleBuyingUsedCarChecks() {
         locale="en"
         title="Buying a used car: the essential checks in 2026"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Used Car Buying"
       >

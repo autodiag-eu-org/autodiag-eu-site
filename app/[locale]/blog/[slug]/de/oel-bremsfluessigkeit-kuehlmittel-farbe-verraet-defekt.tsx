@@ -33,7 +33,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
         locale="de"
         title="Oel-, Bremsfluessigkeits- oder Kuehlmittelleck: Die Farbe verraet den Defekt"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Sichtdiagnose"
       >
@@ -108,9 +108,9 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
           Getriebedichtung 300 bis 600&nbsp;EUR, Oelwechsel 150 bis
           250&nbsp;EUR, komplettes Getriebe 2500 bis 4500&nbsp;EUR. Siehe
           auch, wie sich die{" "}
-          <Link href="/de/blog/autodiag-vs-werkstatt-ersparnisse">
+          
             Eigendiagnose im Vergleich zur Werkstatt schlaegt
-          </Link>
+          
           .
         </p>
 

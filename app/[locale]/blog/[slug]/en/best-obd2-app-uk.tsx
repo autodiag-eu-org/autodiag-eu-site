@@ -6,7 +6,7 @@ export function ArticleBestOBD2AppUK2026() {
       locale="en"
       title="Best OBD2 Apps in the UK (2026) &mdash; Honest Comparison"
       date="2026-03-20"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={10}
       category="Comparison"
     >

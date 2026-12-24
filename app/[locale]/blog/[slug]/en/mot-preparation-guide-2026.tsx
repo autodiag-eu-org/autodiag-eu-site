@@ -33,7 +33,7 @@ export function ArticleMOTPreparationGuide2026() {
       locale="en"
         title="MOT preparation guide 2026 — pass first time"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="MOT Guide"
       >

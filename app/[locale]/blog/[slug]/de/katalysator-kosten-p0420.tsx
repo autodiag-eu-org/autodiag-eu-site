@@ -33,7 +33,7 @@ export function ArticleDEKatalysatorKostenP0420() {
         locale="de"
         title="Katalysator-Reparatur P0420: Was kostet es wirklich?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Reparaturkosten"
       >

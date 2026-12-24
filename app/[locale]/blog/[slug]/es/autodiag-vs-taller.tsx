@@ -6,7 +6,7 @@ export function ArticleESAutodiagVsTaller() {
       locale="es"
       title="AutoDiag EU vs taller: &iquest;cuanto ahorras realmente?"
       date="2026-02-20"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Ahorros"
     >

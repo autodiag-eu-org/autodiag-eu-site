@@ -33,7 +33,7 @@ export function ArticleDEOBD2Unzureichend2026() {
         locale="de"
         title="Warum ein OBD2-Scanner allein 2026 nicht mehr ausreicht"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Strategie"
       >

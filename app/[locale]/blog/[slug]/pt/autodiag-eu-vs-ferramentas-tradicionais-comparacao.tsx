@@ -33,7 +33,7 @@ export function ArticlePTAutodiagVsTradicionais() {
         locale="pt"
         title="AutoDiag EU vs ferramentas tradicionais: comparacao honesta"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Comparacao"
       >

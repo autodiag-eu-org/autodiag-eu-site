@@ -33,7 +33,7 @@ export function ArticleFutureCarDiagnosticsPocket() {
         locale="en"
         title="The future of car diagnostics is already in your pocket"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Technology"
       >

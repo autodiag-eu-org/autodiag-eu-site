@@ -33,7 +33,7 @@ export function ArticlePTChumaceiraFatigada() {
         locale="pt"
         title="Chumaceira motor fatigada: o que a IA ouve antes de si"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >

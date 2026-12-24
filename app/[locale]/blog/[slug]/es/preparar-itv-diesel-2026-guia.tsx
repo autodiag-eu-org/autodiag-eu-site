@@ -33,7 +33,7 @@ export function ArticleESPrepararITVDiesel2026() {
         locale="es"
         title="Preparar la ITV diesel 2026: guia completa"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Guia practica"
       >

@@ -33,7 +33,7 @@ export function ArticleESRodamientoMotorFatigado() {
         locale="es"
         title="Rodamiento motor fatigado: lo que la IA escucha antes que tu"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >

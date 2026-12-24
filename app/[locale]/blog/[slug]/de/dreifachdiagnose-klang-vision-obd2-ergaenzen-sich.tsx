@@ -33,7 +33,7 @@ export function ArticleDEDreifachdiagnose() {
         locale="de"
         title="Dreifachdiagnose: wie Klang, Vision und OBD2 sich ergaenzen"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Technologie"
       >

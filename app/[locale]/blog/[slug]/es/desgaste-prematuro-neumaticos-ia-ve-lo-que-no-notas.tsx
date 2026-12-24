@@ -33,7 +33,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
         locale="es"
         title="Desgaste prematuro de neumaticos: la IA ve lo que tu no notas"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico visual"
       >
@@ -99,9 +99,9 @@ export function ArticleESDesgastePrematuroNeumaticos() {
         <h2>El timing que lo cambia todo</h2>
         <p>
           Un neumatico se juega a dos semanas en el momento de la{" "}
-          <Link href="/es/blog/preparar-itv-lista-completa">
+          
             ITV
-          </Link>
+          
           . Si pasas la ITV con neumaticos a 1,8&nbsp;mm, tienes una
           reinspeccion casi asegurada. Con la vision IA puedes anticipar
           dos meses antes, pedir el tren de neumaticos cuando encuentras

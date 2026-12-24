@@ -36,16 +36,16 @@ export default async function AProposPage() {
       </div>
 
       <div className="space-y-8">
-        {/* Bloc 1 — L'histoire de Reda */}
+        {/* Bloc 1 — L'histoire du projet */}
         <div className="relative overflow-hidden rounded-2xl border border-border bg-glass p-8 backdrop-blur-md sm:p-10">
           <div className="absolute -right-20 -top-20 h-40 w-40 rounded-full bg-cyan/5 blur-3xl" />
           <div className="relative">
             <div className="mb-6 flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-cyan to-green text-lg font-bold text-black">
-                R
+                A
               </div>
               <div>
-                <p className="font-semibold text-white">Reda Kaouani</p>
+                <p className="font-semibold text-white">AutoDiag EU</p>
                 <p className="text-sm text-secondary">{t("founderRole")}</p>
               </div>
             </div>
@@ -132,7 +132,7 @@ export default async function AProposPage() {
             {t("ctaDesc")}
           </p>
           <Link
-            href="/fr#beta"
+            href="/#beta"
             className="inline-block rounded-xl bg-gradient-to-r from-cyan to-green px-8 py-3 font-semibold text-black transition-transform hover:scale-105"
           >
             {t("ctaButton")}

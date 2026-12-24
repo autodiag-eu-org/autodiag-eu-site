@@ -12,6 +12,7 @@ import { getTranslations } from "next-intl/server";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import SchemaMarkup from "@/components/shared/SchemaMarkup";
 import DTCDetail from "@/components/codes/DTCDetail";
+import { lp } from '@/lib/links';
 
 interface CodePageProps {
   params: Promise<{ locale: string; code: string }>;
@@ -48,12 +49,22 @@ export async function generateMetadata({
   }
 
   const name = dtc.name[lang] ?? dtc.name.fr;
-  const desc = dtc.description[lang] ?? dtc.description.fr;
+
+  // Description courte écrite pour Google (24/12/2026) : avant, les 160 premiers caractères du texte
+  // (« Quand votre voiture affiche un code P0420, ca veut dire… ») ; CTR moyen de 0,5 % en position 9.
+  const META: Record<string, (c: string, n: string, drive: boolean) => string> = {
+    fr: (c, n, drive) => `Code ${c} : ${n}. Causes, symptômes, gravité${drive ? '' : ' (arrêt conseillé)'} et solutions, expliqués simplement. Gratuit, sans inscription.`,
+    en: (c, n, drive) => `${c} fault code: ${n}. Causes, symptoms, severity${drive ? '' : ' (stop driving)'} and fixes, explained in plain words. Free, no sign-up.`,
+    de: (c, n, drive) => `Fehlercode ${c}: ${n}. Ursachen, Symptome, Schweregrad${drive ? '' : ' (nicht weiterfahren)'} und Lösungen, einfach erklärt. Kostenlos, ohne Anmeldung.`,
+    es: (c, n, drive) => `Código ${c}: ${n}. Causas, síntomas, gravedad${drive ? '' : ' (no circular)'} y soluciones, explicados de forma sencilla. Gratis, sin registro.`,
+    pt: (c, n, drive) => `Código ${c}: ${n}. Causas, sintomas, gravidade${drive ? '' : ' (não circular)'} e soluções, explicados de forma simples. Grátis, sem registo.`,
+  };
+  const meta = (META[locale] ?? META.en)(dtc.code, name, dtc.canDrive !== false);
 
   return generateDTCMetadata({
     code: dtc.code,
     title: name,
-    description: desc.slice(0, 160),
+    description: meta,
     locale,
   });
 }
@@ -73,9 +84,9 @@ export default async function CodePage({ params }: CodePageProps) {
   const faqData = dtc.faq[lang] ?? dtc.faq.fr;
 
   const breadcrumbItems = [
-    { label: t("breadcrumbHome"), href: `/${locale}` },
-    { label: t("breadcrumbCodes"), href: `/${locale}/codes` },
-    { label: dtc.code, href: `/${locale}/codes/${dtc.code.toLowerCase()}` },
+    { label: t("breadcrumbHome"), href: lp(locale, `/`) },
+    { label: t("breadcrumbCodes"), href: lp(locale, `/codes`) },
+    { label: dtc.code, href: lp(locale, `/codes/${dtc.code.toLowerCase()}`) },
   ];
 
   const faqSchema = {

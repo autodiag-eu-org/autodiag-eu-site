@@ -33,7 +33,7 @@ export function ArticleDETUVVorbereitung2026() {
         locale="de"
         title="TUeV-Vorbereitung 2026: Beim ersten Mal bestehen"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="TUeV-Ratgeber"
       >

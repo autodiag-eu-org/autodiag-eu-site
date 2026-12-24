@@ -33,7 +33,7 @@ export function ArticleVoyantHuileAllume() {
         locale="fr"
         title="Voyant huile allume : rouler ou s&apos;arreter immediatement ?"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
@@ -127,11 +127,11 @@ export function ArticleVoyantHuileAllume() {
           davantage en cas de long trajet. Gardez un bidon d&apos;huile
           du bon grade dans le coffre — ca peut sauver un moteur. Voir
           aussi{" "}
-          <Link href="/fr/blog/voyant-moteur-allume-que-faire">
+          
             voyant moteur allume : que faire
-          </Link>{" "}
+          {" "}
           et{" "}
-          <Link href="/fr/codes/p0011">le code P0011</Link> sur les
+          <Link href="/codes/p0011">le code P0011</Link> sur les
           distributions variables qui peuvent accompagner des problemes
           d&apos;huile.
         </p>

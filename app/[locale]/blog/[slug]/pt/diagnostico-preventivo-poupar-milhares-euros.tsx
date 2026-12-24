@@ -33,7 +33,7 @@ export function ArticlePTDiagnosticoPreventivo() {
         locale="pt"
         title="Diagnostico preventivo: como poupar varios milhares de euros por ano"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Poupanca"
       >

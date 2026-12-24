@@ -33,7 +33,7 @@ export function ArticleTurboWhistle() {
         locale="en"
         title="Turbo whistle: imminent failure or normal noise?"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Diagnostic"
       >

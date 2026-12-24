@@ -6,7 +6,7 @@ export function ArticleOBD2FaultCodesExplainedUK() {
       locale="en"
       title="OBD2 Fault Codes Explained &mdash; A UK Driver&apos;s Guide"
       date="2026-03-15"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={10}
       category="Tutorial"
     >

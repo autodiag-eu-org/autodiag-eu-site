@@ -33,7 +33,7 @@ export function ArticlePTScanearMatricula() {
         locale="pt"
         title="Scanear uma matricula: identificacao instantanea do veiculo"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Compra usado"
       >

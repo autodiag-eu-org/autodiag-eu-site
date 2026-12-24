@@ -33,7 +33,7 @@ export function ArticleDEKorrosionKIVision() {
         locale="de"
         title="Korrosion und Rost mit KI-Vision vor dem TUeV erkennen"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Praevention"
       >

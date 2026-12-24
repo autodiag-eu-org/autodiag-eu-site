@@ -33,7 +33,7 @@ export function ArticleHowSVMWorks() {
         locale="en"
         title="How our SVM works: the technology behind sound scanning"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Technology"
       >

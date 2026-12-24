@@ -33,7 +33,7 @@ export function ArticleCloggedCatalyticConverter() {
         locale="en"
         title="Clogged catalytic converter: symptoms, diagnosis and solutions"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >

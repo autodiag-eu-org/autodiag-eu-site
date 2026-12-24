@@ -33,7 +33,7 @@ export function ArticleDEVerstopfterKatalysator() {
         locale="de"
         title="Verstopfter Katalysator: Symptome, Diagnose und Loesungen"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnose"
       >

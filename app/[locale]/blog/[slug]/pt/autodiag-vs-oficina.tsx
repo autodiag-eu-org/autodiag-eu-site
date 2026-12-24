@@ -6,7 +6,7 @@ export function ArticlePTAutodiagVsOficina() {
       locale="pt"
       title="AutoDiag EU vs oficina: quanto poupa realmente?"
       date="2026-02-20"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Poupancas"
     >

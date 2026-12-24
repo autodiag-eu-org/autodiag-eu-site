@@ -33,7 +33,7 @@ export function ArticlePreparerCTDiesel2026() {
         locale="fr"
         title="Preparer le controle technique diesel 2026 : guide complet"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Guide pratique"
       >
@@ -78,9 +78,9 @@ export function ArticlePreparerCTDiesel2026() {
           un regime superieur a 2500 tr/min. Cela force plusieurs cycles de
           regeneration et nettoie les suies accumulees. Pour aller plus
           loin, voir{" "}
-          <Link href="/fr/blog/preparer-controle-technique-2026">
+          
             le guide general CT 2026
-          </Link>
+          
           .
         </p>
 
@@ -93,7 +93,7 @@ export function ArticlePreparerCTDiesel2026() {
           en fin de vie (200 a 450 euros), injecteur AdBlue encrasse (180 a
           350 euros), cristallisation du reservoir en hiver, ou pompe
           AdBlue fatiguee (350 a 600 euros). Un code{" "}
-          <Link href="/fr/codes/p0420">P0420</Link> associe a des codes
+          <Link href="/codes/p0420">P0420</Link> associe a des codes
           P229F, P20EE ou P2BAD est typique. Scannez avant de passer le CT.
         </p>
 
@@ -122,7 +122,7 @@ export function ArticlePreparerCTDiesel2026() {
           AdBlue), fonctionnement des feux, etat des pneus, jeux dans
           les rotules et silentblocs. Un pre-controle visuel avec notre
           methode en{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             cinq points
           </Link>{" "}
           couvre l&apos;essentiel en moins de cinq minutes.
@@ -161,7 +161,7 @@ export function ArticlePreparerCTDiesel2026() {
           d&apos;echappement, une soudure ciblee est souvent suffisante.
           Pour un probleme AdBlue, scannez d&apos;abord pour identifier
           exactement le composant avant de depenser. Voir aussi{" "}
-          <Link href="/fr/codes/p0300">le code P0300</Link> qui accompagne
+          <Link href="/codes/p0300">le code P0300</Link> qui accompagne
           souvent les defauts de combustion diesel.
         </p>
       </ArticleLayoutV2>

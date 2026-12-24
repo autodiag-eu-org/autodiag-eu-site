@@ -33,7 +33,7 @@ export function ArticleDEBremsenquietschen() {
         locale="de"
         title="Bremsenquietschen: normaler Verschleiss oder echte Gefahr?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Sicherheit"
       >

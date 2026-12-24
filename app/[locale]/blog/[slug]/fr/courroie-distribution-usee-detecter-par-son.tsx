@@ -33,7 +33,7 @@ export function ArticleCourroieDistributionSon() {
         locale="fr"
         title="Courroie de distribution usee : la detecter par le son avant la casse"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevention"
       >
@@ -120,10 +120,10 @@ export function ArticleCourroieDistributionSon() {
         <p>
           Certains codes OBD2 alertent indirectement sur la distribution.
           Un code{" "}
-          <Link href="/fr/codes/p0011">P0011</Link>{" "}
+          <Link href="/codes/p0011">P0011</Link>{" "}
           (distribution variable d&apos;admission avancee) peut indiquer une
           courroie qui a saut de dent. Un code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link>{" "}
+          <Link href="/codes/p0300">P0300</Link>{" "}
           de ratees d&apos;allumage generalisees peut resulter du meme
           probleme. La couche 5 du pipeline fusionne ces informations :
           quand un de ces codes est present ET qu&apos;un belt noise est
@@ -143,11 +143,11 @@ export function ArticleCourroieDistributionSon() {
           previent qu&apos;une seule fois dans la vie du vehicule, il sera
           largement rentabilise. Pour aller plus loin, lisez notre article
           sur{" "}
-          <Link href="/fr/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
+          <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             le diagnostic sonore preventif
           </Link>{" "}
           et sur la{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             liste complete des 11 pannes detectables
           </Link>
           .

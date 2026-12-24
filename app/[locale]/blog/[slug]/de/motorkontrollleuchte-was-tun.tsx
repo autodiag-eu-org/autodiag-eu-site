@@ -33,7 +33,7 @@ export function ArticleDEMotorkontrollleuchte() {
         locale="de"
         title="Motorkontrollleuchte leuchtet — was tun?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Ratgeber"
       >

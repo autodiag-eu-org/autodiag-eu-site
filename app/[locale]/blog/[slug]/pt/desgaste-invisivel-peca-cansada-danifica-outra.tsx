@@ -33,7 +33,7 @@ export function ArticlePTDesgasteInvisivel() {
         locale="pt"
         title="Desgaste invisivel: quando uma peca cansada danifica outra"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevencao"
       >

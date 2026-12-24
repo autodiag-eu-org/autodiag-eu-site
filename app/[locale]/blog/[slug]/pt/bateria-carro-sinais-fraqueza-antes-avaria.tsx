@@ -33,7 +33,7 @@ export function ArticlePTBateriaFraqueza() {
         locale="pt"
         title="Bateria de carro: sinais de fraqueza antes da avaria total"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >

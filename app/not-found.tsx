@@ -25,7 +25,7 @@ export default function NotFound() {
         </p>
 
         <Link
-          href="/fr"
+          href="/"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-bg transition-all duration-300 hover:scale-105"
           style={{
             background: "linear-gradient(135deg, #00e5ff, #00c853)",

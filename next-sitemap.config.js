@@ -195,6 +195,31 @@ const config = {
       }
     }
 
+    // Tous les autres articles publiés (24/12/2026 : 30 articles sur 80 seulement étaient dans le sitemap,
+    // ceux des groupes ci-dessus). La liste vient de lib/blog.ts (celle que le site sert), lue comme du texte.
+    const fs = require('fs');
+    const path = require('path');
+    const inGroups = new Set(blogGroups.flat().map((e) => `${e.locale}/${e.slug}`));
+    const src = fs.readFileSync(path.join(__dirname, 'lib', 'blog.ts'), 'utf8');
+    const start = src.indexOf('export const blogPosts');
+    const end = src.indexOf('const publishedPosts');
+    const body = start >= 0 && end > start ? src.slice(start, end) : '';
+    const re = /\{\s*slug:\s*"([^"]+)"[\s\S]*?locale:\s*"([a-z]{2})"/g;
+    let m;
+    while ((m = re.exec(body)) !== null) {
+      const [, slug, locale] = m;
+      const key = `${locale}/${slug}`;
+      if (inGroups.has(key) || unpublished.has(key) || !locales.includes(locale)) continue;
+      const href = `${SITE_URL}${localePath(locale, `/blog/${slug}`)}`;
+      paths.push({
+        loc: localePath(locale, `/blog/${slug}`),
+        changefreq: 'monthly',
+        priority: 0.6,
+        lastmod: now,
+        alternateRefs: [{ href, hreflang: locale, hrefIsAbsolute: true }],
+      });
+    }
+
     return paths;
   },
   robotsTxtOptions: {

@@ -33,7 +33,7 @@ export function ArticleESGolpeteoDireccion() {
         locale="es"
         title="Golpeteo en la direccion: &iquest;rotula, cremallera o junta homocinetica?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Seguridad"
       >

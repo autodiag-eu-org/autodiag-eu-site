@@ -6,7 +6,7 @@ export function ArticleDETUVVorbereitung() {
       locale="de"
       title="TUeV-Vorbereitung: Die vollstandige Checkliste"
       date="2026-03-10"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={9}
       category="Ratgeber"
     >

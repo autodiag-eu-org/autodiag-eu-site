@@ -6,7 +6,7 @@ export function ArticleHowToPrepareCarForMOT() {
       locale="en"
       title="How to Prepare Your Car for Its MOT &mdash; Complete Checklist"
       date="2026-03-28"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={11}
       category="MOT Guide"
     >

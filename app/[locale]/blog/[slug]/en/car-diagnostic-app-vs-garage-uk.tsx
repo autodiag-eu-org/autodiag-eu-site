@@ -6,7 +6,7 @@ export function ArticleCarDiagnosticAppVsGarageUK() {
       locale="en"
       title="Car Diagnostic App vs Garage &mdash; What&apos;s Really Worth It in the UK?"
       date="2026-03-10"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={10}
       category="Savings"
     >

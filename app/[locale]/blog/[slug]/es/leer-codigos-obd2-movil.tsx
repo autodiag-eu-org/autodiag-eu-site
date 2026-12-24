@@ -33,7 +33,7 @@ export function ArticleESLeerCodigosOBD2Movil() {
         locale="es"
         title="Como leer codigos OBD2 con tu movil"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Tutorial"
       >

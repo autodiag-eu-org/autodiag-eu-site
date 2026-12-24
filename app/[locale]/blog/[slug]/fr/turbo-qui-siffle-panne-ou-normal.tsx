@@ -33,7 +33,7 @@ export function ArticleTurboQuiSiffle() {
         locale="fr"
         title="Turbo qui siffle : panne imminente ou bruit normal ?"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Diagnostic"
       >
@@ -99,7 +99,7 @@ export function ArticleTurboQuiSiffle() {
           encrasse l&apos;intercooler, reduit les performances, pollue
           les sondes lambda, et finit dans les cylindres ou elle brule
           avec le carburant. Un code{" "}
-          <Link href="/fr/codes/p0420">P0420</Link>{" "}
+          <Link href="/codes/p0420">P0420</Link>{" "}
           sur le catalyseur peut apparaitre en consequence directe. Vous
           avez alors deux pannes a payer au lieu d&apos;une. Detection
           precoce : 400-700 euros de remise en etat. Detection tardive :
@@ -131,15 +131,15 @@ export function ArticleTurboQuiSiffle() {
           en garage rapidement. Ne poussez pas le moteur en attendant :
           chaque acceleration aggrave le jeu d&apos;axe si c&apos;est la
           cause. Pour comprendre toutes les classes detectees, lisez{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             les 11 pannes detectables
           </Link>
           , et pour approfondir la technologie,{" "}
-          <Link href="/fr/blog/comment-fonctionne-svm-technologie-scan-sonore">
+          <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             la technologie derriere le scan sonore
           </Link>
           . Si un code{" "}
-          <Link href="/fr/codes/p0171">P0171</Link>{" "}
+          <Link href="/codes/p0171">P0171</Link>{" "}
           apparait en parallele, la fuite est probablement confirmee cote
           admission.
         </p>

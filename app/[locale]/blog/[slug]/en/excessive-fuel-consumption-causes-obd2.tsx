@@ -33,7 +33,7 @@ export function ArticleExcessiveFuelConsumption() {
         locale="en"
         title="Excessive fuel consumption: causes and OBD2 diagnosis"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >
@@ -91,9 +91,9 @@ export function ArticleExcessiveFuelConsumption() {
           Replacement 70 to 180 GBP for the part plus fitting.
           Universal sensors (NTK, Bosch) perform as well as
           manufacturer parts at half the price. See{" "}
-          <Link href="/en/blog/p0420-catalytic-converter-cost">
+          
             the P0420 catalytic converter cost
-          </Link>{" "}
+          {" "}
           which also discusses lambdas.
         </p>
 

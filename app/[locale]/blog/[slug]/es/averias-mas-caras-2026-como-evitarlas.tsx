@@ -33,7 +33,7 @@ export function ArticleESAveriasMasCaras2026() {
         locale="es"
         title="Las averias mas caras de 2026 y como evitarlas"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Costes de reparacion"
       >
@@ -96,9 +96,9 @@ export function ArticleESAveriasMasCaras2026() {
           casi siempre es consecuencia de una lambda cansada, de una
           mezcla rica prolongada o de un consumo de aceite que envenena
           los metales preciosos. Ver{" "}
-          <Link href="/es/blog/coste-reparacion-catalizador-p0420">
+          
             el coste detallado de reparacion del catalizador P0420
-          </Link>
+          
           .
         </p>
 

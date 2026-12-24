@@ -33,7 +33,7 @@ export function ArticleDEVINScannen() {
         locale="de"
         title="VIN scannen: Die komplette Fahrzeughistorie dekodieren"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Gebrauchtwagenkauf"
       >

@@ -33,7 +33,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
         locale="fr"
         title="Pourquoi un scanner OBD2 seul ne suffit plus en 2026"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Strategie"
       >
@@ -56,7 +56,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           readiness requis au controle technique, et naturellement effacer les
           codes une fois la reparation faite. Pour un voyant moteur qui
           s&apos;allume et un{" "}
-          <Link href="/fr/codes/p0420">code P0420</Link> qui apparait, le
+          <Link href="/codes/p0420">code P0420</Link> qui apparait, le
           dongle fait son travail a la perfection.
         </p>
 
@@ -79,7 +79,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
         <h2>L&apos;illusion du code unique</h2>
         <p>
           Meme quand un code apparait, il est rarement suffisant. Prenez le{" "}
-          <Link href="/fr/codes/p0171">P0171</Link>, melange pauvre banque 1.
+          <Link href="/codes/p0171">P0171</Link>, melange pauvre banque 1.
           Il vous dit qu&apos;il y a trop d&apos;air ou pas assez
           d&apos;essence. D&apos;accord, mais pourquoi ? La reponse peut etre
           une prise d&apos;air sur le tuyau du papillon, un capteur MAF
@@ -111,7 +111,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           fuites, corrosion, pneus, plaquettes, fluides. L&apos;OBD2 reste la
           porte principale, mais il devient une couche parmi d&apos;autres.
           Pour comprendre comment les trois technologies se recoupent, lisez{" "}
-          <Link href="/fr/blog/triple-diagnostic-son-vision-obd2-se-completent">
+          <Link href="/blog/triple-diagnostic-son-vision-obd2-se-completent">
             triple diagnostic : son, vision et OBD2
           </Link>
           .
@@ -120,7 +120,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
         <h2>Un exemple qui parle : le turbo qui siffle</h2>
         <p>
           Un Volkswagen Golf 7 TDI affiche en code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link> — ratees d&apos;allumage
+          <Link href="/codes/p0300">P0300</Link> — ratees d&apos;allumage
           multiples. L&apos;OBD2 dit le symptome. Le scan sonore dit :
           sifflement turbo anormal a 78% de confiance. La Vision IA dit :
           trace d&apos;huile sur la durite d&apos;admission cote compresseur.
@@ -138,7 +138,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           scan sonore et un checkup visuel. Les trois ensemble mettent fin
           aux reponses ambigues et aux reparations au hasard. Pour aller plus
           loin, voir{" "}
-          <Link href="/fr/blog/autodiag-eu-vs-outils-traditionnels-comparaison">
+          <Link href="/blog/autodiag-eu-vs-outils-traditionnels-comparaison">
             AutoDiag EU face aux outils traditionnels
           </Link>
           .

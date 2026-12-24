@@ -33,7 +33,7 @@ export function ArticleESConsumoExcesivoCombustible() {
         locale="es"
         title="Consumo excesivo de combustible: causas y diagnostico OBD2"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico"
       >
@@ -90,9 +90,9 @@ export function ArticleESConsumoExcesivoCombustible() {
           cambio cuesta 80 a 200&nbsp;EUR la pieza mas mano de obra. Las
           universales (NTK, Bosch) son igual de eficaces que las del
           fabricante a mitad de precio. Vea{" "}
-          <Link href="/es/blog/coste-reparacion-catalizador-p0420">
+          
             el coste reparacion catalizador P0420
-          </Link>
+          
           .
         </p>
 

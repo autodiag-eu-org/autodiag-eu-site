@@ -6,7 +6,7 @@ export function ArticleESCodigosFalloOBD2() {
       locale="es"
       title="Como leer un codigo de fallo OBD2 &mdash; guia completa"
       date="2026-03-15"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Tutorial"
     >

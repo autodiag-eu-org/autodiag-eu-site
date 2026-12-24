@@ -33,7 +33,7 @@ export function ArticlePreparerCT2026() {
       locale="fr"
         title="Preparer son controle technique 2026 : guide complet"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Controle technique"
       >
@@ -75,11 +75,11 @@ export function ArticlePreparerCT2026() {
         </p>
         <p>
           Les codes a surveiller en priorite sont :{" "}
-          <Link href="/fr/codes/p0420">P0420</Link>,{" "}
-          <Link href="/fr/codes/p0430">P0430</Link>,{" "}
-          <Link href="/fr/codes/p0401">P0401</Link>,{" "}
-          <Link href="/fr/codes/p0402">P0402</Link>, et{" "}
-          <Link href="/fr/codes/p0171">P0171</Link>. Ces cinq codes
+          <Link href="/codes/p0420">P0420</Link>,{" "}
+          <Link href="/codes/p0430">P0430</Link>,{" "}
+          <Link href="/codes/p0401">P0401</Link>,{" "}
+          <Link href="/codes/p0402">P0402</Link>, et{" "}
+          <Link href="/codes/p0171">P0171</Link>. Ces cinq codes
           representent a eux seuls la majorite des contre-visites liees
           aux emissions. Detectes tot, ils vous laissent le temps de
           reparer sans paniquer.

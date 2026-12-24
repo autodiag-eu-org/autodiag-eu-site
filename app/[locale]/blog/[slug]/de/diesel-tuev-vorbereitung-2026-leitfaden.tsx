@@ -33,7 +33,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         locale="de"
         title="Diesel-TUeV 2026 vorbereiten: der komplette Leitfaden"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Praktischer Leitfaden"
       >
@@ -74,9 +74,9 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           mindestens 30&nbsp;Minuten bei ueber 2500&nbsp;U/min. Das zwingt
           mehrere Regenerationszyklen und reinigt die Russablagerungen.
           Weitere Tipps im{" "}
-          <Link href="/de/blog/tuev-vorbereitung-2026">
+          
             allgemeinen TUeV-2026-Leitfaden
-          </Link>
+          
           .
         </p>
 
@@ -116,7 +116,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           Warnleuchten (Motor, ABS, Airbag, AdBlue), Lichtfunktion,
           Reifenzustand, Spiel in Traggelenken und Silentbloecken. Eine
           visuelle Vorkontrolle mit unserer{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             5-Punkte-Methode
           </Link>{" "}
           deckt das Wesentliche in weniger als fuenf Minuten ab.

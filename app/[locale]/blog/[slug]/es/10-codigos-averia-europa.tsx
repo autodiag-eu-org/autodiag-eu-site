@@ -33,7 +33,7 @@ export function ArticleES10CodigosAveria() {
         locale="es"
         title="Los 10 codigos de averia OBD2 mas frecuentes en Europa"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Codigos averia"
       >

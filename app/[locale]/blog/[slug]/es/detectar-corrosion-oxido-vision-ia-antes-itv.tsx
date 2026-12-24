@@ -33,7 +33,7 @@ export function ArticleESCorrosionVisionIA() {
         locale="es"
         title="Detectar corrosion con Vision IA antes de la ITV"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevencion"
       >

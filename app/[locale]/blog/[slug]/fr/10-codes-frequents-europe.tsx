@@ -33,7 +33,7 @@ export function Article10CodesDefautFrequentsEurope() {
       locale="fr"
         title="Les 10 codes defaut OBD2 les plus frequents en Europe"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Codes defaut"
       >
@@ -49,7 +49,7 @@ export function Article10CodesDefautFrequentsEurope() {
           de frequence reelle observee sur le terrain.
         </p>
 
-        <h2>1. <Link href="/fr/codes/p0420">P0420</Link> — Efficacite catalyseur sous le seuil</h2>
+        <h2>1. <Link href="/codes/p0420">P0420</Link> — Efficacite catalyseur sous le seuil</h2>
         <p>
           Le roi incontestable. Present sur pres d&apos;une voiture essence
           sur trois au-dela de 150 000 km. Le calculateur compare le signal
@@ -61,7 +61,7 @@ export function Article10CodesDefautFrequentsEurope() {
           de 150 euros (sonde) a 1 500 euros (catalyseur complet).
         </p>
 
-        <h2>2. <Link href="/fr/codes/p0171">P0171</Link> — Melange trop pauvre (banc 1)</h2>
+        <h2>2. <Link href="/codes/p0171">P0171</Link> — Melange trop pauvre (banc 1)</h2>
         <p>
           Le deuxieme plus frequent, surtout sur les moteurs essence
           atmospheriques et turbo downsizes. Le moteur recoit trop
@@ -72,7 +72,7 @@ export function Article10CodesDefautFrequentsEurope() {
           pas, chercher la prise d&apos;air avec une machine a fumee.
         </p>
 
-        <h2>3. <Link href="/fr/codes/p0300">P0300</Link> — Rates d&apos;allumage aleatoires</h2>
+        <h2>3. <Link href="/codes/p0300">P0300</Link> — Rates d&apos;allumage aleatoires</h2>
         <p>
           Le plus ressenti : le moteur vibre, il a des a-coups, il broute.
           Aleatoire veut dire que le calculateur ne peut pas isoler un
@@ -82,7 +82,7 @@ export function Article10CodesDefautFrequentsEurope() {
           detruisent le catalyseur. A traiter rapidement.
         </p>
 
-        <h2>4. <Link href="/fr/codes/p0442">P0442</Link> — Petite fuite EVAP</h2>
+        <h2>4. <Link href="/codes/p0442">P0442</Link> — Petite fuite EVAP</h2>
         <p>
           Le plus benin de la liste. Le systeme EVAP recupere les vapeurs
           d&apos;essence du reservoir pour les brider dans le moteur. Une
@@ -92,7 +92,7 @@ export function Article10CodesDefautFrequentsEurope() {
           remplacer le bouchon (15 a 40 euros).
         </p>
 
-        <h2>5. <Link href="/fr/codes/p0128">P0128</Link> — Thermostat bloque ouvert</h2>
+        <h2>5. <Link href="/codes/p0128">P0128</Link> — Thermostat bloque ouvert</h2>
         <p>
           Votre moteur ne monte plus en temperature normale (au-dessus de
           80 degres). Le thermostat est bloque en position ouverte, le
@@ -102,7 +102,7 @@ export function Article10CodesDefautFrequentsEurope() {
           selon le moteur.
         </p>
 
-        <h2>6. <Link href="/fr/codes/p0401">P0401</Link> — Debit EGR insuffisant</h2>
+        <h2>6. <Link href="/codes/p0401">P0401</Link> — Debit EGR insuffisant</h2>
         <p>
           Classique sur les diesels europeens. La vanne EGR recircule une
           partie des gaz d&apos;echappement dans l&apos;admission pour
@@ -112,7 +112,7 @@ export function Article10CodesDefautFrequentsEurope() {
           80 a 200 euros. Remplacement complet : 400 a 900 euros.
         </p>
 
-        <h2>7. <Link href="/fr/codes/p0340">P0340</Link> — Capteur arbre a cames</h2>
+        <h2>7. <Link href="/codes/p0340">P0340</Link> — Capteur arbre a cames</h2>
         <p>
           Le capteur d&apos;arbre a cames informe le calculateur sur la
           position du cylindre en phase d&apos;allumage. Un capteur
@@ -122,7 +122,7 @@ export function Article10CodesDefautFrequentsEurope() {
           capteur. Piece : 30 a 120 euros. Main d&apos;oeuvre : 30 a 90 minutes.
         </p>
 
-        <h2>8. <Link href="/fr/codes/p0455">P0455</Link> — Grosse fuite EVAP</h2>
+        <h2>8. <Link href="/codes/p0455">P0455</Link> — Grosse fuite EVAP</h2>
         <p>
           Variante plus serieuse du P0442. Cette fois la fuite est plus
           importante : bouchon casse, tuyau debranche ou fissure, valve de
@@ -131,7 +131,7 @@ export function Article10CodesDefautFrequentsEurope() {
           et pres du reservoir.
         </p>
 
-        <h2>9. <Link href="/fr/codes/p0430">P0430</Link> — Efficacite catalyseur banc 2</h2>
+        <h2>9. <Link href="/codes/p0430">P0430</Link> — Efficacite catalyseur banc 2</h2>
         <p>
           C&apos;est le jumeau du P0420, mais cote banc 2 (sur les moteurs
           V6 ou V8 qui ont deux rangees de cylindres et deux catalyseurs).
@@ -139,7 +139,7 @@ export function Article10CodesDefautFrequentsEurope() {
           Mercedes et Jaguar en sont friands apres 180 000 km.
         </p>
 
-        <h2>10. <Link href="/fr/codes/p0507">P0507</Link> — Ralenti trop haut</h2>
+        <h2>10. <Link href="/codes/p0507">P0507</Link> — Ralenti trop haut</h2>
         <p>
           Votre voiture tourne a plus de 1 000 tours au ralenti alors
           qu&apos;elle devrait etre vers 750-850. Cause frequente : un boitier

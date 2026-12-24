@@ -33,7 +33,7 @@ export function ArticleDECheckup5Punkte() {
         locale="de"
         title="KI-Sichtpruefung in fuenf Punkten: Ihr Fahrzeug gesund halten"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Praevention"
       >

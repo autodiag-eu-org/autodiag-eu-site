@@ -6,7 +6,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
       locale="de"
       title="AutoDiag EU vs Werkstatt: Wie viel sparen Sie wirklich?"
       date="2026-02-20"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Ersparnisse"
     >

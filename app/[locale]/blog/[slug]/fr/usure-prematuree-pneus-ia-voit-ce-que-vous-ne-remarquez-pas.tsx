@@ -33,7 +33,7 @@ export function ArticleUsurePrematureePneus() {
         locale="fr"
         title="Usure prematuree des pneus : l&apos;IA voit ce que vous ne remarquez pas"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic visuel"
       >
@@ -111,7 +111,7 @@ export function ArticleUsurePrematureePneus() {
         <h2>Le timing qui change tout</h2>
         <p>
           Un pneu se joue a deux semaines pres au moment du{" "}
-          <Link href="/fr/blog/preparer-controle-technique">
+          <Link href="/blog/preparer-controle-technique">
             controle technique
           </Link>
           . Si vous passez le CT avec des pneus a 1.8 mm, vous avez une contre
@@ -145,7 +145,7 @@ export function ArticleUsurePrematureePneus() {
           profondeur residuelle descendre. Quand une roue prend du retard sur
           les autres, l&apos;alerte tombe. Vous intervenez avant que le
           probleme se propage. C&apos;est la meme philosophie que pour le{" "}
-          <Link href="/fr/codes/p0300">code P0300 de ratees d&apos;allumage</Link>
+          <Link href="/codes/p0300">code P0300 de ratees d&apos;allumage</Link>
           {" "}: detecter tot pour payer peu.
         </p>
       </ArticleLayoutV2>

@@ -33,7 +33,7 @@ export function ArticleESEscanearMatricula() {
         locale="es"
         title="Escanear una matricula: identificacion instantanea del vehiculo"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Compra ocasion"
       >

@@ -33,7 +33,7 @@ export function ArticleDETeuerstePannen2026() {
         locale="de"
         title="Die teuersten Autopannen 2026 und wie man sie vermeidet"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Reparaturkosten"
       >
@@ -100,9 +100,9 @@ export function ArticleDETeuerstePannen2026() {
           immer Folge einer ermuedeten Lambdasonde, eines anhaltenden
           Fettgemischs oder eines Oelverbrauchs, der die Edelmetalle
           vergiftet. Siehe{" "}
-          <Link href="/de/blog/katalysator-reparatur-kosten-p0420">
+          
             die Detailkosten der Katalysator-Reparatur P0420
-          </Link>
+          
           .
         </p>
 

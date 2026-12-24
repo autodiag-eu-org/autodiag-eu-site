@@ -33,7 +33,7 @@ export function ArticlePTDieselVsGasolinaSom() {
         locale="pt"
         title="Diesel vs gasolina: porque o seu diagnostico sonoro e diferente"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >

@@ -33,7 +33,7 @@ export function ArticleOilWarningLight() {
         locale="en"
         title="Oil warning light: keep driving or stop immediately?"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
@@ -121,9 +121,9 @@ export function ArticleOilWarningLight() {
           the level at least once a month, more before a long trip.
           Keep a bottle of the correct grade in the boot — it can
           save an engine. See also{" "}
-          <Link href="/en/blog/check-engine-light-what-to-do">
+          
             check engine light: what to do
-          </Link>{" "}
+          {" "}
           and{" "}
           <Link href="/en/codes/p0011">the P0011 code</Link> on
           variable valve timing, which can accompany oil problems.

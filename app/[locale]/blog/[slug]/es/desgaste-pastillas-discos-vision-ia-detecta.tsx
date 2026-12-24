@@ -33,7 +33,7 @@ export function ArticleESDesgastePastillasVision() {
         locale="es"
         title="Desgaste de pastillas y discos: lo que la Vision IA detecta a traves de los radios"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Vision IA"
       >
@@ -140,9 +140,9 @@ export function ArticleESDesgastePastillasVision() {
           con mano de obra casi duplicada. En cuatro anos de uso tipico
           en Europa, son 300 a 600&nbsp;EUR ahorrados solo en frenos.
           Si combinas con la{" "}
-          <Link href="/es/blog/preparar-itv-lista-completa">
+          
             preparacion de la ITV
-          </Link>{" "}
+          {" "}
           y un escaneo OBD2 regular (vigila el{" "}
           <Link href="/es/codes/p0325">codigo P0325 picado</Link> que
           puede senalar calentamiento anormal), tienes la ecuacion

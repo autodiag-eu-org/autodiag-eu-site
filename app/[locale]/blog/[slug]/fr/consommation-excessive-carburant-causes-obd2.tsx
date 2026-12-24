@@ -33,7 +33,7 @@ export function ArticleConsommationExcessiveCarburant() {
         locale="fr"
         title="Consommation excessive de carburant : causes et diagnostic OBD2"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostic"
       >
@@ -69,7 +69,7 @@ export function ArticleConsommationExcessiveCarburant() {
           mesuree (durite, collecteur, joint d&apos;admission), capteur
           MAF sous-lisant, sonde lambda amont fatiguee, pression de
           carburant basse. Voir le code{" "}
-          <Link href="/fr/codes/p0171">P0171</Link> qui accompagne
+          <Link href="/codes/p0171">P0171</Link> qui accompagne
           typiquement ces derives.
         </p>
 
@@ -95,9 +95,9 @@ export function ArticleConsommationExcessiveCarburant() {
           pose. Les sondes universelles (NTK, Bosch) sont aussi
           performantes que les pieces constructeur a prix divise par
           deux. Voir{" "}
-          <Link href="/fr/blog/cout-reparation-catalyseur-p0420">
+          
             le cout reparation catalyseur P0420
-          </Link>{" "}
+          {" "}
           qui discute aussi des lambdas.
         </p>
 
@@ -146,7 +146,7 @@ export function ArticleConsommationExcessiveCarburant() {
           lever le pied a temps, rouler a 110 plutot que 130, couper le
           moteur a l&apos;arret prolonge, tout ca cumule fait une vraie
           difference. Voir aussi{" "}
-          <Link href="/fr/blog/diagnostic-preventif-economiser-milliers-euros">
+          <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             le diagnostic preventif et ses economies concretes
           </Link>
           .

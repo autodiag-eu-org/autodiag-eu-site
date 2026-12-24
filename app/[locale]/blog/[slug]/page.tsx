@@ -41,7 +41,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   }
 
   const siteUrl = "https://www.autodiag-eu.com";
-  const articleUrl = `${siteUrl}/${locale}/blog/${post.slug}`;
+  const articleUrl = locale === "fr" ? `${siteUrl}/blog/${post.slug}` : `${siteUrl}/${locale}/blog/${post.slug}`;
   const ogImage = `${siteUrl}/api/og?title=${encodeURIComponent(
     post.title
   )}&description=${encodeURIComponent(post.description)}`;
@@ -52,8 +52,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     headline: post.title,
     description: post.description,
     author: {
-      "@type": "Person" as const,
+      "@type": "Organization" as const,
       name: post.author,
+      url: siteUrl,
     },
     datePublished: post.date,
     dateModified: post.date,

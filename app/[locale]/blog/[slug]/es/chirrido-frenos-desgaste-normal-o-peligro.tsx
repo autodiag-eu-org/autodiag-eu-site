@@ -33,7 +33,7 @@ export function ArticleESChirridoFrenos() {
         locale="es"
         title="Chirrido de frenos: &iquest;desgaste normal o peligro real?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Seguridad"
       >

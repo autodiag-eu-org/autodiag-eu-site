@@ -6,7 +6,7 @@ export function ArticleDEOBD2Verstehen() {
       locale="de"
       title="OBD2: Alles verstehen in 5 Minuten"
       date="2026-02-28"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={6}
       category="Anleitung"
     >

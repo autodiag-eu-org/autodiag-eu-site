@@ -33,7 +33,7 @@ export function ArticleCorrosionVisionIA() {
         locale="fr"
         title="Detecter la corrosion avec la Vision IA avant le controle technique"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Prevention"
       >
@@ -120,7 +120,7 @@ export function ArticleCorrosionVisionIA() {
         <h2>Ce que le CT regarde vraiment</h2>
         <p>
           Sur un{" "}
-          <Link href="/fr/blog/preparer-ct-2026">
+          <Link href="/blog/preparer-ct-2026">
             controle technique 2026
           </Link>
           , le controleur dispose d&apos;une grille precise. Les defauts
@@ -143,7 +143,7 @@ export function ArticleCorrosionVisionIA() {
           vous guide, elle reconnait les angles et vous signale si un
           cliche n&apos;est pas assez net. Dix minutes, deux fois par an.
           En combinant ca avec le{" "}
-          <Link href="/fr/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             checkup visuel en cinq points
           </Link>{" "}
           et un scan OBD2 mensuel, vous tenez votre vehicule a distance

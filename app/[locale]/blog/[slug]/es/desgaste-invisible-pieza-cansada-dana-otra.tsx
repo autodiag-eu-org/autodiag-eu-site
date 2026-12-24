@@ -33,7 +33,7 @@ export function ArticleESDesgasteInvisible() {
         locale="es"
         title="Desgaste invisible: cuando una pieza cansada dana a otra"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevencion"
       >

@@ -33,7 +33,7 @@ export function ArticleAcheterOccasionVerifs() {
         locale="fr"
         title="Acheter une voiture d&apos;occasion : les verifications essentielles en 2026"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Achat occasion"
       >
@@ -56,7 +56,7 @@ export function ArticleAcheterOccasionVerifs() {
           Car-Pass (Belgique), TUV Report (Allemagne) ou equivalent pour
           verifier l&apos;historique de kilometrage, les sinistres declares
           et les rappels constructeur. Voir{" "}
-          <Link href="/fr/blog/scanner-vin-decoder-historique-complet-voiture">
+          <Link href="/blog/scanner-vin-decoder-historique-complet-voiture">
             scanner le VIN pour decoder l&apos;historique
           </Link>
           .
@@ -82,7 +82,7 @@ export function ArticleAcheterOccasionVerifs() {
           c&apos;est du liquide de refroidissement. Rouge : ATF de boite
           automatique. Transparente : liquide de frein ou condensat
           climatisation (benin). Les couleurs parlent. Voir{" "}
-          <Link href="/fr/blog/fuite-huile-liquide-frein-coolant-couleur-revele-panne">
+          <Link href="/blog/fuite-huile-liquide-frein-coolant-couleur-revele-panne">
             la couleur des fluides revele la panne
           </Link>
           .
@@ -109,7 +109,7 @@ export function ArticleAcheterOccasionVerifs() {
           calculateur ait teste tous ses systemes. Trois : les
           kilometrages remontes par certains calculateurs (ABS, boite)
           pour recouper avec le compteur. Un code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link> en attente est un
+          <Link href="/codes/p0300">P0300</Link> en attente est un
           avertissement serieux.
         </p>
 
@@ -137,7 +137,7 @@ export function ArticleAcheterOccasionVerifs() {
           coherent avec le kilometrage, factures des interventions
           importantes. Pour les voitures de plus de 5 ans, la facture de
           distribution est capitale. Voir aussi{" "}
-          <Link href="/fr/codes/p0420">le code P0420</Link> qui est un
+          <Link href="/codes/p0420">le code P0420</Link> qui est un
           motif frequent de negociation.
         </p>
 

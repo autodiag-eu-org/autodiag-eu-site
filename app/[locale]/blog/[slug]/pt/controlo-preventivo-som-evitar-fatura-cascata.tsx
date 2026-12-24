@@ -33,7 +33,7 @@ export function ArticlePTControloPreventivoSom() {
         locale="pt"
         title="Controlo preventivo por som: evite a fatura em cascata"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevencao"
       >

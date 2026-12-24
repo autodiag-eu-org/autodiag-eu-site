@@ -5,7 +5,7 @@ export function Article5BruitsMoteur() {
     <ArticleLayout
       title="Les 5 bruits moteur a ne pas ignorer"
       date="2026-03-05"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={7}
       category="Diagnostic"
     >

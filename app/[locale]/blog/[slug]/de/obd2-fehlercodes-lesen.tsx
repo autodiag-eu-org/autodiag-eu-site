@@ -6,7 +6,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       locale="de"
       title="OBD2-Fehlercodes lesen &mdash; vollstandige Anleitung"
       date="2026-03-15"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={8}
       category="Anleitung"
     >

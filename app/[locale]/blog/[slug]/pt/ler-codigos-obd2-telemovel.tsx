@@ -33,7 +33,7 @@ export function ArticlePTLerCodigosOBD2Telemovel() {
         locale="pt"
         title="Como ler codigos OBD2 com o telemovel"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Tutorial"
       >

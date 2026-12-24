@@ -33,7 +33,7 @@ export function ArticlePTDesgastePastilhasVisao() {
         locale="pt"
         title="Desgaste de pastilhas e discos: o que a Visao IA deteta atraves das jantes"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Visao IA"
       >
@@ -142,9 +142,9 @@ export function ArticlePTDesgastePastilhasVisao() {
           250&nbsp;EUR, com mao de obra quase dobrada. Em quatro
           anos de uso tipico na Europa, sao 300 a 600&nbsp;EUR
           poupados so em travoes. Se combinar com a{" "}
-          <Link href="/pt/blog/preparar-ipo-lista-completa">
+          
             preparacao da IPO
-          </Link>{" "}
+          {" "}
           e um scan OBD2 regular (vigie o{" "}
           <Link href="/pt/codes/p0325">codigo P0325 knock</Link> que
           pode sinalizar aquecimento anormal), tem a equacao

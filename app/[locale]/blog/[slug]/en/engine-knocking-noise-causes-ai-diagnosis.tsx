@@ -33,7 +33,7 @@ export function ArticleEngineKnocking() {
         locale="en"
         title="Engine knocking noise: causes, risks and AI diagnosis"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >

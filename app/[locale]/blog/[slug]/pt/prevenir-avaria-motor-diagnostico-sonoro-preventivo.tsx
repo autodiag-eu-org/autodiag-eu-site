@@ -33,7 +33,7 @@ export function ArticlePTPrevenirAvariaMotor() {
         locale="pt"
         title="Prevenir a avaria de motor pelo diagnostico sonoro preventivo"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={12}
         category="Prevencao motor"
       >

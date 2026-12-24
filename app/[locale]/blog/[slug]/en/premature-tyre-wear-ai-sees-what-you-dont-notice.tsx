@@ -33,7 +33,7 @@ export function ArticleTyreWearAI() {
         locale="en"
         title="Premature tyre wear: AI sees what you do not notice"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Visual Diagnostic"
       >

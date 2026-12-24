@@ -33,7 +33,7 @@ export function ArticleDERadlagergeraeusch() {
         locale="de"
         title="Radlagergeraeusch: Verschleiss vor dem TUeV erkennen"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Praevention"
       >

@@ -33,7 +33,7 @@ export function ArticlePTCatalisadorEntupido() {
         locale="pt"
         title="Catalisador entupido: sintomas, diagnostico e solucoes"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico"
       >
@@ -64,9 +64,9 @@ export function ArticlePTCatalisadorEntupido() {
           <Link href="/pt/codes/p0420">P0420</Link> classico sinaliza
           uma eficacia em queda: o catalisador ja nao depura mas a
           passagem esta livre. Veja{" "}
-          <Link href="/pt/blog/custo-reparacao-catalisador-p0420">
+          
             o custo reparacao catalisador P0420
-          </Link>
+          
           . Um catalisador fisicamente entupido nao dispara
           forcosamente esse codigo &mdash; abranda o escape e cria uma
           contrapressao que afoga o motor. Dois problemas primos mas

@@ -33,7 +33,7 @@ export function ArticleDieselMOT2026() {
         locale="en"
         title="Diesel MOT preparation 2026: complete guide"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Practical Guide"
       >

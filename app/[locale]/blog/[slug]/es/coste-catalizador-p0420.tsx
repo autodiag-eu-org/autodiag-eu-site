@@ -33,7 +33,7 @@ export function ArticleESCosteCatalizadorP0420() {
         locale="es"
         title="Cuanto cuesta reparar un catalizador P0420?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Costes reparacion"
       >

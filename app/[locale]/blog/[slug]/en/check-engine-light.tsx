@@ -33,7 +33,7 @@ export function ArticleCheckEngineLightWhatToDo() {
       locale="en"
         title="Check engine light on: what to do?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Practical Guide"
       >

@@ -33,7 +33,7 @@ export function Article7CabinNoises() {
         locale="en"
         title="7 cabin noises you should never ignore"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Cabin Sound Scan"
       >

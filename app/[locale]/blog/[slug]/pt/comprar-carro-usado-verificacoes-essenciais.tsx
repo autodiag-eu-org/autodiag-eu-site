@@ -33,7 +33,7 @@ export function ArticlePTComprarUsadoVerifs() {
         locale="pt"
         title="Comprar carro usado: as verificacoes essenciais em 2026"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Compra usado"
       >

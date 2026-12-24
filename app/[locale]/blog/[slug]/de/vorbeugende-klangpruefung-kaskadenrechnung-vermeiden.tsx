@@ -33,7 +33,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
         locale="de"
         title="Vorbeugende Klangpruefung: Kaskadenrechnung vor dem TUeV vermeiden"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Praevention"
       >

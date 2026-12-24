@@ -33,7 +33,7 @@ export function ArticleDEWieSVMFunktioniert() {
         locale="de"
         title="Wie unser SVM funktioniert: Die Technologie hinter dem Klang-Scan"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={11}
         category="Technologie"
       >

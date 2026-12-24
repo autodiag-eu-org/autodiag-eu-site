@@ -33,7 +33,7 @@ export function ArticleESControlPreventivoSonido() {
         locale="es"
         title="Control preventivo sonoro: evitar la factura en cascada antes de la ITV"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevencion"
       >

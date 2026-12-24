@@ -9,6 +9,7 @@ import enMessages from "@/i18n/en.json";
 import deMessages from "@/i18n/de.json";
 import esMessages from "@/i18n/es.json";
 import ptMessages from "@/i18n/pt.json";
+import { lp } from '@/lib/links';
 
 const messagesMap: Record<string, typeof frMessages> = {
   fr: frMessages,
@@ -84,7 +85,7 @@ export default function ErrorPage({ error, reset }: ErrorPageProps) {
           </button>
 
           <Link
-            href={`/${locale}`}
+            href={lp(locale, `/`)}
             className="px-6 py-3 rounded-xl font-semibold text-white transition-all duration-300 hover:scale-105"
             style={{
               background: "rgba(255,255,255,0.08)",

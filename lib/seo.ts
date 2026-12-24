@@ -39,6 +39,17 @@ interface ArticleMetadataParams {
 }
 
 /**
+ * Adresse publique d'une page : le français (langue par défaut, localePrefix « as-needed ») est servi
+ * sans préfixe ; « /fr/… » redirige en 308 vers « /… ». Les balises canonical et hreflang doivent donc
+ * pointer vers l'adresse sans « /fr », comme le sitemap (24/12/2026 : 459 pages en double ou « autre
+ * canonique » dans Search Console venaient de canonical en « /fr/… »).
+ */
+export function localeUrl(locale: string, pathWithoutLocale: string): string {
+  if (locale === X_DEFAULT_LOCALE) return `${SITE_URL}${pathWithoutLocale || "/"}`;
+  return `${SITE_URL}/${locale}${pathWithoutLocale}`;
+}
+
+/**
  * Build hreflang alternates for a given path segment that exists in every locale.
  */
 function buildLanguageAlternates(
@@ -46,9 +57,9 @@ function buildLanguageAlternates(
 ): Record<string, string> {
   const languages: Record<string, string> = {};
   for (const l of LOCALES) {
-    languages[l] = `${SITE_URL}/${l}${pathWithoutLocale}`;
+    languages[l] = localeUrl(l, pathWithoutLocale);
   }
-  languages["x-default"] = `${SITE_URL}/${X_DEFAULT_LOCALE}${pathWithoutLocale}`;
+  languages["x-default"] = localeUrl(X_DEFAULT_LOCALE, pathWithoutLocale);
   return languages;
 }
 
@@ -86,7 +97,7 @@ export function generateDTCMetadata({
 }: DTCMetadataParams): Metadata {
   const codeLower = code.toLowerCase();
   const pathWithoutLocale = `/codes/${codeLower}`;
-  const url = `${SITE_URL}/${locale}${pathWithoutLocale}`;
+  const url = localeUrl(locale, pathWithoutLocale);
   const fullTitle = `${code} — ${title} | ${SITE_NAME}`;
   const ogImage = buildOgImage({ title, description, code, severity });
 
@@ -125,7 +136,7 @@ export function generatePageMetadata({
   path,
 }: PageMetadataParams): Metadata {
   const pathWithoutLocale = path ? `/${path}` : "";
-  const url = `${SITE_URL}/${locale}${pathWithoutLocale}`;
+  const url = localeUrl(locale, pathWithoutLocale);
   const fullTitle = `${title} | ${SITE_NAME}`;
   const ogImage = buildOgImage({ title, description });
 
@@ -171,7 +182,7 @@ export function generateArticleMetadata({
   author,
   alternateSlugs,
 }: ArticleMetadataParams): Metadata {
-  const url = `${SITE_URL}/${locale}/blog/${slug}`;
+  const url = localeUrl(locale, `/blog/${slug}`);
   const fullTitle = `${title} | ${SITE_NAME}`;
   const ogImage = buildOgImage({ title, description });
 
@@ -179,7 +190,7 @@ export function generateArticleMetadata({
   if (alternateSlugs) {
     for (const l of LOCALES) {
       const alt = alternateSlugs[l];
-      if (alt) languages[l] = `${SITE_URL}/${l}/blog/${alt}`;
+      if (alt) languages[l] = localeUrl(l, `/blog/${alt}`);
     }
     const defaultAlt =
       alternateSlugs[X_DEFAULT_LOCALE] ?? Object.values(alternateSlugs)[0];
@@ -188,7 +199,7 @@ export function generateArticleMetadata({
         alternateSlugs[X_DEFAULT_LOCALE] !== undefined
           ? X_DEFAULT_LOCALE
           : Object.keys(alternateSlugs)[0];
-      languages["x-default"] = `${SITE_URL}/${defaultLocale}/blog/${defaultAlt}`;
+      languages["x-default"] = localeUrl(defaultLocale, `/blog/${defaultAlt}`);
     }
   } else {
     languages[locale] = url;

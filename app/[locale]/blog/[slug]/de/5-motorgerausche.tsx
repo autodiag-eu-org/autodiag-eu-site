@@ -6,7 +6,7 @@ export function ArticleDE5Motorgerausche() {
       locale="de"
       title="Die 5 Motorgeraeuschen, die Sie nicht ignorieren sollten"
       date="2026-03-05"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={7}
       category="Diagnose"
     >

@@ -33,7 +33,7 @@ export function ArticleBatterieFaiblesse() {
         locale="fr"
         title="Batterie de voiture : signes de faiblesse avant la panne totale"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
@@ -158,7 +158,7 @@ export function ArticleBatterieFaiblesse() {
           coder la nouvelle batterie sur ces marques, sinon
           l&apos;alternateur la charge mal et elle meurt vite. Voir
           aussi{" "}
-          <Link href="/fr/blog/voyant-huile-allume-rouler-ou-arreter">
+          <Link href="/blog/voyant-huile-allume-rouler-ou-arreter">
             voyant huile allume : rouler ou s&apos;arreter
           </Link>{" "}
           pour un autre reflexe securite essentiel.

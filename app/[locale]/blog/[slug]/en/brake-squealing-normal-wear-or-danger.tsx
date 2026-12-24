@@ -33,7 +33,7 @@ export function ArticleBrakeSquealing() {
         locale="en"
         title="Brake squealing: normal wear or real danger?"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Safety"
       >

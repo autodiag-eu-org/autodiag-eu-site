@@ -3,6 +3,7 @@ import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { getBlogPostsByLocale } from "@/lib/blog";
 import { getTranslations } from "next-intl/server";
+import { lp } from '@/lib/links';
 
 interface BlogPageProps {
   params: Promise<{ locale: string }>;
@@ -54,7 +55,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         {posts.map((post) => (
           <Link
             key={post.slug}
-            href={`/${locale}/blog/${post.slug}`}
+            href={lp(locale, `/blog/${post.slug}`)}
             className="group relative overflow-hidden rounded-2xl border border-border bg-glass p-6 backdrop-blur-md transition-all duration-300 hover:border-cyan/30 hover:shadow-[0_0_30px_rgba(0,229,255,0.08)]"
           >
             <div className="mb-3 flex items-center gap-3 text-sm text-secondary">

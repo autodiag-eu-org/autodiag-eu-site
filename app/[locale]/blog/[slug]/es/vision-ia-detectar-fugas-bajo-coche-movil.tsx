@@ -33,7 +33,7 @@ export function ArticleESVisionFugasBajoCoche() {
         locale="es"
         title="Vision IA: detectar fugas bajo su coche con un movil"
         date="2026-04-13"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Vision IA"
       >
@@ -116,9 +116,9 @@ export function ArticleESVisionFugasBajoCoche() {
           elevador. No detecta fugas internas que no salen al suelo,
           como una junta de culata que manda refrigerante al aceite.
           Para esos casos, el{" "}
-          <Link href="/es/blog/motor-habla-deteccion-averias-por-sonido">
+          
             Escaneo Sonoro motor
-          </Link>{" "}
+          {" "}
           toma el relevo.
         </p>
 
@@ -137,9 +137,9 @@ export function ArticleESVisionFugasBajoCoche() {
         <h2>Combinar con el checkup mensual</h2>
         <p>
           La deteccion de fugas es la primera etapa de un{" "}
-          <Link href="/es/blog/checkup-visual-ia-5-puntos-vehiculo-sano">
+          
             checkup visual en cinco puntos
-          </Link>{" "}
+          {" "}
           que puede hacer en cinco minutos al mes. Otros puntos:
           desgaste de neumaticos, pastillas a traves de los rayos,
           niveles bajo el capo, iluminacion exterior. Si ademas tiene

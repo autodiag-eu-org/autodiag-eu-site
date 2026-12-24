@@ -33,7 +33,7 @@ export function ArticleESSonidosInaudibles() {
         locale="es"
         title="Sonidos inaudibles: lo que la IA detecta y su oido no percibe"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Tecnologia"
       >

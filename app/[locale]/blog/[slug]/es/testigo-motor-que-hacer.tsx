@@ -33,7 +33,7 @@ export function ArticleESTestigoMotorQueHacer() {
         locale="es"
         title="Testigo del motor encendido: que hacer?"
         date="2026-04-10"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Guia practica"
       >

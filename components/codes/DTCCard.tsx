@@ -6,6 +6,7 @@ import SeverityBadge from "@/components/shared/SeverityBadge";
 import CostRange from "@/components/shared/CostRange";
 import type { DTCCode } from "@/lib/dtc";
 import { getLocalised } from "@/lib/dtc";
+import { lp } from '@/lib/links';
 
 interface DTCCardProps {
   dtc: DTCCode;
@@ -44,7 +45,7 @@ export default function DTCCard({ dtc, index, locale = "fr" }: DTCCardProps) {
       transition={{ duration: 0.3, delay: Math.min(index * 0.03, 0.3) }}
     >
       <Link
-        href={`/${locale}/codes/${dtc.code.toLowerCase()}`}
+        href={lp(locale, `/codes/${dtc.code.toLowerCase()}`)}
         className="group block rounded-2xl border border-border bg-glass p-5 backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-cyan/20 hover:shadow-[0_4px_24px_rgba(0,229,255,0.06)]"
       >
         <div className="mb-3 flex items-start justify-between gap-3">

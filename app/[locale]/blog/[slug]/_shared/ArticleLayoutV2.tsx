@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
+import { lp } from '@/lib/links';
 
 type Locale = "fr" | "en" | "de" | "es" | "pt";
 
@@ -120,13 +121,13 @@ export function ArticleLayoutV2({
     <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
       <Breadcrumbs
         items={[
-          { label: labels.home, href: `/${locale}` },
-          { label: "Blog", href: `/${locale}/blog` },
+          { label: labels.home, href: lp(locale, `/`) },
+          { label: "Blog", href: lp(locale, `/blog`) },
           { label: title, href: "#" },
         ]}
       />
       <Link
-        href={`/${locale}/blog`}
+        href={lp(locale, `/blog`)}
         className="mb-8 inline-flex items-center gap-2 text-sm text-secondary transition-colors hover:text-cyan"
       >
         &larr; {labels.backToBlog}
@@ -164,7 +165,7 @@ export function ArticleLayoutV2({
         <h3 className="mb-3 text-xl font-bold">{labels.ctaTitle}</h3>
         <p className="mb-6 text-secondary">{labels.ctaBody}</p>
         <Link
-          href={`/${locale}#beta`}
+          href={lp(locale, `#beta`)}
           className="inline-block rounded-xl bg-gradient-to-r from-cyan to-green px-8 py-3 font-semibold text-black transition-transform hover:scale-105"
         >
           {labels.ctaButton}

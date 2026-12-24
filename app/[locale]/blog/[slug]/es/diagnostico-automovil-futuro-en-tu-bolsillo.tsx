@@ -33,7 +33,7 @@ export function ArticleESDiagnosticoFuturoBolsillo() {
         locale="es"
         title="El futuro del diagnostico automovil ya esta en su bolsillo"
         date="2026-04-14"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Tecnologia"
       >

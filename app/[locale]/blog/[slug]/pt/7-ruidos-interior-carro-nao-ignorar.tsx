@@ -33,7 +33,7 @@ export function ArticlePT7RuidosHabitaculo() {
         locale="pt"
         title="7 ruidos de habitaculo a nunca ignorar"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Scan sonoro habitaculo"
       >

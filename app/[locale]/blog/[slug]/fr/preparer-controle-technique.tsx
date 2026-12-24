@@ -5,7 +5,7 @@ export function ArticlePreparerControleTechnique() {
     <ArticleLayout
       title="Preparer son controle technique : la checklist complete"
       date="2026-03-10"
-      author="Reda Kaouani"
+      author="AutoDiag EU"
       readingTime={9}
       category="Guide pratique"
     >

@@ -33,7 +33,7 @@ export function ArticleESPrevenirRoturaMotor() {
         locale="es"
         title="Prevenir la rotura de motor gracias al diagnostico sonoro preventivo"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Prevencion"
       >

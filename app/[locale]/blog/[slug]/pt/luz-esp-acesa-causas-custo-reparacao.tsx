@@ -33,7 +33,7 @@ export function ArticlePTLuzESP() {
         locale="pt"
         title="Luz ESP acesa: causas, diagnostico e custo de reparacao"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostico"
       >
@@ -113,9 +113,9 @@ export function ArticlePTLuzESP() {
           consumo. E preciso uma ferramenta que dialogue com o modulo
           ABS ESP no CAN bus do chassis. Uma vez identificado o codigo,
           a causa e quase sempre clara. Veja{" "}
-          <Link href="/pt/blog/lire-codes-obd2-telephone">
+          
             como ler codigos OBD2 com um telemovel
-          </Link>
+          
           .
         </p>
 
@@ -127,9 +127,9 @@ export function ArticlePTLuzESP() {
           discos evita a sujidade dos sensores por limalha. Terceira
           regra: um controlo visual regular dos feixes sob o veiculo
           deteta roedores e atritos prematuros. Veja{" "}
-          <Link href="/pt/blog/checkup-visuel-ia-5-points-vehicule-sain">
+          
             o checkup visual em 5 pontos
-          </Link>
+          
           .
         </p>
 
@@ -142,9 +142,9 @@ export function ArticlePTLuzESP() {
           ser aprofundado num especialista, nomeadamente em carros
           alemaes onde os codigos secundarios sao mais dificeis de
           interpretar. Veja tambem{" "}
-          <Link href="/pt/blog/voyant-huile-allume-rouler-ou-arreter">
+          
             luz de oleo acesa: continuar ou parar
-          </Link>
+          
           .
         </p>
       </ArticleLayoutV2>

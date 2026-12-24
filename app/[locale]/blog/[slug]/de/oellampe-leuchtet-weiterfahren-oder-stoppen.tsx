@@ -33,7 +33,7 @@ export function ArticleDEOellampeLeuchtet() {
         locale="de"
         title="Oellampe leuchtet: weiterfahren oder sofort anhalten?"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnose"
       >
@@ -118,9 +118,9 @@ export function ArticleDEOellampeLeuchtet() {
           Sie den Stand mindestens monatlich, oefter bei Langstrecke.
           Halten Sie einen Kanister des richtigen Oels im Kofferraum.
           Siehe auch{" "}
-          <Link href="/de/blog/motorkontrollleuchte-leuchtet-was-tun">
+          
             Motorkontrollleuchte: was tun
-          </Link>{" "}
+          {" "}
           und{" "}
           <Link href="/de/codes/p0011">den Code P0011</Link> zu variablen
           Steuerzeiten.

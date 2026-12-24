@@ -33,7 +33,7 @@ export function ArticleDieselVsPetrolSound() {
         locale="en"
         title="Diesel vs petrol: why their sound diagnosis is different"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >

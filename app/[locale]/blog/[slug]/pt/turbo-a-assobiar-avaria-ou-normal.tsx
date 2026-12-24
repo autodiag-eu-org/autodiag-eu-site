@@ -33,7 +33,7 @@ export function ArticlePTTurboAAssobiar() {
         locale="pt"
         title="Turbo a assobiar: avaria iminente ou ruido normal?"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Diagnostico"
       >

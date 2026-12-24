@@ -33,7 +33,7 @@ export function ArticleYourEngineSpeaks() {
         locale="en"
         title="Your engine speaks: how AI translates its sounds into a diagnosis"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Sound Scan"
       >

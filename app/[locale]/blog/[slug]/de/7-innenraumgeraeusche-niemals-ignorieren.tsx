@@ -33,7 +33,7 @@ export function ArticleDE7Innenraumgeraeusche() {
         locale="de"
         title="7 Innenraumgeraeusche, die Sie niemals ignorieren sollten"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Innenraum-Klang-Scan"
       >

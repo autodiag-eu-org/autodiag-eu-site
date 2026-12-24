@@ -33,7 +33,7 @@ export function ArticleSonMoteurParle() {
         locale="fr"
         title="Votre moteur vous parle : comment l&apos;IA traduit ses bruits en diagnostic"
         date="2026-04-11"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={9}
         category="Scan sonore"
       >
@@ -142,16 +142,16 @@ export function ArticleSonMoteurParle() {
         <p>
           Si vous voulez comprendre en detail quelles pannes le systeme
           detecte, lisez notre article dedie :{" "}
-          <Link href="/fr/blog/11-pannes-detectables-analyse-sonore-moteur">
+          <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             11 pannes detectables par analyse sonore
           </Link>
           . Pour la partie scientifique — frequences, filtres, mathematiques —
           voyez{" "}
-          <Link href="/fr/blog/sons-inaudibles-ia-detecte-ce-que-oreille-ne-peut-pas">
+          <Link href="/blog/sons-inaudibles-ia-detecte-ce-que-oreille-ne-peut-pas">
             les sons que l&apos;oreille humaine rate
           </Link>
           . Et si vous voyez un code{" "}
-          <Link href="/fr/codes/p0300">P0300</Link>{" "}
+          <Link href="/codes/p0300">P0300</Link>{" "}
           s&apos;afficher, le scan sonore vous dira lequel des cylindres
           fatigue vraiment — une information que l&apos;OBD2 seul ne donne pas
           toujours.

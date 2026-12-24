@@ -33,7 +33,7 @@ export function ArticleHVACWhistling() {
         locale="en"
         title="HVAC whistling: diagnosing the noises from your cabin AC"
         date="2026-04-12"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={8}
         category="Cabin Sound Scan"
       >

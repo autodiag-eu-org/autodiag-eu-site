@@ -33,7 +33,7 @@ export function ArticleESCatalizadorObstruido() {
         locale="es"
         title="Catalizador obstruido: sintomas, diagnostico y soluciones"
         date="2026-04-15"
-        author="Reda Kaouani"
+        author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico"
       >
@@ -64,9 +64,9 @@ export function ArticleESCatalizadorObstruido() {
           <Link href="/es/codes/p0420">P0420</Link> clasico senala una
           eficacia a la baja: el catalizador ya no depura bastante pero
           el paso esta libre. Vea{" "}
-          <Link href="/es/blog/coste-reparacion-catalizador-p0420">
+          
             el coste reparacion catalizador P0420
-          </Link>
+          
           . Un catalizador fisicamente obstruido no dispara
           forzosamente ese codigo &mdash; ralentiza el escape y crea una
           contrapresion que ahoga el motor. Son dos problemas primos

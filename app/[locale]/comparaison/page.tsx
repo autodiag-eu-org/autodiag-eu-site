@@ -246,7 +246,7 @@ export default async function ComparaisonPage() {
           {t('ctaSubtitle')}
         </p>
         <Link
-          href="/fr#beta"
+          href="/#beta"
           className="inline-block rounded-xl bg-gradient-to-r from-cyan to-green px-8 py-3.5 font-semibold text-black transition-transform hover:scale-105"
         >
           {t('ctaButton')}

@@ -120,7 +120,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     );
   }
 
-  // Send welcome email + notify Reda via direct fetch to Resend API
+  // Send welcome email + notify the admin via direct fetch to Resend API
   const emailName = body.name.trim();
   const emailAddr = body.email.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
@@ -153,7 +153,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
         .eq("email", emailAddr);
     }
 
-    // Notify Reda
+    // Notify the admin
     try {
       await fetch("https://api.resend.com/emails", {
         method: "POST",
