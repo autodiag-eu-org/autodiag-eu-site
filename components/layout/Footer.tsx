@@ -3,11 +3,11 @@ import { getTranslations, getLocale } from 'next-intl/server';
 import { lp } from '@/lib/links';
 
 const LANG_OPTIONS = [
-  { code: "fr", label: "Francais", flag: "\uD83C\uDDEB\uD83C\uDDF7", hrefLang: "fr" },
+  { code: "fr", label: "Français", flag: "\uD83C\uDDEB\uD83C\uDDF7", hrefLang: "fr" },
   { code: "en", label: "English", flag: "\uD83C\uDDEC\uD83C\uDDE7", hrefLang: "en" },
   { code: "de", label: "Deutsch", flag: "\uD83C\uDDE9\uD83C\uDDEA", hrefLang: "de" },
-  { code: "es", label: "Espanol", flag: "\uD83C\uDDEA\uD83C\uDDF8", hrefLang: "es" },
-  { code: "pt", label: "Portugues", flag: "\uD83C\uDDF5\uD83C\uDDF9", hrefLang: "pt" },
+  { code: "es", label: "Español", flag: "\uD83C\uDDEA\uD83C\uDDF8", hrefLang: "es" },
+  { code: "pt", label: "Português", flag: "\uD83C\uDDF5\uD83C\uDDF9", hrefLang: "pt" },
 ] as const;
 
 const TOP_DTC_CODES = [
