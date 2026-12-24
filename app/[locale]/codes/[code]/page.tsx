@@ -13,6 +13,8 @@ import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import SchemaMarkup from "@/components/shared/SchemaMarkup";
 import DTCDetail from "@/components/codes/DTCDetail";
 import { lp } from '@/lib/links';
+import { CODES_UPDATED } from '@/lib/dtcMeta';
+import { localeUrl } from '@/lib/seo';
 
 interface CodePageProps {
   params: Promise<{ locale: string; code: string }>;
@@ -102,10 +104,32 @@ export default async function CodePage({ params }: CodePageProps) {
     })),
   };
 
+  // Fiche déclarée comme article technique daté (24/12/2026) : date de mise à jour et éditeur visibles par Google.
+  const pageUrl = localeUrl(locale, `/codes/${dtc.code.toLowerCase()}`);
+  const articleSchema = {
+    "@context": "https://schema.org" as const,
+    "@type": "TechArticle" as const,
+    headline: `${dtc.code} — ${dtc.name[lang] ?? dtc.name.fr}`,
+    inLanguage: locale,
+    dateModified: CODES_UPDATED,
+    mainEntityOfPage: pageUrl,
+    author: { "@type": "Organization" as const, name: "AutoDiag EU", url: "https://www.autodiag-eu.com" },
+    publisher: { "@type": "Organization" as const, name: "AutoDiag EU", url: "https://www.autodiag-eu.com" },
+    citation: [
+      "SAE J2012 — Diagnostic Trouble Code Definitions",
+      "ISO 15031-6:2015 — Diagnostic trouble code definitions",
+      "Directive 2014/45/UE — contrôle technique périodique",
+    ],
+  };
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <Breadcrumbs items={breadcrumbItems} />
       <SchemaMarkup type="FAQPage" data={faqSchema} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c") }}
+      />
       <DTCDetail
         dtc={dtc}
         relatedDTCs={relatedDTCs}

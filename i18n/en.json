@@ -552,17 +552,17 @@
     "ctaButton": "Get started for free"
   },
   "seo": {
-    "homeTitle": "Intelligent car diagnostics",
-    "homeDescription": "AutoDiag EU — The OBD2 app that also listens to your engine. OBD2 diagnostics, AI audio scan, 250 fault codes, 677 compatible vehicles.",
+    "homeTitle": "OBD2 fault codes explained and car diagnostics",
+    "homeDescription": "AutoDiag EU — 250 OBD2 fault codes explained in plain words: causes, symptoms, severity and MOT risk. Free, no sign-up.",
     "codesTitle": "Fault Code Encyclopedia",
     "codesDescription": "250 OBD2 fault codes documented with causes, costs and advice. Search your fault code for free.",
     "compatibilityTitle": "Vehicle compatibility",
     "compatibilityDescription": "Check if your car is compatible with AutoDiag EU. 677 European vehicles listed.",
     "pricingTitle": "AutoDiag EU pricing",
     "pricingDescription": "Free plan or Premium at £42/year. 7-day free trial. Complete car diagnostics.",
-    "siteTitle": "AutoDiag EU — Intelligent car diagnostics",
-    "siteDescription": "The OBD2 app that also listens to your engine. OBD2 diagnostics, AI audio scan, 250 fault codes, 677 compatible vehicles. Free at launch.",
-    "ogDescription": "The OBD2 app that also listens to your engine. AI audio scan, fault code reading, 677 compatible European vehicles."
+    "siteTitle": "AutoDiag EU — OBD2 fault codes explained, car diagnostics",
+    "siteDescription": "What does your engine warning light mean? 250 OBD2 fault codes explained: causes, symptoms, severity and MOT risk. Free, no sign-up, in 5 languages.",
+    "ogDescription": "250 OBD2 fault codes explained: causes, symptoms, severity and MOT risk. Free, in 5 languages."
   },
   "garagesPage": {
     "searchLabel": "Search by town or postcode",
@@ -657,7 +657,13 @@
     "country_ch": "Switzerland",
     "country_es": "Spain",
     "country_pt": "Portugal",
-    "country_gb": "United Kingdom"
+    "country_gb": "United Kingdom",
+    "sourcesTitle": "Sources",
+    "sourcesDefGeneric": "Code definition: SAE J2012 and ISO 15031-6 (standardised OBD fault codes).",
+    "sourcesDefMaker": "This code range is reserved for vehicle manufacturers by SAE J2012 / ISO 15031-6: its exact meaning depends on the make. Check the manufacturer’s documentation.",
+    "sourcesCT": "Roadworthiness testing: EU Directive 2014/45/EU on periodic roadworthiness tests.",
+    "sourcesExplain": "Causes, symptoms and advice: written by AutoDiag EU from these references; not a diagnosis. Only a check on the vehicle confirms a fault.",
+    "updatedOn": "Updated on {date}"
   },
   "appSimulator": {
     "btConnecting": "Bluetooth connection",

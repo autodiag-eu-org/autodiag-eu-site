@@ -12,6 +12,7 @@ import type { DTCCode } from "@/lib/dtc";
 import { getLocalised, getLocalisedArray } from "@/lib/dtc";
 import type { VehicleCompatibility } from "@/lib/vehicles";
 import { lp } from '@/lib/links';
+import { CODES_UPDATED, isManufacturerCode } from '@/lib/dtcMeta';
 
 interface DTCDetailProps {
   dtc: DTCCode;
@@ -411,6 +412,27 @@ export default function DTCDetail({
           </div>
         </section>
       )}
+
+      {/* Sources (24/12/2026) : définition normalisée, directive contrôle technique, date de mise à jour */}
+      <section className="mb-10" aria-labelledby="dtc-sources">
+        <h3 id="dtc-sources" className="mb-3 text-xl font-bold">{t('sourcesTitle')}</h3>
+        <ul className="list-disc space-y-2 pl-5 text-sm text-secondary">
+          <li>
+            {isManufacturerCode(dtc.code) ? t('sourcesDefMaker') : t('sourcesDefGeneric')}{' '}
+            <a className="underline hover:text-cyan" href="https://saemobilus.sae.org/standards/j2012_202509-diagnostic-trouble-code-definitions" target="_blank" rel="noopener">SAE J2012</a>
+            {' · '}
+            <a className="underline hover:text-cyan" href="https://www.iso.org/standard/66369.html" target="_blank" rel="noopener">ISO 15031-6:2015</a>
+          </li>
+          <li>
+            {t('sourcesCT')}{' '}
+            <a className="underline hover:text-cyan" href="https://eur-lex.europa.eu/eli/dir/2014/45/oj" target="_blank" rel="noopener">EUR-Lex</a>
+          </li>
+          <li>{t('sourcesExplain')}</li>
+        </ul>
+        <p className="mt-3 text-xs text-secondary">
+          <time dateTime={CODES_UPDATED}>{t('updatedOn', { date: new Date(CODES_UPDATED).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric' }) })}</time>
+        </p>
+      </section>
 
       {/* CTA */}
       <section className="mb-10">
