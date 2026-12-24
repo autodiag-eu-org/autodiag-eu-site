@@ -6,23 +6,23 @@ export function ArticlePreparerCTDiesel2026() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qui change au CT diesel en 2026 ?",
-      a: "Les seuils d&apos;opacimetrie restent exigeants : 1.5 m-1 pour les diesel post-2008 et 2.5 m-1 pour les plus anciens. Le controle visuel du FAP est obligatoire : FAP absent ou decoupe = contre-visite automatique. L&apos;AdBlue est verifie sur les Euro 6, toute defaillance SCR est penalisee. En 2026, les controles renforces sur les systemes de depollution prennent encore plus d&apos;importance.",
+      a: "Les seuils d&apos;opacimetrie restent exigeants : 1.5 m-1 pour les diesel post-2008 et 2.5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforces sur les systèmes de dépollution prennent encore plus d&apos;importance.",
     },
     {
-      q: "Comment eviter une contre-visite pour opacite ?",
-      a: "Effectuez une serie de regenerations forcees du FAP deux semaines avant : roulez 30 minutes sur voie rapide a 3000 tr/min minimum, deux fois. Utilisez un additif catalyseur si vous faites principalement de la ville. Verifiez que votre vanne EGR n&apos;est pas bloquee. Controlez les fuites d&apos;admission qui faussent le melange.",
+      q: "Comment éviter une contre-visite pour opacité ?",
+      a: "Effectuez une série de régénérations forcées du FAP deux semaines avant : roulez 30 minutes sur voie rapide à 3000 tr/min minimum, deux fois. Utilisez un additif catalyseur si vous faites principalement de la ville. Vérifiez que votre vanne EGR n&apos;est pas bloquée. Contrôlez les fuites d&apos;admission qui faussent le mélange.",
     },
     {
-      q: "Combien coute une reparation de FAP bouche ?",
-      a: "Un nettoyage professionnel en station specialisee coute entre 200 et 400 euros. Une regeneration forcee en atelier est facturee 80 a 150 euros. Un remplacement complet de FAP varie entre 1000 et 2500 euros selon le vehicule. La prevention coute donc bien moins que l&apos;intervention curative.",
+      q: "Combien coûte une réparation de FAP bouché ?",
+      a: "Un nettoyage professionnel en station spécialisée coûte entre 200 et 400 euros. Une régénération forcée en atelier est facturée 80 à 150 euros. Un remplacement complet de FAP varie entre 1000 et 2500 euros selon le véhicule. La prévention coûte donc bien moins que l&apos;intervention curative.",
     },
     {
-      q: "Que faire si la voiture est refusee pour AdBlue ?",
-      a: "Ne jamais rouler prolongee en mode degrade : le calculateur finit par bloquer le demarrage. Verifiez d&apos;abord le capteur NOx (remplacement 200 a 450 euros), puis l&apos;injecteur AdBlue (180 a 350 euros). Un code P229F ou P2BAD sur l&apos;OBD2 pointe directement la panne. Ensuite refaites un cycle de depollution complet avant de repasser le CT.",
+      q: "Que faire si la voiture est refusée pour AdBlue ?",
+      a: "Ne jamais rouler prolongée en mode dégradé : le calculateur finit par bloquer le démarrage. Vérifiez d&apos;abord le capteur NOx (remplacement 200 à 450 euros), puis l&apos;injecteur AdBlue (180 à 350 euros). Un code P229F ou P2BAD sur l&apos;OBD2 pointe directement la panne. Ensuite refaites un cycle de dépollution complet avant de repasser le CT.",
     },
     {
       q: "Les voitures diesel anciennes passent-elles encore le CT en 2026 ?",
-      a: "Oui, mais avec une tolerance plus faible. Les diesel Euro 3 et Euro 4 font l&apos;objet d&apos;un controle visuel FAP plus strict. Les Euro 2 et anterieurs sont geres avec des seuils specifiques. Dans les ZFE, l&apos;acces est restreint, mais le CT en lui-meme reste accessible tant que le vehicule respecte les seuils d&apos;opacite et de bruit.",
+      a: "Oui, mais avec une tolérance plus faible. Les diesel Euro 3 et Euro 4 font l&apos;objet d&apos;un contrôle visuel FAP plus strict. Les Euro 2 et antérieurs sont gérés avec des seuils spécifiques. Dans les ZFE, l&apos;accès est restreint, mais le CT en lui-même reste accessible tant que le véhicule respecte les seuils d&apos;opacité et de bruit.",
     },
   ];
 
@@ -31,44 +31,44 @@ export function ArticlePreparerCTDiesel2026() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Preparer le controle technique diesel 2026 : guide complet"
+        title="Préparer le contrôle technique diesel 2026 : guide complet"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
         category="Guide pratique"
       >
         <p>
-          Le controle technique diesel fait peur. Les seuils d&apos;opacite
-          sont plus stricts qu&apos;en essence, les systemes de depollution
-          sont fragiles, et une contre-visite FAP peut couter jusqu&apos;a
-          2500 euros. Pourtant, avec une bonne preparation et quelques
-          verifications ciblees, la grande majorite des refus peuvent etre
+          Le contrôle technique diesel fait peur. Les seuils d&apos;opacité
+          sont plus stricts qu&apos;en essence, les systèmes de dépollution
+          sont fragiles, et une contre-visite FAP peut coûter jusqu&apos;à
+          2500 euros. Pourtant, avec une bonne préparation et quelques
+          vérifications ciblées, la grande majorité des refus peuvent être
           evites. Ce guide complet vous explique exactement quoi faire,
-          quand le faire, et combien ca coute si vous devez passer a la
-          reparation.
+          quand le faire, et combien ça coûte si vous devez passer à la
+          réparation.
         </p>
 
-        <h2>Les 5 points qui font echouer un CT diesel</h2>
+        <h2>Les 5 points qui font échouer un CT diesel</h2>
         <p>
           Statistiquement, 60% des contre-visites diesel concernent un de
-          ces cinq points : opacimetrie trop elevee, FAP decoupe ou absent,
-          defaillance AdBlue (SCR), fuite d&apos;echappement, ou capteur de
-          pression differentielle bouche. Les quatre premiers sont
-          penalisants, le dernier est souvent detectable avant le CT par
+          ces cinq points : opacimetrie trop élevée, FAP découpé ou absent,
+          défaillance AdBlue (SCR), fuite d&apos;échappement, ou capteur de
+          pression différentielle bouché. Les quatre premiers sont
+          penalisants, le dernier est souvent détectable avant le CT par
           un simple scan OBD2.
         </p>
 
         <h2>Opacimetrie : comprendre le test</h2>
         <p>
-          Le technicien monte un opacimetre sur la sortie d&apos;echappement
-          et effectue trois accelerations libres moteur chaud. L&apos;appareil
-          mesure l&apos;absorption lumineuse des fumees. Seuils 2026 : 1.5
+          Le technicien monte un opacimetre sur la sortie d&apos;échappement
+          et effectue trois accélérations libres moteur chaud. L&apos;appareil
+          mesure l&apos;absorption lumineuse des fumées. Seuils 2026 : 1.5
           m-1 pour les diesel Euro 5 et Euro 6 (post-2011), 2.5 m-1 pour les
-          diesel anciens. Un FAP en bon etat donne typiquement des valeurs
-          entre 0.2 et 0.8 m-1. Au-dela de 1.2, c&apos;est un warning serieux.
+          diesel anciens. Un FAP en bon état donne typiquement des valeurs
+          entre 0.2 et 0.8 m-1. Au-delà de 1.2, c&apos;est un warning sérieux.
         </p>
 
-        <h2>Preparer le FAP avant le CT</h2>
+        <h2>Préparer le FAP avant le CT</h2>
         <p>
           Le FAP se regenere en phase active (passive a plus de 60 km/h) et
           en phase forcee (post-injection, temperature 600 degres). Si vous
@@ -84,7 +84,7 @@ export function ArticlePreparerCTDiesel2026() {
           .
         </p>
 
-        <h2>AdBlue et SCR : le piege des Euro 6</h2>
+        <h2>AdBlue et SCR : le piège des Euro 6</h2>
         <p>
           Les diesel Euro 6 utilisent l&apos;AdBlue pour reduire les NOx via
           un catalyseur SCR. Si le systeme defaille, le calculateur passe en
@@ -97,7 +97,7 @@ export function ArticlePreparerCTDiesel2026() {
           P229F, P20EE ou P2BAD est typique. Scannez avant de passer le CT.
         </p>
 
-        <h2>Fuites d&apos;echappement : le silencieux pointe du doigt</h2>
+        <h2>Fuites d&apos;échappement : le silencieux pointe du doigt</h2>
         <p>
           Une fuite avant le catalyseur ou avant le FAP fausse les mesures
           et degrade l&apos;efficacite de depollution. Le technicien
@@ -114,7 +114,7 @@ export function ArticlePreparerCTDiesel2026() {
           .
         </p>
 
-        <h2>Controles visuels supplementaires</h2>
+        <h2>Contrôles visuels supplémentaires</h2>
         <p>
           Au-dela de la mecanique pure, le technicien verifie aussi :
           coulures d&apos;huile sous le moteur, etat des durites de
@@ -130,22 +130,22 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>Deux semaines avant : la checklist complete</h2>
         <p>
-          Jour J-14 : deux trajets autoroute longs pour regenerer le FAP.
-          Jour J-10 : scan OBD2 complet, correction des codes eventuels.
-          Jour J-7 : verification visuelle des fuites d&apos;echappement
-          et des coulures d&apos;huile moteur. Jour J-5 : controle des
+          Jour J-14 : deux trajets autoroute longs pour régénérer le FAP.
+          Jour J-10 : scan OBD2 complet, correction des codes éventuels.
+          Jour J-7 : vérification visuelle des fuites d&apos;échappement
+          et des coulures d&apos;huile moteur. Jour J-5 : contrôle des
           pneus, des feux, du liquide lave-glace. Jour J-3 : scan sonore
-          pour detecter tout bruit moteur anormal. Jour J : rendez-vous
-          pris, voiture chaude en arrivant, reservoir AdBlue au moins a
-          moitie.
+          pour détecter tout bruit moteur anormal. Jour J : rendez-vous
+          pris, voiture chaude en arrivant, réservoir AdBlue au moins a
+          moitié.
         </p>
 
-        <h2>ZFE et controle technique : deux choses distinctes</h2>
+        <h2>ZFE et contrôle technique : deux choses distinctes</h2>
         <p>
-          Beaucoup confondent : le CT verifie la conformite technique
-          (emissions mesurees, systemes presents), la ZFE verifie la
-          vignette Crit&apos;Air (categorie administrative liee a la date de
-          premiere immatriculation). Vous pouvez passer votre CT avec une
+          Beaucoup confondent : le CT vérifié la conformité technique
+          (émissions mesurées, systèmes présents), la ZFE vérifié la
+          vignette Crit&apos;Air (catégorie administrative liée à la date de
+          première immatriculation). Vous pouvez passer votre CT avec une
           voiture Crit&apos;Air 4 ou 5, mais vous ne pouvez pas forcement
           rouler dedans en centre-ville. Le CT ne change pas votre
           Crit&apos;Air.
@@ -162,7 +162,7 @@ export function ArticlePreparerCTDiesel2026() {
           Pour un probleme AdBlue, scannez d&apos;abord pour identifier
           exactement le composant avant de depenser. Voir aussi{" "}
           <Link href="/codes/p0300">le code P0300</Link> qui accompagne
-          souvent les defauts de combustion diesel.
+          souvent les défauts de combustion diesel.
         </p>
       </ArticleLayoutV2>
     </>

@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTComprarUsadoVerifs() {
   const faq: FaqItem[] = [
     {
-      q: "Qual a verificacao mais importante antes de comprar?",
-      a: "O scan OBD2 completo, seguido imediatamente de um Scan Sonoro do motor. O primeiro revela codigos ocultos e valores de envelhecimento (lambda, catalisador, fuel trims). O segundo deteta desgastes mecanicos que o vendedor nao pode ocultar nem apagando codigos. Juntos, dao uma foto fiavel da saude real do veiculo em menos de dez minutos.",
+      q: "Qual a verificação mais importante antes de comprar?",
+      a: "O scan OBD2 completo, seguido imediatamente de um Scan Sonoro do motor. O primeiro revela códigos ocultos e valores de envelhecimento (lambda, catalisador, fuel trims). O segundo deteta desgastes mecânicos que o vendedor não pode ocultar nem apagando códigos. Juntos, dão uma foto fiável da saúde real do veiculo em menos de dez minutos.",
     },
     {
       q: "Pode-se apagar uma luz mesmo antes da venda?",
-      a: "Sim, e muitos vendedores pouco escrupulosos fazem-no. Mas alguns codigos regressam apos poucos quilometros, e sobretudo os valores de readiness (monitores OBD2) ficam todos a zero. Um vendedor honesto nao apaga os codigos mesmo antes da visita: os monitores estao prontos, o que significa que a centralina teve tempo de reinicializar apos as reparacoes.",
+      a: "Sim, e muitos vendedores pouco escrupulosos fazem-no. Mas alguns códigos regressam após poucos quilómetros, e sobretudo os valores de readiness (monitores OBD2) ficam todos a zero. Um vendedor honesto não apaga os códigos mesmo antes da visita: os monitores estão prontos, o que significa que a centralina teve tempo de reinicializar após as reparações.",
     },
     {
-      q: "Como detetar um conta-quilometros manipulado?",
-      a: "Cruze tres fontes: o livro de manutencao com datas e quilometragens, o historico IPO ou equivalente, e a quilometragem real medida pelo scanner OBD2 em certas centralinas (ABS, caixa). Uma diferenca superior a 5000&nbsp;km entre fontes e um sinal claro. As maiores manipulacoes ultrapassam os 50000&nbsp;km.",
+      q: "Como detetar um conta-quilómetros manipulado?",
+      a: "Cruze três fontes: o livro de manutenção com datas e quilometragens, o histórico IPO ou equivalente, e a quilometragem real medida pelo scanner OBD2 em certas centralinas (ABS, caixa). Uma diferença superior a 5000&nbsp;km entre fontes e um sinal claro. As maiores manipulações ultrapassam os 50000&nbsp;km.",
     },
     {
-      q: "Devo pagar uma pre-compra num mecanico?",
+      q: "Devo pagar uma pré-compra num mecânico?",
       a: "Para um carro acima dos 10000&nbsp;EUR, sim, conte 100 a 200&nbsp;EUR. Abaixo disso, um scan completo com a app mais um teste de estrada cobre 85&nbsp;% dos casos. Se tiver uma duvida especifica (embraiagem, caixa), passar por uma oficina especialista da marca continua a ser tranquilizador.",
     },
     {
       q: "Que documentos exigir imperativamente?",
-      a: "Documento unico automovel original, inspecao IPO de menos de 6 meses, livro de manutencao, faturas das grandes intervencoes (distribuicao, embraiagem, turbo). Para um carro importado, verifique que o certificado de conformidade europeu esta presente. Recuse qualquer compra sem estes documentos basicos.",
+      a: "Documento único automóvel original, inspeção IPO de menos de 6 meses, livro de manutenção, faturas das grandes intervenções (distribuição, embraiagem, turbo). Para um carro importado, verifique que o certificado de conformidade europeu está presente. Recuse qualquer compra sem estes documentos básicos.",
     },
   ];
 
@@ -31,18 +31,18 @@ export function ArticlePTComprarUsadoVerifs() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="pt"
-        title="Comprar carro usado: as verificacoes essenciais em 2026"
+        title="Comprar carro usado: as verificações essenciais em 2026"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={11}
         category="Compra usado"
       >
         <p>
-          O mercado de usados e uma armadilha. Os anuncios brilham, os
-          vendedores sao amaveis, as fotos favorecem, e no entanto um
-          comprador em cada tres lamenta a compra em seis meses segundo
-          estudos europeus. A boa noticia: 80&nbsp;% dos maus negocios
-          poderiam ter sido evitados com uma inspecao metodica de trinta
+          O mercado de usados e uma armadilha. Os anúncios brilham, os
+          vendedores são amáveis, as fotos favorecem, e no entanto um
+          comprador em cada três lamenta a compra em seis meses segundo
+          estudos europeus. A boa noticia: 80&nbsp;% dos maus negócios
+          poderiam ter sido evitados com uma inspeção metódica de trinta
           minutos. Aqui a checklist completa que um comprador informado
           deve seguir em 2026.
         </p>
@@ -50,91 +50,91 @@ export function ArticlePTComprarUsadoVerifs() {
         <h2>Antes mesmo de se deslocar</h2>
         <p>
           Leia a matricula ou o VIN por OCR a partir do anuncio para
-          verificar a conformidade basica: marca, modelo, ano,
-          combustivel, motorizacao. Um vendedor que se engana no proprio
-          carro e um sinal. Consulte os historicos disponiveis para
+          verificar a conformidade básica: marca, modelo, ano,
+          combustível, motorização. Um vendedor que se engana no próprio
+          carro e um sinal. Consulte os históricos disponíveis para
           verificar quilometragem, sinistros declarados e recalls do
           fabricante.
         </p>
 
-        <h2>Inspecao visual da carrocaria</h2>
+        <h2>Inspeção visual da carroçaria</h2>
         <p>
           Comece por dar uma volta ao carro em plena luz do dia. Procure
-          diferencas de tom entre painels (sinal de repintura), restos de
-          massa sob plasticos de guarda-lamas, desalinhamentos de capot
+          diferenças de tom entre painels (sinal de repintura), restos de
+          massa sob plásticos de guarda-lamas, desalinhamentos de capot
           ou portas. Meca a espessura de tinta com medidor (15 a
-          30&nbsp;EUR) &mdash; espessura acima de 250 microns denuncia
-          reparacao importante. Verifique as porcas de suspensao no cavado
+          30&nbsp;EUR) &mdash; espessura acima de 250 mícrons denuncia
+          reparação importante. Verifique as porcas de suspensão no cavado
           da roda: se marcadas, o carro sofreu impacto.
         </p>
 
         <h2>Sob o carro: as fugas que falam</h2>
         <p>
-          Olhe para o chao onde o carro esta estacionado. Uma mancha
-          fresca castanha sinaliza fuga de oleo. Verde, rosa ou laranja:
-          e liquido de refrigeracao. Vermelha: ATF de caixa automatica.
-          Transparente: liquido de travoes ou condensado de ar
+          Olhe para o chão onde o carro esta estacionado. Uma mancha
+          fresca castanha sinaliza fuga de óleo. Verde, rosa ou laranja:
+          e liquido de refrigeração. Vermelha: ATF de caixa automática.
+          Transparente: liquido de travões ou condensado de ar
           condicionado (benigno). As cores falam.
         </p>
 
-        <h2>Os pneus: uma historia em quatro capitulos</h2>
+        <h2>Os pneus: uma história em quatro capítulos</h2>
         <p>
           Os pneus contam a geometria e o desgaste. Desgaste central:
           sobrepressao cronica. Desgaste nos ombros: subpressao ou
-          amortecedor morto. Desgaste em diagonal (cupping): suspensao ou
+          amortecedor morto. Desgaste em diagonal (cupping): suspensão ou
           paralelismo. Desgaste uniforme abaixo de 3&nbsp;mm: pneus a
-          trocar, fator de negociacao. Verifique tambem as datas de
+          trocar, fator de negociação. Verifique também as datas de
           fabrico (DOT): pneus com mais de 6 anos endurecem e perdem
-          aderencia mesmo com piso.
+          aderência mesmo com piso.
         </p>
 
         <h2>Scan OBD2: a sinceridade da centralina</h2>
         <p>
-          Ligue o dongle ELM327 e lance um scan completo. Tres coisas a
-          verificar. Um: os codigos ativos e pendentes. Dois: os
+          Ligue o dongle ELM327 e lance um scan completo. Três coisas a
+          verificar. Um: os códigos ativos e pendentes. Dois: os
           monitores OBD2 (readiness) &mdash; devem estar maioritariamente
-          em ready, sinal que o carro ja rodou normalmente tempo
-          suficiente para a centralina testar todos os sistemas. Tres: as
+          em ready, sinal que o carro já rodou normalmente tempo
+          suficiente para a centralina testar todos os sistemas. Três: as
           quilometragens lidas por certas centralinas (ABS, caixa) para
-          cruzar com o conta-quilometros. Um codigo{" "}
+          cruzar com o conta-quilómetros. Um código{" "}
           <Link href="/pt/codes/p0300">P0300</Link> pendente e aviso
-          serio.
+          sério.
         </p>
 
         <h2>Scan Sonoro: mais uma pista</h2>
         <p>
-          Mesmo que o vendedor tenha apagado os codigos de erro, o desgaste mecanico ouve-se muitas vezes. Grave 30 segundos ao ralenti com motor quente e outros 30 a 2500&nbsp;rpm. O Scan Sonoro (funcao em beta) pode assinalar um ruido anomalo: e uma pista a confirmar por um mecanico, nao um veredicto.
+          Mesmo que o vendedor tenha apagado os códigos de erro, o desgaste mecânico ouve-se muitas vezes. Grave 30 segundos ao ralenti com motor quente e outros 30 a 2500&nbsp;rpm. O Scan Sonoro (função em beta) pode assinalar um ruído anómalo: e uma pista a confirmar por um mecânico, não um veredicto.
         </p>
 
-        <h2>Teste de estrada metodico</h2>
+        <h2>Teste de estrada metódico</h2>
         <p>
-          Minimo 20 minutos em condicoes variadas: urbano, arranque
-          parado, autoestrada, travagem firme, curva apertada. Oica
-          ruidos suspeitos, verifique que as mudancas entram sem solavancos,
-          que a travagem e franca e direita, que a direcao nao puxa, que
-          o ar condicionado arrefece rapido. Pare o motor quente,
-          arranque: um motor de arranque que forca ou fumo ao arrancar
-          sao alertas maiores.
+          Mínimo 20 minutos em condições variadas: urbano, arranque
+          parado, autoestrada, travagem firme, curva apertada. Oiça
+          ruídos suspeitos, verifique que as mudanças entram sem solavancos,
+          que a travagem e franca e direita, que a direção não puxa, que
+          o ar condicionado arrefece rápido. Pare o motor quente,
+          arranque: um motor de arranque que força ou fumo ao arrancar
+          são alertas maiores.
         </p>
 
         <h2>Verificar os documentos</h2>
         <p>
-          Documento unico em nome do vendedor, IPO com menos de 6 meses,
-          livro de manutencao coerente com a quilometragem, faturas de
-          intervencoes importantes. Para carros com mais de 5 anos, a
-          fatura de distribuicao e capital. Veja tambem{" "}
-          <Link href="/pt/codes/p0420">o codigo P0420</Link>, motivo
-          frequente de negociacao.
+          Documento único em nome do vendedor, IPO com menos de 6 meses,
+          livro de manutenção coerente com a quilometragem, faturas de
+          intervenções importantes. Para carros com mais de 5 anos, a
+          fatura de distribuição e capital. Veja também{" "}
+          <Link href="/pt/codes/p0420">o código P0420</Link>, motivo
+          frequente de negociação.
         </p>
 
         <h2>Negociar em bases factuais</h2>
         <p>
-          Se a inspecao revela defeitos, negoceie com numeros: orcamento
-          de reparacao, custo de reposicao, depreciacao do veiculo. Um
-          vendedor serio aceita uma negociacao documentada. Um vendedor
-          que se agita por um orcamento de 400&nbsp;EUR provavelmente
-          tambem esta surpreendido pelo que encontrou. Saia se for
-          preciso &mdash; ha sempre outro anuncio.
+          Se a inspeção revela defeitos, negoceie com números: orçamento
+          de reparação, custo de reposição, depreciação do veiculo. Um
+          vendedor sério aceita uma negociação documentada. Um vendedor
+          que se agita por um orçamento de 400&nbsp;EUR provavelmente
+          também esta surpreendido pelo que encontrou. Saia se for
+          preciso &mdash; há sempre outro anuncio.
         </p>
       </ArticleLayoutV2>
     </>

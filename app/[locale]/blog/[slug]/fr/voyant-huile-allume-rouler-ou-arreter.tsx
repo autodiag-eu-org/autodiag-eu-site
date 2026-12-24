@@ -6,23 +6,23 @@ export function ArticleVoyantHuileAllume() {
   const faq: FaqItem[] = [
     {
       q: "Rouge ou orange ? Comment distinguer les deux voyants huile ?",
-      a: "ROUGE : burette d&apos;huile rouge ou icone avec texte STOP — c&apos;est une alerte de pression d&apos;huile. Vous devez vous arreter immediatement, couper le moteur, et ne pas redemarrer avant verification. ORANGE : burette d&apos;huile jaune ou texte OIL CHANGE — c&apos;est un rappel de vidange, aucune urgence, vous pouvez rouler normalement jusqu&apos;au garage.",
+      a: "ROUGE : burette d&apos;huile rouge ou icône avec texte STOP — c&apos;est une alerte de pression d&apos;huile. Vous devez vous arrêter immédiatement, couper le moteur, et ne pas redémarrer avant vérification. ORANGE : burette d&apos;huile jaune ou texte OIL CHANGE — c&apos;est un rappel de vidange, aucune urgence, vous pouvez rouler normalement jusqu&apos;au garage.",
     },
     {
-      q: "Combien de temps puis-je rouler avec le voyant rouge allume ?",
-      a: "Zero minute. Chaque seconde de rotation sans pression d&apos;huile detruit les coussinets, la culasse et les pistons. Le moteur peut casser en moins de 30 secondes en cas de rupture totale de circuit. Coupez immediatement, laissez refroidir, verifiez le niveau, et si le niveau est correct, faites remorquer. Ne tentez jamais de rentrer en roulant.",
+      q: "Combien de temps puis-je rouler avec le voyant rouge allumé ?",
+      a: "Zéro minute. Chaque seconde de rotation sans pression d&apos;huile détruit les coussinets, la culasse et les pistons. Le moteur peut casser en moins de 30 secondes en cas de rupture totale de circuit. Coupez immédiatement, laissez refroidir, vérifiez le niveau, et si le niveau est correct, faites remorquer. Ne tentez jamais de rentrer en roulant.",
     },
     {
-      q: "Que se passe-t-il si le niveau d&apos;huile est bon mais le voyant reste allume ?",
-      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurise plus : pompe a huile defaillante, crepine bouchee, clapet regulateur grippe, ou pression reelle anormale. Le capteur peut aussi etre defectueux (chance). Ne prenez pas le risque de rouler pour verifier — faites remorquer et diagnostiquer. Reparer une pompe coute 200 a 600 euros, reparer un moteur casse coute 10 a 30 fois plus.",
+      q: "Que se passe-t-il si le niveau d&apos;huile est bon mais le voyant reste allumé ?",
+      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurisé plus : pompe a huile défaillante, crépine bouchée, clapet régulateur grippe, ou pression réelle anormale. Le capteur peut aussi être défectueux (chance). Ne prenez pas le risque de rouler pour vérifier — faites remorquer et diagnostiquer. Réparer une pompe coûte 200 à 600 euros, réparer un moteur casse coûte 10 à 30 fois plus.",
     },
     {
-      q: "A quelle frequence faut-il verifier le niveau d&apos;huile ?",
-      a: "Une fois par mois minimum, une fois par semaine si la voiture consomme. Moteur froid, sur terrain plat, attendre 5 minutes apres l&apos;arret pour que l&apos;huile redescende. Le niveau doit etre entre le min et le max de la jauge. Un ecart plus grand que 1 litre entre deux verifications mensuelles est anormal et merite un diagnostic.",
+      q: "A quelle fréquence faut-il vérifier le niveau d&apos;huile ?",
+      a: "Une fois par mois minimum, une fois par semaine si la voiture consomme. Moteur froid, sur terrain plat, attendre 5 minutes après l&apos;arrêt pour que l&apos;huile redescende. Le niveau doit être entre le min et le max de la jauge. Un écart plus grand que 1 litre entre deux vérifications mensuelles est anormal et mérite un diagnostic.",
     },
     {
-      q: "Peut-on mettre de l&apos;huile differente en cas d&apos;urgence ?",
-      a: "Oui, mieux vaut une huile un peu differente que pas d&apos;huile du tout. Respectez si possible le grade (exemple 5W30 reste preferable) mais ne bloquez pas la situation pour une question de marque. Apres cet appoint d&apos;urgence, faites une vidange complete a la prochaine intervention pour retablir les specifications exactes.",
+      q: "Peut-on mettre de l&apos;huile différente en cas d&apos;urgence ?",
+      a: "Oui, mieux vaut une huile un peu différente que pas d&apos;huile du tout. Respectez si possible le grade (exemple 5W30 reste préférable) mais ne bloquez pas la situation pour une question de marque. Après cet appoint d&apos;urgence, faites une vidange complete à la prochaine intervention pour rétablir les spécifications exactes.",
     },
   ];
 
@@ -31,77 +31,77 @@ export function ArticleVoyantHuileAllume() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Voyant huile allume : rouler ou s&apos;arreter immediatement ?"
+        title="Voyant huile allumé : rouler ou s&apos;arrêter immédiatement ?"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}
         category="Diagnostic"
       >
         <p>
-          Le voyant huile est le seul voyant pour lequel la bonne reaction
-          depend entierement de sa couleur. Confondre le rouge et
-          l&apos;orange peut couter entre 5000 et 15000 euros de
-          reparation, voire la perte totale du moteur. Ce guide vous
-          apprend a les distinguer en deux secondes et a reagir
+          Le voyant huile est le seul voyant pour lequel la bonne réaction
+          dépend entièrement de sa couleur. Confondre le rouge et
+          l&apos;orange peut coûter entre 5000 et 15000 euros de
+          réparation, voire la perte totale du moteur. Ce guide vous
+          apprend à les distinguer en deux secondes et à réagir
           correctement selon le cas.
         </p>
 
-        <h2>Voyant rouge : arret immediat obligatoire</h2>
+        <h2>Voyant rouge : arrêt immédiat obligatoire</h2>
         <p>
-          Le voyant rouge represente une burette d&apos;huile rouge ou une
-          icone accompagnee du mot STOP. Sa signification : la pression
+          Le voyant rouge représente une burette d&apos;huile rouge ou une
+          icône accompagnée du mot STOP. Sa signification : la pression
           d&apos;huile est insuffisante pour lubrifier correctement le
           moteur. Cela peut venir d&apos;un niveau trop bas, d&apos;une
-          pompe defaillante, d&apos;une crepine obstruee, ou d&apos;un
-          capteur defectueux. Dans les trois premiers cas, chaque seconde
+          pompe défaillante, d&apos;une crépine obstruée, ou d&apos;un
+          capteur défectueux. Dans les trois premiers cas, chaque seconde
           compte. Les coussinets de vilebrequin et d&apos;arbre a cames
           fonctionnent sur un film d&apos;huile d&apos;une dizaine de
-          microns. Sans ce film, le metal frotte sur le metal et les
-          pieces se detruisent en quelques dizaines de secondes.
+          microns. Sans ce film, le métal frotte sur le métal et les
+          pièces se détruisent en quelques dizaines de secondes.
         </p>
 
-        <h2>La procedure d&apos;urgence en 5 etapes</h2>
+        <h2>La procédure d&apos;urgence en 5 étapes</h2>
         <p>
-          Etape 1 : mettre le clignotant, se ranger sur le bas-cote en
-          toute securite. Etape 2 : couper immediatement le moteur. Etape
-          3 : laisser refroidir 5 a 10 minutes. Etape 4 : verifier le
-          niveau d&apos;huile a la jauge. Etape 5 : si le niveau est sous
+          Étape 1 : mettre le clignotant, se ranger sur le bas-cote en
+          toute sécurité. Étape 2 : couper immédiatement le moteur. Étape
+          3 : laisser refroidir 5 à 10 minutes. Étape 4 : vérifier le
+          niveau d&apos;huile à la jauge. Étape 5 : si le niveau est sous
           le minimum, ajouter de l&apos;huile jusqu&apos;au maximum et
-          redemarrer brievement pour verifier si le voyant s&apos;eteint.
+          redémarrer brièvement pour vérifier si le voyant s&apos;éteint.
           Si oui, roulez prudemment jusqu&apos;au garage. Si non, ou si
-          le niveau etait deja correct, faites remorquer.
+          le niveau était déjà correct, faites remorquer.
         </p>
 
         <h2>Voyant orange : pas d&apos;urgence, juste un rappel</h2>
         <p>
           Le voyant orange, souvent accompagne du texte OIL CHANGE ou
           SERVICE, est un simple rappel de vidange base sur le
-          kilometrage ou la duree. Il n&apos;indique absolument aucun
-          probleme mecanique. Vous pouvez continuer a rouler normalement
+          kilométrage ou la durée. Il n&apos;indique absolument aucun
+          problème mécanique. Vous pouvez continuer à rouler normalement
           et prendre rendez-vous chez votre garage ou centre-auto dans
-          les semaines qui suivent. La vidange coute generalement entre
+          les semaines qui suivent. La vidange coûte généralement entre
           60 et 150 euros pour une voiture courante.
         </p>
 
         <h2>Causes typiques d&apos;un voyant rouge</h2>
         <p>
-          Niveau d&apos;huile tres bas : la consequence la plus frequente,
-          souvent due a une consommation progressive negligee. Pompe a
-          huile fatiguee : 200 a 600 euros de remplacement. Crepine
-          bouchee par des depots ou du calamine : souvent liee a une
+          Niveau d&apos;huile très bas : la conséquence la plus fréquente,
+          souvent due à une consommation progressive négligée. Pompe a
+          huile fatiguée : 200 à 600 euros de remplacement. Crépine
+          bouchée par des dépôts ou du calamine : souvent liée à une
           huile trop vieille ou un moteur en souffrance. Capteur de
-          pression defectueux : 40 a 150 euros, le plus rassurant des
-          scenarios. Clapet regulateur grippe : 150 a 400 euros.
+          pression défectueux : 40 à 150 euros, le plus rassurant des
+          scénarios. Clapet régulateur grippe : 150 à 400 euros.
         </p>
 
-        <h2>Consequences d&apos;un roulage prolonge sans pression</h2>
+        <h2>Conséquences d&apos;un roulage prolonge sans pression</h2>
         <p>
-          Apres 30 secondes : debut de grippage des coussinets. Apres 2
-          minutes : rayage des cylindres. Apres 5 minutes : casse de
-          bielle probable. Les degats sont irreversibles. Ce qui etait
-          une pompe a 400 euros devient un moteur a 5000 euros minimum,
-          parfois plus. C&apos;est la panne la plus chere liee a une
-          erreur humaine simple : continuer a rouler en voyant rouge.
+          Après 30 secondes : début de grippage des coussinets. Après 2
+          minutes : rayage des cylindres. Après 5 minutes : casse de
+          bielle probable. Les dégâts sont irréversibles. Ce qui était
+          une pompe à 400 euros devient un moteur à 5000 euros minimum,
+          parfois plus. C&apos;est la panne la plus chère liée à une
+          erreur humaine simple : continuer à rouler en voyant rouge.
         </p>
 
         <h2>La consommation d&apos;huile, signe avant-coureur</h2>
@@ -119,7 +119,7 @@ export function ArticleVoyantHuileAllume() {
           .
         </p>
 
-        <h2>Prevention active</h2>
+        <h2>Prévention active</h2>
         <p>
           Respectez les intervalles de vidange constructeur. Utilisez une
           huile conforme aux specifications (ACEA, API, approbations
@@ -132,25 +132,25 @@ export function ArticleVoyantHuileAllume() {
           {" "}
           et{" "}
           <Link href="/codes/p0011">le code P0011</Link> sur les
-          distributions variables qui peuvent accompagner des problemes
+          distributions variables qui peuvent accompagner des problèmes
           d&apos;huile.
         </p>
 
-        <h2>Cas particulier : voyant au demarrage</h2>
+        <h2>Cas particulier : voyant au démarrage</h2>
         <p>
           Beaucoup de voitures allument tous les voyants 2 secondes au
-          demarrage pour tester les ampoules. Le voyant huile rouge
-          s&apos;eteint des que le moteur tourne. S&apos;il reste allume
-          plus de 3 secondes apres le demarrage, traitez ca comme un
-          voyant actif et appliquez la procedure d&apos;urgence. Ne pas
-          hesiter, ne pas attendre, ne pas rouler pour tester.
+          démarrage pour tester les ampoules. Le voyant huile rouge
+          s&apos;éteint des que le moteur tourne. S&apos;il reste allumé
+          plus de 3 secondes après le démarrage, traitez ça comme un
+          voyant actif et appliquez la procédure d&apos;urgence. Ne pas
+          hésiter, ne pas attendre, ne pas rouler pour tester.
         </p>
 
-        <h2>Le reflexe qui sauve</h2>
+        <h2>Le réflexe qui sauve</h2>
         <p>
-          Couleur rouge = stop immediat. Couleur orange = rendez-vous
+          Couleur rouge = stop immédiat. Couleur orange = rendez-vous
           dans la semaine. Si vous devez retenir une seule chose de cet
-          article, c&apos;est celle-la. Cette regle a sauve plus de
+          article, c&apos;est celle-la. Cette règle a sauve plus de
           moteurs que n&apos;importe quelle technologie de diagnostic.
         </p>
       </ArticleLayoutV2>

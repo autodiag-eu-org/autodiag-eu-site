@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESCosteCatalizadorP0420() {
   const faq: FaqItem[] = [
     {
-      q: "Que significa el codigo P0420?",
-      a: "P0420 indica que la sonda lambda posterior detecta que el catalizador ya no convierte contaminantes con la eficiencia minima. Enciende el testigo del motor y provoca rechazo directo en la ITV.",
+      q: "Que significa el código P0420?",
+      a: "P0420 índica que la sonda lambda posterior detecta que el catalizador ya no convierte contaminantes con la eficiencia mínima. Enciende el testigo del motor y provoca rechazo directo en la ITV.",
     },
     {
       q: "Hay que sustituir el catalizador inmediatamente si aparece P0420?",
-      a: "No necesariamente. En cerca del 40 por ciento de los casos, la sonda lambda posterior es la verdadera causa. Cuesta 70 a 160 EUR. Solo despues de sustituirla y volver a diagnosticar deberias plantearte cambiar el catalizador.",
+      a: "No necesariamente. En cerca del 40 por ciento de los casos, la sonda lambda posterior es la verdadera causa. Cuesta 70 a 160 EUR. Solo después de sustituirla y volver a diagnosticar deberias plantearte cambiar el catalizador.",
     },
     {
-      q: "Cuanto cuesta un catalizador adaptable en Espana?",
-      a: "Un catalizador adaptable homologado para coches europeos comunes cuesta en 2026 entre 220 y 480 EUR, mas 120 a 260 EUR de mano de obra. Para marcas premium, 400 a 750 EUR mas instalacion. Debe tener marca europea (e-Mark) para pasar la ITV.",
+      q: "Cuanto cuesta un catalizador adaptable en España?",
+      a: "Un catalizador adaptable homologado para coches europeos comunes cuesta en 2026 entre 220 y 480 EUR, mas 120 a 260 EUR de mano de obra. Para marcas premium, 400 a 750 EUR mas instalación. Debe tener marca europea (e-Mark) para pasar la ITV.",
     },
     {
       q: "Merece la pena un catalizador original?",
-      a: "Los originales son mas caros (700 a 1600 EUR gama media, hasta 2800 EUR premium) pero duran mas y siempre cumplen la normativa. Recomendado en coches jovenes con garantia; en vehiculos de mas de 10 anos un adaptable suele compensar.",
+      a: "Los originales son más caros (700 a 1600 EUR gama media, hasta 2800 EUR premium) pero duran mas y siempre cumplen la normativa. Recomendado en coches jovenes con garantía; en vehículos de más de 10 anos un adaptable suele compensar.",
     },
     {
       q: "Puedo quitar el catalizador para ahorrar?",
-      a: "No. Conducir sin catalizador es ilegal en Espana. Rechazo directo en ITV, multa de hasta 500 EUR y retirada de la tarjeta de la ITV. Ademas los controles anticontaminacion en zonas de bajas emisiones son cada vez mas frecuentes.",
+      a: "No. Conducir sin catalizador es ilegal en España. Rechazo directo en ITV, multa de hasta 500 EUR y retirada de la tarjeta de la ITV. Además los controles anticontaminacion en zonas de bajas emisiones son cada vez mas frecuentes.",
     },
   ];
 
@@ -38,22 +38,22 @@ export function ArticleESCosteCatalizadorP0420() {
         category="Costes reparacion"
       >
         <p>
-          El codigo <Link href="/es/codes/p0420">P0420</Link> es el codigo
-          OBD2 mas comun en coches europeos de mas de 8 anos. Cuando
-          aparece, suele llegar la preocupacion: hay que cambiar el
+          El código <Link href="/es/codes/p0420">P0420</Link> es el código
+          OBD2 más común en coches europeos de más de 8 anos. Cuando
+          aparece, suele llegar la preocupación: hay que cambiar el
           catalizador? Cuesta 2000 EUR? Respuesta corta: no
-          necesariamente. En esta guia encontraras la tabla real de
-          precios en Espana 2026 y como evitar sorpresas en el taller.
+          necesariamente. En esta guía encontraras la tabla real de
+          precios en España 2026 y como evitar sorpresas en el taller.
         </p>
 
         <h2>Que significa P0420 exactamente?</h2>
         <p>
           Tu coche tiene dos sondas lambda: una antes del catalizador
-          (banco 1 sensor 1) y otra despues (banco 1 sensor 2). La
+          (banco 1 sensor 1) y otra después (banco 1 sensor 2). La
           segunda mide la eficiencia del catalizador. Si da valores
           parecidos a la primera, significa que el catalizador apenas
           convierte contaminantes. La centralita guarda P0420 y enciende
-          el testigo. Importante: el codigo no dice que esta averiado,
+          el testigo. Importante: el código no dice que esta averiado,
           solo que la eficiencia es baja.
         </p>
 
@@ -65,8 +65,8 @@ export function ArticleESCosteCatalizadorP0420() {
 
         <h3>1. Sonda lambda posterior (40 por ciento de los casos)</h3>
         <p>
-          La causa mas comun. Una sonda envejecida manda valores
-          erroneos. Precios 2026 Espana: sonda universal 35 a 110 EUR,
+          La causa más común. Una sonda envejecida manda valores
+          erróneos. Precios 2026 España: sonda universal 35 a 110 EUR,
           sonda OEM 70 a 160 EUR. Mano de obra 35 a 90 EUR. Total:{" "}
           <strong>100 a 250 EUR</strong>. Comprueba siempre esto primero!
         </p>
@@ -74,8 +74,8 @@ export function ArticleESCosteCatalizadorP0420() {
         <h3>2. Sonda lambda delantera (15 por ciento)</h3>
         <p>
           Si la sonda delantera da valores incorrectos puede provocar
-          tambien P0420. Costes similares:{" "}
-          <strong>100 a 250 EUR</strong>. A menudo acompanado de{" "}
+          también P0420. Costes similares:{" "}
+          <strong>100 a 250 EUR</strong>. A menudo acompañado de{" "}
           <Link href="/es/codes/p0171">P0171</Link> o{" "}
           <Link href="/es/codes/p0172">P0172</Link>.
         </p>
@@ -83,7 +83,7 @@ export function ArticleESCosteCatalizadorP0420() {
         <h3>3. Catalizador fatigado (25 por ciento)</h3>
         <p>
           Tras 180&thinsp;000 a 250&thinsp;000 km el catalizador pierde
-          eficiencia. La estructura ceramica esta saturada.{" "}
+          eficiencia. La estructura cerámica esta saturada.{" "}
           <strong>Coste con catalizador adaptable: 350 a 750 EUR
           completo.</strong>{" "}
           Con original: 900 a 1900 EUR completo. Verifica siempre la
@@ -92,7 +92,7 @@ export function ArticleESCosteCatalizadorP0420() {
 
         <h3>4. Fuga de escape antes del catalizador (10 por ciento)</h3>
         <p>
-          Una entrada de aire parasita falsea las lecturas de las sondas.
+          Una entrada de aire parásita falsea las lecturas de las sondas.
           Coste: junta de colector 25 a 70 EUR, colector 140 a 380 EUR.
           Escucha silbidos con el motor en marcha.
         </p>
@@ -105,21 +105,21 @@ export function ArticleESCosteCatalizadorP0420() {
           EUR.
         </p>
 
-        <h2>Tabla de precios Espana 2026</h2>
+        <h2>Tabla de precios España 2026</h2>
         <p>
           Precios reales en taller independiente (no concesionario
           oficial):
         </p>
         <ul>
           <li>
-            <strong>Sustitucion sonda lambda posterior:</strong> 100 a 250
+            <strong>Sustitución sonda lambda posterior:</strong> 100 a 250
             EUR
           </li>
           <li>
             <strong>Ambas sondas lambda a la vez:</strong> 200 a 460 EUR
           </li>
           <li>
-            <strong>Catalizador adaptable completo (SEAT Leon, Peugeot
+            <strong>Catalizador adaptable completo (SEAT León, Peugeot
             308, Opel Astra):</strong>{" "}
             350 a 750 EUR
           </li>
@@ -145,13 +145,13 @@ export function ArticleESCosteCatalizadorP0420() {
             taller.
           </li>
           <li>
-            <strong>Original sin opcion:</strong> tienes derecho a pedir
-            un adaptable homologado. Ahorro tipico: 50 a 70 por ciento.
+            <strong>Original sin opción:</strong> tienes derecho a pedir
+            un adaptable homologado. Ahorro típico: 50 a 70 por ciento.
           </li>
           <li>
             <strong>Mano de obra excesiva:</strong> cambiar una sonda
             lambda lleva 20 a 40 minutos. Facturas superiores a 120 EUR
-            solo por instalacion son excesivas.
+            solo por instalación son excesivas.
           </li>
         </ol>
 
@@ -160,14 +160,14 @@ export function ArticleESCosteCatalizadorP0420() {
           <strong>Sustituir la sonda lambda</strong> se puede hacer con
           un poco de mana: llave especial para sondas (22 mm) 10 EUR,
           aflojador 5 EUR, sonda 45 a 110 EUR. Total bajo 130 EUR.
-          Cambiar el catalizador es mas dificil por los tornillos del
+          Cambiar el catalizador es más difícil por los tornillos del
           colector y las juntas, pero es factible con experiencia.
         </p>
 
         <h2>Conclusion</h2>
         <p>
           P0420 no es una sentencia para tu cartera. En el 55 por ciento
-          de los casos es solo una sonda lambda &mdash; reparacion por
+          de los casos es solo una sonda lambda &mdash; reparación por
           debajo de 250 EUR. Solo si las sondas estan bien deberias
           considerar el catalizador. Con AutoDiag EU y un adaptador de 25
           EUR puedes comprobar los valores lambda tu mismo y llegar al

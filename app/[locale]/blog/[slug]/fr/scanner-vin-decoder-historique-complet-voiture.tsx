@@ -6,23 +6,23 @@ export function ArticleScannerVIN() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qu&apos;un VIN et ou le trouver ?",
-      a: "Le VIN (Vehicle Identification Number) est un numero unique de 17 caracteres grave sur chaque vehicule depuis 1981. On le trouve grave au bas du pare-brise cote conducteur, sur l&apos;encadrement de portiere conducteur, sous le capot sur une plaque constructeur, et sur la carte grise en case E. La Vision IA lit directement les 17 caracteres en photographiant la plaque ou la grave.",
+      a: "Le VIN (Vehicle Identification Number) est un numéro unique de 17 caractères grave sur chaque véhicule depuis 1981. On le trouve grave au bas du pare-brise cote conducteur, sur l&apos;encadrement de portière conducteur, sous le capot sur une plaque constructeur, et sur la carte grise en case E. La Vision IA lit directement les 17 caractères en photographiant la plaque ou la grave.",
     },
     {
       q: "Que contient exactement le VIN ?",
-      a: "Le VIN se decompose en trois sections : WMI (3 caracteres, identifie le constructeur et le pays), VDS (6 caracteres, decrit le modele, type de carrosserie et motorisation), VIS (8 caracteres, inclut annee modele, usine d&apos;assemblage et numero de serie). Chaque caractere a une signification precise et ne peut pas etre invente au hasard.",
+      a: "Le VIN se décompose en trois sections : WMI (3 caractères, identifie le constructeur et le pays), VDS (6 caractères, décrit le modèle, type de carrosserie et motorisation), VIS (8 caractères, inclut année modèle, usine d&apos;assemblage et numéro de série). Chaque caractère a une signification précise et ne peut pas être invente au hasard.",
     },
     {
-      q: "Un scan VIN donne-t-il l&apos;historique complet du vehicule ?",
-      a: "Il donne acces a l&apos;historique agrege par les bases europeennes : declarations d&apos;accidents, kilometrages successifs aux CT, entretiens declares chez les concessionnaires, rappels constructeurs. La profondeur depend du pays d&apos;origine et de la cooperation des services officiels. C&apos;est sans commune mesure avec un simple scan de plaque.",
+      q: "Un scan VIN donne-t-il l&apos;historique complet du véhicule ?",
+      a: "Il donne accès à l&apos;historique agrégé par les bases européennes : déclarations d&apos;accidents, kilométrages successifs aux CT, entretiens déclarés chez les concessionnaires, rappels constructeurs. La profondeur dépend du pays d&apos;origine et de la coopération des services officiels. C&apos;est sans commune mesure avec un simple scan de plaque.",
     },
     {
       q: "Pourquoi le VIN est-il plus fiable que la plaque pour un achat ?",
-      a: "Parce que la plaque peut etre remplacee, changee, falsifiee. Le VIN est grave dans le metal, il suit le vehicule pour toute sa vie. Un vehicule dont le VIN ne correspond pas a la carte grise est probablement vole ou trafique. C&apos;est le numero de securite de la voiture.",
+      a: "Parce que la plaque peut être remplacée, changée, falsifiée. Le VIN est grave dans le métal, il suit le véhicule pour toute sa vie. Un véhicule dont le VIN ne correspond pas à la carte grise est probablement vole ou trafique. C&apos;est le numéro de sécurité de la voiture.",
     },
     {
-      q: "Y a-t-il des risques de confidentialite a scanner un VIN ?",
-      a: "Pour votre propre vehicule, aucun. Pour un vehicule que vous voulez acheter, vous etes dans votre droit de consulter son historique — le vendeur est meme tenu de vous communiquer certaines informations en Europe. AutoDiag EU ne stocke pas les VIN scannes dans un profil lie a votre identite.",
+      q: "Y a-t-il des risques de confidentialité à scanner un VIN ?",
+      a: "Pour votre propre véhicule, aucun. Pour un véhicule que vous voulez acheter, vous êtes dans votre droit de consulter son historique — le vendeur est même tenu de vous communiquer certaines informations en Europe. AutoDiag EU ne stocke pas les VIN scannes dans un profil lie à votre identité.",
     },
   ];
 
@@ -31,89 +31,89 @@ export function ArticleScannerVIN() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Scanner le VIN : decoder l&apos;historique complet d&apos;une voiture"
+        title="Scanner le VIN : décoder l&apos;historique complet d&apos;une voiture"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
         category="Achat occasion"
       >
         <p>
-          Dix-sept caracteres. C&apos;est tout ce qu&apos;il faut pour
-          connaitre toute l&apos;histoire d&apos;une voiture. Le VIN
-          (Vehicle Identification Number) est le veritable ADN du
-          vehicule : il encode le constructeur, l&apos;usine, l&apos;annee
-          modele, le type de moteur, la carrosserie, et chaque exemplaire
-          recoit un numero de serie unique. Scanner ce VIN avec votre
-          telephone, c&apos;est ouvrir un dossier complet en deux
-          secondes — et eviter, dans le cas d&apos;un achat d&apos;occasion,
+          Dix-sept caractères. C&apos;est tout ce qu&apos;il faut pour
+          connaître toute l&apos;histoire d&apos;une voiture. Le VIN
+          (Vehicle Identification Number) est le véritable ADN du
+          véhicule : il encode le constructeur, l&apos;usine, l&apos;année
+          modèle, le type de moteur, la carrosserie, et chaque exemplaire
+          reçoit un numéro de série unique. Scanner ce VIN avec votre
+          téléphone, c&apos;est ouvrir un dossier complet en deux
+          secondes — et éviter, dans le cas d&apos;un achat d&apos;occasion,
           des milliers d&apos;euros de mauvaise surprise.
         </p>
 
-        <h2>L&apos;anatomie des 17 caracteres</h2>
+        <h2>L&apos;anatomie des 17 caractères</h2>
         <p>
-          Le VIN est standardise mondialement depuis 1981. Les trois
-          premiers caracteres forment le WMI (World Manufacturer
-          Identifier) : ils designent le pays et le constructeur. WDB pour
+          Le VIN est standardisé mondialement depuis 1981. Les trois
+          premiers caractères forment le WMI (World Manufacturer
+          Identifier) : ils désignent le pays et le constructeur. WDB pour
           Mercedes-Benz en Allemagne, VF1 pour Renault en France, WVW
-          pour Volkswagen en Allemagne. Les six caracteres suivants
+          pour Volkswagen en Allemagne. Les six caractères suivants
           forment le VDS (Vehicle Descriptor Section) : ils encodent le
-          modele, le type de carrosserie, la motorisation et parfois le
-          systeme de retenue. Les huit derniers caracteres forment le VIS
-          (Vehicle Identifier Section) : le dixieme caractere est l&apos;annee
-          modele (A = 2010, B = 2011, etc., en sautant I, O, Q, U, Z), le
-          onzieme est l&apos;usine d&apos;assemblage, les six derniers
-          sont le numero de serie unique dans cette usine pour cette
-          annee.
+          modèle, le type de carrosserie, la motorisation et parfois le
+          système de retenue. Les huit derniers caractères forment le VIS
+          (Vehicle Identifier Section) : le dixième caractère est l&apos;année
+          modèle (A = 2010, B = 2011, etc., en sautant I, O, Q, U, Z), le
+          onzième est l&apos;usine d&apos;assemblage, les six derniers
+          sont le numéro de série unique dans cette usine pour cette
+          année.
         </p>
 
         <h2>Ce que l&apos;OCR Vision IA capte</h2>
         <p>
           Le VIN est grave ou appose a plusieurs endroits sur une voiture.
           Le plus accessible est la partie basse du pare-brise cote
-          conducteur, visible de l&apos;exterieur a travers la vitre. La
-          gravure est petite, reflechissante, parfois masquee par une
-          touche de saletes. La Vision IA gere ces conditions : elle
-          egalise l&apos;exposition, elimine les reflets, et lit les 17
-          caracteres avec une tolerance sur les confusions classiques (zero
+          conducteur, visible de l&apos;extérieur à travers la vitre. La
+          gravure est petite, réfléchissante, parfois masquée par une
+          touche de saletés. La Vision IA gère ces conditions : elle
+          égalise l&apos;exposition, éliminé les reflets, et lit les 17
+          caractères avec une tolérance sur les confusions classiques (zéro
           contre lettre O, un contre lettre I). Elle peut aussi lire le
-          VIN sur la plaque constructeur sous le capot, ou meme sur une
+          VIN sur la plaque constructeur sous le capot, ou même sur une
           photo de la carte grise — utile pour scanner a distance avant
-          de deplacer.
+          de déplacer.
         </p>
 
         <h2>L&apos;achat d&apos;occasion qui change de nature</h2>
         <p>
-          Scenario typique : vous repondez a une annonce pour une Audi A4
+          Scénario typique : vous répondez à une annonce pour une Audi A4
           Avant 2.0 TDI de 2016, 145 000 km annonces. Le vendeur a des
           factures d&apos;entretien, la voiture parait propre, tout semble
-          bon. Vous scannez le VIN avec votre telephone. La reponse arrive
-          en trois secondes : l&apos;annee modele est bien 2016, mais le
-          kilometrage moyen enregistre au dernier CT (il y a 14 mois)
-          etait de 168 000 km. Conclusion : le compteur a ete rembobine
+          bon. Vous scannez le VIN avec votre téléphone. La réponse arrive
+          en trois secondes : l&apos;année modèle est bien 2016, mais le
+          kilométrage moyen enregistre au dernier CT (il y a 14 mois)
+          était de 168 000 km. Conclusion : le compteur a été rembobine
           de 23 000 km. Vous partez. Cette fraude est la plus courante du
-          marche de l&apos;occasion et la Vision IA la detecte en trois
+          marche de l&apos;occasion et la Vision IA la détecte en trois
           secondes. Sur cinquante achats, la moyenne des retours terrains
-          indique qu&apos;un a deux vehicules presentent ce type
-          d&apos;incoherence.
+          indique qu&apos;un a deux vehicules présentent ce type
+          d&apos;incohérence.
         </p>
 
         <h2>Les rappels constructeurs oublies</h2>
         <p>
-          Chaque constructeur emet regulierement des campagnes de rappel
-          pour des defauts identifies apres la commercialisation. Airbag
+          Chaque constructeur émet régulièrement des campagnes de rappel
+          pour des défauts identifies après la commercialisation. Airbag
           Takata, vanne EGR, pompe haute pression, module antiblocage,
-          injecteurs, la liste est longue. Le proprietaire est cense
+          injecteurs, la liste est longue. Le propriétaire est censé
           recevoir un courrier, mais avec les changements d&apos;adresse,
           les ventes successives et les courriers perdus, beaucoup de
-          vehicules roulent encore avec des defauts non corriges. Le scan
+          vehicules roulent encore avec des défauts non corrigés. Le scan
           VIN interroge les bases constructeurs et vous affiche la liste
-          des rappels applicables a ce vehicule precis, avec leur statut
+          des rappels applicables à ce véhicule précis, avec leur statut
           (traite ou non). Si un rappel est toujours ouvert, vous pouvez
           exiger sa prise en charge gratuite chez un concessionnaire avant
           l&apos;achat.
         </p>
 
-        <h2>La commande de pieces sans erreur</h2>
+        <h2>La commande de pièces sans erreur</h2>
         <p>
           Un autre usage, moins spectaculaire mais tres pratique : la
           commande de pieces. Quand vous commandez une plaquette de frein
@@ -135,17 +135,17 @@ export function ArticleScannerVIN() {
         <p>
           Quand vous demandez un devis d&apos;assurance, les compagnies
           demandent parfois uniquement l&apos;immatriculation, parfois le
-          VIN complet. Les devis bases sur VIN sont plus precis parce
-          qu&apos;ils tiennent compte du modele exact, du niveau
-          d&apos;equipement, et des eventuelles modifications declarees.
+          VIN complet. Les devis bases sur VIN sont plus précis parce
+          qu&apos;ils tiennent compte du modèle exact, du niveau
+          d&apos;équipement, et des éventuelles modifications déclarées.
           Un scan VIN avant de faire jouer la concurrence entre assureurs
-          peut faire varier le devis de 10 a 25% dans un sens ou
-          l&apos;autre. Pour un budget annuel typique de 600 a 1200 euros
-          d&apos;assurance, c&apos;est 60 a 300 euros par an
-          potentiellement economises.
+          peut faire varier le devis de 10 à 25% dans un sens ou
+          l&apos;autre. Pour un budget annuel typique de 600 à 1200 euros
+          d&apos;assurance, c&apos;est 60 à 300 euros par an
+          potentiellement économises.
         </p>
 
-        <h2>Les limites et la confidentialite</h2>
+        <h2>Les limites et la confidentialité</h2>
         <p>
           Le scan VIN ne donne pas tout. Les accidents non declares
           n&apos;apparaissent pas dans les bases. Les interventions chez
@@ -158,8 +158,8 @@ export function ArticleScannerVIN() {
           de sept jours. Vous consultez, vous decidez, vous oubliez. Pour
           completer avec une verification electronique, passez par un
           scan OBD2 qui revele les codes en memoire comme le{" "}
-          <Link href="/codes/p0011">P0011</Link> souvent lie a un
-          entretien neglige de la distribution.
+          <Link href="/codes/p0011">P0011</Link> souvent lié à un
+          entretien négligé de la distribution.
         </p>
       </ArticleLayoutV2>
     </>

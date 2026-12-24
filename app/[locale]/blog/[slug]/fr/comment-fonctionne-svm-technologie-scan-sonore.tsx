@@ -6,23 +6,23 @@ export function ArticleCommentFonctionneSVM() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qu&apos;un SVM en termes simples ?",
-      a: "Un SVM (Support Vector Machine, machine a vecteurs de support) est un algorithme de classification qui cherche a tracer des frontieres optimales entre plusieurs categories dans un espace de grande dimension. Imaginez 3963 points disperses dans un espace a 56 dimensions : le SVM trouve les surfaces qui separent au mieux les 11 groupes de pannes. Un nouveau son est classe en regardant de quel cote des surfaces il tombe.",
+      a: "Un SVM (Support Vector Machine, machine a vecteurs de support) est un algorithme de classification qui cherche à tracer des frontières optimales entre plusieurs catégories dans un espace de grande dimension. Imaginez 3963 points disperses dans un espace à 56 dimensions : le SVM trouve les surfaces qui séparent au mieux les 11 groupes de pannes. Un nouveau son est classe en regardant de quel cote des surfaces il tombe.",
     },
     {
-      q: "Pourquoi 56 caracteristiques precisement ?",
-      a: "Parce que c&apos;est le nombre qui donne le meilleur compromis precision/vitesse pour notre pipeline. 40 coefficients MFCC couvrent le timbre perceptuel, 5 caracteristiques spectrales ajoutent des informations plus generales (centroide, bande passante, rolloff, flux, contraste), et quelques metriques temporelles completent le tout. Au-dela, la precision stagne mais le temps de calcul augmente.",
+      q: "Pourquoi 56 caractéristiques précisément ?",
+      a: "Parce que c&apos;est le nombre qui donne le meilleur compromis précision/vitesse pour notre pipeline. 40 coefficients MFCC couvrent le timbre perceptuel, 5 caractéristiques spectrales ajoutent des informations plus générales (centroide, bande passante, rolloff, flux, contraste), et quelques métriques temporelles complètent le tout. Au-delà, la précision stagne mais le temps de calcul augmente.",
     },
     {
-      q: "Pourquoi un kernel RBF et pas un lineaire ?",
-      a: "Parce que les classes de pannes ne sont pas separables par des droites dans l&apos;espace a 56 dimensions. Le kernel RBF (Radial Basis Function) projette implicitement les donnees dans un espace de dimension infinie ou les frontieres deviennent lineaires. C&apos;est mathematiquement elegant et concretement efficace : la precision passe de 78% avec un kernel lineaire a 91.3% avec RBF.",
+      q: "Pourquoi un kernel RBF et pas un linéaire ?",
+      a: "Parce que les classes de pannes ne sont pas séparables par des droites dans l&apos;espace à 56 dimensions. Le kernel RBF (Radial Basis Function) projette implicitement les données dans un espace de dimension infinie ou les frontières deviennent linéaires. C&apos;est mathématiquement élégant et concrètement efficace : la précision passe de 78% avec un kernel linéaire à 91.3% avec RBF.",
     },
     {
-      q: "Quelle est la taille du modele final ?",
-      a: "Environ 12 Mo pour le fichier .pkl serialise. C&apos;est petit par rapport a un reseau de neurones profond (souvent plusieurs centaines de Mo). Cette legerete est un avantage concret : le modele peut etre charge en memoire en moins d&apos;une seconde et une prediction prend environ 30 ms sur un serveur standard.",
+      q: "Quelle est la taille du modèle final ?",
+      a: "Environ 12 Mo pour le fichier .pkl serialise. C&apos;est petit par rapport à un réseau de neurones profond (souvent plusieurs centaines de Mo). Cette légèreté est un avantage concret : le modèle peut être charge en mémoire en moins d&apos;une seconde et une prédiction prend environ 30 ms sur un serveur standard.",
     },
     {
-      q: "Comment est gere l&apos;equilibre entre les 11 classes ?",
-      a: "Le jeu de donnees n&apos;est pas parfaitement equilibre : certaines classes ont plus d&apos;exemples que d&apos;autres (air leak a 1005, normal engine a 269). Nous utilisons un ponderation par classe pendant l&apos;entrainement pour compenser ce desequilibre, ce qui evite que le modele favorise les classes majoritaires au detriment des minoritaires.",
+      q: "Comment est géré l&apos;équilibre entre les 11 classes ?",
+      a: "Le jeu de données n&apos;est pas parfaitement équilibre : certaines classes ont plus d&apos;exemples que d&apos;autres (air leak à 1005, normal engine à 269). Nous utilisons un pondération par classe pendant l&apos;entraînement pour compenser ce déséquilibre, ce qui évite que le modèle favorise les classes majoritaires au détriment des minoritaires.",
     },
   ];
 
@@ -31,76 +31,76 @@ export function ArticleCommentFonctionneSVM() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Comment fonctionne notre SVM : la technologie derriere le scan sonore"
+        title="Comment fonctionne notre SVM : la technologie derrière le scan sonore"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={11}
         category="Technologie"
       >
         <p>
-          Si vous etes curieux de savoir ce qui se passe vraiment quand
+          Si vous êtes curieux de savoir ce qui se passe vraiment quand
           vous appuyez sur le bouton &quot;lancer le scan&quot; de
           l&apos;app AutoDiag EU, ce qui suit est pour vous. Pas de
-          generalites marketing : un vrai tour du pipeline, couche par
+          généralités marketing : un vrai tour du pipeline, couche par
           couche, avec les choix techniques qu&apos;on a faits et les
-          raisons derriere. Le systeme tourne sur un backend Python avec
-          scikit-learn, et traite chaque enregistrement en sept etapes
+          raisons derrière. Le système tourne sur un backend Python avec
+          scikit-learn, et traite chaque enregistrement en sept étapes
           distinctes, sept couches qui transforment un fichier audio brut
           en un diagnostic clair et un score de confiance.
         </p>
 
-        <h2>Couche 1 : verification de qualite</h2>
+        <h2>Couche 1 : vérification de qualité</h2>
         <p>
-          Avant toute analyse, on verifie que l&apos;enregistrement est
+          Avant toute analyse, on vérifie que l&apos;enregistrement est
           exploitable. Volume trop faible ? On refuse. Saturation
-          detectee ? On refuse. Duree insuffisante (moins de 3 secondes) ?
-          On refuse. Bruit de fond ecrasant le signal moteur ? On previent
-          l&apos;utilisateur. Cette porte qualite, implementee avec
-          librosa, evite de donner des resultats fantaisistes a partir de
+          détectée ? On refuse. Durée insuffisante (moins de 3 secondes) ?
+          On refuse. Bruit de fond écrasant le signal moteur ? On prévient
+          l&apos;utilisateur. Cette porte qualité, implémentée avec
+          librosa, évite de donner des résultats fantaisistes à partir de
           mauvais enregistrements. C&apos;est un investissement qui
-          augmente la fiabilite effective du systeme en conditions
-          reelles.
+          augmente la fiabilité effective du système en conditions
+          réelles.
         </p>
 
         <h2>Couche 2 : debruitage</h2>
         <p>
-          Meme avec un bon enregistrement, il y a toujours du bruit
+          Même avec un bon enregistrement, il y a toujours du bruit
           parasite : vent, circulation, chauffage habitacle, voix
           environnantes. La couche 2 applique un filtre de Wiener via la
-          bibliotheque noisereduce pour estimer le bruit de fond et le
-          retirer sans abimer le signal utile. Le filtre fonctionne sur
+          bibliothèque noisereduce pour estimer le bruit de fond et le
+          retirer sans abîmer le signal utile. Le filtre fonctionne sur
           une estimation spectrale : il identifie les bandes de
-          frequences dominees par le bruit stationnaire et y reduit
-          l&apos;amplitude, tout en preservant les transitoires qui sont
-          l&apos;information interessante.
+          fréquences dominées par le bruit stationnaire et y réduit
+          l&apos;amplitude, tout en préservant les transitoires qui sont
+          l&apos;information intéressante.
         </p>
 
-        <h2>Couche 3 : extraction des 56 caracteristiques</h2>
+        <h2>Couche 3 : extraction des 56 caractéristiques</h2>
         <p>
-          C&apos;est ici que l&apos;audio devient mathematique. Le signal
-          est decoupe en fenetres de 25 ms qui se chevauchent, chaque
-          fenetre subit une transformation de Fourier, puis une
-          projection sur l&apos;echelle Mel qui correspond a la
+          C&apos;est ici que l&apos;audio devient mathématique. Le signal
+          est découpé en fenêtres de 25 ms qui se chevauchent, chaque
+          fenêtre subit une transformation de Fourier, puis une
+          projection sur l&apos;échelle Mel qui correspond à la
           perception humaine du timbre, puis une transformation en
           cosinus discret qui produit les 40 coefficients MFCC. On ajoute
-          ensuite 5 caracteristiques spectrales (centroide spectral,
+          ensuite 5 caractéristiques spectrales (centroide spectral,
           bande passante, rolloff, flux spectral, contraste par bande), et
-          quelques metriques temporelles comme l&apos;enveloppe
-          d&apos;energie et le taux de passage par zero. Total : 56
-          valeurs numeriques par enregistrement.
+          quelques métriques temporelles comme l&apos;enveloppe
+          d&apos;énergie et le taux de passage par zéro. Total : 56
+          valeurs numériques par enregistrement.
         </p>
 
         <h2>Couche 4 : classification par SVM</h2>
         <p>
           Le vecteur de 56 valeurs est passe au classifieur SVM. Le
-          modele a ete entraine sur 3963 enregistrements etiquetes, avec
-          une repartition approximative de 80% pour l&apos;entrainement
-          et 20% pour le test. Le kernel RBF projette les donnees dans
-          un espace de dimension infinie ou les frontieres entre classes
-          deviennent lineaires. Les hyperparametres C (regularisation) et
-          gamma (largeur du kernel) ont ete optimises par grid search
-          avec validation croisee a 5 folds. Resultat final : 91.3% de
-          precision sur le set de test independant.
+          modèle a été entraîné sur 3963 enregistrements étiquetés, avec
+          une répartition approximative de 80% pour l&apos;entraînement
+          et 20% pour le test. Le kernel RBF projette les données dans
+          un espace de dimension infinie ou les frontières entre classes
+          deviennent linéaires. Les hyperparametres C (régularisation) et
+          gamma (largeur du kernel) ont été optimisés par grid search
+          avec validation croisée à 5 folds. Résultat final : 91.3% de
+          précision sur le set de test indépendant.
         </p>
 
         <h2>Couche 5 : fusion OBD2</h2>
@@ -120,30 +120,30 @@ export function ArticleCommentFonctionneSVM() {
           ou la baisser quand elles divergent.
         </p>
 
-        <h2>Couche 6 : interpretation par Claude API</h2>
+        <h2>Couche 6 : interprétation par Claude API</h2>
         <p>
-          La sortie brute du SVM est utile pour un mecanicien mais
-          difficile a lire pour un conducteur. La couche 6 utilise Claude
-          API pour transformer la prediction en un message clair en
-          francais : explication de la panne, causes probables, gravite,
-          cout approximatif, gestes immediats a faire. Important : Claude
-          ne recoit jamais l&apos;audio brut. Il recoit uniquement la
-          classe predite, la confiance, et le contexte OBD2. Le
+          La sortie brute du SVM est utile pour un mécanicien mais
+          difficile à lire pour un conducteur. La couche 6 utilise Claude
+          API pour transformer la prédiction en un message clair en
+          français : explication de la panne, causes probables, gravité,
+          coût approximatif, gestes immédiats à faire. Important : Claude
+          ne reçoit jamais l&apos;audio brut. Il reçoit uniquement la
+          classe prédite, la confiance, et le contexte OBD2. Le
           pourcentage de confiance vient toujours du SVM, jamais de
-          Claude. C&apos;est une regle absolue du pipeline.
+          Claude. C&apos;est une règle absolue du pipeline.
         </p>
 
         <h2>Couche 7 : affichage et seuils</h2>
         <p>
-          La derniere couche, cote frontend, applique les seuils de
-          confiance pour determiner la couleur et le ton du message. Au
+          La dernière couche, cote frontend, applique les seuils de
+          confiance pour déterminer la couleur et le ton du message. Au
           moins 80% de confiance : vert, diagnostic fiable, action
-          recommandee. Entre 60 et 79% : orange, a surveiller, second
-          scan conseille. Entre 30 et 59% : jaune clair, resultat
+          recommandée. Entre 60 et 79% : orange, à surveiller, second
+          scan conseille. Entre 30 et 59% : jaune clair, résultat
           indicatif. En dessous de 30% : gris, non concluant, vous
           pouvez relancer le scan dans de meilleures conditions. Ces
-          seuils ont ete calibres sur des donnees reelles pour equilibrer
-          sensibilite et specificite.
+          seuils ont été calibres sur des données réelles pour équilibrer
+          sensibilité et spécificité.
         </p>
 
         <h2>Pourquoi ce choix d&apos;architecture</h2>
@@ -165,7 +165,7 @@ export function ArticleCommentFonctionneSVM() {
           </Link>{" "}
           et la{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
-            liste des 11 classes detectables
+            liste des 11 classes détectables
           </Link>
           .
         </p>

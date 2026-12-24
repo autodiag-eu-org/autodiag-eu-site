@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleRoulementMoteurFatigue() {
   const faq: FaqItem[] = [
     {
-      q: "Comment differencier un bruit de roulement moteur d&apos;un bruit de roulement de roue ?",
-      a: "Le roulement de roue varie avec la vitesse du vehicule et change dans les virages. Le roulement moteur varie avec le regime moteur, pas avec la vitesse, et reste identique quelle que soit la direction. Un test simple : au point mort, si le bruit persiste quand le regime monte, c&apos;est moteur. S&apos;il disparait, c&apos;est probablement roue.",
+      q: "Comment différencier un bruit de roulement moteur d&apos;un bruit de roulement de roue ?",
+      a: "Le roulement de roue varie avec la vitesse du véhicule et change dans les virages. Le roulement moteur varie avec le régime moteur, pas avec la vitesse, et reste identique quelle que soit la direction. Un test simple : au point mort, si le bruit persiste quand le régime monte, c&apos;est moteur. S&apos;il disparaît, c&apos;est probablement roue.",
     },
     {
-      q: "Quels roulements a l&apos;interieur du moteur peuvent s&apos;user ?",
-      a: "Les coussinets de bielle et de vilebrequin (les plus graves), les paliers d&apos;arbre a cames, les roulements de pompe a eau, de pompe a huile, et dans certains cas les roulements de turbo. Chacun a une signature sonore differente, localisee a une frequence specifique liee a sa position geometrique dans le moteur.",
+      q: "Quels roulements à l&apos;intérieur du moteur peuvent s&apos;user ?",
+      a: "Les coussinets de bielle et de vilebrequin (les plus graves), les paliers d&apos;arbre a cames, les roulements de pompe a eau, de pompe a huile, et dans certains cas les roulements de turbo. Chacun a une signature sonore différente, localisée à une fréquence spécifique liée à sa position géométrique dans le moteur.",
     },
     {
-      q: "Le niveau d&apos;huile bas peut-il faire bruit de roulement sans usure reelle ?",
-      a: "Oui. Un niveau d&apos;huile insuffisant prive les coussinets de leur film lubrifiant et produit des bruits metalliques semblables a un debut d&apos;usure. Premiere chose a verifier avant tout diagnostic : le niveau. Si le bruit disparait apres remise a niveau, vous avez evite une catastrophe. Sinon, l&apos;usure est reelle.",
+      q: "Le niveau d&apos;huile bas peut-il faire bruit de roulement sans usure réelle ?",
+      a: "Oui. Un niveau d&apos;huile insuffisant prive les coussinets de leur film lubrifiant et produit des bruits métalliques semblables à un début d&apos;usure. Première chose à vérifier avant tout diagnostic : le niveau. Si le bruit disparaît après remise a niveau, vous avez évite une catastrophe. Sinon, l&apos;usure est réelle.",
     },
     {
-      q: "A quel kilometrage les coussinets commencent-ils a fatiguer ?",
-      a: "Sur un moteur correctement entretenu avec des vidanges regulieres, les coussinets tiennent 250 000 a 400 000 km sans probleme. Avec des vidanges negligees, ca peut chuter a 120 000 km. Certains moteurs ont des defauts de conception connus qui reduisent encore la duree de vie. Verifiez les retours sur votre motorisation.",
+      q: "A quel kilométrage les coussinets commencent-ils a fatiguer ?",
+      a: "Sur un moteur correctement entretenu avec des vidanges régulières, les coussinets tiennent 250 000 à 400 000 km sans problème. Avec des vidanges négligées, ça peut chuter à 120 000 km. Certains moteurs ont des défauts de conception connus qui réduisent encore la durée de vie. Vérifiez les retours sur votre motorisation.",
     },
     {
-      q: "Pourquoi le scan detecte-t-il un roulement avant que je ne l&apos;entende ?",
-      a: "Parce que l&apos;usure produit d&apos;abord un pic spectral etroit, faible en amplitude, dans une bande que votre oreille traite mal (50-300 Hz ou 8-14 kHz selon le type de roulement). Le classifieur, entraine sur 3963 enregistrements, repere ce pic avant qu&apos;il ne devienne assez fort pour etre percu consciemment par un humain.",
+      q: "Pourquoi le scan détecte-t-il un roulement avant que je ne l&apos;entende ?",
+      a: "Parce que l&apos;usure produit d&apos;abord un pic spectral étroit, faible en amplitude, dans une bande que votre oreille traite mal (50-300 Hz ou 8-14 kHz selon le type de roulement). Le classifieur, entraîné sur 3963 enregistrements, repéré ce pic avant qu&apos;il ne devienne assez fort pour être perçu consciemment par un humain.",
     },
   ];
 
@@ -38,70 +38,70 @@ export function ArticleRoulementMoteurFatigue() {
         category="Diagnostic"
       >
         <p>
-          Dans la hierarchie des pannes moteur, les roulements occupent une
-          place a part. Quand un coussinet de bielle lache, ce n&apos;est pas
-          une reparation, c&apos;est un remplacement moteur. Quand un palier
-          d&apos;arbre a cames grippe, ce n&apos;est pas un desagrement,
+          Dans la hiérarchie des pannes moteur, les roulements occupent une
+          place a part. Quand un coussinet de bielle lâche, ce n&apos;est pas
+          une réparation, c&apos;est un remplacement moteur. Quand un palier
+          d&apos;arbre a cames grippe, ce n&apos;est pas un désagrément,
           c&apos;est une casse en cascade. Heureusement, aucune de ces
-          pannes n&apos;arrive sans prevenir. Toutes produisent, des les
-          premieres centaines de kilometres d&apos;usure, une signature
-          sonore subtile mais parfaitement identifiable — a condition
-          d&apos;avoir le bon outil pour l&apos;ecouter.
+          pannes n&apos;arrive sans prévenir. Toutes produisent, des les
+          premières centaines de kilomètres d&apos;usure, une signature
+          sonore subtile mais parfaitement identifiable — à condition
+          d&apos;avoir le bon outil pour l&apos;écouter.
         </p>
 
-        <h2>Pourquoi les roulements sont les premiers a trahir</h2>
+        <h2>Pourquoi les roulements sont les premiers à trahir</h2>
         <p>
-          Un roulement en bonne sante tourne presque en silence. Un film
-          d&apos;huile de quelques microns separe les surfaces mobiles, et
-          tant que ce film est present, l&apos;usure est nulle. Des que le
+          Un roulement en bonne santé tourne presque en silence. Un film
+          d&apos;huile de quelques microns sépare les surfaces mobiles, et
+          tant que ce film est présent, l&apos;usure est nulle. Des que le
           film s&apos;amincit — huile trop vieille, niveau trop bas,
-          surchauffe momentanee — les aspesites des deux surfaces
+          surchauffe momentanée — les aspesites des deux surfaces
           s&apos;effleurent. Ces contacts produisent des micro-impacts
-          rapides qui emettent des ondes acoustiques caracteristiques. Le
-          bruit est trop faible pour etre audible immediatement, mais le
+          rapides qui émettent des ondes acoustiques caractéristiques. Le
+          bruit est trop faible pour être audible immédiatement, mais le
           micro l&apos;enregistre et le classifieur l&apos;isole dans les
           coefficients MFCC.
         </p>
 
         <h2>Les signatures spectrales par type de roulement</h2>
         <p>
-          Chaque type de roulement a sa frequence propre, liee a sa
-          geometrie et a sa position dans le moteur. Les coussinets de
+          Chaque type de roulement a sa fréquence propre, liée à sa
+          géométrie et à sa position dans le moteur. Les coussinets de
           bielle produisent un grondement grave autour de 80-200 Hz, cale
           sur la rotation moteur. Les coussinets de vilebrequin sont
           similaires mais avec une empreinte plus large. Les paliers
-          d&apos;arbre a cames travaillent a moitie du regime moteur et
-          emettent vers 100-400 Hz. Les roulements de turbo, beaucoup plus
-          petits et beaucoup plus rapides, produisent des pics etroits
+          d&apos;arbre a cames travaillent a moitié du régime moteur et
+          émettent vers 100-400 Hz. Les roulements de turbo, beaucoup plus
+          petits et beaucoup plus rapides, produisent des pics étroits
           entre 8 et 14 kHz. Le SVM distingue ces quatre familles avec une
-          precision de plus de 93% sur les cas clairs.
+          précision de plus de 93% sur les cas clairs.
         </p>
 
         <h2>L&apos;erreur classique : confondre avec un autre bruit</h2>
         <p>
-          Beaucoup de conducteurs attribuent un grondement moteur a un
-          roulement de roue ou a une courroie, et perdent ainsi des semaines
+          Beaucoup de conducteurs attribuent un grondement moteur à un
+          roulement de roue ou à une courroie, et perdent ainsi des semaines
           ou des mois. L&apos;IA ne fait pas ce type d&apos;erreur : elle
-          compare la signature a ses 11 classes et sort celle qui colle le
+          compare la signature à ses 11 classes et sort celle qui colle le
           mieux, avec un score de confiance pour chaque classe. Si vous
-          voyez &quot;bearing noise&quot; a 65% et &quot;belt noise&quot; a
-          20%, l&apos;interpretation est claire : roulement principalement,
-          courroie secondaire ou similarite partielle.
+          voyez &quot;bearing noise&quot; à 65% et &quot;belt noise&quot; à
+          20%, l&apos;interprétation est claire : roulement principalement,
+          courroie secondaire ou similarité partielle.
         </p>
 
         <h2>Ce que l&apos;huile raconte</h2>
         <p>
-          Un indicateur complementaire tres fort : les particules
-          metalliques dans l&apos;huile. Si vous avez un doute sur un
+          Un indicateur complémentaire très fort : les particules
+          métalliques dans l&apos;huile. Si vous avez un doute sur un
           bruit et que le scan sonore indique bearing noise avec une
-          confiance moyenne, verifiez votre huile. Une huile normale est
-          ambree et translucide. Une huile avec des particules de
+          confiance moyenne, vérifiez votre huile. Une huile normale est
+          ambrée et translucide. Une huile avec des particules de
           coussinet est plus grise, plus opaque, et laisse parfois un
-          film metallique sur une feuille de papier absorbant. C&apos;est
+          film métallique sur une feuille de papier absorbant. C&apos;est
           une confirmation visuelle qui vaut tous les diagnostics.
         </p>
 
-        <h2>Detection precoce : la difference entre 500 et 5000 euros</h2>
+        <h2>Détection précoce : la différence entre 500 et 5000 euros</h2>
         <p>
           Un coussinet detecte au stade d&apos;usure initiale (premiers 10%
           du jeu anormal) se remplace lors d&apos;une operation bielles,
@@ -112,21 +112,21 @@ export function ArticleRoulementMoteurFatigue() {
           Cette asymetrie brutale est la raison principale pour laquelle
           le scan sonore preventif existe. Lisez aussi{" "}
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
-            le diagnostic sonore preventif
+            le diagnostic sonore préventif
           </Link>{" "}
           pour comprendre la logique globale.
         </p>
 
-        <h2>Les faux positifs et comment les gerer</h2>
+        <h2>Les faux positifs et comment les gérer</h2>
         <p>
-          Aucun classifieur n&apos;est parfait. Le SVM a 91.3% de precision,
+          Aucun classifieur n&apos;est parfait. Le SVM a 91.3% de précision,
           donc environ 1 cas sur 11 est mal classe. Pour le bearing noise
-          specifiquement, les confusions les plus frequentes sont avec les
-          claquements legers (knock) et les bruits de distribution. Pour
-          gerer ca, faites toujours un second scan 24-48h apres une
-          alerte, idealement dans des conditions identiques. Si les deux
-          scans concordent, le resultat est fiable. Si le second scan
-          donne une classe differente, faites-en un troisieme. La
+          spécifiquement, les confusions les plus fréquentes sont avec les
+          claquements légers (knock) et les bruits de distribution. Pour
+          gérer ça, faites toujours un second scan 24-48h après une
+          alerte, idéalement dans des conditions identiques. Si les deux
+          scans concordent, le résultat est fiable. Si le second scan
+          donne une classe différente, faites-en un troisième. La
           statistique fait le reste.
         </p>
 

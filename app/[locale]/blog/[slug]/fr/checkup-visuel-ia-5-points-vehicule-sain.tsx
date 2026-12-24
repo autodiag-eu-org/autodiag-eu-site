@@ -6,23 +6,23 @@ export function ArticleCheckup5Points() {
   const faq: FaqItem[] = [
     {
       q: "Combien de temps prend le checkup visuel en cinq points ?",
-      a: "Cinq minutes si vous suivez le protocole, dix si vous debutez. L&apos;application vous guide point par point, elle reconnait chaque prise de vue et vous confirme quand le cliche est exploitable. C&apos;est moins de temps qu&apos;il n&apos;en faut pour faire un plein.",
+      a: "Cinq minutes si vous suivez le protocole, dix si vous débutez. L&apos;application vous guide point par point, elle reconnaît chaque prise de vue et vous confirme quand le cliché est exploitable. C&apos;est moins de temps qu&apos;il n&apos;en faut pour faire un plein.",
     },
     {
-      q: "A quelle frequence dois-je faire ce checkup ?",
-      a: "Une fois par mois pour un usage quotidien. Tous les quinze jours si vous roulez beaucoup ou si votre vehicule a plus de douze ans. Avant un grand trajet, c&apos;est la routine la plus rentable que vous puissiez faire — cinq minutes pour detecter un probleme qui vous aurait coute votre voyage.",
+      q: "A quelle fréquence dois-je faire ce checkup ?",
+      a: "Une fois par mois pour un usage quotidien. Tous les quinze jours si vous roulez beaucoup ou si votre véhicule a plus de douze ans. Avant un grand trajet, c&apos;est la routine la plus rentable que vous puissiez faire — cinq minutes pour détecter un problème qui vous aurait coûte votre voyage.",
     },
     {
-      q: "Ai-je besoin de materiel particulier ?",
-      a: "Juste un telephone et une lampe pour les zones sombres (la lampe du telephone suffit). Un carton blanc A4 est utile pour le point fuites, mais pas obligatoire. Aucun outil mecanique, aucun demontage.",
+      q: "Ai-je besoin de matériel particulier ?",
+      a: "Juste un téléphone et une lampe pour les zones sombres (la lampe du téléphone suffit). Un carton blanc A4 est utile pour le point fuites, mais pas obligatoire. Aucun outil mécanique, aucun démontage.",
     },
     {
       q: "Que fait l&apos;application avec mes photos ?",
-      a: "Elles sont analysees sur le serveur, le resultat est renvoye sous forme de diagnostic, puis les images sont effacees sous 48 heures sauf si vous autorisez leur conservation pour ameliorer le modele. Vous gardez uniquement le rapport, pas les photos.",
+      a: "Elles sont analysées sur le serveur, le résultat est renvoye sous forme de diagnostic, puis les images sont effacées sous 48 heures sauf si vous autorisez leur conservation pour améliorer le modèle. Vous gardez uniquement le rapport, pas les photos.",
     },
     {
-      q: "Le checkup detecte-t-il tout ?",
-      a: "Il detecte ce qui est visible de l&apos;exterieur. Pour les pannes electroniques ou les problemes internes au moteur, il faut coupler avec un scan OBD2 ou un scan sonore. Les trois technologies se completent et couvrent ensemble plus de 90% des pannes courantes.",
+      q: "Le checkup détecte-t-il tout ?",
+      a: "Il détecte ce qui est visible de l&apos;extérieur. Pour les pannes électroniques ou les problèmes internes au moteur, il faut coupler avec un scan OBD2 ou un scan sonore. Les trois technologies se complètent et couvrent ensemble plus de 90% des pannes courantes.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleCheckup5Points() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Checkup visuel IA en cinq points : garder votre vehicule en bonne sante"
+        title="Checkup visuel IA en cinq points : garder votre véhicule en bonne santé"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
@@ -40,12 +40,12 @@ export function ArticleCheckup5Points() {
         <p>
           La meilleure panne est celle qu&apos;on attrape avant qu&apos;elle
           ne devienne une panne. Ce n&apos;est pas un slogan, c&apos;est une
-          verite economique : une reparation anticipee coute en moyenne
-          quatre fois moins qu&apos;une reparation d&apos;urgence. Le
-          probleme, c&apos;est que la plupart des gens ne savent pas quoi
+          vérité économique : une réparation anticipée coûte en moyenne
+          quatre fois moins qu&apos;une réparation d&apos;urgence. Le
+          problème, c&apos;est que la plupart des gens ne savent pas quoi
           regarder, ni quand. Le checkup visuel en cinq points est la
-          routine que nous avons concue pour repondre exactement a ca :
-          cinq minutes, cinq zones, un telephone, et la Vision IA qui fait
+          routine que nous avons conçue pour répondre exactement a ça :
+          cinq minutes, cinq zones, un téléphone, et la Vision IA qui fait
           le travail d&apos;expert.
         </p>
 
@@ -62,7 +62,7 @@ export function ArticleCheckup5Points() {
           recommandee. Cette etape est traitee en profondeur dans
           l&apos;article{" "}
           <Link href="/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
-            detection de fuites avec Vision IA
+            détection de fuites avec Vision IA
           </Link>
           .
         </p>
@@ -78,12 +78,12 @@ export function ArticleCheckup5Points() {
           euros de changement premature. Pour la methode detaillee, voyez
           l&apos;article dedie a l&apos;{" "}
           <Link href="/blog/usure-prematuree-pneus-ia-voit-ce-que-vous-ne-remarquez-pas">
-            usure prematuree des pneus
+            usure prématurée des pneus
           </Link>
           .
         </p>
 
-        <h2>Point 3 : les plaquettes a travers les rayons</h2>
+        <h2>Point 3 : les plaquettes à travers les rayons</h2>
         <p>
           Tournez le volant a fond pour exposer la plaquette avant droite,
           passez le telephone entre les rayons, allumez la lampe, prenez la
@@ -96,7 +96,7 @@ export function ArticleCheckup5Points() {
           mm est verte. Cette mesure precise epargne les surprises pendant
           un long trajet. Pour les details, consultez{" "}
           <Link href="/blog/usure-plaquettes-disques-vision-ia-detecte">
-            usure des plaquettes et disques detectee par Vision IA
+            usure des plaquettes et disques détectée par Vision IA
           </Link>
           .
         </p>
@@ -104,41 +104,41 @@ export function ArticleCheckup5Points() {
         <h2>Point 4 : sous le capot</h2>
         <p>
           Ouvrez le capot. Prenez quatre photos : le bouchon d&apos;huile
-          avec la jauge sortie pour verifier le niveau, le vase
-          d&apos;expansion du liquide de refroidissement, le reservoir de
-          liquide de frein, et une vue generale des courroies visibles.
+          avec la jauge sortie pour vérifier le niveau, le vase
+          d&apos;expansion du liquide de refroidissement, le réservoir de
+          liquide de frein, et une vue générale des courroies visibles.
           L&apos;IA mesure les niveaux via la position du liquide dans les
-          reservoirs translucides, detecte les craquelures naissantes sur
-          les courroies accessoires, repere une traces de suintement sur
+          réservoirs translucides, détecte les craquelures naissantes sur
+          les courroies accessoires, repéré une traces de suintement sur
           une durite. Si votre liquide de refroidissement est passe de vert
           franc a brun rouille, c&apos;est la signature d&apos;une
-          contamination a surveiller. Si votre huile est opaque sur la
-          jauge, vidange en retard. Quatre photos, quatre verifications.
+          contamination à surveiller. Si votre huile est opaque sur la
+          jauge, vidange en retard. Quatre photos, quatre vérifications.
         </p>
 
-        <h2>Point 5 : l&apos;eclairage exterieur</h2>
+        <h2>Point 5 : l&apos;éclairage extérieur</h2>
         <p>
           Demandez a quelqu&apos;un d&apos;allumer successivement les feux
           de croisement, les feux de route, les clignotants et les feux
-          stop. Pour les feux stop, un pied sur la pedale suffit si vous
-          etes seul. Prenez une photo de face, une photo de trois quarts,
-          une photo de l&apos;arriere. L&apos;IA compte les sources lumineuses
-          actives, detecte une ampoule grillee, signale une asymetrie de
+          stop. Pour les feux stop, un pied sur la pédale suffit si vous
+          êtes seul. Prenez une photo de face, une photo de trois quarts,
+          une photo de l&apos;arrière. L&apos;IA compte les sources lumineuses
+          actives, détecte une ampoule grillée, signale une asymétrie de
           puissance (un phare plus jaune que l&apos;autre = ampoule en fin
-          de vie). Une ampoule grillee est un motif de refus au CT, et
-          c&apos;est la chose la plus facile a reparer avant le jour J.
+          de vie). Une ampoule grillée est un motif de refus au CT, et
+          c&apos;est la chose la plus facile à réparer avant le jour J.
         </p>
 
-        <h2>Le rapport synthetique</h2>
+        <h2>Le rapport synthétique</h2>
         <p>
-          A la fin des cinq points, l&apos;application genere un rapport
+          A la fin des cinq points, l&apos;application génère un rapport
           unique avec un code couleur : vert si tout est bon, orange si un
           point demande surveillance, rouge si un point exige une action.
           Ce rapport s&apos;archive dans l&apos;historique de votre
-          vehicule. Mois apres mois, vous voyez les courbes : profondeur
-          pneu qui descend, epaisseur plaquette qui diminue, niveaux qui
+          véhicule. Mois après mois, vous voyez les courbes : profondeur
+          pneu qui descend, épaisseur plaquette qui diminue, niveaux qui
           oscillent. Le jour ou une courbe bascule dans l&apos;anormal,
-          vous etes prevenu avant meme de percevoir quoi que ce soit.
+          vous êtes prévenu avant même de percevoir quoi que ce soit.
         </p>
 
         <h2>La combinaison qui couvre 90% des cas</h2>
@@ -151,13 +151,13 @@ export function ArticleCheckup5Points() {
           
           ), scan OBD2 pour l&apos;electronique (voir{" "}
           <Link href="/codes/p0171">
-            code P0171 et les codes de melange pauvre
+            code P0171 et les codes de mélange pauvre
           </Link>
           ). Les trois ensemble couvrent plus de 90% des pannes courantes
-          des vehicules europeens, dans leur phase precoce, la ou la
-          reparation reste abordable. Cinq minutes par mois sur le visuel,
-          trois minutes sur le sonore, deux minutes sur l&apos;electronique.
-          Dix minutes mensuelles qui epargnent en moyenne 800 euros par an
+          des vehicules européens, dans leur phase précoce, la ou la
+          réparation reste abordable. Cinq minutes par mois sur le visuel,
+          trois minutes sur le sonore, deux minutes sur l&apos;électronique.
+          Dix minutes mensuelles qui épargnent en moyenne 800 euros par an
           selon nos retours terrain.
         </p>
       </ArticleLayoutV2>

@@ -6,23 +6,23 @@ export function ArticleDEKennzeichenScannen() {
   const faq: FaqItem[] = [
     {
       q: "Wie lange dauert das Scannen eines Kennzeichens?",
-      a: "Unter zwei Sekunden bei normalen Bedingungen. Die OCR liest die Zeichen, fragt die europaeische Datenbank ab und liefert Marke, Modell, Baujahr, Hubraum und Kraftstoff zurueck. Bei schlechtem Licht oder verschmutztem Kennzeichen kann die Zeit auf vier Sekunden steigen, das Ergebnis bleibt aber zu mehr als 95 Prozent zuverlaessig.",
+      a: "Unter zwei Sekunden bei normalen Bedingungen. Die OCR liest die Zeichen, fragt die europäische Datenbank ab und liefert Marke, Modell, Baujahr, Hubraum und Kraftstoff zurück. Bei schlechtem Licht oder verschmutztem Kennzeichen kann die Zeit auf vier Sekunden steigen, das Ergebnis bleibt aber zu mehr als 95 Prozent zuverlässig.",
     },
     {
-      q: "Funktioniert das Kennzeichen-Scannen in allen europaeischen Laendern?",
-      a: "Es funktioniert bei den EU-Standardformaten plus Schweiz und Vereinigtes Koenigreich. Einige personalisierte oder Diplomatenkennzeichen liefern keine technischen Daten, die OCR erkennt die Zeichen aber dennoch korrekt. Technisch abgedeckt sind Frankreich, Deutschland, Belgien, Spanien, Italien, Portugal, Vereinigtes Koenigreich, Niederlande und Schweiz.",
+      q: "Funktioniert das Kennzeichen-Scannen in allen europäischen Ländern?",
+      a: "Es funktioniert bei den EU-Standardformaten plus Schweiz und Vereinigtes Königreich. Einige personalisierte oder Diplomatenkennzeichen liefern keine technischen Daten, die OCR erkennt die Zeichen aber dennoch korrekt. Technisch abgedeckt sind Frankreich, Deutschland, Belgien, Spanien, Italien, Portugal, Vereinigtes Königreich, Niederlande und Schweiz.",
     },
     {
       q: "Kann ich das Kennzeichen eines Autos scannen, das ich gebraucht kaufen will?",
-      a: "Das ist genau der Hauptanwendungsfall. Sie stehen vor dem Fahrzeug, scannen das Kennzeichen und vergleichen sofort mit der Anzeige. Marke, Modell, Baujahr, Energie: alles muss passen. Wenn die Anzeige Benzin sagt und die Datenbank Diesel sagt, drehen Sie sich um, bevor der Preis ueberhaupt verhandelt wird.",
+      a: "Das ist genau der Hauptanwendungsfall. Sie stehen vor dem Fahrzeug, scannen das Kennzeichen und vergleichen sofort mit der Anzeige. Marke, Modell, Baujahr, Energie: alles muss passen. Wenn die Anzeige Benzin sagt und die Datenbank Diesel sagt, drehen Sie sich um, bevor der Preis überhaupt verhandelt wird.",
     },
     {
       q: "Erkennt die Vision-KI, ob ein Kennzeichen manipuliert wurde?",
-      a: "Sie erkennt grundlegende Inkohaerenzen: Format nicht konform zum angegebenen Land, falsch ausgerichtete Zeichen, anormaler Hintergrund. Sie ersetzt aber keine vollstaendige behoerdliche Pruefung. Fuer eine Transaktion verlangen Sie immer Fahrzeugschein und Titelnachweis ergaenzend.",
+      a: "Sie erkennt grundlegende Inkohaerenzen: Format nicht konform zum angegebenen Land, falsch ausgerichtete Zeichen, anormaler Hintergrund. Sie ersetzt aber keine vollständige behördliche Prüfung. Für eine Transaktion verlangen Sie immer Fahrzeugschein und Titelnachweis ergänzend.",
     },
     {
       q: "Enthalten die abgerufenen Daten Kilometerstand und Historie?",
-      a: "Nein, das Kennzeichen-Scannen liefert nur die technischen Fahrzeugdaten: Marke, Modell, Motorisierung, Baujahr, Kraftstoff, Emissionen. Fuer die vollstaendige Historie (Unfaelle, km, Wartung) muss die VIN mit ihren 17 eindeutigen Zeichen gescannt werden.",
+      a: "Nein, das Kennzeichen-Scannen liefert nur die technischen Fahrzeugdaten: Marke, Modell, Motorisierung, Baujahr, Kraftstoff, Emissionen. Für die vollständige Historie (Unfälle, km, Wartung) muss die VIN mit ihren 17 eindeutigen Zeichen gescannt werden.",
     },
   ];
 
@@ -39,21 +39,21 @@ export function ArticleDEKennzeichenScannen() {
       >
         <p>
           Stellen Sie sich vor: Sie stehen auf einem Parkplatz vor einem
-          Golf VII, der Sie interessiert, der Verkaeufer besteht auf einer
-          TSI-Version von 2016 mit wenig Kilometern. Sie zuecken Ihr
-          Telefon, richten die Kamera auf das Kennzeichen, druecken
-          einmal. Zwei Sekunden spaeter antwortet die App: Volkswagen Golf
-          VII, 1.6 TDI 110 PS, Erstzulassung 2014. Gespraech beendet. Sie
+          Golf VII, der Sie interessiert, der Verkäufer besteht auf einer
+          TSI-Version von 2016 mit wenig Kilometern. Sie zücken Ihr
+          Telefon, richten die Kamera auf das Kennzeichen, drücken
+          einmal. Zwei Sekunden später antwortet die App: Volkswagen Golf
+          VII, 1.6 TDI 110 PS, Erstzulassung 2014. Gespräch beendet. Sie
           haben gerade einen Betrug vermieden. Genau das macht der
           Kennzeichen-Scanner von AutoDiag EU, und es ist die
-          nuetzlichste Funktion, die wir je fuer Gebrauchtwagenkaeufer
-          hinzugefuegt haben.
+          nützlichste Funktion, die wir je für Gebrauchtwagenkaeufer
+          hinzugefügt haben.
         </p>
 
-        <h2>Die OCR im Dienst des misstrauischen Kaeufers</h2>
+        <h2>Die OCR im Dienst des misstrauischen Käufers</h2>
         <p>
-          Das System basiert auf zwei technischen Bausteinen: einer fuer
-          europaeische Kennzeichenformate optimierten OCR und einer
+          Das System basiert auf zwei technischen Bausteinen: einer für
+          europäische Kennzeichenformate optimierten OCR und einer
           Zulassungsdatenbank, die die technischen Daten des Fahrzeugs
           liefert. Die OCR beherrscht die neun wichtigsten EU-Formate
           plus Schweiz und UK. Sie unterscheidet die Null vom Buchstaben
@@ -65,13 +65,13 @@ export function ArticleDEKennzeichenScannen() {
 
         <h2>Was Sie in zwei Sekunden bekommen</h2>
         <p>
-          Die Antwort enthaelt: Marke, das genaue Modell mit
-          Ausstattungsstufe falls verfuegbar, Hubraum und Leistung,
+          Die Antwort enthält: Marke, das genaue Modell mit
+          Ausstattungsstufe falls verfügbar, Hubraum und Leistung,
           Kraftstofftyp (Benzin, Diesel, Hybrid, Elektro, LPG, CNG, E85),
           Jahr der Erstzulassung und die Euro-Abgasnorm (Euro 4, 5, 6,
-          6d). Fuer einen Kaeufer erlauben diese Informationen zu
-          pruefen, ob das Fahrzeug mit den Umweltzonen Ihrer Stadt
-          kompatibel ist, ob die angegebene Motorisierung der Realitaet
+          6d). Für einen Käufer erlauben diese Informationen zu
+          prüfen, ob das Fahrzeug mit den Umweltzonen Ihrer Stadt
+          kompatibel ist, ob die angegebene Motorisierung der Realität
           entspricht und ob das Baujahr mit dem Tachostand konsistent
           ist.
         </p>
@@ -80,21 +80,21 @@ export function ArticleDEKennzeichenScannen() {
         <p>
           Meine Lieblingsanwendung: Bevor ich ein Fahrzeug besichtige,
           scanne ich das Kennzeichen von den Fotos der Online-Anzeige.
-          Wenn der Verkaeufer das Kennzeichen verpixelt hat, bitte ich
+          Wenn der Verkäufer das Kennzeichen verpixelt hat, bitte ich
           um ein scharfes Foto. Wenn die KI-Antwort nicht zur Anzeige
           passt (andere Energie, Baujahr um zwei Jahre verschoben,
           niedrigeres Modell), muss ich gar nicht erst hinfahren. Ich
-          habe eine unnoetige Fahrt, eine Stunde Verhandlung und
+          habe eine unnötige Fahrt, eine Stunde Verhandlung und
           wahrscheinlich einen manipulierten Tacho gespart. Bei zehn so
           gescannten Anzeigen sind im Schnitt zwei problematisch.
         </p>
 
-        <h2>Die europaeische Regelung und Ihre Privatsphaere</h2>
+        <h2>Die europäische Regelung und Ihre Privatsphäre</h2>
         <p>
           Eine Frage kommt wieder: Ist es legal, irgendein Kennzeichen zu
-          scannen? Ja. Ein Kennzeichen ist per Definition oeffentlich.
+          scannen? Ja. Ein Kennzeichen ist per Definition öffentlich.
           Dagegen ist es verboten, dieses Kennzeichen mit den
-          persoenlichen Daten des Halters zu verknuepfen, und AutoDiag
+          persönlichen Daten des Halters zu verknüpfen, und AutoDiag
           EU tut das nicht. Sie erhalten das technische Datenblatt des
           Fahrzeugs, nicht Name oder Adresse des Halters. Diese
           Unterscheidung ist wesentlich und respektiert die DSGVO
@@ -102,11 +102,11 @@ export function ArticleDEKennzeichenScannen() {
           bilden kein Profil.
         </p>
 
-        <h2>Der Fall des Eigentuemers</h2>
+        <h2>Der Fall des Eigentümers</h2>
         <p>
           Wenn Sie das Kennzeichen Ihres eigenen Autos scannen, kann die
           App automatisch ein Fahrzeugprofil anlegen: Marke, Modell,
-          Baujahr, Kraftstoff vorausgefuellt. Sie sparen fuenf Minuten
+          Baujahr, Kraftstoff vorausgefuellt. Sie sparen fünf Minuten
           manuelle Eingabe. Dieses Profil dient anschliessend zur
           Personalisierung der OBD2-Diagnosen, zur Ausrichtung der{" "}
           <Link href="/de/blog/preparer-ct-2026">TUeV-Vorbereitung</Link>{" "}
@@ -116,31 +116,31 @@ export function ArticleDEKennzeichenScannen() {
 
         <h2>Wenn der Scan scheitert</h2>
         <p>
-          Drei Faelle sind problematisch. Personalisierte Kennzeichen
+          Drei Fälle sind problematisch. Personalisierte Kennzeichen
           oder solche mit zu vielen Fantasiezeichen liefern eine saubere
           OCR, aber keine technischen Daten. Alte Kennzeichen (in
           Frankreich vor 2009, Format FNI) funktionieren, die Daten sind
-          aber weniger vollstaendig. Auslaendische Kennzeichen ausserhalb
-          der EU (Norwegen, Serbien, Tuerkei) liegen ausserhalb des
-          Bereichs. In diesen Faellen schlaegt die App vor, direkt die
+          aber weniger vollständig. Ausländische Kennzeichen ausserhalb
+          der EU (Norwegen, Serbien, Türkei) liegen ausserhalb des
+          Bereichs. In diesen Fällen schlägt die App vor, direkt die
           VIN zu scannen, um die gleichen, vollstaendigeren Informationen
           zu erhalten.
         </p>
 
         <h2>Die Gewinnkombination Kennzeichen + VIN + OBD2</h2>
         <p>
-          Fuer eine vollstaendige Pruefung vor dem Kauf kombiniert das
+          Für eine vollständige Prüfung vor dem Kauf kombiniert das
           AutoDiag-EU-Protokoll drei Schichten. Erste Schicht: das
           Kennzeichen-Scannen in zehn Sekunden zur Basispruefung. Zweite
           Schicht: der{" "}
           <Link href="/de/blog/scanner-vin-decoder-historique-complet-voiture">
             VIN-Scan
           </Link>{" "}
-          zum Abrufen der Historie (Unfaelle, Kilometerstand, Wartung).
+          zum Abrufen der Historie (Unfälle, Kilometerstand, Wartung).
           Dritte Schicht: die OBD2-Verbindung, falls ein Dongle
-          verfuegbar ist, um gespeicherte und ausstehende Codes zu
-          lesen. Mit diesen drei Schichten sehen Sie in fuenfzehn
-          Minuten, wofuer eine traditionelle Inspektion eine Stunde
+          verfügbar ist, um gespeicherte und ausstehende Codes zu
+          lesen. Mit diesen drei Schichten sehen Sie in fünfzehn
+          Minuten, wofür eine traditionelle Inspektion eine Stunde
           braucht. Das ist die Kraft der{" "}
           <Link href="/de/blog/autodiag-vs-garage">
             Selbstdiagnose im Vergleich zum Werkstattbesuch

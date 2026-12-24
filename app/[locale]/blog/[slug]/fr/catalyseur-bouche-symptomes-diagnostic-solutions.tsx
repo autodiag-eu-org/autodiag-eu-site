@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleCatalyseurBouche() {
   const faq: FaqItem[] = [
     {
-      q: "Quelle difference entre catalyseur bouche et catalyseur inefficace ?",
-      a: "Un catalyseur inefficace ne fait plus son travail de depollution : il laisse passer les polluants, ce qui declenche un code P0420. Un catalyseur bouche est physiquement obstrue : la section de passage se reduit, la contre-pression d&apos;echappement monte, le moteur s&apos;etouffe. Les symptomes sont totalement differents : perte de puissance massive dans le second cas, rien dans le premier.",
+      q: "Quelle différence entre catalyseur bouché et catalyseur inefficace ?",
+      a: "Un catalyseur inefficace ne fait plus son travail de dépollution : il laisse passer les polluants, ce qui déclenche un code P0420. Un catalyseur bouché est physiquement obstrue : la section de passage se réduit, la contre-pression d&apos;échappement monte, le moteur s&apos;étouffé. Les symptômes sont totalement différents : perte de puissance massive dans le second cas, rien dans le premier.",
     },
     {
-      q: "Quels sont les symptomes typiques d&apos;un catalyseur bouche ?",
-      a: "Perte de puissance progressive surtout en montee, moteur qui ne prend plus ses tours, chaleur anormale sous le vehicule (parfois jusqu&apos;a faire fondre le tapis thermique), odeur d&apos;oeuf pourri a l&apos;echappement (soufre), consommation en hausse, et dans les cas extremes calage au ralenti. Le bruit d&apos;echappement peut devenir sourd et etouffe.",
+      q: "Quels sont les symptômes typiques d&apos;un catalyseur bouché ?",
+      a: "Perte de puissance progressive surtout en montée, moteur qui ne prend plus ses tours, chaleur anormale sous le véhicule (parfois jusqu&apos;à faire fondre le tapis thermique), odeur d&apos;oeuf pourri à l&apos;échappement (soufre), consommation en hausse, et dans les cas extrêmes calage au ralenti. Le bruit d&apos;échappement peut devenir sourd et étouffé.",
     },
     {
-      q: "Peut-on deboucher un catalyseur sans le remplacer ?",
-      a: "Dans certains cas, oui. Les additifs pour catalyseur (20 a 40 euros le bidon) marchent si l&apos;encrassement est chimique et modere. Un passage en atelier pour regeneration thermique (100 a 250 euros) peut aussi reussir. Mais si le monolithe est casse ou fondu par surchauffe, le remplacement est inevitable. Nous ne cautionnons pas le remplacement par un tube vide — c&apos;est illegal au controle technique.",
+      q: "Peut-on déboucher un catalyseur sans le remplacer ?",
+      a: "Dans certains cas, oui. Les additifs pour catalyseur (20 à 40 euros le bidon) marchent si l&apos;encrassement est chimique et modéré. Un passage en atelier pour régénération thermique (100 à 250 euros) peut aussi réussir. Mais si le monolithe est casse ou fondu par surchauffe, le remplacement est inévitable. Nous ne cautionnons pas le remplacement par un tube vide — c&apos;est illégal au contrôle technique.",
     },
     {
-      q: "Quelle est la cause la plus frequente d&apos;un catalyseur bouche ?",
-      a: "La surchauffe due a un melange trop riche prolonge. Les causes amont : injecteur qui fuit, sonde lambda amont en fin de vie, bougie morte qui laisse passer du carburant imbrule, manque de compression. Le catalyseur n&apos;est jamais la cause premiere, il est la victime d&apos;une autre panne que le proprietaire a ignoree.",
+      q: "Quelle est la cause la plus fréquente d&apos;un catalyseur bouché ?",
+      a: "La surchauffe due à un mélange trop riche prolonge. Les causes amont : injecteur qui fuit, sonde lambda amont en fin de vie, bougie morte qui laisse passer du carburant imbrule, manque de compression. Le catalyseur n&apos;est jamais la cause première, il est la victime d&apos;une autre panne que le propriétaire a ignorée.",
     },
     {
-      q: "Combien coute un remplacement de catalyseur ?",
-      a: "Fourchette large : 400 a 1500 euros pour un catalyseur apres-marche de qualite correcte sur voiture courante, 1000 a 2500 euros pour une piece constructeur, et plus de 3000 euros sur certaines premium allemandes ou hybrides. Le cout inclut la piece, la pose (1 a 2 heures), et le reset des apprentissages du calculateur.",
+      q: "Combien coûte un remplacement de catalyseur ?",
+      a: "Fourchette large : 400 à 1500 euros pour un catalyseur après-marche de qualité correcte sur voiture courante, 1000 à 2500 euros pour une pièce constructeur, et plus de 3000 euros sur certaines premium allemandes ou hybrides. Le coût inclut la pièce, la pose (1 à 2 heures), et le reset des apprentissages du calculateur.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleCatalyseurBouche() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Catalyseur bouche : symptomes, diagnostic et solutions"
+        title="Catalyseur bouché : symptômes, diagnostic et solutions"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
@@ -39,27 +39,27 @@ export function ArticleCatalyseurBouche() {
       >
         <p>
           Un catalyseur qui se bouche n&apos;annonce pas toujours un
-          voyant moteur. Parfois le probleme s&apos;installe
-          progressivement : d&apos;abord une legere perte de couple en
-          montee, puis une consommation qui grimpe, puis une odeur
-          bizarre, et enfin la voiture qui refuse de monter en regime.
-          Cet article explique en detail comment reconnaitre la
-          situation, la diagnostiquer correctement, et decider entre
+          voyant moteur. Parfois le problème s&apos;installe
+          progressivement : d&apos;abord une légère perte de couple en
+          montée, puis une consommation qui grimpe, puis une odeur
+          bizarre, et enfin la voiture qui refuse de monter en régime.
+          Cet article explique en détail comment reconnaître la
+          situation, la diagnostiquer correctement, et décider entre
           nettoyage et remplacement.
         </p>
 
-        <h2>Role du catalyseur, rappel rapide</h2>
+        <h2>Rôle du catalyseur, rappel rapide</h2>
         <p>
           Le catalyseur transforme chimiquement les polluants
-          d&apos;echappement (HC, CO, NOx) en gaz moins nocifs (CO2,
-          N2, H2O) grace a des metaux precieux deposes sur un monolithe
-          en ceramique ou metallique. Il travaille a haute temperature
-          (400 a 800 degres). Cette structure est fragile : un choc
+          d&apos;échappement (HC, CO, NOx) en gaz moins nocifs (CO2,
+          N2, H2O) grâce a des métaux précieux déposés sur un monolithe
+          en céramique ou métallique. Il travaille à haute température
+          (400 à 800 degrés). Cette structure est fragile : un choc
           thermique ou une surcharge de carburant imbrule peut la
           fondre, boucher ses canaux, ou disloquer le monolithe.
         </p>
 
-        <h2>Catalyseur bouche vs catalyseur efficace en berne</h2>
+        <h2>Catalyseur bouché vs catalyseur efficace en berne</h2>
         <p>
           Il faut absolument distinguer les deux. Un code{" "}
           <Link href="/codes/p0420">P0420</Link> classique signale
@@ -74,33 +74,33 @@ export function ArticleCatalyseurBouche() {
           problemes cousins mais distincts.
         </p>
 
-        <h2>Les symptomes du catalyseur bouche</h2>
+        <h2>Les symptômes du catalyseur bouché</h2>
         <p>
-          Symptome 1 : perte de puissance en acceleration. Le moteur
-          semble brider, surtout en cote ou en charge. Symptome 2 :
-          regime qui plafonne. Le moteur ne monte plus au-dela de 3000
-          ou 4000 tr/min. Symptome 3 : consommation en hausse sans
-          raison apparente. Symptome 4 : chaleur excessive sous le
-          plancher, parfois jusqu&apos;a fondre les tapis. Symptome 5 :
-          odeur d&apos;oeuf pourri ou de soufre caracteristique.
-          Symptome 6 : bruit d&apos;echappement modifie, plus sourd.
-          Un scan sonore detecte d&apos;ailleurs cette alteration
+          Symptôme 1 : perte de puissance en accélération. Le moteur
+          semble brider, surtout en cote ou en charge. Symptôme 2 :
+          régime qui plafonne. Le moteur ne monte plus au-delà de 3000
+          ou 4000 tr/min. Symptôme 3 : consommation en hausse sans
+          raison apparente. Symptôme 4 : chaleur excessive sous le
+          plancher, parfois jusqu&apos;à fondre les tapis. Symptôme 5 :
+          odeur d&apos;oeuf pourri ou de soufre caractéristique.
+          Symptôme 6 : bruit d&apos;échappement modifie, plus sourd.
+          Un scan sonore détecte d&apos;ailleurs cette altération
           acoustique.
         </p>
 
         <h2>Diagnostic professionnel : la mesure de contre-pression</h2>
         <p>
-          Le test definitif est la mesure de contre-pression. On
-          demonte la sonde lambda amont et on monte un manometre a la
-          place. Moteur au ralenti : la pression doit etre inferieure
-          a 0.2 bar. A 2500 tr/min maintenus : inferieure a 0.5 bar.
-          Au-dela de ces valeurs, le catalyseur oppose une resistance
+          Le test définitif est la mesure de contre-pression. On
+          démonte la sonde lambda amont et on monte un manomètre à la
+          place. Moteur au ralenti : la pression doit être inférieure
+          à 0.2 bar. A 2500 tr/min maintenus : inférieure à 0.5 bar.
+          Au-delà de ces valeurs, le catalyseur oppose une résistance
           anormale. C&apos;est une intervention d&apos;atelier qui
-          coute 30 a 80 euros mais qui tranche definitivement le
+          coûte 30 à 80 euros mais qui tranche définitivement le
           diagnostic.
         </p>
 
-        <h2>Avant de blamer le catalyseur</h2>
+        <h2>Avant de blâmer le catalyseur</h2>
         <p>
           Verifiez toujours l&apos;amont avant de declarer le
           catalyseur coupable. Une prise d&apos;air ou un injecteur qui
@@ -108,22 +108,22 @@ export function ArticleCatalyseurBouche() {
           catalyseur et le tuer en quelques mois. Une bougie morte
           laisse passer du carburant qui s&apos;enflamme dans le
           catalyseur (post-combustion). Un code{" "}
-          <Link href="/codes/p0300">P0300</Link> de ratees
-          d&apos;allumage accompagne souvent ces scenarios. Reparer la
+          <Link href="/codes/p0300">P0300</Link> de ratées
+          d&apos;allumage accompagne souvent ces scénarios. Réparer la
           cause AVANT le catalyseur est essentiel, sinon le nouveau
           catalyseur ne tiendra pas longtemps.
         </p>
 
-        <h2>Nettoyage et regeneration possibles</h2>
+        <h2>Nettoyage et régénération possibles</h2>
         <p>
           Les additifs liquides (Wynn&apos;s, Bardahl, JLM) injectes
-          dans le reservoir font monter la temperature d&apos;echappement
-          et peuvent bruler les depots legers. Cela fonctionne sur un
-          encrassement modere, pas sur un monolithe casse. Coût : 20 a
-          40 euros par traitement, a faire sur deux ou trois pleins.
-          La regeneration thermique en atelier (on chauffe le
-          catalyseur a blanc avec un cycle controlle) coute 100 a 250
-          euros et peut recuperer un catalyseur legerement bouche.
+          dans le réservoir font monter la température d&apos;échappement
+          et peuvent brûler les dépôts légers. Cela fonctionne sur un
+          encrassement modéré, pas sur un monolithe casse. Coût : 20 à
+          40 euros par traitement, à faire sur deux ou trois pleins.
+          La régénération thermique en atelier (on chauffe le
+          catalyseur a blanc avec un cycle controlle) coûte 100 à 250
+          euros et peut récupérer un catalyseur légèrement bouché.
         </p>
 
         <h2>FAP diesel : cousin du catalyseur</h2>
@@ -136,24 +136,24 @@ export function ArticleCatalyseurBouche() {
           boucher. Le diagnostic et le traitement different mais le
           principe d&apos;inspection est le meme. Voir{" "}
           <Link href="/blog/preparer-controle-technique-diesel-2026-guide">
-            preparer le CT diesel 2026
+            préparer le CT diesel 2026
           </Link>
           .
         </p>
 
-        <h2>Remplacement : choisir la bonne piece</h2>
+        <h2>Remplacement : choisir la bonne pièce</h2>
         <p>
-          Trois categories. Piece constructeur OEM : qualite maximale,
-          prix eleve, garantie longue. Piece equivalente OES : fabriquee
-          par le meme equipementier, sans logo constructeur, 30 a 50%
-          moins cher. Piece apres-marche : qualite variable, a choisir
-          chez un fabricant reconnu. Evitez imperativement les pieces
-          tres bas de gamme : elles sont souvent recyclees de
-          catalyseurs voles et n&apos;ont pas la charge de metaux
-          precieux requise, le code P0420 revient en quelques mois.
+          Trois catégories. Pièce constructeur OEM : qualité maximale,
+          prix élevé, garantie longue. Pièce équivalente OES : fabriquée
+          par le même équipementier, sans logo constructeur, 30 à 50%
+          moins cher. Pièce après-marche : qualité variable, à choisir
+          chez un fabricant reconnu. Évitez impérativement les pièces
+          très bas de gamme : elles sont souvent recyclées de
+          catalyseurs voles et n&apos;ont pas la charge de métaux
+          précieux requise, le code P0420 revient en quelques mois.
         </p>
 
-        <h2>Prevention : une affaire d&apos;entretien</h2>
+        <h2>Prévention : une affaire d&apos;entretien</h2>
         <p>
           Un catalyseur bien entretenu dure 200000 km voire plus. Les
           cles : entretien lambda aux intervalles (changement preventif

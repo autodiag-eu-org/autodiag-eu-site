@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDiagnosticFuturPoche() {
   const faq: FaqItem[] = [
     {
-      q: "Un telephone peut-il vraiment remplacer un outil de diagnostic professionnel ?",
-      a: "Pour l&apos;immense majorite des pannes courantes, oui. Un telephone moderne a un microphone de qualite, un capteur photo performant, un accelerometre et un GPS. Avec les bons algorithmes cote serveur, il devient un outil de diagnostic qui rivalise avec des scanners professionnels pour les pannes les plus frequentes. Pour les reprogrammations et le codage des calculateurs, un outil de garage reste necessaire.",
+      q: "Un téléphone peut-il vraiment remplacer un outil de diagnostic professionnel ?",
+      a: "Pour l&apos;immense majorité des pannes courantes, oui. Un téléphone moderne a un microphone de qualité, un capteur photo performant, un accelerometre et un GPS. Avec les bons algorithmes cote serveur, il devient un outil de diagnostic qui rivalise avec des scanners professionnels pour les pannes les plus fréquentes. Pour les reprogrammations et le codage des calculateurs, un outil de garage reste nécessaire.",
     },
     {
-      q: "Quels capteurs du telephone sont reellement utilises ?",
-      a: "Le microphone pour le scan sonore moteur et habitacle, la camera pour la Vision IA et l&apos;OCR plaque/VIN, l&apos;accelerometre pour le Drive Test et l&apos;analyse suspension, le GPS pour le Virtual Dyno et l&apos;analyse d&apos;embrayage, le gyroscope pour l&apos;analyse de comportement dynamique. Six capteurs deja presents dans n&apos;importe quel smartphone de moins de 5 ans.",
+      q: "Quels capteurs du téléphone sont réellement utilises ?",
+      a: "Le microphone pour le scan sonore moteur et habitacle, la caméra pour la Vision IA et l&apos;OCR plaque/VIN, l&apos;accelerometre pour le Drive Test et l&apos;analyse suspension, le GPS pour le Virtual Dyno et l&apos;analyse d&apos;embrayage, le gyroscope pour l&apos;analyse de comportement dynamique. Six capteurs déjà présents dans n&apos;importe quel smartphone de moins de 5 ans.",
     },
     {
-      q: "Le traitement est-il fait sur le telephone ou sur le serveur ?",
-      a: "Hybride. Le pretraitement audio, l&apos;enregistrement et l&apos;OCR tournent sur le telephone. La classification SVM et l&apos;analyse Claude fonctionnent sur un serveur FastAPI en Europe centrale. Cela garde le telephone leger et assure une qualite de modele homogene.",
+      q: "Le traitement est-il fait sur le téléphone ou sur le serveur ?",
+      a: "Hybride. Le pretraitement audio, l&apos;enregistrement et l&apos;OCR tournent sur le téléphone. La classification SVM et l&apos;analyse Claude fonctionnent sur un serveur FastAPI en Europe centrale. Cela garde le téléphone léger et assure une qualité de modèle homogène.",
     },
     {
-      q: "Est-ce que ca fonctionne hors ligne ?",
-      a: "Partiellement. Le checkup visuel local et la lecture de codes OBD2 basique fonctionnent sans reseau. Le scan sonore complet et l&apos;analyse Claude necessitent une connexion pour envoyer les donnees au backend. Une version offline complete fait partie des ameliorations prevues une fois le modele SVM optimise pour CoreML et TensorFlow Lite.",
+      q: "Est-ce que ça fonctionne hors ligne ?",
+      a: "Partiellement. Le checkup visuel local et la lecture de codes OBD2 basique fonctionnent sans réseau. Le scan sonore complet et l&apos;analyse Claude nécessitent une connexion pour envoyer les données au backend. Une version offline complete fait partie des améliorations prévues une fois le modèle SVM optimise pour CoreML et TensorFlow Lite.",
     },
     {
-      q: "Quelle est la difference avec une dashcam ou une OBD2 sur tableau de bord ?",
-      a: "Ces outils capturent des donnees mais ne les comprennent pas. Une dashcam enregistre une image, elle ne vous dit pas si la courroie qui passe a l&apos;ecran est usee. Une OBD2 sur tableau de bord affiche des chiffres, elle ne vous dit pas qu&apos;ils sont anormaux pour votre vehicule. L&apos;intelligence vient du couple capteur plus IA, pas du capteur seul.",
+      q: "Quelle est la différence avec une dashcam ou une OBD2 sur tableau de bord ?",
+      a: "Ces outils capturent des données mais ne les comprennent pas. Une dashcam enregistre une image, elle ne vous dit pas si la courroie qui passe à l&apos;écran est usée. Une OBD2 sur tableau de bord affiche des chiffres, elle ne vous dit pas qu&apos;ils sont anormaux pour votre véhicule. L&apos;intelligence vient du couple capteur plus IA, pas du capteur seul.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleDiagnosticFuturPoche() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Le futur du diagnostic automobile est deja dans votre poche"
+        title="Le futur du diagnostic automobile est déjà dans votre poche"
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={9}
@@ -39,39 +39,39 @@ export function ArticleDiagnosticFuturPoche() {
       >
         <p>
           Il y a dix ans, diagnostiquer une voiture demandait un valise
-          professionnelle a 3000 euros et une formation specifique. Il y a
-          cinq ans, un dongle ELM327 a 20 euros et une application ont
-          commence a democratiser la lecture de codes. En 2026, on assiste a
-          un bond technologique different : votre telephone lui-meme, sans
+          professionnelle à 3000 euros et une formation spécifique. Il y a
+          cinq ans, un dongle ELM327 à 20 euros et une application ont
+          commence à démocratiser la lecture de codes. En 2026, on assiste à
+          un bond technologique différent : votre téléphone lui-même, sans
           aucun accessoire, devient un outil de diagnostic complet. Pas parce
           que le hardware a change, mais parce que les logiciels ont enfin
-          rattrape le materiel qui dormait dans votre poche depuis des
-          annees.
+          rattrape le matériel qui dormait dans votre poche depuis des
+          années.
         </p>
 
         <h2>Six capteurs qui attendaient un cerveau</h2>
         <p>
-          Votre smartphone embarque deja tout ce qu&apos;il faut pour
-          interroger une voiture. Un microphone lineaire jusqu&apos;a 22 kHz
-          capable d&apos;enregistrer des frequences que votre oreille ne
-          traite plus. Un capteur photo de haute resolution capable
-          d&apos;analyser la couleur d&apos;un fluide ou la geometrie
-          d&apos;un pneu. Un accelerometre trois axes qui echantillonne a 200
+          Votre smartphone embarque déjà tout ce qu&apos;il faut pour
+          interroger une voiture. Un microphone linéaire jusqu&apos;à 22 kHz
+          capable d&apos;enregistrer des fréquences que votre oreille ne
+          traite plus. Un capteur photo de haute résolution capable
+          d&apos;analyser la couleur d&apos;un fluide ou la géométrie
+          d&apos;un pneu. Un accelerometre trois axes qui échantillonne à 200
           Hz et mesure les rebonds de suspension. Un GPS qui donne la vitesse
-          reelle avec une precision sub-metrique. Un gyroscope qui enregistre
-          les rotations. Et bien sur le processeur et la connectivite pour
-          envoyer tout ca a un serveur d&apos;analyse.
+          réelle avec une précision sub-métrique. Un gyroscope qui enregistre
+          les rotations. Et bien sur le processeur et la connectivité pour
+          envoyer tout ça a un serveur d&apos;analyse.
         </p>
         <p>
-          Ces capteurs ont toujours ete la. Ce qui manquait, c&apos;etait les
+          Ces capteurs ont toujours été la. Ce qui manquait, c&apos;était les
           algorithmes capables de les faire parler. Un microphone sans SVM,
           c&apos;est juste un micro. Un capteur photo sans Vision AI,
-          c&apos;est juste un appareil photo. L&apos;annee 2025 a vu la
-          maturation des modeles legers capables de tourner a la fois en
-          local et sur serveur a cout maitrisable. Nous en profitons.
+          c&apos;est juste un appareil photo. L&apos;année 2025 a vu la
+          maturation des modèles légers capables de tourner à la fois en
+          local et sur serveur a coût maîtrisable. Nous en profitons.
         </p>
 
-        <h2>Le scan sonore : 56 caracteristiques a chaque seconde</h2>
+        <h2>Le scan sonore : 56 caractéristiques à chaque seconde</h2>
         <p>
           Quand vous enregistrez quelques secondes de bruit moteur, le
           pipeline audio extrait 40 coefficients MFCC et 16 caracteristiques
@@ -94,11 +94,11 @@ export function ArticleDiagnosticFuturPoche() {
           qu&apos;il n&apos;y parait. La couleur du liquide (verte, rose,
           orange, rouge, brune, transparente) identifie la nature de la
           fuite. La taille de la tache donne la vitesse de perte. Une photo
-          sous la jante, a travers les rayons, mesure l&apos;epaisseur de la
-          plaquette de frein a quelques millimetres pres. Une photo du bas
-          de caisse detecte la corrosion avant qu&apos;elle ne devienne
+          sous la jante, à travers les rayons, mesure l&apos;épaisseur de la
+          plaquette de frein a quelques millimetres près. Une photo du bas
+          de caisse détecte la corrosion avant qu&apos;elle ne devienne
           structurelle. Chaque checkup visuel prend moins de deux minutes et
-          genere un rapport consolide.
+          génère un rapport consolide.
         </p>
 
         <h2>L&apos;OBD2 devient une couche parmi d&apos;autres</h2>
@@ -115,21 +115,21 @@ export function ArticleDiagnosticFuturPoche() {
           .
         </p>
 
-        <h2>Drive Test, Virtual Dyno, et au-dela</h2>
+        <h2>Drive Test, Virtual Dyno, et au-delà</h2>
         <p>
-          Le meme smartphone permet des analyses qui demandaient autrefois
-          des bancs specialises. Un Virtual Dyno calcule la puissance reelle
-          a partir de l&apos;acceleration, du poids et de la resistance
-          aerodynamique, en prenant comme reference les capteurs GPS et
+          Le même smartphone permet des analyses qui demandaient autrefois
+          des bancs spécialisés. Un Virtual Dyno calcule la puissance réelle
+          à partir de l&apos;accélération, du poids et de la résistance
+          aérodynamique, en prenant comme référence les capteurs GPS et
           accelerometre. L&apos;analyse des amortisseurs se fait en roulant
           sur un dos d&apos;ane a vitesse constante : le rebond mesure par
           l&apos;accelerometre donne le coefficient d&apos;amortissement
-          zeta. Le patinage d&apos;embrayage se detecte par correlation entre
-          la vitesse GPS reelle et le regime moteur OBD2. Tout ca tient dans
+          zeta. Le patinage d&apos;embrayage se détecté par corrélation entre
+          la vitesse GPS réelle et le régime moteur OBD2. Tout ça tient dans
           l&apos;application.
         </p>
 
-        <h2>Ce que ca change concretement</h2>
+        <h2>Ce que ça change concrètement</h2>
         <p>
           Un proprietaire qui entend un bruit suspect n&apos;a plus besoin
           d&apos;aller au garage pour un diagnostic payant. Il lance un scan,
@@ -145,13 +145,13 @@ export function ArticleDiagnosticFuturPoche() {
           pour la methode complete.
         </p>
 
-        <h2>Un tournant plutot qu&apos;une mode</h2>
+        <h2>Un tournant plutôt qu&apos;une mode</h2>
         <p>
           Ce n&apos;est pas un gadget de plus sur l&apos;App Store. C&apos;est
           un changement de paradigme qui mettra probablement cinq a dix ans
-          a remplacer completement les outils traditionnels dans la tete du
+          à remplacer complètement les outils traditionnels dans la tête du
           grand public. Mais pour les gens qui veulent comprendre leur
-          voiture aujourd&apos;hui, le futur est deja dispo. Il suffit
+          voiture aujourd&apos;hui, le futur est déjà dispo. Il suffit
           d&apos;ouvrir l&apos;application et de laisser parler les capteurs
           qui dorment dans votre poche depuis cinq ans.
         </p>

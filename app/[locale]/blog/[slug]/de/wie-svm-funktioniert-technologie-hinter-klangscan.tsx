@@ -6,19 +6,19 @@ export function ArticleDEWieSVMFunktioniert() {
   const faq: FaqItem[] = [
     {
       q: "Was ist ein SVM in einfachen Worten?",
-      a: "Ein SVM (Support Vector Machine) ist ein Klassifikationsalgorithmus, der optimale Grenzen zwischen mehreren Kategorien in einem hochdimensionalen Raum zieht. Stellen Sie sich 3963 Punkte in einem 56-dimensionalen Raum vor: Das SVM findet die Flaechen, die die 11 Pannengruppen am besten trennen. Ein neuer Klang wird klassifiziert, indem man schaut, auf welcher Seite der Flaechen er liegt.",
+      a: "Ein SVM (Support Vector Machine) ist ein Klassifikationsalgorithmus, der optimale Grenzen zwischen mehreren Kategorien in einem hochdimensionalen Raum zieht. Stellen Sie sich 3963 Punkte in einem 56-dimensionalen Raum vor: Das SVM findet die Flächen, die die 11 Pannengruppen am besten trennen. Ein neuer Klang wird klassifiziert, indem man schaut, auf welcher Seite der Flächen er liegt.",
     },
     {
       q: "Warum genau 56 Merkmale?",
-      a: "Weil das die Zahl ist, die den besten Kompromiss zwischen Praezision und Geschwindigkeit fuer unsere Pipeline liefert. 40 MFCC-Koeffizienten decken das perzeptuelle Timbre ab, 5 spektrale Merkmale fuegen allgemeinere Informationen hinzu (Zentroid, Bandbreite, Rolloff, Fluss, Kontrast), einige zeitliche Metriken vervollstaendigen das Ganze. Darueber hinaus stagniert die Praezision, aber die Rechenzeit steigt.",
+      a: "Weil das die Zahl ist, die den besten Kompromiss zwischen Präzision und Geschwindigkeit für unsere Pipeline liefert. 40 MFCC-Koeffizienten decken das perzeptuelle Timbre ab, 5 spektrale Merkmale fügen allgemeinere Informationen hinzu (Zentroid, Bandbreite, Rolloff, Fluss, Kontrast), einige zeitliche Metriken vervollständigen das Ganze. Darüber hinaus stagniert die Präzision, aber die Rechenzeit steigt.",
     },
     {
       q: "Warum RBF-Kernel und kein linearer?",
-      a: "Weil die Pannenklassen im 56-dimensionalen Raum nicht durch Geraden trennbar sind. Der RBF-Kernel (Radial Basis Function) projiziert die Daten implizit in einen unendlich-dimensionalen Raum, wo die Grenzen linear werden. Mathematisch elegant und konkret effektiv: Die Praezision steigt von 78&nbsp;% mit linearem Kernel auf 91.3&nbsp;% mit RBF.",
+      a: "Weil die Pannenklassen im 56-dimensionalen Raum nicht durch Geraden trennbar sind. Der RBF-Kernel (Radial Basis Function) projiziert die Daten implizit in einen unendlich-dimensionalen Raum, wo die Grenzen linear werden. Mathematisch elegant und konkret effektiv: Die Präzision steigt von 78&nbsp;% mit linearem Kernel auf 91.3&nbsp;% mit RBF.",
     },
     {
       q: "Wie gross ist das finale Modell?",
-      a: "Etwa 12&nbsp;MB fuer die serialisierte .pkl-Datei. Das ist klein im Vergleich zu einem tiefen neuronalen Netz (oft mehrere hundert MB). Diese Leichtigkeit ist ein konkreter Vorteil: Das Modell laedt in weniger als einer Sekunde, eine Vorhersage dauert etwa 30&nbsp;ms auf einem Standardserver.",
+      a: "Etwa 12&nbsp;MB für die serialisierte .pkl-Datei. Das ist klein im Vergleich zu einem tiefen neuronalen Netz (oft mehrere hundert MB). Diese Leichtigkeit ist ein konkreter Vorteil: Das Modell lädt in weniger als einer Sekunde, eine Vorhersage dauert etwa 30&nbsp;ms auf einem Standardserver.",
     },
     {
       q: "Wie wird die Balance zwischen den 11 Klassen verwaltet?",
@@ -40,43 +40,43 @@ export function ArticleDEWieSVMFunktioniert() {
         <p>
           Wenn Sie neugierig sind, was wirklich passiert, wenn Sie auf
           den &laquo;Scan starten&raquo;-Knopf der AutoDiag-EU-App
-          druecken, ist das Folgende fuer Sie. Keine Marketing-Allgemeinheiten:
-          eine echte Pipeline-Tour, Schicht fuer Schicht, mit den
-          technischen Entscheidungen und den Gruenden dahinter. Das System
-          laeuft auf einem Python-Backend mit scikit-learn und verarbeitet
+          drücken, ist das Folgende für Sie. Keine Marketing-Allgemeinheiten:
+          eine echte Pipeline-Tour, Schicht für Schicht, mit den
+          technischen Entscheidungen und den Gründen dahinter. Das System
+          läuft auf einem Python-Backend mit scikit-learn und verarbeitet
           jede Aufnahme in sieben Schritten, sieben Schichten, die eine
           Rohaudiodatei in eine klare Diagnose und einen Konfidenzwert
           verwandeln.
         </p>
 
-        <h2>Schicht 1: Qualitaetskontrolle</h2>
+        <h2>Schicht 1: Qualitätskontrolle</h2>
         <p>
-          Vor jeder Analyse pruefen wir, ob die Aufnahme auswertbar ist.
-          Lautstaerke zu niedrig? Ablehnung. Saettigung erkannt?
+          Vor jeder Analyse prüfen wir, ob die Aufnahme auswertbar ist.
+          Lautstärke zu niedrig? Ablehnung. Sättigung erkannt?
           Ablehnung. Dauer zu kurz (unter 3&nbsp;Sekunden)? Ablehnung.
-          Hintergrundgeraeusch ueberdeckt Motorsignal? Warnung an den
-          Nutzer. Diese mit librosa implementierte Qualitaetspruefung
+          Hintergrundgeraeusch überdeckt Motorsignal? Warnung an den
+          Nutzer. Diese mit librosa implementierte Qualitätsprüfung
           verhindert, dass fantasievolle Ergebnisse aus schlechten
           Aufnahmen entstehen. Eine Investition, die die effektive
-          Zuverlaessigkeit in realen Bedingungen erhoeht.
+          Zuverlässigkeit in realen Bedingungen erhöht.
         </p>
 
-        <h2>Schicht 2: Entstoerung</h2>
+        <h2>Schicht 2: Entstörung</h2>
         <p>
-          Auch mit guter Aufnahme gibt es immer Stoergeraeusche: Wind,
+          Auch mit guter Aufnahme gibt es immer Störgeräusche: Wind,
           Verkehr, Heizung, Stimmen. Schicht 2 wendet einen Wiener-Filter
           via die noisereduce-Bibliothek an, um das Hintergrundgeraeusch
-          zu schaetzen und zu entfernen, ohne das Nutzsignal zu
-          beschaedigen. Der Filter arbeitet auf spektraler Schaetzung: Er
-          identifiziert die von stationaerem Rauschen dominierten
-          Frequenzbaender und reduziert dort die Amplitude, waehrend er
-          die Transienten erhaelt, die die interessante Information sind.
+          zu schätzen und zu entfernen, ohne das Nutzsignal zu
+          beschädigen. Der Filter arbeitet auf spektraler Schätzung: Er
+          identifiziert die von stationärem Rauschen dominierten
+          Frequenzbaender und reduziert dort die Amplitude, während er
+          die Transienten erhält, die die interessante Information sind.
         </p>
 
         <h2>Schicht 3: Extraktion der 56 Merkmale</h2>
         <p>
-          Hier wird aus Audio Mathematik. Das Signal wird in ueberlappende
-          25-ms-Fenster geschnitten, jedes Fenster durchlaeuft eine
+          Hier wird aus Audio Mathematik. Das Signal wird in überlappende
+          25-ms-Fenster geschnitten, jedes Fenster durchläuft eine
           Fourier-Transformation, dann eine Projektion auf die Mel-Skala,
           die der menschlichen Timbrewahrnehmung entspricht, dann eine
           diskrete Kosinustransformation, die die 40 MFCC-Koeffizienten
@@ -88,14 +88,14 @@ export function ArticleDEWieSVMFunktioniert() {
 
         <h2>Schicht 4: Klassifikation durch SVM</h2>
         <p>
-          Der 56-Werte-Vektor wird an den SVM-Klassifizierer uebergeben.
+          Der 56-Werte-Vektor wird an den SVM-Klassifizierer übergeben.
           Das Modell wurde auf 3963 etikettierten Aufnahmen trainiert,
           mit etwa 80&nbsp;% Training und 20&nbsp;% Test. Der RBF-Kernel
           projiziert die Daten in einen unendlich-dimensionalen Raum, wo
           die Klassengrenzen linear werden. Die Hyperparameter C
           (Regularisierung) und gamma (Kernelbreite) wurden per Gridsearch
           mit 5-fach Kreuzvalidierung optimiert. Endergebnis: 91.3&nbsp;%
-          Praezision auf dem unabhaengigen Testset.
+          Präzision auf dem unabhängigen Testset.
         </p>
 
         <h2>Schicht 5: OBD2-Fusion</h2>
@@ -105,23 +105,23 @@ export function ArticleDEWieSVMFunktioniert() {
           Temperatur, Sondenspannungen). Diese Infos werden mit der
           Audio-Vorhersage per Expertenregeln gekreuzt: Ein Code{" "}
           <Link href="/de/codes/p0300">P0300</Link>{" "}
-          verstaerkt eine Misfire-Vorhersage, ein{" "}
+          verstärkt eine Misfire-Vorhersage, ein{" "}
           <Link href="/de/codes/p0420">P0420</Link>{" "}
-          verstaerkt exhaust leak, ein{" "}
+          verstärkt exhaust leak, ein{" "}
           <Link href="/de/codes/p0325">P0325</Link>{" "}
-          verstaerkt knock usw. Die Fusion kann die finale Konfidenz um
-          mehrere Punkte erhoehen, wenn beide Quellen uebereinstimmen,
+          verstärkt knock usw. Die Fusion kann die finale Konfidenz um
+          mehrere Punkte erhöhen, wenn beide Quellen übereinstimmen,
           oder senken, wenn sie divergieren.
         </p>
 
         <h2>Schicht 6: Interpretation durch Claude API</h2>
         <p>
-          Die Rohausgabe des SVM ist nuetzlich fuer einen Mechaniker,
-          aber schwer lesbar fuer einen Fahrer. Schicht 6 nutzt die
+          Die Rohausgabe des SVM ist nützlich für einen Mechaniker,
+          aber schwer lesbar für einen Fahrer. Schicht 6 nutzt die
           Claude API, um die Vorhersage in eine klare Nachricht zu
           verwandeln: Pannenerklaerung, wahrscheinliche Ursachen, Schwere,
-          ungefaehre Kosten, sofortige Massnahmen. Wichtig: Claude
-          erhaelt nie das Rohaudio. Es erhaelt nur die vorhergesagte
+          ungefähre Kosten, sofortige Massnahmen. Wichtig: Claude
+          erhält nie das Rohaudio. Es erhält nur die vorhergesagte
           Klasse, die Konfidenz und den OBD2-Kontext. Der
           Konfidenzprozentsatz kommt immer vom SVM, nie von Claude. Das
           ist eine absolute Pipelineregel.
@@ -131,29 +131,29 @@ export function ArticleDEWieSVMFunktioniert() {
         <p>
           Die letzte Schicht, auf der Frontend-Seite, wendet die
           Konfidenzschwellen an, um Farbe und Ton der Nachricht zu
-          bestimmen. Mindestens 80&nbsp;% Konfidenz: gruen, zuverlaessige
+          bestimmen. Mindestens 80&nbsp;% Konfidenz: grün, zuverlässige
           Diagnose, Aktion empfohlen. Zwischen 60 und 79&nbsp;%: orange,
           zu beobachten, zweiter Scan empfohlen. Zwischen 30 und 59&nbsp;%:
           hellgelb, indikatives Ergebnis. Unter 30&nbsp;%: grau, nicht
-          schluessig, Sie koennen den Scan unter besseren Bedingungen
+          schlüssig, Sie können den Scan unter besseren Bedingungen
           wiederholen. Diese Schwellen wurden auf realen Daten kalibriert.
         </p>
 
         <h2>Warum diese Architekturwahl</h2>
         <p>
-          Wir haetten auf ein tiefes CNN setzen koennen, seit zehn Jahren
-          Mode. Haben wir nicht gemacht aus drei Gruenden: Groesse unseres
-          Datensatzes (3963 ist komfortabel fuer SVM, knapp fuer CNN),
-          Latenzbeschraenkung (30&nbsp;ms fuer SVM, mehrere hundert ms
-          fuer klassisches CNN), und Interpretierbarkeit (man kann mit
-          SVM zu den einflussreichen Frequenzen zurueckgehen, mit tiefem
+          Wir hätten auf ein tiefes CNN setzen können, seit zehn Jahren
+          Mode. Haben wir nicht gemacht aus drei Gründen: Groesse unseres
+          Datensatzes (3963 ist komfortabel für SVM, knapp für CNN),
+          Latenzbeschraenkung (30&nbsp;ms für SVM, mehrere hundert ms
+          für klassisches CNN), und Interpretierbarkeit (man kann mit
+          SVM zu den einflussreichen Frequenzen zurückgehen, mit tiefem
           Netz schwieriger). SVM ist eine pragmatische Wahl, keine
-          Beschraenkung. Wenn unser Datensatz 15&nbsp;000 Samples
+          Beschränkung. Wenn unser Datensatz 15&nbsp;000 Samples
           erreicht, werden wir wahrscheinlich auf ein Hybrid CNN&nbsp;+
           SVM umsteigen, aber die 7-Schichten-Architektur bleibt. Zum
           Weiterlesen:{" "}
           <Link href="/de/blog/unhoerbare-geraeusche-ki-erkennt-was-ohr-nicht-hoert">
-            die unhoerbaren Klaenge, die die KI erfasst
+            die unhörbaren Klänge, die die KI erfasst
           </Link>{" "}
           und die{" "}
           <Link href="/de/blog/11-motorpannen-erkennbar-durch-klanganalyse">

@@ -6,23 +6,23 @@ export function ArticleDEBremsenquietschen() {
   const faq: FaqItem[] = [
     {
       q: "Ist ein Bremsenquietschen immer ein Verschleisszeichen?",
-      a: "Nein. Ein Quietschen, das nur in den ersten Morgenkilometern auftritt, ist oft oberflaechliche Korrosion der Scheiben, die nach wenigen Bremsungen verschwindet. Ein dauerhaftes Quietschen oder eines, das bei Druck schlimmer wird, zeigt dagegen fast immer echten Verschleiss an.",
+      a: "Nein. Ein Quietschen, das nur in den ersten Morgenkilometern auftritt, ist oft oberflächliche Korrosion der Scheiben, die nach wenigen Bremsungen verschwindet. Ein dauerhaftes Quietschen oder eines, das bei Druck schlimmer wird, zeigt dagegen fast immer echten Verschleiss an.",
     },
     {
       q: "Wie lange reicht die Lebensdauer noch, wenn das Quietschen beginnt?",
-      a: "Kommt auf die Verschleissanzeige an. Mit einem metallischen Warnplaettchen haben Sie noch zwischen 500 und 2000&nbsp;km. Kommt das Quietschen von verglasten Belaegen oder einem klemmenden Sattel, ist es dringender.",
+      a: "Kommt auf die Verschleissanzeige an. Mit einem metallischen Warnplaettchen haben Sie noch zwischen 500 und 2000&nbsp;km. Kommt das Quietschen von verglasten Belägen oder einem klemmenden Sattel, ist es dringender.",
     },
     {
       q: "Erkennt der Klang-Scan ein Bremsproblem im Stand?",
-      a: "Teilweise. Einige Signaturen (klemmender Sattel, korrodierter Backplate) sind im Leerlauf hoerbar. Fuer eine verlaessliche Analyse muss man unter realen Bedingungen aufnehmen: drei bis vier sanfte Bremsungen zwischen 50 und 80&nbsp;km/h liefern das beste Ergebnis.",
+      a: "Teilweise. Einige Signaturen (klemmender Sattel, korrodierter Backplate) sind im Leerlauf hörbar. Für eine verlässliche Analyse muss man unter realen Bedingungen aufnehmen: drei bis vier sanfte Bremsungen zwischen 50 und 80&nbsp;km/h liefern das beste Ergebnis.",
     },
     {
       q: "Warum quietschen meine Bremsen nur im Rueckwaertsgang?",
-      a: "Typisch fuer einen dezentrierten Belag in seinem Sattel oder eine asymmetrische Rillung der Scheibe. Meist harmlos, aber zu pruefen, weil es auch eine festsitzende Fuehrungsstange ankuendigen kann.",
+      a: "Typisch für einen dezentrierten Belag in seinem Sattel oder eine asymmetrische Rillung der Scheibe. Meist harmlos, aber zu prüfen, weil es auch eine festsitzende Fuehrungsstange ankündigen kann.",
     },
     {
-      q: "Kann ich mit quietschenden Bremsen zum TUeV?",
-      a: "Ja, das Quietschen allein ist kein Ausschlussgrund. Aber der Verschleiss, den es signalisiert, kann zu einem Effizienzmangel am Bremspruefstand fuehren &mdash; und das ist ein sofortiger Durchfall.",
+      q: "Kann ich mit quietschenden Bremsen zum TÜV?",
+      a: "Ja, das Quietschen allein ist kein Ausschlussgrund. Aber der Verschleiss, den es signalisiert, kann zu einem Effizienzmangel am Bremspruefstand führen &mdash; und das ist ein sofortiger Durchfall.",
     },
   ];
 
@@ -38,12 +38,12 @@ export function ArticleDEBremsenquietschen() {
         category="Sicherheit"
       >
         <p>
-          Bremsenquietschen gehoert zu den am haeufigsten fehlinterpretierten
-          Geraeuschen. Manche leben monatelang damit in der Annahme, es sei
-          &laquo;normal bei Kaelte&raquo;, andere geraten beim ersten
+          Bremsenquietschen gehört zu den am häufigsten fehlinterpretierten
+          Geräuschen. Manche leben monatelang damit in der Annahme, es sei
+          &laquo;normal bei Kälte&raquo;, andere geraten beim ersten
           Quietschen in Panik und wechseln die kompletten Scheiben, obwohl
-          ein Wischer gereicht haette. Die Wahrheit ist differenzierter, und
-          der Klang-Scan enthuellt sie objektiv.
+          ein Wischer gereicht hätte. Die Wahrheit ist differenzierter, und
+          der Klang-Scan enthüllt sie objektiv.
         </p>
 
         <h2>Die Physik des Quietschens</h2>
@@ -51,25 +51,25 @@ export function ArticleDEBremsenquietschen() {
           Ein beginnendes Bremsenquietschen entsteht fast immer durch eine
           Resonanz zwischen Belag und Scheibe. Die Reibung erzeugt eine
           Hochfrequenzschwingung, typischerweise zwischen 4 und 12&nbsp;kHz,
-          die sich im Metallteil ausbreitet. Bei neuen Belaegen daempft das
+          die sich im Metallteil ausbreitet. Bei neuen Belägen dämpft das
           organische oder keramische Material diese Schwingung. Bei
-          Verschleiss rueckt der Metalltraeger naeher an die Scheibe, und
-          die Daempfung bricht zusammen. Das Quietschen erscheint.
+          Verschleiss rückt der Metalltraeger näher an die Scheibe, und
+          die Dämpfung bricht zusammen. Das Quietschen erscheint.
         </p>
 
         <h2>Die vier Hauptursachen</h2>
         <p>
           Erstens der mechanische Verschleissanzeiger: ein Metallplaettchen,
-          das die Scheibe absichtlich beruehrt, um Sie zu warnen. Das ist
+          das die Scheibe absichtlich berührt, um Sie zu warnen. Das ist
           das &laquo;freundlichste&raquo; Quietschen, denn es bedeutet, der
           Ingenieur hat vorgesorgt. Sie haben Zeit, zur Werkstatt zu
           fahren, ohne Panik.
         </p>
         <p>
-          Zweitens die Verglasung. Die Belaege ueberhitzen (Passabfahrt,
-          starker Verkehr), eine duenne Harzschicht verglast und der
-          Reibungskoeffizient faellt. Das Quietschen wird konstant, sogar
-          bei leichtem Druck. In diesem Stadium muessen Belaege UND
+          Zweitens die Verglasung. Die Beläge überhitzen (Passabfahrt,
+          starker Verkehr), eine dünne Harzschicht verglast und der
+          Reibungskoeffizient fällt. Das Quietschen wird konstant, sogar
+          bei leichtem Druck. In diesem Stadium müssen Beläge UND
           Scheiben geplant werden.
         </p>
         <p>
@@ -80,26 +80,26 @@ export function ArticleDEBremsenquietschen() {
           zwanzig Minuten.
         </p>
         <p>
-          Viertens der klemmende Sattel. Eine festgegangene Fuehrung
+          Viertens der klemmende Sattel. Eine festgegangene Führung
           belastet nur einen Belag, der schief abnutzt, die Scheibe wird
           asymmetrisch heiss, und das Quietschen kommt mit einem Ziehen
           des Fahrzeugs beim Bremsen. Das ist der teuerste Fall, denn ein
           neuer Sattel kostet eingebaut zwischen 120 und 400&nbsp;EUR.
         </p>
 
-        <h2>Kaskadeneffekt vernachlaessigter Bremsen</h2>
+        <h2>Kaskadeneffekt vernachlässigter Bremsen</h2>
         <p>
           Ein drei Monate ignoriertes Quietschen bedeutet meist verlorene
-          Scheiben. Die 60&nbsp;EUR fuer neue Belaege werden zu
+          Scheiben. Die 60&nbsp;EUR für neue Beläge werden zu
           220&nbsp;EUR mit Scheiben. Schlimmer: Wenn der Sattel
-          ueberhitzt, quillt der Kolben, die Dichtung gibt nach, und die
+          überhitzt, quillt der Kolben, die Dichtung gibt nach, und die
           Reparatur klettert auf 500&nbsp;EUR pro Seite. Ein Jahr
           ignoriertes Quietschen bedeutet manchmal eine Trommel hinten
-          zusaetzlich, 300&nbsp;EUR mehr. Der bekannte Kaskadeneffekt
+          zusätzlich, 300&nbsp;EUR mehr. Der bekannte Kaskadeneffekt
           verwandelt eine 80-EUR-Reparatur in eine 900-EUR-Rechnung.
         </p>
 
-        <h2>Was der SVM hoert, das Sie nicht mehr wahrnehmen</h2>
+        <h2>Was der SVM hört, das Sie nicht mehr wahrnehmen</h2>
         <p>
           Unser Innenraum-SVM ist auf 7 Klangklassen trainiert, mit 138
           in Echtzeit extrahierten Merkmalen. Er erreicht 75,05&nbsp;%
@@ -107,37 +107,37 @@ export function ArticleDEBremsenquietschen() {
           Diagnosen auf Anhieb korrekt. Besser noch: Er vergleicht Ihren
           heutigen Scan mit denen der Vormonate. Wenn die
           Bremsen-Konfidenz von 15&nbsp;% im Januar auf 55&nbsp;% im
-          Maerz steigt, ist das ein objektives Verschlechterungssignal,
-          egal ob Ihr Ohr sich an den Klang gewoehnt hat.
+          März steigt, ist das ein objektives Verschlechterungssignal,
+          egal ob Ihr Ohr sich an den Klang gewöhnt hat.
         </p>
 
         <h2>Effektives Scan-Protokoll</h2>
         <p>
-          Fuer eine zuverlaessige Bremsendiagnose nicht im Leerlauf
+          Für eine zuverlässige Bremsendiagnose nicht im Leerlauf
           scannen. App starten, auf eine wenig befahrene Strasse fahren,
           drei sanfte Bremsungen zwischen 60 und 30&nbsp;km/h im Abstand
-          von fuenf Sekunden machen, dann eine staerkere Bremsung. Die
+          von fünf Sekunden machen, dann eine stärkere Bremsung. Die
           Aufnahme erfasst die Signatur unter realen Bedingungen, mit
-          der mechanischen Vibration, aber ohne die Stoergeraeusche des
+          der mechanischen Vibration, aber ohne die Störgeräusche des
           Leerlaufs.
         </p>
 
         <h2>Weiterfuehrendes</h2>
         <p>
-          Dieser Artikel gehoert zu unserer Serie ueber Innenraumgeraeusche.
+          Dieser Artikel gehört zu unserer Serie über Innenraumgeraeusche.
           Lesen Sie auch die{" "}
           <Link href="/de/blog/7-bruits-habitacle-jamais-ignorer">
-            7 Geraeusche, die man nie ignorieren darf
+            7 Geräusche, die man nie ignorieren darf
           </Link>
           {" "}und die{" "}
           <Link href="/de/blog/controle-preventif-son-eviter-facture-cascade">
-            praeventive Scan-Methode vor dem TUeV
+            präventive Scan-Methode vor dem TÜV
           </Link>
           . Motorseitig: Wenn ein Code{" "}
           <Link href="/de/codes/p0171">P0171</Link>{" "}
-          gleichzeitig mit dem Quietschen erscheint, pruefen Sie den
+          gleichzeitig mit dem Quietschen erscheint, prüfen Sie den
           Bremskraftverstaerker &mdash; ein Unterdruckproblem kann den
-          Druck verfaelschen und eine Seite vorzeitig abnutzen.
+          Druck verfälschen und eine Seite vorzeitig abnutzen.
         </p>
       </ArticleLayoutV2>
     </>

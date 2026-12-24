@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDECheckup5Punkte() {
   const faq: FaqItem[] = [
     {
-      q: "Wie lange dauert die KI-Sichtpruefung in fuenf Punkten?",
-      a: "Fuenf Minuten, wenn Sie dem Protokoll folgen, zehn als Anfaenger. Die App fuehrt Sie Punkt fuer Punkt, erkennt jede Aufnahme und bestaetigt, wenn das Bild auswertbar ist. Das ist weniger Zeit, als eine Tankfuellung braucht.",
+      q: "Wie lange dauert die KI-Sichtpruefung in fünf Punkten?",
+      a: "Fünf Minuten, wenn Sie dem Protokoll folgen, zehn als Anfänger. Die App führt Sie Punkt für Punkt, erkennt jede Aufnahme und bestätigt, wenn das Bild auswertbar ist. Das ist weniger Zeit, als eine Tankfuellung braucht.",
     },
     {
-      q: "Wie oft sollte ich diese Pruefung machen?",
-      a: "Einmal im Monat bei taeglicher Nutzung. Alle zwei Wochen, wenn Sie viel fahren oder das Fahrzeug aelter als zwoelf Jahre ist. Vor einer langen Fahrt ist es die rentabelste Routine ueberhaupt &mdash; fuenf Minuten, um ein Problem zu entdecken, das Sie sonst die Reise kosten koennte.",
+      q: "Wie oft sollte ich diese Prüfung machen?",
+      a: "Einmal im Monat bei täglicher Nutzung. Alle zwei Wochen, wenn Sie viel fahren oder das Fahrzeug älter als zwölf Jahre ist. Vor einer langen Fahrt ist es die rentabelste Routine überhaupt &mdash; fünf Minuten, um ein Problem zu entdecken, das Sie sonst die Reise kosten könnte.",
     },
     {
       q: "Brauche ich spezielles Material?",
-      a: "Nur ein Handy und eine Lampe fuer dunkle Bereiche (die Handylampe reicht). Ein weisses A4-Blatt hilft beim Punkt Leckagen, ist aber nicht Pflicht. Kein Werkzeug, keine Demontage.",
+      a: "Nur ein Handy und eine Lampe für dunkle Bereiche (die Handylampe reicht). Ein weisses A4-Blatt hilft beim Punkt Leckagen, ist aber nicht Pflicht. Kein Werkzeug, keine Demontage.",
     },
     {
       q: "Was macht die App mit meinen Fotos?",
-      a: "Sie werden auf dem Server analysiert, das Ergebnis kommt als Diagnose zurueck, dann werden die Bilder innerhalb von 48&nbsp;Stunden geloescht &mdash; es sei denn, Sie erlauben ihre Aufbewahrung zur Verbesserung des Modells. Sie behalten nur den Bericht, nicht die Fotos.",
+      a: "Sie werden auf dem Server analysiert, das Ergebnis kommt als Diagnose zurück, dann werden die Bilder innerhalb von 48&nbsp;Stunden gelöscht &mdash; es sei denn, Sie erlauben ihre Aufbewahrung zur Verbesserung des Modells. Sie behalten nur den Bericht, nicht die Fotos.",
     },
     {
-      q: "Erkennt die Pruefung alles?",
-      a: "Sie erkennt, was von aussen sichtbar ist. Fuer elektronische Pannen oder interne Motorprobleme braucht es zusaetzlich einen OBD2-Scan oder einen Klang-Scan. Die drei Technologien ergaenzen sich und decken zusammen ueber 90&nbsp;% der haeufigen Pannen ab.",
+      q: "Erkennt die Prüfung alles?",
+      a: "Sie erkennt, was von aussen sichtbar ist. Für elektronische Pannen oder interne Motorprobleme braucht es zusätzlich einen OBD2-Scan oder einen Klang-Scan. Die drei Technologien ergänzen sich und decken zusammen über 90&nbsp;% der häufigen Pannen ab.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleDECheckup5Punkte() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="KI-Sichtpruefung in fuenf Punkten: Ihr Fahrzeug gesund halten"
+        title="KI-Sichtpruefung in fünf Punkten: Ihr Fahrzeug gesund halten"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
@@ -42,9 +42,9 @@ export function ArticleDECheckup5Punkte() {
           wird. Das ist kein Slogan, das ist eine wirtschaftliche Wahrheit:
           Eine vorgezogene Reparatur kostet im Schnitt viermal weniger als
           eine Notreparatur. Das Problem: Die meisten wissen nicht, wohin
-          sie schauen sollen, und wann. Die Sichtpruefung in fuenf Punkten
-          ist die Routine, die wir genau dafuer entworfen haben: fuenf
-          Minuten, fuenf Zonen, ein Handy, und die KI-Vision erledigt die
+          sie schauen sollen, und wann. Die Sichtpruefung in fünf Punkten
+          ist die Routine, die wir genau dafür entworfen haben: fünf
+          Minuten, fünf Zonen, ein Handy, und die KI-Vision erledigt die
           Expertenarbeit.
         </p>
 
@@ -55,11 +55,11 @@ export function ArticleDECheckup5Punkte() {
           Hocke und fotografieren Sie die Zone unter dem Motorblock. Dann
           ein zweites Bild unter dem Getriebe. Die KI sucht drei Dinge:
           einen sichtbaren Fluessigkeitsfleck, einen Unterschied zu
-          vorherigen Aufnahmen, eine ungewoehnliche Farbe. Wenn nichts
+          vorherigen Aufnahmen, eine ungewöhnliche Farbe. Wenn nichts
           auftaucht, geht es in zehn Sekunden zu Punkt 2. Taucht etwas auf,
           erhalten Sie sofort das volle Detail: wahrscheinliche
-          Fluessigkeit, Schweregrad, empfohlene Massnahme. Dieser Schritt
-          ist ausfuehrlich im Artikel{" "}
+          Flüssigkeit, Schweregrad, empfohlene Massnahme. Dieser Schritt
+          ist ausführlich im Artikel{" "}
           <Link href="/de/blog/ki-vision-leckagen-unter-auto-mit-handy-erkennen">
             Leckage-Erkennung mit KI-Vision
           </Link>{" "}
@@ -70,10 +70,10 @@ export function ArticleDECheckup5Punkte() {
         <p>
           Ein Foto pro Reifen, senkrecht zur Lauflaeche. Das Modell misst
           die Restprofiltiefe in den Rillen, erkennt anormale
-          Verschleissmuster (Mitte, Schultern, Raender, Cupping), vergleicht
+          Verschleissmuster (Mitte, Schultern, Ränder, Cupping), vergleicht
           mit dem Verlauf und alarmiert Sie, wenn ein Reifen abweicht.
           Dieser Schritt zahlt sich am schnellsten aus: Ein falsch
-          aufgepumpter Reifen, frueh erkannt, erspart zweihundert Euro
+          aufgepumpter Reifen, früh erkannt, erspart zweihundert Euro
           vorzeitigen Wechsel. Die Methode im Detail im Artikel{" "}
           <Link href="/de/blog/vorzeitiger-reifenverschleiss-ki-sieht-was-sie-nicht-bemerken">
             vorzeitiger Reifenverschleiss
@@ -81,17 +81,17 @@ export function ArticleDECheckup5Punkte() {
           .
         </p>
 
-        <h2>Punkt 3: Die Bremsbelaege durch die Speichen</h2>
+        <h2>Punkt 3: Die Bremsbeläge durch die Speichen</h2>
         <p>
           Drehen Sie das Lenkrad voll ein, um den vorderen rechten Belag
           freizulegen, schieben Sie das Handy zwischen die Speichen, Lampe
           an, Foto. Dann links das Gleiche. Die KI-Vision misst die
           Restdicke des Belages, erkennt Riefen auf der Scheibe (gestreiftes
-          Aussehen), beginnende Verglasung und Hitzemarken (blaeuliche
-          Verfaerbung, die Ueberhitzung verraet). Ein Belag unter 3&nbsp;mm
-          loest eine rote Warnung aus: etwa 2000&nbsp;km Restreichweite. Ein
-          Belag bei 6&nbsp;mm ist gruen. Diese praezise Messung erspart
-          Ueberraschungen auf langer Fahrt. Details im Artikel{" "}
+          Aussehen), beginnende Verglasung und Hitzemarken (bläuliche
+          Verfärbung, die Überhitzung verrät). Ein Belag unter 3&nbsp;mm
+          löst eine rote Warnung aus: etwa 2000&nbsp;km Restreichweite. Ein
+          Belag bei 6&nbsp;mm ist grün. Diese präzise Messung erspart
+          Überraschungen auf langer Fahrt. Details im Artikel{" "}
           <Link href="/de/blog/bremsbelag-bremsscheiben-verschleiss-ki-vision-erkennt">
             Bremsbelag- und Bremsscheibenverschleiss durch KI-Vision
           </Link>
@@ -100,39 +100,39 @@ export function ArticleDECheckup5Punkte() {
 
         <h2>Punkt 4: Unter der Motorhaube</h2>
         <p>
-          Oeffnen Sie die Motorhaube. Vier Fotos: der Oeldeckel mit
+          Öffnen Sie die Motorhaube. Vier Fotos: der Oeldeckel mit
           herausgezogenem Peilstab zur Niveaukontrolle, der
           Kuehlmittelausgleichsbehaelter, der Bremsfluessigkeitsbehaelter
           und eine Gesamtansicht der sichtbaren Riemen. Die KI misst die
-          Fuellstaende ueber die Position der Fluessigkeit in den
-          lichtdurchlaessigen Behaeltern, erkennt beginnende Risse an den
+          Fuellstaende über die Position der Flüssigkeit in den
+          lichtdurchlässigen Behältern, erkennt beginnende Risse an den
           Nebenaggregateriemen, sieht Sickerspuren an einem Schlauch. Ist
-          Ihr Kuehlmittel von sattem Gruen auf Rostbraun gewechselt, ist das
-          die Signatur einer zu beobachtenden Verunreinigung. Ist Ihr Oel
-          auf dem Peilstab truebe, ist der Oelwechsel ueberfaellig. Vier
+          Ihr Kühlmittel von sattem Grün auf Rostbraun gewechselt, ist das
+          die Signatur einer zu beobachtenden Verunreinigung. Ist Ihr Öl
+          auf dem Peilstab trübe, ist der Oelwechsel überfällig. Vier
           Fotos, vier Kontrollen.
         </p>
 
         <h2>Punkt 5: Die Aussenbeleuchtung</h2>
         <p>
           Lassen Sie jemanden nacheinander Abblendlicht, Fernlicht, Blinker
-          und Bremslichter einschalten. Fuer die Bremslichter reicht ein
+          und Bremslichter einschalten. Für die Bremslichter reicht ein
           Fuss auf dem Pedal, wenn Sie alleine sind. Ein Foto von vorne,
-          eines im Dreiviertelprofil, eines von hinten. Die KI zaehlt die
-          aktiven Lichtquellen, erkennt eine durchgebrannte Gluehbirne,
+          eines im Dreiviertelprofil, eines von hinten. Die KI zählt die
+          aktiven Lichtquellen, erkennt eine durchgebrannte Glühbirne,
           signalisiert eine Leistungsasymmetrie (ein Scheinwerfer gelber als
-          der andere&nbsp;= Gluehbirne am Lebensende). Eine defekte
-          Gluehbirne ist ein TUeV-Ausschlusskriterium und das am einfachsten
+          der andere&nbsp;= Glühbirne am Lebensende). Eine defekte
+          Glühbirne ist ein TÜV-Ausschlusskriterium und das am einfachsten
           zu behebende Problem vor dem Pruefungstag.
         </p>
 
         <h2>Der synthetische Bericht</h2>
         <p>
-          Am Ende der fuenf Punkte erstellt die App einen einzigen Bericht
-          mit Farbcode: gruen, wenn alles gut ist, orange, wenn ein Punkt
+          Am Ende der fünf Punkte erstellt die App einen einzigen Bericht
+          mit Farbcode: grün, wenn alles gut ist, orange, wenn ein Punkt
           Beobachtung erfordert, rot, wenn ein Punkt Handeln verlangt.
           Dieser Bericht wird im Verlauf Ihres Fahrzeugs archiviert. Monat
-          fuer Monat sehen Sie die Kurven: Profiltiefe, die sinkt,
+          für Monat sehen Sie die Kurven: Profiltiefe, die sinkt,
           Belagstaerke, die abnimmt, Fuellstaende, die schwanken. An dem
           Tag, an dem eine Kurve ins Anormale kippt, werden Sie gewarnt,
           bevor Sie selbst etwas bemerken.
@@ -141,19 +141,19 @@ export function ArticleDECheckup5Punkte() {
         <h2>Die Kombination, die 90&nbsp;% abdeckt</h2>
         <p>
           Die Sichtpruefung ist kein Einzelwerkzeug. Sie ist Teil einer
-          Dreifaltigkeit: KI-Vision fuer aussen, Klang-Scan fuer die
-          Geraeusche (siehe{" "}
+          Dreifaltigkeit: KI-Vision für aussen, Klang-Scan für die
+          Geräusche (siehe{" "}
           
           11 Pannen, die am Klang erkennbar sind
           
-          ), OBD2-Scan fuer die Elektronik (siehe{" "}
+          ), OBD2-Scan für die Elektronik (siehe{" "}
           <Link href="/de/codes/p0171">
             Code P0171 und Mager-Gemisch-Codes
           </Link>
-          ). Zusammen decken die drei ueber 90&nbsp;% der haeufigen Pannen
-          europaeischer Fahrzeuge in ihrer Fruehphase ab, wo die Reparatur
-          bezahlbar bleibt. Fuenf Minuten pro Monat fuer den visuellen Teil,
-          drei Minuten fuer den sonoren, zwei Minuten fuer den
+          ). Zusammen decken die drei über 90&nbsp;% der häufigen Pannen
+          europäischer Fahrzeuge in ihrer Fruehphase ab, wo die Reparatur
+          bezahlbar bleibt. Fünf Minuten pro Monat für den visuellen Teil,
+          drei Minuten für den sonoren, zwei Minuten für den
           elektronischen. Zehn monatliche Minuten, die nach unseren
           Felddaten im Schnitt 800&nbsp;EUR pro Jahr sparen.
         </p>

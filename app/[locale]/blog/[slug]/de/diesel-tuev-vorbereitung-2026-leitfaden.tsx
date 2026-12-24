@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEDieselTUVVorbereitung2026() {
   const faq: FaqItem[] = [
     {
-      q: "Was aendert sich beim Diesel-TUeV 2026?",
-      a: "Die Opazimetergrenzen bleiben streng: 1,5&nbsp;m-1 fuer Diesel nach 2008 und 2,5&nbsp;m-1 fuer aeltere. Die Sichtpruefung des DPF ist Pflicht: fehlender oder herausgeschnittener DPF bedeutet automatische Nachpruefung. AdBlue wird bei Euro&nbsp;6 kontrolliert, jeder SCR-Ausfall wird sanktioniert. 2026 gewinnen die verschaerften Kontrollen an Abgassystemen nochmals an Bedeutung.",
+      q: "Was ändert sich beim Diesel-TÜV 2026?",
+      a: "Die Opazimetergrenzen bleiben streng: 1,5&nbsp;m-1 für Diesel nach 2008 und 2,5&nbsp;m-1 für ältere. Die Sichtpruefung des DPF ist Pflicht: fehlender oder herausgeschnittener DPF bedeutet automatische Nachprüfung. AdBlue wird bei Euro&nbsp;6 kontrolliert, jeder SCR-Ausfall wird sanktioniert. 2026 gewinnen die verschärften Kontrollen an Abgassystemen nochmals an Bedeutung.",
     },
     {
-      q: "Wie vermeide ich eine Nachpruefung wegen Opazitaet?",
-      a: "Fuehren Sie zwei Wochen vorher mehrere forcierte Regenerationen durch: fahren Sie zweimal 30&nbsp;Minuten auf der Autobahn bei mindestens 3000&nbsp;U/min. Nutzen Sie einen Katalysator-Additiv, wenn Sie hauptsaechlich Stadt fahren. Pruefen Sie, ob das AGR-Ventil nicht blockiert ist. Pruefen Sie Ansaugleckagen, die das Gemisch verfaelschen.",
+      q: "Wie vermeide ich eine Nachprüfung wegen Opazitaet?",
+      a: "Führen Sie zwei Wochen vorher mehrere forcierte Regenerationen durch: fahren Sie zweimal 30&nbsp;Minuten auf der Autobahn bei mindestens 3000&nbsp;U/min. Nutzen Sie einen Katalysator-Additiv, wenn Sie hauptsächlich Stadt fahren. Prüfen Sie, ob das AGR-Ventil nicht blockiert ist. Prüfen Sie Ansaugleckagen, die das Gemisch verfälschen.",
     },
     {
       q: "Was kostet eine DPF-Reparatur?",
-      a: "Eine Profireinigung in einer Fachstation kostet 200 bis 400&nbsp;EUR. Eine forcierte Regeneration in der Werkstatt wird mit 80 bis 150&nbsp;EUR berechnet. Ein vollstaendiger DPF-Tausch kostet je nach Fahrzeug 1000 bis 2500&nbsp;EUR. Praevention ist also deutlich guenstiger als die kurative Intervention.",
+      a: "Eine Profireinigung in einer Fachstation kostet 200 bis 400&nbsp;EUR. Eine forcierte Regeneration in der Werkstatt wird mit 80 bis 150&nbsp;EUR berechnet. Ein vollständiger DPF-Tausch kostet je nach Fahrzeug 1000 bis 2500&nbsp;EUR. Prävention ist also deutlich günstiger als die kurative Intervention.",
     },
     {
       q: "Was tun, wenn das Auto wegen AdBlue abgewiesen wird?",
-      a: "Niemals lange im Notlaufmodus fahren: das Steuergeraet sperrt irgendwann den Start. Pruefen Sie zuerst den NOx-Sensor (Tausch 200 bis 450&nbsp;EUR), dann den AdBlue-Injektor (180 bis 350&nbsp;EUR). Ein Code P229F oder P2BAD im OBD2 zeigt direkt auf die Stoerung. Danach einen kompletten Entgiftungszyklus fahren, bevor Sie erneut zum TUeV gehen.",
+      a: "Niemals lange im Notlaufmodus fahren: das Steuergerät sperrt irgendwann den Start. Prüfen Sie zuerst den NOx-Sensor (Tausch 200 bis 450&nbsp;EUR), dann den AdBlue-Injektor (180 bis 350&nbsp;EUR). Ein Code P229F oder P2BAD im OBD2 zeigt direkt auf die Störung. Danach einen kompletten Entgiftungszyklus fahren, bevor Sie erneut zum TÜV gehen.",
     },
     {
-      q: "Bestehen alte Dieselfahrzeuge 2026 noch den TUeV?",
-      a: "Ja, aber mit geringerer Toleranz. Euro&nbsp;3- und Euro&nbsp;4-Diesel werden visuell strenger auf DPF geprueft. Euro&nbsp;2 und aeltere werden mit spezifischen Grenzwerten behandelt. In den Umweltzonen ist der Zugang eingeschraenkt, der TUeV selbst bleibt aber zugaenglich, solange das Fahrzeug die Opazitaets- und Geraeuschwerte einhaelt.",
+      q: "Bestehen alte Dieselfahrzeuge 2026 noch den TÜV?",
+      a: "Ja, aber mit geringerer Toleranz. Euro&nbsp;3- und Euro&nbsp;4-Diesel werden visuell strenger auf DPF geprüft. Euro&nbsp;2 und ältere werden mit spezifischen Grenzwerten behandelt. In den Umweltzonen ist der Zugang eingeschränkt, der TÜV selbst bleibt aber zugänglich, solange das Fahrzeug die Opazitaets- und Geraeuschwerte einhält.",
     },
   ];
 
@@ -31,25 +31,25 @@ export function ArticleDEDieselTUVVorbereitung2026() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Diesel-TUeV 2026 vorbereiten: der komplette Leitfaden"
+        title="Diesel-TÜV 2026 vorbereiten: der komplette Leitfaden"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
         category="Praktischer Leitfaden"
       >
         <p>
-          Der Diesel-TUeV macht Angst. Die Opazitaetsgrenzen sind strenger als
+          Der Diesel-TÜV macht Angst. Die Opazitaetsgrenzen sind strenger als
           bei Benzinern, die Abgasnachbehandlungssysteme sind fragil, und eine
-          DPF-Nachpruefung kann bis zu 2500&nbsp;EUR kosten. Dennoch lassen
+          DPF-Nachprüfung kann bis zu 2500&nbsp;EUR kosten. Dennoch lassen
           sich mit guter Vorbereitung und gezielten Kontrollen die meisten
-          Ablehnungen vermeiden. Dieser Leitfaden erklaert Ihnen genau, was
+          Ablehnungen vermeiden. Dieser Leitfaden erklärt Ihnen genau, was
           zu tun ist, wann und was eine Reparatur kostet.
         </p>
 
-        <h2>Die 5 Punkte, an denen ein Diesel-TUeV scheitert</h2>
+        <h2>Die 5 Punkte, an denen ein Diesel-TÜV scheitert</h2>
         <p>
-          Statistisch betreffen 60&nbsp;% der Diesel-Nachpruefungen einen
-          dieser fuenf Punkte: zu hohe Opazitaet, herausgeschnittener oder
+          Statistisch betreffen 60&nbsp;% der Diesel-Nachprüfungen einen
+          dieser fünf Punkte: zu hohe Opazitaet, herausgeschnittener oder
           fehlender DPF, AdBlue-Ausfall (SCR), Auspuffleckage oder verstopfter
           Differenzdrucksensor. Die ersten vier sind gravierend, der letzte
           ist oft vorab per OBD2-Scan zu erkennen.
@@ -57,49 +57,49 @@ export function ArticleDEDieselTUVVorbereitung2026() {
 
         <h2>Opazitaetsmessung: den Test verstehen</h2>
         <p>
-          Der Pruefer montiert ein Opazimeter am Auspuffausgang und fuehrt
-          drei Freibeschleunigungen bei warmem Motor durch. Das Geraet misst
+          Der Prüfer montiert ein Opazimeter am Auspuffausgang und führt
+          drei Freibeschleunigungen bei warmem Motor durch. Das Gerät misst
           die Lichtabsorption der Abgase. Grenzen 2026: 1,5&nbsp;m-1 bei
-          Euro&nbsp;5 und Euro&nbsp;6 (nach 2011), 2,5&nbsp;m-1 bei aelteren
+          Euro&nbsp;5 und Euro&nbsp;6 (nach 2011), 2,5&nbsp;m-1 bei älteren
           Dieseln. Ein gesunder DPF liefert typischerweise Werte zwischen 0,2
-          und 0,8&nbsp;m-1. Ueber 1,2 ist bereits eine ernste Warnung.
+          und 0,8&nbsp;m-1. Über 1,2 ist bereits eine ernste Warnung.
         </p>
 
-        <h2>Den DPF vor dem TUeV vorbereiten</h2>
+        <h2>Den DPF vor dem TÜV vorbereiten</h2>
         <p>
-          Der DPF regeneriert sich passiv (ueber 60&nbsp;km/h) und aktiv
-          (Nacheinspritzung, 600&nbsp;Grad). Fahren Sie hauptsaechlich Stadt,
-          regeneriert der DPF nicht vollstaendig und setzt sich zu. Nehmen
-          Sie zwei Wochen vor dem TUeV die Autobahn fuer zwei Fahrten von
-          mindestens 30&nbsp;Minuten bei ueber 2500&nbsp;U/min. Das zwingt
+          Der DPF regeneriert sich passiv (über 60&nbsp;km/h) und aktiv
+          (Nacheinspritzung, 600&nbsp;Grad). Fahren Sie hauptsächlich Stadt,
+          regeneriert der DPF nicht vollständig und setzt sich zu. Nehmen
+          Sie zwei Wochen vor dem TÜV die Autobahn für zwei Fahrten von
+          mindestens 30&nbsp;Minuten bei über 2500&nbsp;U/min. Das zwingt
           mehrere Regenerationszyklen und reinigt die Russablagerungen.
           Weitere Tipps im{" "}
           
-            allgemeinen TUeV-2026-Leitfaden
+            allgemeinen TÜV-2026-Leitfaden
           
           .
         </p>
 
         <h2>AdBlue und SCR: die Falle der Euro&nbsp;6</h2>
         <p>
-          Euro&nbsp;6-Diesel nutzen AdBlue zur NOx-Reduktion ueber einen
-          SCR-Katalysator. Wenn das System ausfaellt, geht das Steuergeraet
-          in den Notlauf und sperrt schliesslich den Start. Haeufige
+          Euro&nbsp;6-Diesel nutzen AdBlue zur NOx-Reduktion über einen
+          SCR-Katalysator. Wenn das System ausfällt, geht das Steuergerät
+          in den Notlauf und sperrt schliesslich den Start. Häufige
           Ursachen: NOx-Sensor nach Lebensdauerende (200 bis 450&nbsp;EUR),
           verschmutzter AdBlue-Injektor (180 bis 350&nbsp;EUR), Kristallisation
-          des Tanks im Winter oder erschoepfte AdBlue-Pumpe (350 bis
+          des Tanks im Winter oder erschöpfte AdBlue-Pumpe (350 bis
           600&nbsp;EUR). Ein Code{" "}
           <Link href="/de/codes/p0420">P0420</Link> zusammen mit P229F, P20EE
-          oder P2BAD ist typisch. Scannen Sie vor dem TUeV.
+          oder P2BAD ist typisch. Scannen Sie vor dem TÜV.
         </p>
 
-        <h2>Auspuffleckagen: der Schalldaempfer im Visier</h2>
+        <h2>Auspuffleckagen: der Schalldämpfer im Visier</h2>
         <p>
-          Eine Leckage vor dem Katalysator oder dem DPF verfaelscht die
-          Messungen und senkt die Entgiftungseffizienz. Der Pruefer inspiziert
-          optisch und testet mit dem Opazimeter. Haeufige Lecks: Kruemmer
-          (ermuedete Dichtung), Flexrohr nach dem Turbo (Risse) oder
-          Schalldaempfer hinten (Korrosion). Eine kleine Schweissreparatur
+          Eine Leckage vor dem Katalysator oder dem DPF verfälscht die
+          Messungen und senkt die Entgiftungseffizienz. Der Prüfer inspiziert
+          optisch und testet mit dem Opazimeter. Häufige Lecks: Kruemmer
+          (ermüdete Dichtung), Flexrohr nach dem Turbo (Risse) oder
+          Schalldämpfer hinten (Korrosion). Eine kleine Schweissreparatur
           kostet 80 bis 150&nbsp;EUR. Ein kompletter Hinterteiltausch 400 bis
           900&nbsp;EUR. Der Klang-Scan erkennt Leckagen an ihrer Signatur
           &mdash; siehe{" "}
@@ -109,9 +109,9 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           .
         </p>
 
-        <h2>Zusaetzliche Sichtkontrollen</h2>
+        <h2>Zusätzliche Sichtkontrollen</h2>
         <p>
-          Ueber die reine Mechanik hinaus kontrolliert der Pruefer auch:
+          Über die reine Mechanik hinaus kontrolliert der Prüfer auch:
           Oelspuren unter dem Motor, Turboschlauch-Zustand, fehlende
           Warnleuchten (Motor, ABS, Airbag, AdBlue), Lichtfunktion,
           Reifenzustand, Spiel in Traggelenken und Silentbloecken. Eine
@@ -119,34 +119,34 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             5-Punkte-Methode
           </Link>{" "}
-          deckt das Wesentliche in weniger als fuenf Minuten ab.
+          deckt das Wesentliche in weniger als fünf Minuten ab.
         </p>
 
         <h2>Zwei Wochen vorher: die komplette Checkliste</h2>
         <p>
           Tag T-14: zwei lange Autobahnfahrten zur DPF-Regeneration. Tag T-10:
           kompletter OBD2-Scan, Korrektur etwaiger Codes. Tag T-7: optische
-          Pruefung auf Auspuff- und Oellecks. Tag T-5: Reifen, Lichter,
-          Scheibenwasser pruefen. Tag T-3: Klang-Scan auf anormale
-          Motorgeraeusche. Tag T: Termin bestaetigt, Auto warm, AdBlue-Tank
+          Prüfung auf Auspuff- und Oellecks. Tag T-5: Reifen, Lichter,
+          Scheibenwasser prüfen. Tag T-3: Klang-Scan auf anormale
+          Motorgeraeusche. Tag T: Termin bestätigt, Auto warm, AdBlue-Tank
           mindestens halbvoll.
         </p>
 
-        <h2>Umweltzone und TUeV: zwei verschiedene Dinge</h2>
+        <h2>Umweltzone und TÜV: zwei verschiedene Dinge</h2>
         <p>
-          Viele verwechseln: Der TUeV prueft die technische Konformitaet
-          (gemessene Emissionen, vorhandene Systeme), die Umweltzone prueft
+          Viele verwechseln: Der TÜV prüft die technische Konformität
+          (gemessene Emissionen, vorhandene Systeme), die Umweltzone prüft
           die Umweltplakette (administrative Kategorie nach
-          Erstzulassungsdatum). Sie koennen den TUeV mit einer
+          Erstzulassungsdatum). Sie können den TÜV mit einer
           gelb-plakettierten Gebrauchten bestehen, aber nicht unbedingt in
-          die Innenstadt fahren. Der TUeV aendert nichts an Ihrer Plakette.
+          die Innenstadt fahren. Der TÜV ändert nichts an Ihrer Plakette.
         </p>
 
-        <h2>Wenn die Nachpruefung kommt</h2>
+        <h2>Wenn die Nachprüfung kommt</h2>
         <p>
-          Keine Panik. Die Nachpruefung findet innerhalb von zwei Monaten
-          statt und prueft nur die abgelehnten Punkte. Prioritaet: den
-          blockierenden Punkt praezise identifizieren, schnell korrigieren
+          Keine Panik. Die Nachprüfung findet innerhalb von zwei Monaten
+          statt und prüft nur die abgelehnten Punkte. Priorität: den
+          blockierenden Punkt präzise identifizieren, schnell korrigieren
           und erneut vorfahren. Bei abgelehntem DPF eher Profireinigung als
           Tausch. Bei Auspuffleckage oft eine gezielte Schweissnaht.
           Bei AdBlue-Problem erst scannen, bevor man ausgibt. Siehe auch{" "}

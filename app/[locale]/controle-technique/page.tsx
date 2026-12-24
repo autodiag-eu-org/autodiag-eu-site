@@ -14,10 +14,10 @@ export async function generateMetadata({
   return generatePageMetadata({
     title: isEn
       ? "Pre-MOT / Vehicle Inspection Check — CT, TUV, MFK, ITV, IPO, MOT"
-      : "Pre-controle technique interactif — CT, TUV, MFK, ITV, IPO",
+      : "Pré-contrôle technique interactif — CT, TÜV, MFK, ITV, IPO",
     description: isEn
       ? "Check your vehicle before its inspection in 6 European countries: MOT in the UK, CT in France, TUV in Germany, MFK in Switzerland, ITV in Spain, IPO in Portugal. Free interactive checklist with AutoDiag EU."
-      : "Verifiez votre vehicule avant le controle technique dans 5 pays europeens : CT en France, TUV en Allemagne, MFK en Suisse, ITV en Espagne, IPO au Portugal. Checklist interactive gratuite avec AutoDiag EU.",
+      : "Vérifiez votre véhicule avant le contrôle technique dans 5 pays européens : CT en France, TÜV en Allemagne, MFK en Suisse, ITV en Espagne, IPO au Portugal. Liste de contrôle interactive et gratuite.",
     locale,
     path: "controle-technique",
   });
@@ -38,7 +38,7 @@ export default async function ControleTechniquePage({ params }: CTPageProps) {
             </>
           ) : (
             <>
-              Pre-controle technique{" "}
+              Pré-contrôle technique{" "}
               <span className="text-gradient">interactif</span>
             </>
           )}
@@ -46,7 +46,7 @@ export default async function ControleTechniquePage({ params }: CTPageProps) {
         <p className="mt-4 text-lg text-secondary">
           {isEn
             ? "Check your vehicle before its inspection in 6 European countries."
-            : "Verifiez votre vehicule avant de passer au controle technique dans 5 pays europeens."}
+            : "Vérifiez votre véhicule avant de passer au contrôle technique dans 5 pays européens."}
         </p>
       </div>
 
