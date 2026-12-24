@@ -4,7 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const BASE = "C:/Users/rkaou/Desktop/autodiag-eu-site";
+const BASE = require("path").resolve(__dirname, "..");
 const LANGS = ["fr", "en", "de", "es", "pt"];
 
 const perYear = {
