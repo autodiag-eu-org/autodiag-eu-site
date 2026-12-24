@@ -1,12 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import { rateLimit } from "@/lib/rate-limit";
-import { escapeHtml } from '@/lib/html';
-import { ADMIN_NOTIFY_EMAIL } from "@/lib/email";
-// Email sending inlined — lib/email.ts had bundling issues on Vercel
+// 24/12/2026 : plus d'envoi d'e-mail (compte Resend lié à l'ancienne adresse piratée).
 
-const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
-const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY as SUPABASE_ANON_KEY } from "@/lib/supabasePublic";
 
 const HOUR_MS = 60 * 60 * 1000;
 const MAX_REQUESTS_PER_HOUR = 3;
@@ -98,27 +95,8 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     );
   }
 
-  // Notify the admin (non-blocking, inlined fetch)
-  const apiKey = process.env.RESEND_API_KEY;
-  if (apiKey) {
-    try {
-      await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-        body: JSON.stringify({
-          from: process.env.RESEND_FROM_EMAIL ?? "onboarding@resend.dev",
-          to: ADMIN_NOTIFY_EMAIL,
-          subject: "[AutoDiag EU] Nouvelle inscription iOS waitlist",
-          html: `<div style="font-family:system-ui,sans-serif;padding:20px"><h2 style="color:#00e5ff">Nouvelle inscription iOS waitlist</h2><p>Email : ${escapeHtml(body.email.trim().toLowerCase())}</p><hr style="border:none;border-top:1px solid #eee;margin:20px 0"><p style="color:#999;font-size:12px">Notification automatique — autodiag-eu.com</p></div>`,
-        }),
-      });
-    } catch {
-      // Non-blocking
-    }
-  }
-
   return NextResponse.json({
     success: true,
-    message: "Inscription a la liste d'attente iOS reussie !",
+    message: "Inscription à la liste d'attente iOS réussie !",
   });
 }

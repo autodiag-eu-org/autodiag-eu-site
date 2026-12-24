@@ -5,7 +5,6 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
-import CookieConsent from "@/components/shared/CookieConsent";
 import ScrollToTop from "@/components/shared/ScrollToTop";
 import SchemaMarkup, {
   buildOrganizationSchema,
@@ -94,7 +93,6 @@ export default async function LocaleLayout({
           <Navigation />
           <main className="flex-1">{children}</main>
           <Footer />
-          <CookieConsent />
           <ScrollToTop />
         </NextIntlClientProvider>
         {/* Statistiques de visite sans cookies (Vercel Web Analytics, offre gratuite) — 24/12/2026 */}

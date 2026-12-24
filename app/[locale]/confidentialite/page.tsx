@@ -113,32 +113,6 @@ export default async function ConfidentialitePage({
 
               <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
                 <h3 className="mb-2 font-semibold text-white">
-                  Google Analytics 4 (GA4)
-                </h3>
-                <p className="mb-2">
-                  <strong className="text-white">Data:</strong> anonymised
-                  browsing data (pages visited, session duration, device type,
-                  country)
-                </p>
-                <p className="mb-2">
-                  <strong className="text-white">Legal basis:</strong>{" "}
-                  consent via the cookie banner (Article 6(1)(a) UK GDPR /
-                  EU GDPR)
-                </p>
-                <p className="mb-2">
-                  <strong className="text-white">Purpose:</strong> statistical
-                  audience analysis to improve the website
-                </p>
-                <p>
-                  <strong className="text-white">Important:</strong> GA4 does
-                  not load until you have accepted cookies. The consent banner
-                  is blocking — no tracker activates without your explicit
-                  agreement.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
-                <h3 className="mb-2 font-semibold text-white">
                   Vercel Web Analytics
                 </h3>
                 <p className="mb-2">
@@ -192,10 +166,6 @@ export default async function ConfidentialitePage({
                 retained until you unsubscribe or submit a deletion request
               </li>
               <li>
-                <strong className="text-white">GA4 data:</strong> maximum 26
-                months (Google Analytics configuration)
-              </li>
-              <li>
                 <strong className="text-white">Application diagnostics:</strong>{" "}
                 automatic purge after 30 days (free plan) or 90 days (Premium
                 plan), unless the user requests that their history be retained
@@ -221,25 +191,8 @@ export default async function ConfidentialitePage({
                 website hosting, DPA signed
               </li>
               <li>
-                <strong className="text-white">Resend (USA):</strong>{" "}
-                transactional email delivery
-              </li>
-              <li>
-                <strong className="text-white">Google (USA):</strong> Google
-                Analytics 4, only if you have accepted cookies
-              </li>
-              <li>
-                <strong className="text-white">Sentry (USA):</strong>{" "}
-                technical error reports (error message, page address), only
-                when error reporting is enabled
-              </li>
-              <li>
                 <strong className="text-white">Infomaniak (Switzerland):</strong>{" "}
                 domain name and e-mail hosting
-              </li>
-              <li>
-                <strong className="text-white">Cloudflare (USA):</strong>{" "}
-                DNS and traffic routing for the website
               </li>
             </ul>
             <p className="mt-3">
@@ -306,9 +259,9 @@ export default async function ConfidentialitePage({
               6. Cookies
             </h2>
             <p>
-              This website uses only Google Analytics 4 cookies, and exclusively
-              after your explicit consent. The consent banner is blocking: no
-              analytics cookie is set until you click &ldquo;Accept&rdquo;.
+              This website sets no analytics, advertising or tracking cookies.
+              Visits are counted by Vercel Web Analytics without cookies (see
+              above).
             </p>
             <p className="mt-3">
               No advertising or targeting cookies are used on this website.
@@ -390,7 +343,7 @@ export default async function ConfidentialitePage({
           </section>
 
           <p className="pt-4 text-sm text-secondary/60">
-            Last updated: 22 December 2026
+            Last updated: 24 December 2026
           </p>
         </div>
       </div>
@@ -472,31 +425,6 @@ export default async function ConfidentialitePage({
               </p>
             </div>
 
-            <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
-              <h3 className="mb-2 font-semibold text-white">
-                Google Analytics 4 (GA4)
-              </h3>
-              <p className="mb-2">
-                <strong className="text-white">Données :</strong> données de
-                navigation anonymisees (pages visitées, durée de session, type
-                d&apos;appareil, pays)
-              </p>
-              <p className="mb-2">
-                <strong className="text-white">Base légale :</strong>{" "}
-                consentement via le bandeau cookies (article 6.1.a RGPD)
-              </p>
-              <p className="mb-2">
-                <strong className="text-white">Finalité :</strong> analyse
-                statistique d&apos;audience pour améliorer le site
-              </p>
-              <p>
-                <strong className="text-white">Important :</strong> GA4 ne se
-                charge pas tant que vous n&apos;avez pas accepté les cookies.
-                Le bandeau est bloquant — aucun traceur ne s&apos;active sans
-                votre accord.
-              </p>
-            </div>
-
               <div className="rounded-2xl border border-border bg-glass p-6 backdrop-blur-md">
                 <h3 className="mb-2 font-semibold text-white">
                   Vercel Web Analytics
@@ -551,10 +479,6 @@ export default async function ConfidentialitePage({
               suppression
             </li>
             <li>
-              <strong className="text-white">Données GA4 :</strong> 26 mois
-              maximum (paramétrage Google Analytics)
-            </li>
-            <li>
               <strong className="text-white">Diagnostics application :</strong>{" "}
               purge automatique apres 30 jours (plan gratuit) ou 90 jours
               (plan Premium), sauf historique conserve a la demande de
@@ -581,25 +505,8 @@ export default async function ConfidentialitePage({
               hebergement du site web, DPA signe
             </li>
             <li>
-              <strong className="text-white">Resend (USA) :</strong> envoi
-              d&apos;emails transactionnels
-            </li>
-            <li>
-              <strong className="text-white">Google (USA) :</strong> Google
-              Analytics 4, uniquement si vous avez accepte les cookies
-            </li>
-            <li>
-              <strong className="text-white">Sentry (USA) :</strong>{" "}
-              rapports d&apos;erreurs techniques (message d&apos;erreur, adresse
-              de la page), uniquement si le suivi des erreurs est activé
-            </li>
-            <li>
               <strong className="text-white">Infomaniak (Suisse) :</strong>{" "}
               hébergement du nom de domaine et de la messagerie
-            </li>
-            <li>
-              <strong className="text-white">Cloudflare (USA) :</strong>{" "}
-              DNS et acheminement du trafic du site
             </li>
           </ul>
           <p className="mt-3">
@@ -666,14 +573,12 @@ export default async function ConfidentialitePage({
             6. Cookies
           </h2>
           <p>
-            Ce site utilise uniquement les cookies de Google Analytics 4, et
-            exclusivement après votre consentement explicite. Le bandeau de
-            consentement est bloquant : aucun cookie d&apos;analyse n&apos;est
-            déposé tant que vous n&apos;avez pas clique sur
-            &laquo; Accepter &raquo;.
+            Ce site ne dépose aucun cookie de mesure d&apos;audience, de
+            publicité ou de suivi. Les visites sont comptées par Vercel Web
+            Analytics, sans cookie (voir plus haut).
           </p>
           <p className="mt-3">
-            Aucun cookie publicitaire ou de ciblage n&apos;est utilise sur ce
+            Aucun cookie publicitaire ou de ciblage n&apos;est utilisé sur ce
             site. Les cookies strictement nécessaires au fonctionnement du
             site (préférences de langue, session) ne nécessitent pas de
             consentement.
@@ -748,7 +653,7 @@ export default async function ConfidentialitePage({
         </section>
 
         <p className="pt-4 text-sm text-secondary/60">
-          Dernière mise à jour : 22 décembre 2026
+          Dernière mise à jour : 24 décembre 2026
         </p>
       </div>
     </div>

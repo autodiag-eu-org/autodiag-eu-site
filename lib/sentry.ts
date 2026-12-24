@@ -7,7 +7,8 @@
  * file with the full Sentry initialization.
  */
 
-const SENTRY_DSN = process.env.SENTRY_DSN ?? process.env.NEXT_PUBLIC_SENTRY_DSN;
+// 24/12/2026 : Sentry désactivé (compte lié à l'ancienne adresse piratée). Aucune erreur n'est envoyée à l'extérieur.
+const SENTRY_DSN: string | undefined = undefined;
 
 interface ErrorContext {
   componentStack?: string;
