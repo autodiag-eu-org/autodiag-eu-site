@@ -6,23 +6,23 @@ export function ArticleDEHoherKraftstoffverbrauch() {
   const faq: FaqItem[] = [
     {
       q: "Ab welchem Unterschied ist ein Verbrauch anormal?",
-      a: "Über 15&nbsp;% Abweichung vom angegebenen Verbrauch (WLTP oder Hersteller), oder über 20&nbsp;% von Ihrem üblichen Schnitt, ist ein Signal. Wenn Ihr Auto normal 6&nbsp;L/100&nbsp;km verbraucht und plotzlich auf 7,5&nbsp;L ansteigt ohne Nutzungsaenderung, hat etwas gedriftet. Jahreszeit erklärt 5 bis 10&nbsp;%, darüber hinaus muss man suchen.",
+      a: "Über 15&nbsp;% Abweichung vom angegebenen Verbrauch (WLTP oder Hersteller), oder über 20&nbsp;% von Ihrem üblichen Schnitt, ist ein Signal. Wenn Ihr Auto normal 6&nbsp;L/100&nbsp;km verbraucht und plötzlich auf 7,5&nbsp;L ansteigt ohne Nutzungsänderung, hat etwas gedriftet. Jahreszeit erklärt 5 bis 10&nbsp;%, darüber hinaus muss man suchen.",
     },
     {
       q: "Was ist die häufigste Ursache für Mehrverbrauch?",
-      a: "Der verschmutzte MAF-Sensor (Luftmassenmesser). Er sendet einen verfälschten Wert an das Steuergerät, das durch Anfettung kompensiert. Reinigung mit Spezialspray: 15&nbsp;EUR und 10 Minuten. Genügt das nicht, Tausch: 80 bis 250&nbsp;EUR. Direkt danach folgen ermüdete Lambdasonden und Kraftstoffdruecke ausser Bereich.",
+      a: "Der verschmutzte MAF-Sensor (Luftmassenmesser). Er sendet einen verfälschten Wert an das Steuergerät, das durch Anfettung kompensiert. Reinigung mit Spezialspray: 15&nbsp;EUR und 10 Minuten. Genügt das nicht, Tausch: 80 bis 250&nbsp;EUR. Direkt danach folgen ermüdete Lambdasonden und Kraftstoffdrücke ausser Bereich.",
     },
     {
       q: "Zählt der Fahrstil wirklich?",
-      a: "Enorm. Ein schwerer Fuss kann den Stadtverbrauch verdoppeln. Heftige Beschleunigungen, hartes Bremsen und hohe Autobahngeschwindigkeiten sind die drei Hauptfaktoren. Bei 130&nbsp;km/h verbraucht man typisch 30&nbsp;% mehr als bei 110. Ein aufmerksamer Fahrer spart leicht 1 bis 2 Liter auf 100&nbsp;km ohne Fahrzeugaenderung.",
+      a: "Enorm. Ein schwerer Fuss kann den Stadtverbrauch verdoppeln. Heftige Beschleunigungen, hartes Bremsen und hohe Autobahngeschwindigkeiten sind die drei Hauptfaktoren. Bei 130&nbsp;km/h verbraucht man typisch 30&nbsp;% mehr als bei 110. Ein aufmerksamer Fahrer spart leicht 1 bis 2 Liter auf 100&nbsp;km ohne Fahrzeugänderung.",
     },
     {
       q: "Wie diagnostizieren per OBD2?",
-      a: "Die Schluesselwerte: Short Term Fuel Trim (STFT) und Long Term Fuel Trim (LTFT). Normal zwischen -5&nbsp;% und +5&nbsp;%. Über +10&nbsp;% dauerhaft, fettet das Steuergerät an, um Falschluft oder einen unterlesenden Sensor zu kompensieren. Über +20&nbsp;% ist kritisch. Schauen Sie auch den MAF-Wert in g/s bei verschiedenen Drehzahlen und vergleichen mit den erwarteten Werten.",
+      a: "Die Schlüsselwerte: Short Term Fuel Trim (STFT) und Long Term Fuel Trim (LTFT). Normal zwischen -5&nbsp;% und +5&nbsp;%. Über +10&nbsp;% dauerhaft, fettet das Steuergerät an, um Falschluft oder einen unterlesenden Sensor zu kompensieren. Über +20&nbsp;% ist kritisch. Schauen Sie auch den MAF-Wert in g/s bei verschiedenen Drehzahlen und vergleichen mit den erwarteten Werten.",
     },
     {
-      q: "Kann ein Oelwechsel den Verbrauch senken?",
-      a: "Maessig, 1 bis 3&nbsp;%. Zu altes Öl erhöht die internen Reibungen und treibt den Verbrauch hoch. Wenn Sie den Oelwechselintervall weit überschritten haben, machen Sie ihn, Sie gewinnen ein paar Zehntel. Rechnen Sie nicht damit, eine groessere Drift zu kompensieren &mdash; wenn der Verbrauch gesprungen ist, suchen Sie anderswo.",
+      q: "Kann ein Ölwechsel den Verbrauch senken?",
+      a: "Mässig, 1 bis 3&nbsp;%. Zu altes Öl erhöht die internen Reibungen und treibt den Verbrauch hoch. Wenn Sie den Ölwechselintervall weit überschritten haben, machen Sie ihn, Sie gewinnen ein paar Zehntel. Rechnen Sie nicht damit, eine grössere Drift zu kompensieren &mdash; wenn der Verbrauch gesprungen ist, suchen Sie anderswo.",
     },
   ];
 
@@ -51,7 +51,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
           Bevor Sie das OBD2 herausholen, beseitigen Sie Fehlalarme.
           Reifendruck: ein Unterdruck von 0,5&nbsp;bar erhöht den Verbrauch
           um 3 bis 5&nbsp;%. Luftfilter: ein verstopfter Filter kann 0,3
-          bis 0,5&nbsp;L/100&nbsp;km kosten. Dachtraeger oder Dachkoffer:
+          bis 0,5&nbsp;L/100&nbsp;km kosten. Dachträger oder Dachkoffer:
           bis zu 1,5&nbsp;L mehr auf der Autobahn. Schlechter Kraftstoff
           oder unbeabsichtigtes E85-Gemisch: kommt öfter vor als man
           denkt. Wetter: Winter, Kälte und Winterreifen bringen natürlich
@@ -60,12 +60,12 @@ export function ArticleDEHoherKraftstoffverbrauch() {
 
         <h2>Der OBD2-Scan: Fuel Trims vor allem</h2>
         <p>
-          Die Fuel Trims sind die aussagekraeftigsten Indikatoren. STFT
+          Die Fuel Trims sind die aussagekräftigsten Indikatoren. STFT
           (short term) ist die Sofortkorrektur, LTFT (long term) der
           gelernte Mittelwert. Normal sind beide zwischen -5&nbsp;% und
           +5&nbsp;%. Überschreitet LTFT dauerhaft +10&nbsp;%, fettet das
           Steuergerät an. Suchen Sie: nicht gemessene Falschluft
-          (Schlauch, Kruemmer, Ansaugdichtung), unterlesender MAF, ermüdete
+          (Schlauch, Krümmer, Ansaugdichtung), unterlesender MAF, ermüdete
           vordere Lambda, niedriger Kraftstoffdruck. Siehe den Code{" "}
           <Link href="/de/codes/p0171">P0171</Link>, der typisch diese
           Drifts begleitet.
@@ -100,7 +100,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
           verschmutzen und schlechter zerstäuben. In beiden Fällen
           steigt der Verbrauch. Eine Bankreinigung (50 bis 100&nbsp;EUR
           pro Injektor) bringt Benzininjektoren oft wieder in Ordnung.
-          Beim Diesel identifiziert der Ruecklaufmengentest direkt die
+          Beim Diesel identifiziert der Rücklaufmengentest direkt die
           schuldigen Injektoren.
         </p>
 
@@ -119,7 +119,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
         <p>
           Ein festsitzender Bremssattel, der den Belag an der Scheibe
           schleifen lässt, erzeugt dauerhaften Widerstand &mdash;
-          uebermaessige Wärme einseitig, ungleicher Verschleiss, höherer
+          übermässige Wärme einseitig, ungleicher Verschleiss, höherer
           Verbrauch. Ein stark ermüdetes Radlager erzeugt ebenfalls
           Rollwiderstand. Im Sommer belassene Winterreifen heben den
           Verbrauch um 0,5&nbsp;L.
@@ -129,12 +129,12 @@ export function ArticleDEHoherKraftstoffverbrauch() {
         <p>
           Bevor Sie eine Störung suchen, befragen Sie Ihre Gewohnheiten.
           Haben Sie die Strecke geändert? Die Bedingungen? Machen Sie
-          mehr Kurzstrecken? Oekofahren spart leicht 15&nbsp;% an demselben
+          mehr Kurzstrecken? Ökofahren spart leicht 15&nbsp;% an demselben
           Fahrzeug. Vorausschauen, rechtzeitig vom Gas, 110 statt 130
           fahren, Motor im längeren Stillstand ausmachen, alles
           zusammen macht einen echten Unterschied. Siehe auch{" "}
           
-          die vorbeugende Klangpruefung
+          die vorbeugende Klangprüfung
           
           .
         </p>

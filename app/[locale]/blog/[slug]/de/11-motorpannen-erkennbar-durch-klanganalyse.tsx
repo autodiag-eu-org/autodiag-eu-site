@@ -10,19 +10,19 @@ export function ArticleDE11PannenKlang() {
     },
     {
       q: "Kann der Scan zwei Pannen verwechseln?",
-      a: "Ja, das ist die natürliche Grenze jedes Klassifizierers. Ein tieffrequentes Lagergeraeusch kann in 8&nbsp;% der Fälle mit einem Pleuelspiel verwechselt werden. Deshalb zeigt das System immer eine Konfidenz: Unter 60&nbsp;% wird das Ergebnis als &laquo;zu beobachten&raquo; markiert und ein zweiter Scan empfohlen.",
+      a: "Ja, das ist die natürliche Grenze jedes Klassifizierers. Ein tieffrequentes Lagergeräusch kann in 8&nbsp;% der Fälle mit einem Pleuelspiel verwechselt werden. Deshalb zeigt das System immer eine Konfidenz: Unter 60&nbsp;% wird das Ergebnis als &laquo;zu beobachten&raquo; markiert und ein zweiter Scan empfohlen.",
     },
     {
       q: "Welche Panne ist am leichtesten zu erkennen?",
-      a: "Ansaugluftlecks haben die beste Präzision, etwa 96&nbsp;%. Das hohe kontinuierliche Pfeifen ist sehr unterscheidbar. Zuendaussetzer sind mit 87&nbsp;% schwieriger, da sie sich manchmal mit einem normalen unregelmaessigen Leerlauf beim Diesel verwechseln.",
+      a: "Ansaugluftlecks haben die beste Präzision, etwa 96&nbsp;%. Das hohe kontinuierliche Pfeifen ist sehr unterscheidbar. Zündaussetzer sind mit 87&nbsp;% schwieriger, da sie sich manchmal mit einem normalen unregelmässigen Leerlauf beim Diesel verwechseln.",
     },
     {
-      q: "Was kostet das Ignorieren eines verdächtigen Geraeuschs?",
-      a: "Es hängt von der Panne ab. Ein Zahnriemen, der bei einem Motor mit Ventilueberschneidung reisst, kostet 2000 bis 8000&nbsp;EUR Reparatur. Ein ausfallendes Kurbelwellenlager zerstört den gesamten Motor, oft über 4000&nbsp;EUR. Ein ignoriertes Turbopfeifen kann 1500&nbsp;EUR Ersatz kosten.",
+      q: "Was kostet das Ignorieren eines verdächtigen Geräuschs?",
+      a: "Es hängt von der Panne ab. Ein Zahnriemen, der bei einem Motor mit Ventilüberschneidung reisst, kostet 2000 bis 8000&nbsp;EUR Reparatur. Ein ausfallendes Kurbelwellenlager zerstört den gesamten Motor, oft über 4000&nbsp;EUR. Ein ignoriertes Turbopfeifen kann 1500&nbsp;EUR Ersatz kosten.",
     },
     {
       q: "Motor kalt oder warm für den Scan?",
-      a: "Beide sind nützlich, beantworten aber verschiedene Fragen. Kalter Motor: Sie erkennen mechanisches Spiel und Startgeraeusche. Warmer Motor: Sie erkennen Oellecks, warme Lagerverschleisse und den Turbozustand. Ideal: beide machen und vergleichen.",
+      a: "Beide sind nützlich, beantworten aber verschiedene Fragen. Kalter Motor: Sie erkennen mechanisches Spiel und Startgeräusche. Warmer Motor: Sie erkennen Öllecks, warme Lagerverschleisse und den Turbozustand. Ideal: beide machen und vergleichen.",
     },
   ];
 
@@ -43,7 +43,7 @@ export function ArticleDE11PannenKlang() {
           hundert realen, handetikettierten Aufnahmen trainiert, die
           Benzin-, Diesel-, LPG-, Hybrid- und Turbomotoren abdecken. Für
           jede Panne: die Klangsignatur, das Risiko beim Ignorieren und
-          eine Groessenordnung der Reparaturkosten in Europa.
+          eine Grössenordnung der Reparaturkosten in Europa.
         </p>
 
         <h2>1. Motorklopfen (knock)</h2>
@@ -53,25 +53,25 @@ export function ArticleDE11PannenKlang() {
           auftritt. Häufige Ursache: Selbstzündung durch schlechten
           Kraftstoff oder defekten Klopfsensor, manchmal Lagerverschleiss.
           Kosten: von 40&nbsp;EUR (Kerzenwechsel) bis 3500&nbsp;EUR
-          (Grundmotorueberholung). Der Scan unterscheidet leichtes Klopfen
+          (Grundmotorüberholung). Der Scan unterscheidet leichtes Klopfen
           (Warnung) von starkem Klopfen (sofortiger Stopp).
         </p>
 
-        <h2>2. Lagergeraeusch (bearing noise)</h2>
+        <h2>2. Lagergeräusch (bearing noise)</h2>
         <p>
           Ein dumpfes Grollen in tiefer Frequenz (50&ndash;200&nbsp;Hz),
           das mit der Drehzahl variiert. Deutet auf müdes Pleuel-,
           Kurbelwellen- oder Nockenwellenlager. Kosten: früh erkannt 300
           bis 800&nbsp;EUR Lagerschalen. Ignoriert: kompletter
           Motorschaden, 3500 bis 6000&nbsp;EUR. Das ist die Panne, wo
-          Früherkennung den groessten ROI bringt.
+          Früherkennung den grössten ROI bringt.
         </p>
 
         <h2>3. Ansaugluftleck (air leak)</h2>
         <p>
           Ein hohes, kontinuierliches Pfeifen, oft lauter im Leerlauf als
           bei hoher Drehzahl. Ein gerissener Ansaugschlauch, eine müde
-          Krummerdichtung, ein Leck am Drosselklappengehaeuse. Oft
+          Krummerdichtung, ein Leck am Drosselklappengehäuse. Oft
           korreliert mit einem Code{" "}
           <Link href="/de/codes/p0171">P0171 &mdash; Gemisch mager</Link>.
           Kosten: 15 bis 200&nbsp;EUR bei früher Erkennung, gegen 400 bis
@@ -91,14 +91,14 @@ export function ArticleDE11PannenKlang() {
         <h2>5. Turbopfeifen (turbo whistle)</h2>
         <p>
           Ein hohes Pfeifen, das mit der Last steigt, anders als das
-          normale Kompressorgeraeusch. Kann auf Wellenspiel, ein Leck an
+          normale Kompressorgeräusch. Kann auf Wellenspiel, ein Leck an
           der Luftleitung oder ein vibrierendes Wastegate hinweisen.
           Kosten: 200 bis 1800&nbsp;EUR je nach Panne. Nie ignorieren: Ein
           ausfallender Turbo kann Öl in die Ansaugung senden und den
           Motor zerstören.
         </p>
 
-        <h2>6. Riemengeraeusch (belt noise)</h2>
+        <h2>6. Riemengeräusch (belt noise)</h2>
         <p>
           Ein Quietschen oder Kreischen, oft im Kalten oder bei feuchtem
           Wetter. Vereister Aggregatriemen, müdes Spannelement, feste
@@ -109,25 +109,25 @@ export function ArticleDE11PannenKlang() {
 
         <h2>7. Ticken (tick)</h2>
         <p>
-          Ein schnelles, regelmaessiges Tippen, mit der Drehzahl
-          ausgerichtet. Oft die Hydrostoessel (niedriger Ölstand, zu
-          altes Öl) oder ein verkrusteter Injektor. Kosten: Ein Oelwechsel
-          mit Qualitaetsoel reicht in 60&nbsp;% der Fälle. Sonst
-          Injektorreinigung oder Stoesselwechsel.
+          Ein schnelles, regelmässiges Tippen, mit der Drehzahl
+          ausgerichtet. Oft die Hydrostössel (niedriger Ölstand, zu
+          altes Öl) oder ein verkrusteter Injektor. Kosten: Ein Ölwechsel
+          mit Qualitätsöl reicht in 60&nbsp;% der Fälle. Sonst
+          Injektorreinigung oder Stösselwechsel.
         </p>
 
-        <h2>8. Injektorgeraeusch (injector noise)</h2>
+        <h2>8. Injektorgeräusch (injector noise)</h2>
         <p>
           Ein trockenes, schnelles Klappern, oben am Motor konzentriert,
           bei Common-Rail-Dieseln und Direkteinspritzer-Benzinern.
           Festgefressener Injektor, müde Feder, leckende
-          Injektorrueckfuehrung. Kosten: 80&nbsp;EUR (Reinigung) bis
+          Injektorrückführung. Kosten: 80&nbsp;EUR (Reinigung) bis
           2000&nbsp;EUR (komplette Injektoren).
         </p>
 
-        <h2>9. Zuendaussetzer (misfire)</h2>
+        <h2>9. Zündaussetzer (misfire)</h2>
         <p>
-          Ein unregelmaessiges Schlagen, der Motor &laquo;stolpert&raquo;.
+          Ein unregelmässiges Schlagen, der Motor &laquo;stolpert&raquo;.
           Signatur sehr nah am Code{" "}
           <Link href="/de/codes/p0300">P0300</Link>. Zündkerzen, Spulen,
           toter Injektor, Kompressionsleck. Kosten: 15&nbsp;EUR (eine
@@ -142,14 +142,14 @@ export function ArticleDE11PannenKlang() {
           driftet. Ein Gesundheitsbulletin, keine Diagnose.
         </p>
 
-        <h2>11. Distributionsgeraeusch&nbsp;/ Zahnriemen</h2>
+        <h2>11. Distributionsgeräusch&nbsp;/ Zahnriemen</h2>
         <p>
           Ein Geräusch, anders als die Aggregatriemen: dumpfer, oft vom
           restlichen Motor verdeckt, vor allem durch die KI sichtbar, die
           die Spektralsignatur isoliert. Müdes Distributionsspanner,
-          Riemen mit beginnender Zahnueberspringung, festgefressene
+          Riemen mit beginnender Zahnüberspringung, festgefressene
           Umlenkrolle. Die teuerste Panne beim Ignorieren auf einem Motor
-          mit Ventilueberschneidung: 2000 bis 8000&nbsp;EUR im Schaden.
+          mit Ventilüberschneidung: 2000 bis 8000&nbsp;EUR im Schaden.
           Unbedingt lesen:{" "}
           <Link href="/de/blog/verschlissener-zahnriemen-durch-klang-erkennen">
             verschlissenen Zahnriemen am Klang erkennen
@@ -161,7 +161,7 @@ export function ArticleDE11PannenKlang() {
         <p>
           Diese 11 Klassen decken etwa 85&nbsp;% der in der Praxis
           auftretenden mechanischen Pannen auf Motoren unter 15&nbsp;Jahren
-          ab. Die globale Modellpraezision liegt bei 91.3&nbsp;%. Sehen
+          ab. Die globale Modellpräzision liegt bei 91.3&nbsp;%. Sehen
           Sie eine Vorhersage über 80&nbsp;%, handeln Sie schnell.
           Zwischen 60 und 80&nbsp;% machen Sie einen zweiten Scan in der
           Woche zur Bestätigung. Unter 60&nbsp;% bleibt das System

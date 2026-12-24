@@ -4,7 +4,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
   return (
     <ArticleLayout
       locale="de"
-      title="OBD2-Fehlercodes lesen &mdash; vollstandige Anleitung"
+      title="OBD2-Fehlercodes lesen &mdash; vollständige Anleitung"
       date="2026-03-15"
       author="AutoDiag EU"
       readingTime={8}
@@ -45,10 +45,10 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <p>
         Die OBD2-Buchse ist ein 16-poliger Stecker, der sich in der Regel
         unter dem Armaturenbrett auf der Fahrerseite befindet. Bei den meisten
-        europaischen Fahrzeugen finden Sie ihn:
+        europäischen Fahrzeugen finden Sie ihn:
       </p>
       <ul>
-        <li>Unter dem Lenkrad, links von der Lenksaeule</li>
+        <li>Unter dem Lenkrad, links von der Lenksäule</li>
         <li>Manchmal hinter einer kleinen Kunststoffabdeckung</li>
         <li>
           Bei einigen deutschen Fahrzeugen (BMW, Mercedes) kann er sich in
@@ -87,7 +87,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
         </li>
         <li>
           <strong>C (Chassis)</strong> &mdash; Fahrwerk, Bremsen, Lenkung,
-          Stabilitaetskontrolle.
+          Stabilitätskontrolle.
         </li>
         <li>
           <strong>B (Body)</strong> &mdash; Karosserie, Klimaanlage,
@@ -136,7 +136,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <h3>P0171 &mdash; Gemisch zu mager (Bank 1)</h3>
       <p>
         Ihr Motor bekommt zu viel Luft im Verhältnis zum Kraftstoff.
-        Häufige Ursachen: Unterdruckschlauch undicht, Ansaugkruemmer-
+        Häufige Ursachen: Unterdruckschlauch undicht, Ansaugkrümmer-
         Dichtung defekt, Kraftstoffpumpe schwächelt, oder der
         Luftmassenmesser (MAF) ist verschmutzt. Ein verschmutzter MAF lässt
         sich oft mit speziellem Reiniger für unter 15&nbsp;EUR beheben.
@@ -148,7 +148,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
         Fehlzündungen bedeuten, dass mindestens ein Zylinder nicht richtig
         zündet. Symptome: ruckelnder Motor, Leistungsverlust, höherer
         Verbrauch. Bei VW TSI- und Audi TFSI-Motoren sind oft die
-        Zuendspulen schuld (30&ndash;80&nbsp;EUR pro Stück). Bei älteren
+        Zündspulen schuld (30&ndash;80&nbsp;EUR pro Stück). Bei älteren
         BMW-Motoren können auch Zündkabel oder Zündkerzen die Ursache
         sein. Gesamtkosten: 50&ndash;500&nbsp;EUR. Achtung: Nicht ignorieren
         &mdash; Fehlzündungen können den Katalysator beschädigen.
@@ -156,7 +156,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
 
       <h2>Wie liest man diese Codes mit AutoDiag EU?</h2>
       <p>
-        Fruehr mussten Sie für das Auslesen des Fehlerspeichers in die
+        Frühr mussten Sie für das Auslesen des Fehlerspeichers in die
         Werkstatt fahren und 25&ndash;50&nbsp;EUR bezahlen &mdash; bei einer
         Vertragswerkstatt von BMW oder Mercedes sogar 80&ndash;180&nbsp;EUR.
         Heute geht das mit Ihrem Smartphone und einem BLE-Dongle (wir
@@ -224,7 +224,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
           <strong>Codes ignorieren:</strong> Ein kleiner Fehler heute kann
           ein grosser Schaden morgen sein. P0300 (Fehlzündung) wird
           ungefiltert zum Katalysatorschaden &mdash; statt 80&nbsp;EUR für
-          eine Zuendspule zahlen Sie plötzlich 1.200&nbsp;EUR für einen
+          eine Zündspule zahlen Sie plötzlich 1.200&nbsp;EUR für einen
           neuen Kat.
         </li>
         <li>

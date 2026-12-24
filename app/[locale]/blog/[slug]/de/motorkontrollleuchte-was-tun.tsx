@@ -6,11 +6,11 @@ export function ArticleDEMotorkontrollleuchte() {
   const faq: FaqItem[] = [
     {
       q: "Darf ich mit leuchtender Motorkontrollleuchte weiterfahren?",
-      a: "Bei dauerhaft orange leuchtender MKL können Sie in der Regel vorsichtig weiterfahren und zeitnah eine Werkstatt aufsuchen. Blinkt die Leuchte, liegen meist Zuendaussetzer vor, die den Katalysator in wenigen Kilometern zerstören können. Rote Warnleuchten (Öl, Temperatur) bedeuten: sofort anhalten.",
+      a: "Bei dauerhaft orange leuchtender MKL können Sie in der Regel vorsichtig weiterfahren und zeitnah eine Werkstatt aufsuchen. Blinkt die Leuchte, liegen meist Zündaussetzer vor, die den Katalysator in wenigen Kilometern zerstören können. Rote Warnleuchten (Öl, Temperatur) bedeuten: sofort anhalten.",
     },
     {
       q: "Was kostet das Auslesen eines Fehlercodes in Deutschland?",
-      a: "In einer freien Werkstatt kostet das reine Auslesen zwischen 30 und 80 EUR, beim Vertragshaendler bis zu 120 EUR. Mit einem ELM327-Adapter (ab 20 EUR) und der AutoDiag EU App lesen Sie Ihre Codes gratis und so oft Sie wollen.",
+      a: "In einer freien Werkstatt kostet das reine Auslesen zwischen 30 und 80 EUR, beim Vertragshändler bis zu 120 EUR. Mit einem ELM327-Adapter (ab 20 EUR) und der AutoDiag EU App lesen Sie Ihre Codes gratis und so oft Sie wollen.",
     },
     {
       q: "Bleibt die MKL nach dem Löschen dauerhaft aus?",
@@ -22,7 +22,7 @@ export function ArticleDEMotorkontrollleuchte() {
     },
     {
       q: "Welche Codes sind am häufigsten für eine MKL verantwortlich?",
-      a: "Auf europäischen Fahrzeugen sind es vor allem P0420 (Katalysator-Wirkungsgrad), P0171 (Gemisch zu mager), P0300 (Zuendaussetzer), P0442 (kleines EVAP-Leck) und P0128 (Thermostat). Zusammen decken sie rund 60 Prozent aller MKL-Fälle ab.",
+      a: "Auf europäischen Fahrzeugen sind es vor allem P0420 (Katalysator-Wirkungsgrad), P0171 (Gemisch zu mager), P0300 (Zündaussetzer), P0442 (kleines EVAP-Leck) und P0128 (Thermostat). Zusammen decken sie rund 60 Prozent aller MKL-Fälle ab.",
     },
   ];
 
@@ -61,14 +61,14 @@ export function ArticleDEMotorkontrollleuchte() {
         </p>
         <p>
           <strong>Orange blinkend:</strong> Achtung. In nahezu allen Fällen
-          bedeutet dies Zuendaussetzer. Unverbrannter Kraftstoff gelangt in den
+          bedeutet dies Zündaussetzer. Unverbrannter Kraftstoff gelangt in den
           Abgasstrang und überhitzt den Katalysator. Aus einer 80-EUR-Reparatur
           (Zündkerzen) kann so innerhalb weniger Kilometer eine
           1500-EUR-Rechnung werden. Fahren Sie langsam und suchen Sie zeitnah
           eine Werkstatt auf.
         </p>
         <p>
-          <strong>Rote Warnleuchte:</strong> Öldruck, Kuehlmitteltemperatur
+          <strong>Rote Warnleuchte:</strong> Öldruck, Kühlmitteltemperatur
           oder Batterie &mdash; rote Symbole bedeuten: sofort sicher anhalten,
           Motor aus, Pannenhilfe rufen. Weiterfahren kann den Motor in wenigen
           Minuten zerstören.
@@ -106,8 +106,8 @@ export function ArticleDEMotorkontrollleuchte() {
             Falschluft am Ansaugtrakt oder verschmutzter Luftmassenmesser.
           </li>
           <li>
-            <Link href="/de/codes/p0300">P0300 &mdash; Zuendaussetzer</Link>:
-            Zündkerzen, Zuendspulen oder Einspritzduesen.
+            <Link href="/de/codes/p0300">P0300 &mdash; Zündaussetzer</Link>:
+            Zündkerzen, Zündspulen oder Einspritzdüsen.
           </li>
           <li>
             <Link href="/de/codes/p0442">P0442 &mdash; kleines EVAP-Leck</Link>:
@@ -124,8 +124,8 @@ export function ArticleDEMotorkontrollleuchte() {
           Bevor Sie zum Adapter greifen, prüfen Sie diese fünf Punkte. Sie
           eliminieren manchmal die MKL ganz ohne Diagnose: 1) Tankdeckel fest
           zudrehen (verantwortlich für rund 20 Prozent aller MKL in Europa),
-          2) Ölstand am Peilstab prüfen, 3) Kuehlmittelstand im
-          Ausgleichsbehaelter kontrollieren, 4) im Leerlauf auf ungewöhnliche
+          2) Ölstand am Peilstab prüfen, 3) Kühlmittelstand im
+          Ausgleichsbehälter kontrollieren, 4) im Leerlauf auf ungewöhnliche
           Geräusche achten (Pfeifen = Falschluft, Klopfen = Zündung), 5) an
           jüngste Veränderungen denken (neue Tankstelle, Leistungsverlust,
           schwerer Kaltstart). Diese Hinweise helfen beim Diagnosescan enorm.
@@ -136,7 +136,7 @@ export function ArticleDEMotorkontrollleuchte() {
           Alles, was Sicherheit betrifft (Bremsen, Lenkung, Airbags) oder
           komplexe Abgasreinigung (DPF, AGR-Ventil, Kat mit Code P0420 in
           Verbindung mit hoher Laufleistung) gehört in eine Fachwerkstatt.
-          Einfache Eingriffe wie Zuendkerzenwechsel, Luftmassenmesser reinigen
+          Einfache Eingriffe wie Zündkerzenwechsel, Luftmassenmesser reinigen
           oder Tankdeckel tauschen können Sie bei etwas Geschick selbst
           erledigen. Der klassische Fehler in Deutschland: 300 EUR für eine
           Reparatur bezahlen, die 25 EUR an Ersatzteilen und 15 Minuten
@@ -148,11 +148,11 @@ export function ArticleDEMotorkontrollleuchte() {
         <p>
           Seit 2010 ist eine dauerhaft leuchtende MKL bei der
           Hauptuntersuchung ein erheblicher Mangel &mdash; Sie fallen direkt
-          durch. DEKRA, TÜV und GTUe lesen den Speicher aus und prüfen die
+          durch. DEKRA, TÜV und GTÜ lesen den Speicher aus und prüfen die
           Readiness-Monitore. Deshalb: Vor jedem HU-Termin mit AutoDiag EU den
           Speicher prüfen, Ursachen beheben (nicht löschen!), und eine
           längere Autobahnfahrt einplanen, damit die Monitore abgeschlossen
-          sind. Regelmaessige Wartung (Oelwechsel, Kerzenwechsel alle 60&thinsp;000
+          sind. Regelmässige Wartung (Ölwechsel, Kerzenwechsel alle 60&thinsp;000
           km, Luftfilter) reduziert das Risiko einer MKL erheblich.
         </p>
 

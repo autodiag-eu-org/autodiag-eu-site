@@ -18,11 +18,11 @@ export function ArticleDEMotorschadenVermeiden() {
     },
     {
       q: "Kann die KI mir sagen, wie lange es noch dauert?",
-      a: "Nicht direkt, aber sie liefert einen Trend. Scannen Sie monatlich, sehen Sie, ob eine Vorhersage sich verschlechtert. Ein Lagergeraeusch, das in drei Monaten von 20 auf 55&nbsp;% steigt, ist ein klares Signal: wahrscheinlich noch einige Wochen bis Monate bis zum Bruch.",
+      a: "Nicht direkt, aber sie liefert einen Trend. Scannen Sie monatlich, sehen Sie, ob eine Vorhersage sich verschlechtert. Ein Lagergeräusch, das in drei Monaten von 20 auf 55&nbsp;% steigt, ist ein klares Signal: wahrscheinlich noch einige Wochen bis Monate bis zum Bruch.",
     },
     {
       q: "Ersetzt die Vorbeugediagnose die Inspektion?",
-      a: "Nein, sie ergänzt sie. Die offiziellen Inspektionen bleiben Pflicht für Oelwechsel, Filter, Bremsfluessigkeit, Riemen. Der Klang-Scan warnt zwischen zwei Inspektionen auf Abweichungen, die der Hersteller nur alle 20&nbsp;000 oder 30&nbsp;000&nbsp;km prüft.",
+      a: "Nein, sie ergänzt sie. Die offiziellen Inspektionen bleiben Pflicht für Ölwechsel, Filter, Bremsflüssigkeit, Riemen. Der Klang-Scan warnt zwischen zwei Inspektionen auf Abweichungen, die der Hersteller nur alle 20&nbsp;000 oder 30&nbsp;000&nbsp;km prüft.",
     },
   ];
 
@@ -64,7 +64,7 @@ export function ArticleDEMotorschadenVermeiden() {
         <p>
           Motorschäden sind selten isoliert. Ein anfangs verschlissenes
           Kurbelwellenlager erzeugt Metallpartikel im Öl. Diese Partikel
-          werden durch die Oelpumpe getragen und verschleissen alle anderen
+          werden durch die Ölpumpe getragen und verschleissen alle anderen
           Lager, die Nockenwellenbocke, den Turbo, falls vorhanden. In drei
           Monaten wird aus einer 500&nbsp;EUR-Reparatur ein überholter
           Motor für 4500&nbsp;EUR. Der vorbeugende Scan schneidet die
@@ -115,7 +115,7 @@ export function ArticleDEMotorschadenVermeiden() {
           null sind. Steigt sie, liegt eine Abweichung vor. Diese
           Entwicklungslogik ist verlässlicher als ein Einzelwert, und
           deshalb ergibt die vorbeugende Prüfung erst ihren vollen Sinn,
-          wenn man sie regelmaessig macht.
+          wenn man sie regelmässig macht.
         </p>
 
         <h2>Die Grenzen der Prävention</h2>

@@ -41,7 +41,7 @@ export function ArticleDESonsInaudibles() {
           Probieren Sie ein Experiment. Starten Sie Ihr Auto, lassen Sie
           es im Leerlauf und hören Sie aufmerksam zu. Sie hören den
           Motor, natürlich, aber was nehmen Sie wirklich wahr? Ein
-          gleichmaessiges Schnurren. Ein leises Auspuffrauschen.
+          gleichmässiges Schnurren. Ein leises Auspuffrauschen.
           Vielleicht einen sich einschaltenden Lüfter. Das war&apos;s.
           Doch ein Mikrofon am gleichen Ort nimmt weit mehr auf: etwa
           4000 mal mehr Information pro Sekunde als Ihr Gehirn bewusst
@@ -54,11 +54,11 @@ export function ArticleDESonsInaudibles() {
           bis 20&nbsp;kHz hört. Technisch korrekt, aber irreführend.
           Dieser Bereich gilt nur für einen gesunden jungen Erwachsenen
           in absoluter Stille, mit reinen und intensiven Tönen. Im
-          wirklichen Leben folgt die Hoerempfindlichkeit der
+          wirklichen Leben folgt die Hörempfindlichkeit der
           Fletcher-Munson-Kurve: sehr empfindlich um 2-4&nbsp;kHz (die
           Frequenz der Stimme), sinkt sie stark in den Tiefen (10&nbsp;dB
           weniger bei 100&nbsp;Hz) und in den Höhen (20&nbsp;dB weniger
-          bei 10&nbsp;kHz). Fügen Sie den Innenraumgeraeusch hinzu, und
+          bei 10&nbsp;kHz). Fügen Sie den Innenraumgeräusch hinzu, und
           Ihr Ohr verliert die Hälfte der Pannen-Signaturen.
         </p>
 
@@ -75,7 +75,7 @@ export function ArticleDESonsInaudibles() {
           Menschen unsichtbar sind.
         </p>
 
-        <h2>Konkrete Beispiele für Unhoerbarkeit</h2>
+        <h2>Konkrete Beispiele für Unhörbarkeit</h2>
         <p>
           Ein Turbolader, dessen Lager anfängt zu markieren, gibt einen
           Spektralpeak bei 14-16&nbsp;kHz ab, sehr fein und sehr kurz.

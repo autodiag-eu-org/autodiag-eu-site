@@ -4,7 +4,7 @@ export function ArticleDETUVVorbereitung() {
   return (
     <ArticleLayout
       locale="de"
-      title="TÜV-Vorbereitung: Die vollstandige Checkliste"
+      title="TÜV-Vorbereitung: Die vollständige Checkliste"
       date="2026-03-10"
       author="AutoDiag EU"
       readingTime={9}
@@ -15,7 +15,7 @@ export function ArticleDETUVVorbereitung() {
         Deutschland ist die Hauptuntersuchung (HU) ein Pflichttermin, der
         leichte Nervosität auslöst. Wird mein Auto durchkommen? Was
         kostet es, wenn nicht? Die gute Nachricht: Mit der richtigen
-        Vorbereitung können Sie die meisten Durchfallgruende vermeiden
+        Vorbereitung können Sie die meisten Durchfallgründe vermeiden
         &mdash; und das in weniger als einer Stunde. Hier ist Ihre
         vollständige Checkliste.
       </p>
@@ -23,7 +23,7 @@ export function ArticleDETUVVorbereitung() {
       <h2>TÜV in Deutschland &mdash; HU und AU</h2>
       <p>
         Die Hauptuntersuchung (HU) ist in Deutschland gesetzlich
-        vorgeschrieben und wird von zugelassenen Prueforganisationen
+        vorgeschrieben und wird von zugelassenen Prüforganisationen
         durchgeführt: <strong>TUeV</strong> (Süd, Nord, Rheinland,
         Hessen, Thüringen), <strong>DEKRA</strong>, <strong>GTUe</strong>
         und <strong>KUeS</strong>. Die HU umfasst eine umfangreiche
@@ -36,14 +36,14 @@ export function ArticleDETUVVorbereitung() {
         <strong>80 und 150&nbsp;EUR</strong> für einen PKW. Wer den Termin
         überzieht, riskiert ein Bussgeld von 15&ndash;60&nbsp;EUR &mdash;
         und ab zwei Monaten Überschreitung wird eine erweiterte HU
-        (Ergaenzungsuntersuchung) fällig, die nochmal 20&nbsp;% Aufschlag
+        (Ergänzungsuntersuchung) fällig, die nochmal 20&nbsp;% Aufschlag
         kostet. Punkte in Flensburg gibt es bei mehr als acht Monaten
         Verspätung.
       </p>
       <p>
         Zum Vergleich: In der Schweiz heisst die Prüfung MFK
         (Motorfahrzeugkontrolle), in Frankreich Controle Technique (CT). Die
-        Anforderungen sind ähnlich, aber die Pruefintervalle und Kosten
+        Anforderungen sind ähnlich, aber die Prüfintervalle und Kosten
         variieren leicht.
       </p>
 
@@ -54,7 +54,7 @@ export function ArticleDETUVVorbereitung() {
         Die häufigste Durchfallursache bei der HU. Prüfen Sie
         <strong> jede einzelne Leuchte</strong> am Fahrzeug: Abblendlicht,
         Fernlicht, Standlicht, Blinker vorne und hinten,
-        Bremsleuchten, Rueckfahrscheinwerfer, Nebelschlussleuchte,
+        Bremsleuchten, Rückfahrscheinwerfer, Nebelschlussleuchte,
         Kennzeichenbeleuchtung und Warnblinkanlage. Eine einzige defekte
         Glühbirne reicht für eine Mängelanzeige. Kosten für einen
         Birnenwechsel: 5&ndash;30&nbsp;EUR. Scheinwerfereinstellung in der
@@ -63,12 +63,12 @@ export function ArticleDETUVVorbereitung() {
 
       <h3>Bremsen</h3>
       <p>
-        Der Prüfer misst die Bremsleistung auf einem Rollenpruefstand. Die
+        Der Prüfer misst die Bremsleistung auf einem Rollenprüfstand. Die
         Betriebsbremse muss mindestens <strong>58&nbsp;% Bremswirkung</strong>
         {" "}erreichen, die Feststellbremse mindestens{" "}
         <strong>16&nbsp;%</strong>. Prüfen Sie: Bremsbel&auml;ge (Verschleiss-
         anzeiger beachten), Bremsscheiben auf Rillen oder Riefen,
-        Bremsfluessigkeitsstand, Handbremse (muss das Fahrzeug auf einer
+        Bremsflüssigkeitsstand, Handbremse (muss das Fahrzeug auf einer
         Steigung halten). Kosten: Bremsbeläge 80&ndash;150&nbsp;EUR pro
         Achse, Scheiben und Beläge zusammen 150&ndash;300&nbsp;EUR.
       </p>
@@ -76,7 +76,7 @@ export function ArticleDETUVVorbereitung() {
       <h3>Abgase (AU)</h3>
       <p>
         Bei Benzinern werden CO- und HC-Werte gemessen, bei Dieseln der
-        Truebungswert (Opazitaet). Ein leuchtender Motorkontrollleuchte ist
+        Truebungswert (Opazität). Ein leuchtender Motorkontrollleuchte ist
         seit 2010 ein <strong>erheblicher Mangel</strong> und führt direkt
         zum Durchfallen. Deshalb: Fehlerspeicher vorher mit AutoDiag EU
         auslesen. Wenn Codes vorhanden sind, die Ursache beheben &mdash;
@@ -91,19 +91,19 @@ export function ArticleDETUVVorbereitung() {
         Gesetzliche Mindestprofiltiefe in Deutschland:{" "}
         <strong>1,6&nbsp;mm</strong>. Empfohlen werden aber mindestens
         3&nbsp;mm (Sommer) bzw. 4&nbsp;mm (Winter). Prüfen Sie ausserdem:
-        gleichmaessige Abnutzung (ungleichmaessig = Fahrwerks- oder
-        Spurproblem), Seitenwandbeschaedigungen, Beulen, Risse und korrekte
-        Reifengroesse laut Fahrzeugschein. Kosten: Reifen je nach Klasse
+        gleichmässige Abnutzung (ungleichmässig = Fahrwerks- oder
+        Spurproblem), Seitenwandbeschädigungen, Beulen, Risse und korrekte
+        Reifengrösse laut Fahrzeugschein. Kosten: Reifen je nach Klasse
         60&ndash;200&nbsp;EUR pro Stück.
       </p>
 
       <h3>Lenkung und Fahrwerk</h3>
       <p>
-        Spurstangenkoepfe, Traggelenke, Stabilisatorkoppelstangen,
-        Stossdaempfer und Federn werden geprüft. Achten Sie auf: Klapper-
-        oder Poltergeraeuschen beim Überfahren von Bodenwellen, ungleich-
-        maessigen Reifenverschleiss, oelfeuchte Stossdaempfer. Kosten:
-        Stossdaempfer 150&ndash;350&nbsp;EUR pro Paar, Koppelstangen
+        Spurstangenköpfe, Traggelenke, Stabilisatorkoppelstangen,
+        Stossdämpfer und Federn werden geprüft. Achten Sie auf: Klapper-
+        oder Poltergeräuschen beim Überfahren von Bodenwellen, ungleich-
+        mässigen Reifenverschleiss, ölfeuchte Stossdämpfer. Kosten:
+        Stossdämpfer 150&ndash;350&nbsp;EUR pro Paar, Koppelstangen
         40&ndash;100&nbsp;EUR pro Seite, Federn 80&ndash;200&nbsp;EUR pro
         Ecke.
       </p>
@@ -111,7 +111,7 @@ export function ArticleDETUVVorbereitung() {
       <h3>Sicht</h3>
       <p>
         Windschutzscheibe auf Risse und Steinschläge prüfen &mdash;
-        Schäden groesser als 10&nbsp;mm im Sichtfeld des Fahrers führen
+        Schäden grösser als 10&nbsp;mm im Sichtfeld des Fahrers führen
         zum Durchfallen. Scheibenwischer müssen die Scheibe sauber wischen,
         die Scheibenwaschanlage muss funktionieren, und alle Spiegel müssen
         unbeschädigt und fest montiert sein. Wischerblatt-Wechsel:
@@ -120,10 +120,10 @@ export function ArticleDETUVVorbereitung() {
 
       <h3>Karosserie</h3>
       <p>
-        Rost an tragenden Teilen (Schweller, Laengsbraeger, Radaufnahmen)
+        Rost an tragenden Teilen (Schweller, Längsbräger, Radaufnahmen)
         ist ein häufiger Durchfallgrund, besonders bei älteren Fahrzeugen
-        und Autos aus Kuestenregionen oder mit viel Salzbelastung. Scharfe
-        Kanten an der Karosserie, die Fussgaenger verletzen könnten, werden
+        und Autos aus Küstenregionen oder mit viel Salzbelastung. Scharfe
+        Kanten an der Karosserie, die Fussgänger verletzen könnten, werden
         ebenfalls beanstandet. Schweissarbeiten: 80&ndash;250&nbsp;EUR für
         kleinere Reparaturen, 200&ndash;600&nbsp;EUR pro Schweller.
       </p>
@@ -131,7 +131,7 @@ export function ArticleDETUVVorbereitung() {
       <h3>Sicherheitsausstattung</h3>
       <p>
         Sicherheitsgurte (Rückzug, Arretierung, Zustand des Gurtbands),
-        Kopfstuetzen, Türschlösser, Hupe und Warndreieck werden
+        Kopfstützen, Türschlösser, Hupe und Warndreieck werden
         kontrolliert. Ein defekter Gurt ist ein sofortiger erheblicher
         Mangel.
       </p>
@@ -154,13 +154,13 @@ export function ArticleDETUVVorbereitung() {
           Monitore können zur Beanstandung führen.
         </li>
         <li>
-          <strong>Live-Daten kontrollieren:</strong> Kuehlmitteltemperatur,
+          <strong>Live-Daten kontrollieren:</strong> Kühlmitteltemperatur,
           Lambdawerte und Kraftstofftrimm geben Hinweise auf versteckte
           Probleme.
         </li>
         <li>
           <strong>KI-Audio-Scan:</strong> Der Klang-Scan erkennt
-          verdächtige Motorgeraeuse (Lagerschaden, Klopfen, Riemen),
+          verdächtige Motorgeräuse (Lagerschaden, Klopfen, Riemen),
           bevor sie zum TÜV-Problem werden.
         </li>
       </ul>
@@ -185,8 +185,8 @@ export function ArticleDETUVVorbereitung() {
           Scheibenwischer kontrollieren, Reifenprofil messen.
         </li>
         <li>
-          <strong>1 Woche vorher:</strong> Fluessigkeitsstaende prüfen
-          (Bremsfluessigkeit, Kühlmittel, Wischwasser, Ölstand).
+          <strong>1 Woche vorher:</strong> Flüssigkeitsstände prüfen
+          (Bremsflüssigkeit, Kühlmittel, Wischwasser, Ölstand).
           Nochmals Fehlerspeicher auslesen.
         </li>
         <li>
@@ -197,9 +197,9 @@ export function ArticleDETUVVorbereitung() {
         </li>
       </ul>
 
-      <h2>Die 5 häufigsten Durchfallgruende</h2>
+      <h2>Die 5 häufigsten Durchfallgründe</h2>
       <p>
-        Laut den aktuellen Statistiken der Prueforganisationen fallen in
+        Laut den aktuellen Statistiken der Prüforganisationen fallen in
         Deutschland jährlich rund <strong>20&nbsp;% aller Fahrzeuge</strong>
         {" "}bei der HU durch. Die Top-5-Gründe:
       </p>

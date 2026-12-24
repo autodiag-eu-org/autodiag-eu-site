@@ -43,7 +43,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           Ansatz. Wir respektieren die herkömmlichen Werkzeuge, wir nutzen
           einige täglich, und wir denken, dass jedes seine Stärke hat.
           Dieser Vergleich ist also faktisch: wo jedes Tool glänzt, wo
-          jedes an seine Grenzen stoesst, und welchen Platz AutoDiag EU in
+          jedes an seine Grenzen stösst, und welchen Platz AutoDiag EU in
           diesem Ökosystem einnimmt.
         </p>
 
@@ -83,9 +83,9 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           Hier wechseln wir die Kategorie. Ein Bosch KTS 560 kostet 3000
           bis 6000&nbsp;EUR, ein Launch X431 Pro5 rund 2500&nbsp;EUR. Sie
           greifen auf komplette Herstellerprotokolle zu:
-          Injektor-Reprogrammierung, Schluesselcodierung, Drosselklappen-
+          Injektor-Reprogrammierung, Schlüsselcodierung, Drosselklappen-
           Adaption, DSG-Adaption, Aktuatortest auf dem ABS. Für eine
-          markenueberschreitende freie Werkstatt unverzichtbar. Für einen
+          markenüberschreitende freie Werkstatt unverzichtbar. Für einen
           einzelnen Halter ausser Reichweite und überdimensioniert. Und
           vor allem: auch sie machen weder Klang-Scan noch Vision-KI.
         </p>
@@ -122,7 +122,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           Sie sind Fahrzeughalter und wollen einfach eine Lampe verstehen:
           AutoDiag EU gratis reicht. Sie sind Enthusiast und mögen
           PID-Konfiguration: ergänzen Sie Torque Pro oder Car Scanner.
-          Sie sind markenueberschreitender Profimechaniker: behalten Sie
+          Sie sind markenüberschreitender Profimechaniker: behalten Sie
           Ihren Launch X431 und ergänzen Sie mit AutoDiag EU für
           mechanische Pannen, die für OBD2 unsichtbar sind. Sie kaufen
           gebraucht: AutoDiag EU mit Klang-Scan und Vision-KI ist der
@@ -134,7 +134,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
         <p>
           Kein Tool ersetzt den gesunden Menschenverstand. Ein blauer
           Rauch, ein dumpfes metallisches Geräusch im Leerlauf, eine
-          blinkende Oellampe sind Warnungen, die ernst zu nehmen sind,
+          blinkende Öllampe sind Warnungen, die ernst zu nehmen sind,
           egal welches Tool Sie nutzen. Was wir versuchen: jedem die
           Fähigkeit zu geben, die richtige Diagnose zu stellen, ohne von
           einem profesionellen Kostenvoranschlag abhängig zu sein.

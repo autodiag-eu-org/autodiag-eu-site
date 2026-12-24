@@ -5,7 +5,7 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDECheckup5Punkte() {
   const faq: FaqItem[] = [
     {
-      q: "Wie lange dauert die KI-Sichtpruefung in fünf Punkten?",
+      q: "Wie lange dauert die KI-Sichtprüfung in fünf Punkten?",
       a: "Fünf Minuten, wenn Sie dem Protokoll folgen, zehn als Anfänger. Die App führt Sie Punkt für Punkt, erkennt jede Aufnahme und bestätigt, wenn das Bild auswertbar ist. Das ist weniger Zeit, als eine Tankfuellung braucht.",
     },
     {
@@ -31,7 +31,7 @@ export function ArticleDECheckup5Punkte() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="KI-Sichtpruefung in fünf Punkten: Ihr Fahrzeug gesund halten"
+        title="KI-Sichtprüfung in fünf Punkten: Ihr Fahrzeug gesund halten"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
@@ -42,7 +42,7 @@ export function ArticleDECheckup5Punkte() {
           wird. Das ist kein Slogan, das ist eine wirtschaftliche Wahrheit:
           Eine vorgezogene Reparatur kostet im Schnitt viermal weniger als
           eine Notreparatur. Das Problem: Die meisten wissen nicht, wohin
-          sie schauen sollen, und wann. Die Sichtpruefung in fünf Punkten
+          sie schauen sollen, und wann. Die Sichtprüfung in fünf Punkten
           ist die Routine, die wir genau dafür entworfen haben: fünf
           Minuten, fünf Zonen, ein Handy, und die KI-Vision erledigt die
           Expertenarbeit.
@@ -54,7 +54,7 @@ export function ArticleDECheckup5Punkte() {
           mindestens zwei Stunden. Gehen Sie in einem Meter Abstand in die
           Hocke und fotografieren Sie die Zone unter dem Motorblock. Dann
           ein zweites Bild unter dem Getriebe. Die KI sucht drei Dinge:
-          einen sichtbaren Fluessigkeitsfleck, einen Unterschied zu
+          einen sichtbaren Flüssigkeitsfleck, einen Unterschied zu
           vorherigen Aufnahmen, eine ungewöhnliche Farbe. Wenn nichts
           auftaucht, geht es in zehn Sekunden zu Punkt 2. Taucht etwas auf,
           erhalten Sie sofort das volle Detail: wahrscheinliche
@@ -68,7 +68,7 @@ export function ArticleDECheckup5Punkte() {
 
         <h2>Punkt 2: Die Reifen</h2>
         <p>
-          Ein Foto pro Reifen, senkrecht zur Lauflaeche. Das Modell misst
+          Ein Foto pro Reifen, senkrecht zur Laufläche. Das Modell misst
           die Restprofiltiefe in den Rillen, erkennt anormale
           Verschleissmuster (Mitte, Schultern, Ränder, Cupping), vergleicht
           mit dem Verlauf und alarmiert Sie, wenn ein Reifen abweicht.
@@ -100,16 +100,16 @@ export function ArticleDECheckup5Punkte() {
 
         <h2>Punkt 4: Unter der Motorhaube</h2>
         <p>
-          Öffnen Sie die Motorhaube. Vier Fotos: der Oeldeckel mit
+          Öffnen Sie die Motorhaube. Vier Fotos: der Öldeckel mit
           herausgezogenem Peilstab zur Niveaukontrolle, der
-          Kuehlmittelausgleichsbehaelter, der Bremsfluessigkeitsbehaelter
+          Kühlmittelausgleichsbehälter, der Bremsflüssigkeitsbehälter
           und eine Gesamtansicht der sichtbaren Riemen. Die KI misst die
           Fuellstaende über die Position der Flüssigkeit in den
           lichtdurchlässigen Behältern, erkennt beginnende Risse an den
           Nebenaggregateriemen, sieht Sickerspuren an einem Schlauch. Ist
           Ihr Kühlmittel von sattem Grün auf Rostbraun gewechselt, ist das
           die Signatur einer zu beobachtenden Verunreinigung. Ist Ihr Öl
-          auf dem Peilstab trübe, ist der Oelwechsel überfällig. Vier
+          auf dem Peilstab trübe, ist der Ölwechsel überfällig. Vier
           Fotos, vier Kontrollen.
         </p>
 
@@ -123,7 +123,7 @@ export function ArticleDECheckup5Punkte() {
           signalisiert eine Leistungsasymmetrie (ein Scheinwerfer gelber als
           der andere&nbsp;= Glühbirne am Lebensende). Eine defekte
           Glühbirne ist ein TÜV-Ausschlusskriterium und das am einfachsten
-          zu behebende Problem vor dem Pruefungstag.
+          zu behebende Problem vor dem Prüfungstag.
         </p>
 
         <h2>Der synthetische Bericht</h2>
@@ -133,14 +133,14 @@ export function ArticleDECheckup5Punkte() {
           Beobachtung erfordert, rot, wenn ein Punkt Handeln verlangt.
           Dieser Bericht wird im Verlauf Ihres Fahrzeugs archiviert. Monat
           für Monat sehen Sie die Kurven: Profiltiefe, die sinkt,
-          Belagstaerke, die abnimmt, Fuellstaende, die schwanken. An dem
+          Belagstärke, die abnimmt, Fuellstaende, die schwanken. An dem
           Tag, an dem eine Kurve ins Anormale kippt, werden Sie gewarnt,
           bevor Sie selbst etwas bemerken.
         </p>
 
         <h2>Die Kombination, die 90&nbsp;% abdeckt</h2>
         <p>
-          Die Sichtpruefung ist kein Einzelwerkzeug. Sie ist Teil einer
+          Die Sichtprüfung ist kein Einzelwerkzeug. Sie ist Teil einer
           Dreifaltigkeit: KI-Vision für aussen, Klang-Scan für die
           Geräusche (siehe{" "}
           
@@ -151,7 +151,7 @@ export function ArticleDECheckup5Punkte() {
             Code P0171 und Mager-Gemisch-Codes
           </Link>
           ). Zusammen decken die drei über 90&nbsp;% der häufigen Pannen
-          europäischer Fahrzeuge in ihrer Fruehphase ab, wo die Reparatur
+          europäischer Fahrzeuge in ihrer Frühphase ab, wo die Reparatur
           bezahlbar bleibt. Fünf Minuten pro Monat für den visuellen Teil,
           drei Minuten für den sonoren, zwei Minuten für den
           elektronischen. Zehn monatliche Minuten, die nach unseren

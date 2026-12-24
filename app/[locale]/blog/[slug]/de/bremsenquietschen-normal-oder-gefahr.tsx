@@ -10,19 +10,19 @@ export function ArticleDEBremsenquietschen() {
     },
     {
       q: "Wie lange reicht die Lebensdauer noch, wenn das Quietschen beginnt?",
-      a: "Kommt auf die Verschleissanzeige an. Mit einem metallischen Warnplaettchen haben Sie noch zwischen 500 und 2000&nbsp;km. Kommt das Quietschen von verglasten Belägen oder einem klemmenden Sattel, ist es dringender.",
+      a: "Kommt auf die Verschleissanzeige an. Mit einem metallischen Warnplättchen haben Sie noch zwischen 500 und 2000&nbsp;km. Kommt das Quietschen von verglasten Belägen oder einem klemmenden Sattel, ist es dringender.",
     },
     {
       q: "Erkennt der Klang-Scan ein Bremsproblem im Stand?",
       a: "Teilweise. Einige Signaturen (klemmender Sattel, korrodierter Backplate) sind im Leerlauf hörbar. Für eine verlässliche Analyse muss man unter realen Bedingungen aufnehmen: drei bis vier sanfte Bremsungen zwischen 50 und 80&nbsp;km/h liefern das beste Ergebnis.",
     },
     {
-      q: "Warum quietschen meine Bremsen nur im Rueckwaertsgang?",
-      a: "Typisch für einen dezentrierten Belag in seinem Sattel oder eine asymmetrische Rillung der Scheibe. Meist harmlos, aber zu prüfen, weil es auch eine festsitzende Fuehrungsstange ankündigen kann.",
+      q: "Warum quietschen meine Bremsen nur im Rückwärtsgang?",
+      a: "Typisch für einen dezentrierten Belag in seinem Sattel oder eine asymmetrische Rillung der Scheibe. Meist harmlos, aber zu prüfen, weil es auch eine festsitzende Führungsstange ankündigen kann.",
     },
     {
       q: "Kann ich mit quietschenden Bremsen zum TÜV?",
-      a: "Ja, das Quietschen allein ist kein Ausschlussgrund. Aber der Verschleiss, den es signalisiert, kann zu einem Effizienzmangel am Bremspruefstand führen &mdash; und das ist ein sofortiger Durchfall.",
+      a: "Ja, das Quietschen allein ist kein Ausschlussgrund. Aber der Verschleiss, den es signalisiert, kann zu einem Effizienzmangel am Bremsprüfstand führen &mdash; und das ist ein sofortiger Durchfall.",
     },
   ];
 
@@ -53,13 +53,13 @@ export function ArticleDEBremsenquietschen() {
           Hochfrequenzschwingung, typischerweise zwischen 4 und 12&nbsp;kHz,
           die sich im Metallteil ausbreitet. Bei neuen Belägen dämpft das
           organische oder keramische Material diese Schwingung. Bei
-          Verschleiss rückt der Metalltraeger näher an die Scheibe, und
+          Verschleiss rückt der Metallträger näher an die Scheibe, und
           die Dämpfung bricht zusammen. Das Quietschen erscheint.
         </p>
 
         <h2>Die vier Hauptursachen</h2>
         <p>
-          Erstens der mechanische Verschleissanzeiger: ein Metallplaettchen,
+          Erstens der mechanische Verschleissanzeiger: ein Metallplättchen,
           das die Scheibe absichtlich berührt, um Sie zu warnen. Das ist
           das &laquo;freundlichste&raquo; Quietschen, denn es bedeutet, der
           Ingenieur hat vorgesorgt. Sie haben Zeit, zur Werkstatt zu
@@ -76,7 +76,7 @@ export function ArticleDEBremsenquietschen() {
           Drittens die Backplate-Korrosion. Die Metallplatte hinter dem
           Belag rostet, verformt sich leicht, erzeugt schlechten Kontakt
           mit dem Sattel-Kolben und verursacht Schwingungen. Eine einfache
-          Drahtbuerstenreinigung und Keramikfett beheben das Problem in
+          Drahtbürstenreinigung und Keramikfett beheben das Problem in
           zwanzig Minuten.
         </p>
         <p>
@@ -124,7 +124,7 @@ export function ArticleDEBremsenquietschen() {
 
         <h2>Weiterfuehrendes</h2>
         <p>
-          Dieser Artikel gehört zu unserer Serie über Innenraumgeraeusche.
+          Dieser Artikel gehört zu unserer Serie über Innenraumgeräusche.
           Lesen Sie auch die{" "}
           <Link href="/de/blog/7-bruits-habitacle-jamais-ignorer">
             7 Geräusche, die man nie ignorieren darf
@@ -136,7 +136,7 @@ export function ArticleDEBremsenquietschen() {
           . Motorseitig: Wenn ein Code{" "}
           <Link href="/de/codes/p0171">P0171</Link>{" "}
           gleichzeitig mit dem Quietschen erscheint, prüfen Sie den
-          Bremskraftverstaerker &mdash; ein Unterdruckproblem kann den
+          Bremskraftverstärker &mdash; ein Unterdruckproblem kann den
           Druck verfälschen und eine Seite vorzeitig abnutzen.
         </p>
       </ArticleLayoutV2>

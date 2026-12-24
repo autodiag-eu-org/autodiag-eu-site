@@ -5,8 +5,8 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEFluessigkeitFarbeVerraet() {
   const faq: FaqItem[] = [
     {
-      q: "Warum haben Autofluessigkeiten unterschiedliche Farben?",
-      a: "Jede Flüssigkeit hat eine spezifische Funktion und eine angepasste Chemie, was zu natürlichen oder zugesetzten Färbungen führt. Motoroel wird durch Oxidation braun, Kühlmittel wird absichtlich eingefärbt, um identifizierbar zu sein und Lecks zu erkennen, Bremsfluessigkeit ist nahezu transparent, um chemisch neutral zu bleiben. Diese Farben sind wertvolle Hinweise für die Diagnose.",
+      q: "Warum haben Autoflüssigkeiten unterschiedliche Farben?",
+      a: "Jede Flüssigkeit hat eine spezifische Funktion und eine angepasste Chemie, was zu natürlichen oder zugesetzten Färbungen führt. Motoröl wird durch Oxidation braun, Kühlmittel wird absichtlich eingefärbt, um identifizierbar zu sein und Lecks zu erkennen, Bremsflüssigkeit ist nahezu transparent, um chemisch neutral zu bleiben. Diese Farben sind wertvolle Hinweise für die Diagnose.",
     },
     {
       q: "Ist ein kirschrotes Leck immer Automatikgetriebeoel?",
@@ -17,12 +17,12 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
       a: "Ja. Ein braun werdendes Kühlmittel ist durch innere Rostablagerungen (Kühler, Motorblock) verunreinigt oder mit Öl vermischt, wenn eine Zylinderkopfdichtung nachgibt. In jedem Fall ist es ein Alarm: schnelle Spülung und gründliche Inspektion.",
     },
     {
-      q: "Kann transparente Bremsfluessigkeit trotzdem schlecht sein?",
-      a: "Ja, durchaus. Neue Bremsfluessigkeit ist transparent bis strohgelb, aber sie nimmt mit der Zeit Feuchtigkeit auf und dunkelt schrittweise nach. Eine dunkelbraun gewordene Flüssigkeit hat ihre Eigenschaften verloren und muss ersetzt werden &mdash; auch ohne sichtbares Leck.",
+      q: "Kann transparente Bremsflüssigkeit trotzdem schlecht sein?",
+      a: "Ja, durchaus. Neue Bremsflüssigkeit ist transparent bis strohgelb, aber sie nimmt mit der Zeit Feuchtigkeit auf und dunkelt schrittweise nach. Eine dunkelbraun gewordene Flüssigkeit hat ihre Eigenschaften verloren und muss ersetzt werden &mdash; auch ohne sichtbares Leck.",
     },
     {
       q: "Kann blaues Scheibenwischwasser mit anderen Flüssigkeiten verwechselt werden?",
-      a: "Selten. Das satte Blau des Wischwassers ist sehr unterscheidbar. Manche Frostschutzkuehlmittel sind ebenfalls blau, aber dunkler und dichter. Im Zweifel entscheidet die Position des Flecks: Eine Wischwasserleckage liegt nahe am vorderen Behälter oder unter dem Kofferraum (bei Modellen mit Heckduesen).",
+      a: "Selten. Das satte Blau des Wischwassers ist sehr unterscheidbar. Manche Frostschutzkühlmittel sind ebenfalls blau, aber dunkler und dichter. Im Zweifel entscheidet die Position des Flecks: Eine Wischwasserleckage liegt nahe am vorderen Behälter oder unter dem Kofferraum (bei Modellen mit Heckdüsen).",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Öl-, Bremsfluessigkeits- oder Kuehlmittelleck: Die Farbe verrät den Defekt"
+        title="Öl-, Bremsflüssigkeits- oder Kühlmittelleck: Die Farbe verrät den Defekt"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
@@ -49,17 +49,17 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
           Ihres Fahrzeugs sagt.
         </p>
 
-        <h2>Motoroel: das Gedächtnis der Zeit</h2>
+        <h2>Motoröl: das Gedächtnis der Zeit</h2>
         <p>
-          Frisch aus der Dose ist Motoroel golden, fast bernsteinfarben,
+          Frisch aus der Dose ist Motoröl golden, fast bernsteinfarben,
           mit deutlicher Transparenz. Nach tausend Kilometern im Motor
-          beginnt es nachzudunkeln: Verbrennungsrueckstaende, Kohlepartikel,
+          beginnt es nachzudunkeln: Verbrennungsrückstände, Kohlepartikel,
           metallische Verschleissspuren geben ihm nach und nach den
-          charakteristischen braun-schwarzen Ton. Ein Oelleck ist deshalb
+          charakteristischen braun-schwarzen Ton. Ein Ölleck ist deshalb
           fast immer braun auf dem Boden, mit mittlerer Viskosität: Es
           breitet sich langsam aus und hinterlässt einen fettigen Hof.
           Die Position liegt fast immer unter dem Motorblock oder unter der
-          Oelwanne. Typische Reparaturkosten: Oelwannendichtung 80 bis
+          Ölwanne. Typische Reparaturkosten: Ölwannendichtung 80 bis
           180&nbsp;EUR, Kurbelwellensimmerring getriebeseitig 250 bis
           450&nbsp;EUR, Ventildeckeldichtung 120 bis 220&nbsp;EUR.
         </p>
@@ -68,21 +68,21 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
         <p>
           Die Formulierungen variieren je nach Hersteller und Alter des
           Fahrzeugs. Die alten IAT (Inorganic Additive Technology) sind
-          neongruen, noch auf alten Peugeot oder Citroen verwendet. OAT
+          neongrün, noch auf alten Peugeot oder Citroen verwendet. OAT
           (Organic Acid Technology) sind orange oder rosa: G12+ rosa von
           Volkswagen, Dex-Cool orange von General Motors. HOAT (Hybrid
           Organic Acid Technology) mischen beide: gelb oder türkis. Jede
           Farbe signalisiert eine andere Chemie, und das Mischen zweier
           Familien verursacht eine Gelbildung, die den Kreislauf zerstört.
           Die KI-Vision erkennt die Farbe, identifiziert die Gruppe und
-          warnt Sie bei Inkohaerenz mit Ihrem Modell. Die Flüssigkeit ist
-          dünnflüssig (fast wie Wasser), der Geruch leicht suesslich.
+          warnt Sie bei Inkohärenz mit Ihrem Modell. Die Flüssigkeit ist
+          dünnflüssig (fast wie Wasser), der Geruch leicht süsslich.
           Typische Position: vor dem Motor oder unter dem Kühler.
         </p>
 
-        <h2>Bremsfluessigkeit: die tödliche Transparenz</h2>
+        <h2>Bremsflüssigkeit: die tödliche Transparenz</h2>
         <p>
-          Ein Bremsfluessigkeitsleck ist das einzige, das einen sofortigen
+          Ein Bremsflüssigkeitsleck ist das einzige, das einen sofortigen
           Fahrzeugstopp erfordert. Neu ist sie transparent bis strohgelb,
           sehr dünnflüssig, mit leicht chemischem Geruch. Alt wird sie
           braun, weil sie Feuchtigkeit aufnimmt (sie ist hygroskopisch,
@@ -93,7 +93,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
           Kosten: von 40&nbsp;EUR für eine einfache Entlüftung bis
           300&nbsp;EUR für einen kompletten Bremssattel. Die KI-Vision
           erkennt den fast transparenten Ton und stuft automatisch als
-          kritischen Alarm ein. Bei Identifikation als Bremsfluessigkeit
+          kritischen Alarm ein. Bei Identifikation als Bremsflüssigkeit
           lautet die Empfehlung immer: nicht fahren, Abschleppen.
         </p>
 
@@ -104,8 +104,8 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
           wenig appetitlichen braun-rot. Der Geruch wird dann verbrannt
           &mdash; klares Zeichen, dass Ihr Drehmomentwandler überhitzt
           ist. Ein ATF-Leck ist selten, aber schwerwiegend: Getriebe, das
-          ruckelt, langsame Schaltvorgaenge, Stoesse. Kosten:
-          Getriebedichtung 300 bis 600&nbsp;EUR, Oelwechsel 150 bis
+          ruckelt, langsame Schaltvorgänge, Stösse. Kosten:
+          Getriebedichtung 300 bis 600&nbsp;EUR, Ölwechsel 150 bis
           250&nbsp;EUR, komplettes Getriebe 2500 bis 4500&nbsp;EUR. Siehe
           auch, wie sich die{" "}
           
@@ -118,7 +118,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
         <p>
           Einige Fahrzeuge (vor allem ältere BMW, Mercedes, Renault)
           nutzen eine hydraulische Servolenkung mit bernsteinroter
-          Flüssigkeit. Heller als ATF, dichter als Bremsfluessigkeit. Ein
+          Flüssigkeit. Heller als ATF, dichter als Bremsflüssigkeit. Ein
           Leck liegt unter der Zahnstange oder nahe der Servopumpe. Sie
           spüren das Leck am Lenkrad: Lenkung wird schwer, Knarren beim
           Voll-Einschlag. Kosten: 120 bis 280&nbsp;EUR für eine Dichtung,

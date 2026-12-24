@@ -64,14 +64,14 @@ export function ArticleDEOBD2Unzureichend2026() {
         <p>
           Das Steuergerät ist blind für alles, was mechanisch ausserhalb
           seines Sensorumfangs passiert. Ein Radlager, das beginnt zu
-          pfeifen, ein Fahrwerk, das leckt, ein Stossdaempfer, der seine
+          pfeifen, ein Fahrwerk, das leckt, ein Stossdämpfer, der seine
           Stickstoffladung verliert, eine laute Servolenkung, ein
           rutschender Keilriemen, ein Getriebe, das beim Auskuppeln
           schleift, quietschende Beläge: Keines dieser Signale erreicht
-          es. Schlimmer, einige Motorstoerungen selbst können OBD2-seitig
+          es. Schlimmer, einige Motorstörungen selbst können OBD2-seitig
           stumm bleiben. Ein beginnendes Steuerketten-Spiel löst keine
           Leuchte aus, ein Pleuellagerverschleiss ebenso wenig, ein
-          Auspuffkruemmerleck vor der ersten Lambdasonde kann tausende
+          Auspuffkrümmerleck vor der ersten Lambdasonde kann tausende
           Kilometer unbemerkt bleiben.
         </p>
 
@@ -84,7 +84,7 @@ export function ArticleDEOBD2Unzureichend2026() {
           da ist. Okay, aber warum? Die Antwort kann ein
           Falschluftleck am Drosselklappenschlauch sein, ein
           verschmutzter MAF-Sensor, ein Injektor, der bei Stillstand
-          Kraftstoff austreten lässt, eine ermüdete Vorfoerderpumpe,
+          Kraftstoff austreten lässt, eine ermüdete Vorförderpumpe,
           eine sterbende vordere Lambdasonde, oder auch ein gerissener
           Turboschlauch. Ein klassischer OBD2-Scanner gibt Ihnen den
           Code und lässt Sie unter einem halben Dutzend Ursachen ohne
@@ -106,10 +106,10 @@ export function ArticleDEOBD2Unzureichend2026() {
         <p>
           Deshalb haben wir AutoDiag EU um drei Technologien gebaut, nicht
           um eine einzige. Der Klang-Scan deckt alles ab, was Geräusche
-          macht: die 11 Klassen von Motorausfaellen, die spektral
-          identifizierbar sind, und die 7 Klassen von Innenraumgeraeuschen.
+          macht: die 11 Klassen von Motorausfällen, die spektral
+          identifizierbar sind, und die 7 Klassen von Innenraumgeräuschen.
           Vision-KI deckt alles Sichtbare ab: Leckagen, Korrosion, Reifen,
-          Beläge, Flüssigkeiten. OBD2 bleibt die Haupttuer, wird aber
+          Beläge, Flüssigkeiten. OBD2 bleibt die Haupttür, wird aber
           eine Schicht unter anderen. Um zu verstehen, wie sich die drei
           Technologien ergänzen, lesen Sie{" "}
           <Link href="/de/blog/triple-diagnostic-son-vision-obd2-se-completent">
@@ -122,9 +122,9 @@ export function ArticleDEOBD2Unzureichend2026() {
         <p>
           Ein Volkswagen Golf 7 TDI zeigt Code{" "}
           <Link href="/de/codes/p0300">P0300</Link> &mdash; mehrfache
-          Zuendaussetzer. OBD2 nennt das Symptom. Der Klang-Scan sagt:
+          Zündaussetzer. OBD2 nennt das Symptom. Der Klang-Scan sagt:
           anormales Turbopfeifen bei 78&nbsp;% Konfidenz. Die Vision-KI
-          sagt: Oelspur auf dem Ansaugschlauch auf der Kompressorseite.
+          sagt: Ölspur auf dem Ansaugschlauch auf der Kompressorseite.
           Die drei Indizien konvergieren auf ein Turbo-Luftleck vor dem
           MAP-Sensor, das die Aussetzer und den Code auslöst. Eine
           reine OBD2-Diagnose hätte ein Symptom gezeigt; die drei

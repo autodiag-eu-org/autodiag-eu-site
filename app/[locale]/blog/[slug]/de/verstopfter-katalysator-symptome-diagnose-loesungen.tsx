@@ -10,11 +10,11 @@ export function ArticleDEVerstopfterKatalysator() {
     },
     {
       q: "Welche Symptome hat ein verstopfter Kat?",
-      a: "Progressiver Leistungsverlust besonders bergauf, Motor dreht nicht mehr hoch, abnormale Hitze unter dem Fahrzeug (manchmal bis die Hitzematte schmilzt), Geruch nach faulem Ei am Auspuff (Schwefel), steigender Verbrauch und in Extremfällen Stillstand im Leerlauf. Das Auspuffgeraeusch kann dumpf und erstickt werden.",
+      a: "Progressiver Leistungsverlust besonders bergauf, Motor dreht nicht mehr hoch, abnormale Hitze unter dem Fahrzeug (manchmal bis die Hitzematte schmilzt), Geruch nach faulem Ei am Auspuff (Schwefel), steigender Verbrauch und in Extremfällen Stillstand im Leerlauf. Das Auspuffgeräusch kann dumpf und erstickt werden.",
     },
     {
       q: "Kann man einen Kat ohne Tausch frei machen?",
-      a: "In bestimmten Fällen, ja. Additive für Kat (20 bis 40&nbsp;EUR pro Flasche) wirken bei maessiger chemischer Verschmutzung. Eine thermische Regeneration in der Werkstatt (100 bis 250&nbsp;EUR) kann ebenfalls gelingen. Aber ist der Monolith gebrochen oder geschmolzen, ist der Tausch unvermeidbar. Wir befürworten nicht den Ersatz durch ein leeres Rohr &mdash; das ist beim TÜV illegal.",
+      a: "In bestimmten Fällen, ja. Additive für Kat (20 bis 40&nbsp;EUR pro Flasche) wirken bei mässiger chemischer Verschmutzung. Eine thermische Regeneration in der Werkstatt (100 bis 250&nbsp;EUR) kann ebenfalls gelingen. Aber ist der Monolith gebrochen oder geschmolzen, ist der Tausch unvermeidbar. Wir befürworten nicht den Ersatz durch ein leeres Rohr &mdash; das ist beim TÜV illegal.",
     },
     {
       q: "Was ist die häufigste Ursache eines verstopften Kats?",
@@ -54,7 +54,7 @@ export function ArticleDEVerstopfterKatalysator() {
           Edelmetallen auf einem Keramik- oder Metallmonolithen um. Er
           arbeitet bei hoher Temperatur (400 bis 800&nbsp;Grad). Diese
           Struktur ist zerbrechlich: ein Thermoschock oder eine
-          Ueberladung unverbrannten Kraftstoffs kann sie schmelzen,
+          Überladung unverbrannten Kraftstoffs kann sie schmelzen,
           verstopfen oder den Monolith brechen.
         </p>
 
@@ -75,10 +75,10 @@ export function ArticleDEVerstopfterKatalysator() {
           scheint abgeregelt, besonders bergauf oder unter Last. Symptom
           2: Drehzahlobergrenze. Der Motor dreht nicht über 3000 oder
           4000&nbsp;U/min. Symptom 3: steigender Verbrauch ohne Grund.
-          Symptom 4: uebermaessige Hitze unter dem Unterboden, manchmal
+          Symptom 4: übermässige Hitze unter dem Unterboden, manchmal
           bis zum Schmelzen der Matten. Symptom 5: charakteristischer
           Geruch nach faulem Ei oder Schwefel. Symptom 6: verändertes
-          Auspuffgeraeusch, dumpfer. Ein Klang-Scan erkennt übrigens
+          Auspuffgeräusch, dumpfer. Ein Klang-Scan erkennt übrigens
           diese akustische Veränderung.
         </p>
 
@@ -99,7 +99,7 @@ export function ArticleDEVerstopfterKatalysator() {
           Injektor kann Benzin in den Kat schicken und ihn in wenigen
           Monaten töten. Eine tote Zündkerze lässt Kraftstoff
           hindurch, der im Kat zündet (Nachverbrennung). Ein Code{" "}
-          <Link href="/de/codes/p0300">P0300</Link> für Zuendaussetzer
+          <Link href="/de/codes/p0300">P0300</Link> für Zündaussetzer
           begleitet oft diese Szenarien. Die Ursache VOR dem Kat zu
           reparieren ist entscheidend, sonst hält der neue Kat nicht
           lange.
@@ -107,9 +107,9 @@ export function ArticleDEVerstopfterKatalysator() {
 
         <h2>Mögliche Reinigung und Regeneration</h2>
         <p>
-          Fluessigadditive (Wynn&apos;s, Bardahl, JLM), in den Tank
+          Flüssigadditive (Wynn&apos;s, Bardahl, JLM), in den Tank
           eingefüllt, erhöhen die Abgastemperatur und können leichte
-          Ablagerungen verbrennen. Das wirkt bei maessiger Verschmutzung,
+          Ablagerungen verbrennen. Das wirkt bei mässiger Verschmutzung,
           nicht bei gebrochenem Monolith. Kosten: 20 bis 40&nbsp;EUR pro
           Behandlung, über zwei oder drei Tankfuellungen. Die thermische
           Regeneration in der Werkstatt (der Kat wird bei kontrolliertem
@@ -148,8 +148,8 @@ export function ArticleDEVerstopfterKatalysator() {
         <p>
           Ein gut gewarteter Kat hält 200000&nbsp;km oder mehr. Die
           Schlüssel: Lambda-Wartung nach Intervallen (präventiver
-          Wechsel um 150000&nbsp;km), Zuendkerzenqualitaet beim Benziner,
-          korrekte Motoreinstellung, Qualitaetskraftstoff und vor allem
+          Wechsel um 150000&nbsp;km), Zündkerzenqualität beim Benziner,
+          korrekte Motoreinstellung, Qualitätskraftstoff und vor allem
           schnelle Reparatur jedes zu fetten oder zu mageren Gemischs.
           Siehe auch{" "}
           <Link href="/de/blog/hoher-kraftstoffverbrauch-ursachen-obd2">

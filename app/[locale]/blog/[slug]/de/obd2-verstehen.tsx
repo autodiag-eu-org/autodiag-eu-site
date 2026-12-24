@@ -23,7 +23,7 @@ export function ArticleDEOBD2Verstehen() {
       <p>
         Alles begann in den 1980er Jahren in Kalifornien. Die CARB
         (California Air Resources Board) verlangte von Autoherstellern, ein
-        Diagnosesystem für die Abgasueberwachung einzubauen. Das war
+        Diagnosesystem für die Abgasüberwachung einzubauen. Das war
         OBD1 &mdash; allerdings hatte jeder Hersteller sein eigenes
         Protokoll und eigene Stecker. Chaos pur.
       </p>
@@ -49,7 +49,7 @@ export function ArticleDEOBD2Verstehen() {
       <h3>PIDs &mdash; Parameter Identifier</h3>
       <p>
         Über sogenannte PIDs (Parameter IDs) können Sie in Echtzeit
-        Sensordaten abfragen: Motordrehzahl (RPM), Kuehlmitteltemperatur,
+        Sensordaten abfragen: Motordrehzahl (RPM), Kühlmitteltemperatur,
         Motorlast, Fahrzeuggeschwindigkeit, Lambdawerte, Kraftstofftrimm
         und dutzende weitere Parameter. Es ist, als könnten Sie dem Motor
         beim Denken zuschauen.
@@ -67,7 +67,7 @@ export function ArticleDEOBD2Verstehen() {
           modernen Fahrzeugen verwendet.
         </li>
         <li>
-          <strong>ISO 9141-2</strong> &mdash; Ältere europaische Fahrzeuge
+          <strong>ISO 9141-2</strong> &mdash; Ältere europäische Fahrzeuge
           (Chrysler, Honda, Audi, BMW, Mercedes vor 2005). Langsamere
           Kommunikation.
         </li>
@@ -113,7 +113,7 @@ export function ArticleDEOBD2Verstehen() {
       <p>
         Das OBD2-System führt selbständig Überprüfungen durch (Monitore):
         Katalysator, beheizter Sauerstoffsensor, Verdampfungssystem,
-        Sekundaerluftsystem und mehr. Der Status dieser Monitore wird beim
+        Sekundärluftsystem und mehr. Der Status dieser Monitore wird beim
         TÜV ausgelesen. Wenn zu viele Monitore den Status
         &laquo;&nbsp;nicht abgeschlossen&nbsp;&raquo; haben (z.&nbsp;B.
         nach einer Batterietrennung), kann die HU verweigert werden.
@@ -132,7 +132,7 @@ export function ArticleDEOBD2Verstehen() {
       <p>
         OBD2 warnt nicht erst bei einem Defekt &mdash; es zeigt Tendenzen.
         Wenn die Lambdawerte schleichend abdriften oder die
-        Kuehlmitteltemperatur langsam steigt, erkennt AutoDiag EU das und
+        Kühlmitteltemperatur langsam steigt, erkennt AutoDiag EU das und
         warnt Sie, bevor ein teurer Schaden entsteht.
       </p>
 
@@ -149,7 +149,7 @@ export function ArticleDEOBD2Verstehen() {
       <p>
         Vorsicht bei Billig-Dongles unter 10&nbsp;EUR: Die nutzen oft
         gefälschte ELM327-Chips, die nur einen Bruchteil der Protokolle
-        unterstützen und häufig Verbindungsabbrueche verursachen.
+        unterstützen und häufig Verbindungsabbrüche verursachen.
       </p>
 
       <h2>Die Grenzen von OBD2 &mdash; und die Zukunft</h2>
@@ -165,7 +165,7 @@ export function ArticleDEOBD2Verstehen() {
       </p>
       <p>
         Die Zukunft? OBD3 wird diskutiert &mdash; mit drahtloser
-        Kommunikation direkt an die Behörden (Fernueberwachung der
+        Kommunikation direkt an die Behörden (Fernüberwachung der
         Abgaswerte). Und Connected-Car-APIs wie Smartcar ermöglichen
         bereits heute den Zugriff auf Fahrzeugdaten über die Cloud, ohne
         physischen Dongle. AutoDiag EU unterstützt beides und ist damit

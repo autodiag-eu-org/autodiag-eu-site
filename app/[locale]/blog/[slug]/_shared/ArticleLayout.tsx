@@ -23,10 +23,10 @@ const LABELS: Record<Locale, LocaleLabels> = {
     by: "Par",
     dateLocale: "fr-FR",
     minRead: "min de lecture",
-    ctaTitle: "Envie de diagnostiquer votre voiture vous-meme ?",
+    ctaTitle: "Envie de diagnostiquer votre voiture vous-même ?",
     ctaBody:
-      "AutoDiag EU vous donne les outils des pros, en plus simple. Scan audio IA, lecture de codes defaut, tout est la.",
-    ctaButton: "Rejoindre la beta gratuite",
+      "AutoDiag EU vous donne les outils des pros, en plus simple. Scan audio IA, lecture de codes défaut, tout est la.",
+    ctaButton: "Rejoindre la bêta gratuite",
   },
   en: {
     home: "Home",
@@ -45,7 +45,7 @@ const LABELS: Record<Locale, LocaleLabels> = {
   },
   de: {
     home: "Startseite",
-    backToBlog: "Zuruck zum Blog",
+    backToBlog: "Zurück zum Blog",
     by: "Von",
     dateLocale: "de-DE",
     minRead: "Min. Lesezeit",
@@ -68,7 +68,7 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaBody: (
       <>
         AutoDiag EU te da herramientas profesionales, simplificadas. Escaneo de
-        audio con IA, lector de codigos de averia y mas &mdash; todo en tu
+        audio con IA, lector de códigos de avería y mas &mdash; todo en tu
         bolsillo.
       </>
     ),
@@ -84,7 +84,7 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaBody: (
       <>
         O AutoDiag EU oferece-lhe ferramentas profissionais, simplificadas.
-        Scan de audio com IA, leitor de codigos de erro e muito mais &mdash;
+        Scan de áudio com IA, leitor de códigos de erro e muito mais &mdash;
         tudo no seu bolso.
       </>
     ),

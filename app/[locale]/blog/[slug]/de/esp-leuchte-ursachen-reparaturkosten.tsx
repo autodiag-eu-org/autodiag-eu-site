@@ -6,7 +6,7 @@ export function ArticleDEESPLeuchte() {
   const faq: FaqItem[] = [
     {
       q: "Darf ich mit leuchtender ESP-Lampe weiterfahren?",
-      a: "Ja, aber ohne elektronische Stabilitaetsassistenten. Normale Bremsen und Basisassistenzen funktionieren weiter. Reduzieren Sie Ihre Geschwindigkeit, vermeiden Sie brüske Manöver und lassen Sie schnell reparieren. Bei Nässe, Eis oder enger Kurve erhöht das Fehlen von ESP das Risiko eines Kontrollverlusts deutlich.",
+      a: "Ja, aber ohne elektronische Stabilitätsassistenten. Normale Bremsen und Basisassistenzen funktionieren weiter. Reduzieren Sie Ihre Geschwindigkeit, vermeiden Sie brüske Manöver und lassen Sie schnell reparieren. Bei Nässe, Eis oder enger Kurve erhöht das Fehlen von ESP das Risiko eines Kontrollverlusts deutlich.",
     },
     {
       q: "Was ist der Unterschied zwischen ESP und ABS?",
@@ -62,7 +62,7 @@ export function ArticleDEESPLeuchte() {
         <p>
           Die häufigste Ursache, etwa 40&nbsp;% der Fälle. Der Sensor
           liest ein Impulsrad an der Nabe. Er verschmutzt durch
-          Bremsstaub, bricht durch Stoesse oder altert einfach. Der
+          Bremsstaub, bricht durch Stösse oder altert einfach. Der
           Austausch kostet 80 bis 200&nbsp;EUR Teil, plus 60 bis
           120&nbsp;EUR Arbeitszeit. Ein Code C0035 (vorne links) oder
           C0040 (vorne rechts) identifiziert das betroffene Rad.
@@ -92,7 +92,7 @@ export function ArticleDEESPLeuchte() {
         <p>
           Oft ignorierte Ursache. Der Bremslichtschalter unter dem
           Bremspedal teilt dem ESP mit, dass Sie bremsen. Wenn er ein
-          inkohaerentes Signal sendet (z.&nbsp;B. dauerhaft aktiviert),
+          inkohärentes Signal sendet (z.&nbsp;B. dauerhaft aktiviert),
           geht ESP in Fehler. Schneller Austausch 30 bis 100&nbsp;EUR, ein
           Schnäppchen verglichen mit den anderen Ursachen.
         </p>
@@ -126,8 +126,8 @@ export function ArticleDEESPLeuchte() {
           direkt anstrahlen, Sie können sie abreissen oder Wasser in
           den Stecker drücken. Zweite Regel: Eine gründliche Wartung
           von Belägen und Scheiben verhindert Sensorverschmutzung
-          durch Abrieb. Dritte Regel: Regelmaessige Sichtkontrolle der
-          Kabelstraenge unter dem Fahrzeug erkennt Nagetiere und
+          durch Abrieb. Dritte Regel: Regelmässige Sichtkontrolle der
+          Kabelstränge unter dem Fahrzeug erkennt Nagetiere und
           vorzeitige Scheuerstellen. Siehe{" "}
           
             den visuellen Checkup in 5 Punkten
@@ -142,10 +142,10 @@ export function ArticleDEESPLeuchte() {
           Kabelbaum, oxidierter Stecker) oder ein defektes ABS-Modul
           wecken, das trotz neuem Sensor weiter Fehler meldet. Die
           Diagnose muss dann bei einem Spezialisten vertieft werden,
-          besonders bei deutschen Autos, wo Sekundaercodes schwieriger
+          besonders bei deutschen Autos, wo Sekundärcodes schwieriger
           zu interpretieren sind. Siehe auch{" "}
           
-            Oelleuchte an: weiterfahren oder stoppen
+            Ölleuchte an: weiterfahren oder stoppen
           
           .
         </p>

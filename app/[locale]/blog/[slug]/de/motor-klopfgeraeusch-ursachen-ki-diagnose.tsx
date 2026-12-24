@@ -6,7 +6,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
   const faq: FaqItem[] = [
     {
       q: "Mein Motor klopft kalt und verschwindet dann, ist das schlimm?",
-      a: "Nicht unbedingt. Ein kurzes Kaltklopfen, das in 10-30&nbsp;Sekunden verschwindet, weist oft auf hydraulische Stoessel hin, die sich wieder unter Druck setzen. Wenn es täglich auftritt und der Ölstand stimmt, einfach bei der nächsten Inspektion Qualitaetsoel einfüllen. Bleibt das Klopfen warm oder unter Last, ist es etwas anderes.",
+      a: "Nicht unbedingt. Ein kurzes Kaltklopfen, das in 10-30&nbsp;Sekunden verschwindet, weist oft auf hydraulische Stössel hin, die sich wieder unter Druck setzen. Wenn es täglich auftritt und der Ölstand stimmt, einfach bei der nächsten Inspektion Qualitätsöl einfüllen. Bleibt das Klopfen warm oder unter Last, ist es etwas anderes.",
     },
     {
       q: "Unterschied zwischen Klingeln und Klopfen?",
@@ -14,7 +14,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
     },
     {
       q: "Bedeutet der Code P0325, dass mein Motor klopft?",
-      a: "Nein, P0325 betrifft den Klopfsensor-Stromkreis, nicht das Klopfen selbst. Der Sensor kann defekt sein, ohne dass der Motor klopft, oder der Motor kann klopfen, ohne dass der Code aufleuchtet, wenn der Sensor tot ist. Ein Klang-Scan prüft die Realität des Geraeuschs unabhängig vom Sensor.",
+      a: "Nein, P0325 betrifft den Klopfsensor-Stromkreis, nicht das Klopfen selbst. Der Sensor kann defekt sein, ohne dass der Motor klopft, oder der Motor kann klopfen, ohne dass der Code aufleuchtet, wenn der Sensor tot ist. Ein Klang-Scan prüft die Realität des Geräuschs unabhängig vom Sensor.",
     },
     {
       q: "Was kostet ein ignoriertes Motorklopfen?",
@@ -22,7 +22,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
     },
     {
       q: "Kann ich mit leichtem Klopfen fahren?",
-      a: "Bis zur Werkstatt ja, sanft, ohne hohe Drehzahlen. Nicht daruber hinaus. Jeder Kilometer mit mechanischem Klopfen verschlimmert den Verschleiss exponentiell.",
+      a: "Bis zur Werkstatt ja, sanft, ohne hohe Drehzahlen. Nicht darüber hinaus. Jeder Kilometer mit mechanischem Klopfen verschlimmert den Verschleiss exponentiell.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Motor-Klopfgeraeusch: Ursachen, Risiken und KI-Diagnose"
+        title="Motor-Klopfgeräusch: Ursachen, Risiken und KI-Diagnose"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
@@ -39,7 +39,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
       >
         <p>
           Klopfen ist nicht gleich Klopfen. Ein metallisches Geräusch
-          unter der Motorhaube ist nichts Aussergewoehnliches &mdash; alle
+          unter der Motorhaube ist nichts Aussergewöhnliches &mdash; alle
           Motoren erzeugen welche, in verschiedenen Graden. Das Problem:
           zu wissen, welche normal sind und welche eine 3000&nbsp;EUR-
           Reparatur ankündigen. Ohne Werkzeug kann auch ein erfahrener
@@ -53,12 +53,12 @@ export function ArticleDEMotorKlopfgeraeusch() {
           Erste Familie: das Verbrennungsklingeln (Knock). Ein hoher
           metallischer Ton beim Gasgeben, oft bergauf oder beim
           Beschleunigen. Ursache: Selbstzündung des Kraftstoffs vor dem
-          Zuendfunken, meist durch zu niedrige Oktanzahl, zu früh gesetzte
+          Zündfunken, meist durch zu niedrige Oktanzahl, zu früh gesetzte
           Zündung oder defekten Klopfsensor (Code{" "}
           <Link href="/de/codes/p0325">P0325</Link>
           ). Zweite Familie: mechanisches Klopfen, oder Kolbenkippen. Ein
           dumpferer Ton, vor allem kalt, durch zu grosses Spiel zwischen
-          Kolben und Laufbuechse. Dritte Familie: Pleuelklopfen, das
+          Kolben und Laufbüchse. Dritte Familie: Pleuelklopfen, das
           schlimmste. Ein rhythmisches Hämmern, das verschlissene
           Pleuellager anzeigt.
         </p>
@@ -95,7 +95,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
           verstärkt die Wahrscheinlichkeit eines echten
           Verbrennungsklopfens. Ein Code{" "}
           <Link href="/de/codes/p0011">P0011</Link>{" "}
-          der variablen Einlass-Nockenwelle kann Klopfgeraeusche maskieren
+          der variablen Einlass-Nockenwelle kann Klopfgeräusche maskieren
           oder verstärken. Diese Fusion erhöht die effektive Genauigkeit
           von 91,3&nbsp;% auf über 94&nbsp;%, wenn beide Quellen
           übereinstimmen.
@@ -105,8 +105,8 @@ export function ArticleDEMotorKlopfgeraeusch() {
         <p>
           In europäischer Kundschaft nach Häufigkeit: schlechter
           Kraftstoff (15-20&nbsp;% der leichten Klopfer), verschobene
-          Zuendverstellung (10&nbsp;%), toter Klopfsensor (15&nbsp;%),
-          verschlissene Hydrostoessel oder niedriger Ölstand (25&nbsp;%),
+          Zündverstellung (10&nbsp;%), toter Klopfsensor (15&nbsp;%),
+          verschlissene Hydrostössel oder niedriger Ölstand (25&nbsp;%),
           beginnendes Kolbenspiel (15&nbsp;%), Lagerverschleiss
           (10&nbsp;%), sonstige (10&nbsp;%). Die gute Nachricht: mehr als
           die Hälfte dieser Ursachen lassen sich unter 200&nbsp;EUR

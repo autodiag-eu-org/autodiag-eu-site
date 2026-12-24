@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEKorrosionKIVision() {
   const faq: FaqItem[] = [
     {
-      q: "Unterschied zwischen Oberflaechenrost und strukturellem Rost?",
-      a: "Oberflaechenrost ist eine braune Oxidation nur in der obersten Metallschicht: geht beim Bürsten weg und wird mit Rostschutz behandelt. Strukturrost greift die Blechdicke an, verursacht Durchbrüche, schwächt das Teil und wird TÜV-Ablehnungsgrund. Die KI-Vision klassifiziert in vier Stufen, damit Sie wissen, ob Sie sechs Monate Zeit haben oder keine.",
+      q: "Unterschied zwischen Oberflächenrost und strukturellem Rost?",
+      a: "Oberflächenrost ist eine braune Oxidation nur in der obersten Metallschicht: geht beim Bürsten weg und wird mit Rostschutz behandelt. Strukturrost greift die Blechdicke an, verursacht Durchbrüche, schwächt das Teil und wird TÜV-Ablehnungsgrund. Die KI-Vision klassifiziert in vier Stufen, damit Sie wissen, ob Sie sechs Monate Zeit haben oder keine.",
     },
     {
       q: "Welche Zonen soll man vorrangig fotografieren?",
-      a: "Das Rostdreieck eines europäischen Autos: Schweller, Radhaeuser hinten, Bodenwannen, Heckquertraeger, Fahrwerksgummis, und alle Befestigungspunkte der Aufhängung. Dazu die metallischen Bremsleitungen am Chassis: ein Rostpunkt darauf heisst sofortige Ablehnung.",
+      a: "Das Rostdreieck eines europäischen Autos: Schweller, Radhäuser hinten, Bodenwannen, Heckquerträger, Fahrwerksgummis, und alle Befestigungspunkte der Aufhängung. Dazu die metallischen Bremsleitungen am Chassis: ein Rostpunkt darauf heisst sofortige Ablehnung.",
     },
     {
       q: "Wird mein 15 Jahre altes Auto zwangsläufig durchfallen?",
@@ -22,7 +22,7 @@ export function ArticleDEKorrosionKIVision() {
     },
     {
       q: "Kann ich erkannte Korrosion selbst behandeln?",
-      a: "Für Stufe 1 (Oberfläche) ja: Bürsten, Rostumwandler, Rostschutzlack, 40&nbsp;EUR Material. Für Stufe 2 und höher, oder wenn die Zone strukturell ist (Laengstraeger, Aufhaengepunkt), muss ein kompetenter Karosseriebauer eingreifen.",
+      a: "Für Stufe 1 (Oberfläche) ja: Bürsten, Rostumwandler, Rostschutzlack, 40&nbsp;EUR Material. Für Stufe 2 und höher, oder wenn die Zone strukturell ist (Längsträger, Aufhängepunkt), muss ein kompetenter Karosseriebauer eingreifen.",
     },
   ];
 
@@ -41,7 +41,7 @@ export function ArticleDEKorrosionKIVision() {
           Rost ist der stille Killer europäischer Fahrzeuge. In
           Frankreich, Deutschland, Belgien oder der Schweiz arbeiten
           Winter und Streusalz an Ihrem Unterboden, während Sie fahren.
-          Ein Rostpunkt in der Groesse einer 2-Euro-Münze kann in
+          Ein Rostpunkt in der Grösse einer 2-Euro-Münze kann in
           achtzehn Monaten Untätigkeit zu einem Durchbruch werden, der
           zum TÜV-Durchfall führt. Die KI-Vision von AutoDiag EU
           identifiziert diese Anfänge, lange bevor sie irreversibel
@@ -51,10 +51,10 @@ export function ArticleDEKorrosionKIVision() {
         <h2>Warum frühes Erkennen alles ändert</h2>
         <p>
           Der Rostmechanismus ist exponentiell. Ein erster Oxidationspunkt
-          schafft Mikroporositaet, die Feuchtigkeit hält, die Korrosion
-          ausweitet, die die Poren vergroessert. In sechs Monaten
+          schafft Mikroporosität, die Feuchtigkeit hält, die Korrosion
+          ausweitet, die die Poren vergrössert. In sechs Monaten
           verdoppelt sich die betroffene Fläche. In achtzehn Monaten
-          gehen Sie von Oberflaechenrost (behandelbar für 80&nbsp;EUR
+          gehen Sie von Oberflächenrost (behandelbar für 80&nbsp;EUR
           Material) zu Strukturrost (Schweissen und Schneiden, 400 bis
           1500&nbsp;EUR). Wenn Sie ihn beim Kofferraumschliessen mit
           blossem Auge sehen, ist es spät. Die KI-Vision sieht die
@@ -66,9 +66,9 @@ export function ArticleDEKorrosionKIVision() {
           Nicht alle Autos rosten an denselben Stellen. Aber neun von
           zehn haben dieselben empfindlichen Zonen. Zuerst die
           Schweller, wo von den Rädern geschleudertes Salz stehen
-          bleibt. Die hinteren Radhaeuser, wo Feuchtigkeit hinter den
+          bleibt. Die hinteren Radhäuser, wo Feuchtigkeit hinter den
           Kunststoffverkleidungen gefangen bleibt. Die Bodenwannen
-          zwischen den Quertraegern, wo Kondenswasser nie trocknet.
+          zwischen den Querträgern, wo Kondenswasser nie trocknet.
           Die Fahrwerksbefestigungspunkte, die Vibration und
           Feuchtigkeit kombinieren. Schliesslich die metallischen
           Bremsleitungen, der TÜV-Albtraum: ein tiefer Rostpunkt
@@ -78,12 +78,12 @@ export function ArticleDEKorrosionKIVision() {
         <h2>Vier Stufen, vier Entscheidungen</h2>
         <p>
           Das KI-Vision-Modell klassifiziert jedes Foto in vier
-          Stufen. Stufe 1, Oberflaechenrost: brauner Fleck, keine
+          Stufen. Stufe 1, Oberflächenrost: brauner Fleck, keine
           Schwellung, Eigenbehandlung für 40 bis 80&nbsp;EUR möglich.
-          Stufe 2, aktiver Rost mit Schwellung: Lack blasig, Ablosen
+          Stufe 2, aktiver Rost mit Schwellung: Lack blasig, Ablösen
           beginnt, innerhalb 6 Monaten beim Karosseriebauer behandeln
           für 150 bis 300&nbsp;EUR. Stufe 3, drohender Durchbruch:
-          Blech ausgeduennt, Teil verliert Steifigkeit, Eingriff
+          Blech ausgedünnt, Teil verliert Steifigkeit, Eingriff
           binnen 3 Monaten Pflicht, 400 bis 800&nbsp;EUR. Stufe 4,
           Durchbruch oder strukturell: der TÜV lehnt ab, sofortiger
           Eingriff, 600 bis 1500&nbsp;EUR je nach Zone. Zu jeder Stufe
@@ -124,15 +124,15 @@ export function ArticleDEKorrosionKIVision() {
           </Link>{" "}
           hat der Prüfer eine präzise Liste. Major-Defekte durch
           Korrosion: durchgehender Rost an einer strukturellen Zone,
-          Rost an einer Bremsleitung oder Aufhaengefixierung,
-          Durchbruch eines Laengstraegers oder Quertraegers. Indem
+          Rost an einer Bremsleitung oder Aufhängefixierung,
+          Durchbruch eines Längsträgers oder Querträgers. Indem
           Sie diese Punkte zwei Monate im Voraus mit KI-Vision
           antizipieren, kommen Sie mit erledigten Behandlungen zum
           TÜV. Der Prüfer stellt fest, hakt ab, Sie fahren mit der
           Plakette raus.
         </p>
 
-        <h2>Die Hygiene der regelmaessigen Kontrolle</h2>
+        <h2>Die Hygiene der regelmässigen Kontrolle</h2>
         <p>
           Eine KI-Vision-Kontrolle der empfindlichen Zonen dauert alle
           sechs Monate zehn Minuten. Acht Aufnahmen: Schweller rechts,

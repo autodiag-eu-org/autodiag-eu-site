@@ -34,7 +34,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
         <li>
           <strong>Fehlerdiagnose (freie Werkstatt):</strong>{" "}
           80&ndash;180&nbsp;EUR. Hier wird tiefer gegraben: Live-Daten,
-          Multimeter, Sichtpruefung.
+          Multimeter, Sichtprüfung.
         </li>
         <li>
           <strong>Vertragswerkstatt (VW, Opel, Skoda):</strong>{" "}
@@ -47,7 +47,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
         </li>
       </ul>
       <p>
-        Zum europaischen Vergleich: In Frankreich liegen die Kosten bei
+        Zum europäischen Vergleich: In Frankreich liegen die Kosten bei
         30&ndash;120&nbsp;EUR (freie Werkstatt) bis 150&ndash;250&nbsp;EUR
         (Vertragswerkstatt). In der Schweiz zahlen Sie 80&ndash;180&nbsp;CHF
         in einer freien Garage und 150&ndash;350&nbsp;CHF bei einer
@@ -116,7 +116,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
         Ihr BMW 320d (F30) macht ein seltsames Klappern beim Kaltstart.
         BMW-Werkstatt: Annahme (0&nbsp;EUR), Diagnose mit ISTA
         (180&ndash;250&nbsp;EUR), Ergebnis nach 2 Stunden: Steuerkette
-        gelaengt. Die Diagnose allein kostet Sie 250&nbsp;EUR.
+        gelängt. Die Diagnose allein kostet Sie 250&nbsp;EUR.
       </p>
       <p>
         Mit AutoDiag EU: Klang-Scan beim Kaltstart &mdash; die KI
@@ -178,7 +178,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
         <strong>Was nur AutoDiag EU kann:</strong> KI-Audio-Scan
         (11 Fehlerkategorien per Sound erkannt), Drive-Test ohne Dongle
         (Smartphone-Sensoren), KI-Mechaniker mit fahrzeugspezifischen
-        Antworten, Pre-TÜV-Check für 5 europaische Länder und
+        Antworten, Pre-TÜV-Check für 5 europäische Länder und
         Multi-Sensor-Fusion (OBD2 + Audio + Bewegungssensoren). Kein
         anderer Anbieter kombiniert diese Funktionen.
       </p>
@@ -191,7 +191,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
           nach dem ersten vermiedenen Werkstattbesuch.
         </li>
         <li>
-          <strong>Gebrauchtwagenkaeufer:</strong> Vor dem Kauf den
+          <strong>Gebrauchtwagenkäufer:</strong> Vor dem Kauf den
           Fehlerspeicher auslesen und den Motor scannen &mdash; so erkennen
           Sie versteckte Mängel, bevor Sie unterschreiben.
         </li>

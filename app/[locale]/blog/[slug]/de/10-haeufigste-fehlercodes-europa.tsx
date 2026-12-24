@@ -18,7 +18,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
     },
     {
       q: "Wie viel kostet die teuerste Reparatur aus dieser Liste?",
-      a: "Ein originaler Katalysator bei P0420 kann in Deutschland schnell 800 bis 1800 EUR kosten, bei Premium-Marken noch mehr. Ein Nachruest-Katalysator liegt bei 250 bis 500 EUR. Die Lambdasonde als Ursache kostet meist nur 80 bis 180 EUR.",
+      a: "Ein originaler Katalysator bei P0420 kann in Deutschland schnell 800 bis 1800 EUR kosten, bei Premium-Marken noch mehr. Ein Nachrüst-Katalysator liegt bei 250 bis 500 EUR. Die Lambdasonde als Ursache kostet meist nur 80 bis 180 EUR.",
     },
     {
       q: "Kann ich diese Codes alle mit einem Handy lesen?",
@@ -55,7 +55,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
           Der absolute Spitzenreiter. Die nachgelagerte Lambdasonde meldet,
           dass der Katalysator nicht mehr genug Schadstoffe umwandelt.
           Ursachen: alte Lambdasonde (80 bis 180 EUR), ermüdeter Katalysator
-          (Nachruest 250 bis 500 EUR, Original 800 bis 1800 EUR), undichte
+          (Nachrüst 250 bis 500 EUR, Original 800 bis 1800 EUR), undichte
           Abgasanlage vor dem Kat. Vor jeder Reparatur Lambdawerte live
           prüfen.
         </p>
@@ -68,18 +68,18 @@ export function ArticleDE10HaeufigsteFehlercodes() {
           Das Motorsteuergeraet erkennt zu wenig Kraftstoff im Gemisch.
           Ursachen: Falschluft am Ansaugtrakt (Schläuche, Dichtungen),
           verschmutzter Luftmassenmesser (Reinigung 15 EUR, Tausch 120 bis
-          250 EUR), defekte Einspritzduese. Typisch bei Fahrzeugen über
+          250 EUR), defekte Einspritzdüse. Typisch bei Fahrzeugen über
           120&thinsp;000 km.
         </p>
 
         <h2>
-          3. <Link href="/de/codes/p0300">P0300</Link> &mdash; Zuendaussetzer
+          3. <Link href="/de/codes/p0300">P0300</Link> &mdash; Zündaussetzer
           zufällig
         </h2>
         <p>
-          Mehrere Zylinder haben Zuendaussetzer. Ursachen: verschlissene
-          Zündkerzen (40 bis 120 EUR), defekte Zuendspule (60 bis 200 EUR
-          pro Stück), undichte Einspritzduesen, schwache Batterie. Blinkt
+          Mehrere Zylinder haben Zündaussetzer. Ursachen: verschlissene
+          Zündkerzen (40 bis 120 EUR), defekte Zündspule (60 bis 200 EUR
+          pro Stück), undichte Einspritzdüsen, schwache Batterie. Blinkt
           die MKL dabei, sofort in die Werkstatt &mdash; Gefahr für den
           Katalysator.
         </p>
@@ -89,10 +89,10 @@ export function ArticleDE10HaeufigsteFehlercodes() {
           Leck
         </h2>
         <p>
-          Das Tankentlueftungssystem ist undicht. Die häufigste Ursache ist
+          Das Tankentlüftungssystem ist undicht. Die häufigste Ursache ist
           ein loser Tankdeckel (0 EUR zum Festdrehen, 20 EUR für einen
           neuen). Weitere Ursachen: defekte EVAP-Ventile (60 bis 150 EUR),
-          undichter Aktivkohlebehaelter.
+          undichter Aktivkohlebehälter.
         </p>
 
         <h2>
@@ -102,7 +102,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
         <p>
           Der Motor wird nicht warm genug. Meistens ein blockiert offener
           Thermostat (Ersatzteil 25 bis 80 EUR, Einbau 80 bis 150 EUR).
-          Manchmal auch ein defekter Kuehlmitteltemperaturgeber. Dieser Code
+          Manchmal auch ein defekter Kühlmitteltemperaturgeber. Dieser Code
           führt ausserdem zu erhöhtem Verbrauch.
         </p>
 
@@ -115,22 +115,22 @@ export function ArticleDE10HaeufigsteFehlercodes() {
 
         <h2>7. P0401 &mdash; AGR unzureichender Durchfluss</h2>
         <p>
-          Das Abgasrueckfuehrventil ist verkokt oder sitzt fest. Reinigung 80
+          Das Abgasrückführventil ist verkokt oder sitzt fest. Reinigung 80
           bis 200 EUR, Tausch 300 bis 700 EUR. Typisch bei Diesel-PKW mit
           viel Kurzstreckenverkehr.
         </p>
 
         <h2>8. P0455 &mdash; EVAP grosses Leck</h2>
         <p>
-          Wie P0442, aber groesser. Tankdeckel defekt, geplatzter
-          EVAP-Schlauch oder gerissener Aktivkohlebehaelter. Kosten 30 bis
+          Wie P0442, aber grösser. Tankdeckel defekt, geplatzter
+          EVAP-Schlauch oder gerissener Aktivkohlebehälter. Kosten 30 bis
           300 EUR je nach Ursache.
         </p>
 
         <h2>9. P0172 &mdash; Gemisch zu fett (Bank 1)</h2>
         <p>
           Gegenteil von P0171. Defekter Kraftstoffdruckregler, undichte
-          Einspritzduese, gestörter Luftmassenmesser. Ohne Behebung: hoher
+          Einspritzdüse, gestörter Luftmassenmesser. Ohne Behebung: hoher
           Verbrauch und Katalysatorschaden. Kosten 100 bis 500 EUR je nach
           Ursache.
         </p>
@@ -138,7 +138,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
         <h2>10. P0011 &mdash; Nockenwellen-Position zu früh (Bank 1)</h2>
         <p>
           Variable Ventilsteuerung verstellt. Meist verstopfter VVT-Magnet
-          durch altes Öl oder ausgeleierte Steuerkette. Oelwechsel mit
+          durch altes Öl oder ausgeleierte Steuerkette. Ölwechsel mit
           korrektem SAE-Grad, VVT-Magnet 80 bis 200 EUR, Steuerkette 800 bis
           2000 EUR.
         </p>

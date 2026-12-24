@@ -10,7 +10,7 @@ export function ArticleDERadlagergeraeusch() {
     },
     {
       q: "Ist das Radlager ein TÜV-Ausschlusskriterium?",
-      a: "Ja, seit 2019 in Frankreich und ebenso beim TÜV in Deutschland. Uebermaessiges Lagerspiel oder ein anormales Geräusch auf dem Rollenpruefstand führt zur Nachprüfung. Gleiches gilt für MOT in Grossbritannien.",
+      a: "Ja, seit 2019 in Frankreich und ebenso beim TÜV in Deutschland. Übermässiges Lagerspiel oder ein anormales Geräusch auf dem Rollenprüfstand führt zur Nachprüfung. Gleiches gilt für MOT in Grossbritannien.",
     },
     {
       q: "Was kostet ein Radlagerwechsel?",
@@ -21,7 +21,7 @@ export function ArticleDERadlagergeraeusch() {
       a: "Einige hundert Kilometer ohne unmittelbares Risiko, wenn das Geräusch leicht ist. Darüber hinaus heizt der Lagerring auf, das Spiel wächst, und schliesslich kann das Rad einen anormalen Winkel annehmen. Dann ist ein Unfall möglich.",
     },
     {
-      q: "Erkennt der Scan ein beginnendes Radlagergeraeusch?",
+      q: "Erkennt der Scan ein beginnendes Radlagergeräusch?",
       a: "Ja, genau darin liegt seine Stärke. Ein beginnendes Radlager erzeugt ein leises Brummen um 200&ndash;400&nbsp;Hz, das das menschliche Ohr im lauten Innenraum nicht wahrnimmt. Der SVM isoliert es unter 138 Merkmalen.",
     },
   ];
@@ -31,7 +31,7 @@ export function ArticleDERadlagergeraeusch() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Radlagergeraeusch: Verschleiss vor dem TÜV erkennen"
+        title="Radlagergeräusch: Verschleiss vor dem TÜV erkennen"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
@@ -44,14 +44,14 @@ export function ArticleDERadlagergeraeusch() {
           150.000&nbsp;km weiter, bevor es wirklich gefährlich wird. Das
           Problem: Während dieser ganzen Zeit gewöhnt sich der Fahrer an
           den Klang. Ein Jahr später ist er das &laquo;normale Geräusch&raquo;
-          seines Autos. Der Klang-Scan dagegen vergisst das Referenzgeraeusch
+          seines Autos. Der Klang-Scan dagegen vergisst das Referenzgeräusch
           nie.
         </p>
 
         <h2>Physik des ermüdeten Radlagers</h2>
         <p>
           Ein intaktes Kugel- oder Rollenlager läuft nahezu geräuschlos. Das
-          sogenannte &laquo;Brummen&raquo; entsteht, wenn die Kontaktflaechen
+          sogenannte &laquo;Brummen&raquo; entsteht, wenn die Kontaktflächen
           zu markieren beginnen: Das Fett zersetzt sich, die inneren Laufbahnen
           zeigen Mikro-Absplitterungen, und jede Umdrehung erzeugt einen
           akustischen Schlag, der durch die Geschwindigkeit moduliert wird.
@@ -102,12 +102,12 @@ export function ArticleDERadlagergeraeusch() {
           dreissig Sekunden auf ebener Strasse bei konstanten 70&ndash;90&nbsp;km/h,
           mit zwei leichten Spurwechseln, um die Modulation durch Seitenlast
           zu testen. Vermeiden Sie stark holprige Strassen, die die Signatur
-          in Fahrwerksgeraeuschen untergehen lassen. Der SVM liefert eine
+          in Fahrwerksgeräuschen untergehen lassen. Der SVM liefert eine
           Radlager-Konfidenz zwischen 0 und 100&nbsp;%. Über 60&nbsp;%
           wissen Sie, welche Seite zuerst zu prüfen ist.
         </p>
 
-        <h2>Was Ihre Hoergewoehnung verbirgt</h2>
+        <h2>Was Ihre Hörgewöhnung verbirgt</h2>
         <p>
           Dieser Punkt ist zentral: Ihr Gehirn passt seine Wahrnehmung an
           wiederkehrende Geräusche an. Ein beginnendes Radlagerbrummen bei

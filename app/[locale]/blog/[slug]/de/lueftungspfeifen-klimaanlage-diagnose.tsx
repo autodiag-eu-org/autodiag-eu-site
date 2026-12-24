@@ -6,11 +6,11 @@ export function ArticleDELueftungspfeifen() {
   const faq: FaqItem[] = [
     {
       q: "Ist ein Pfeifen der Lüftung gefährlich?",
-      a: "Nein, niemals direkt. Aber es ist oft ein Vorzeichen eines teureren Problems: verstopfter Filter, defektes Geblaeselager oder Klimakompressor-Magnetkupplung am Ende ihrer Lebensdauer. Früh erkennen erspart den Sprung von einer 30-EUR-Reparatur auf eine 900-EUR-Rechnung.",
+      a: "Nein, niemals direkt. Aber es ist oft ein Vorzeichen eines teureren Problems: verstopfter Filter, defektes Gebläselager oder Klimakompressor-Magnetkupplung am Ende ihrer Lebensdauer. Früh erkennen erspart den Sprung von einer 30-EUR-Reparatur auf eine 900-EUR-Rechnung.",
     },
     {
-      q: "Wie unterscheide ich Kompressor- und Geblaesegeraeuschen?",
-      a: "Der Klimakompressor klackert beim Einschalten (AC-Taste) und sein Geräusch ist drehzahlkonstant. Das Gebläse wechselt die Frequenz, wenn Sie die Luefterstufe erhöhen. Der Klang-Scan trennt beides anhand der zeitlichen Modulation.",
+      q: "Wie unterscheide ich Kompressor- und Gebläsegeräuschen?",
+      a: "Der Klimakompressor klackert beim Einschalten (AC-Taste) und sein Geräusch ist drehzahlkonstant. Das Gebläse wechselt die Frequenz, wenn Sie die Lüfterstufe erhöhen. Der Klang-Scan trennt beides anhand der zeitlichen Modulation.",
     },
     {
       q: "Warum pfeift meine Lüftung im Winter mehr?",
@@ -22,7 +22,7 @@ export function ArticleDELueftungspfeifen() {
     },
     {
       q: "Kann ein konstantes Pfeifen auch woanders herkommen?",
-      a: "Ja: eine defekte Tuerdichtung, die bei 110&nbsp;km/h pfeift, ein Luftansaugkanal, der durch die Stirnwand hochkommt, oder ein schlecht eingestellter Aussenspiegel. Die KI unterscheidet anhand der Spektralzone: 2&ndash;4&nbsp;kHz für Dichtungen, 6&ndash;10&nbsp;kHz für die Lüftung.",
+      a: "Ja: eine defekte Türdichtung, die bei 110&nbsp;km/h pfeift, ein Luftansaugkanal, der durch die Stirnwand hochkommt, oder ein schlecht eingestellter Aussenspiegel. Die KI unterscheidet anhand der Spektralzone: 2&ndash;4&nbsp;kHz für Dichtungen, 6&ndash;10&nbsp;kHz für die Lüftung.",
     },
   ];
 
@@ -31,15 +31,15 @@ export function ArticleDELueftungspfeifen() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Pfeifen der Lüftung: Diagnose der Klimaanlagengeraeusche"
+        title="Pfeifen der Lüftung: Diagnose der Klimaanlagengeräusche"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
         category="Innenraum Klang-Scan"
       >
         <p>
-          Lueftungsgeraeusche werden oft vernachlässigt, weil sie die
-          Sicherheit nicht betreffen. Grosser Einschaetzungsfehler: Sie sind
+          Lüftungsgeräusche werden oft vernachlässigt, weil sie die
+          Sicherheit nicht betreffen. Grosser Einschätzungsfehler: Sie sind
           oft die ersten schwachen Signale einer ermüdenden Klimaanlage,
           und der Übergang von einem 20-EUR-Problem (Filter) zu einem
           900-EUR-Problem (Kompressor) spielt sich in drei bis sechs Monaten
@@ -48,7 +48,7 @@ export function ArticleDELueftungspfeifen() {
 
         <h2>Das Gebläse und sein Lager</h2>
         <p>
-          Der Lueftermotor ist ein kleiner Elektromotor mit einem inneren
+          Der Lüftermotor ist ein kleiner Elektromotor mit einem inneren
           Kugellager. Wenn es zu ermüden beginnt, erzeugt es ein durch die
           Drehzahl moduliertes Pfeifen: leise auf Stufe 1, laut auf Stufe
           4. Spektral addiert ein ermüdetes Lager Oberschwingungen um
@@ -63,9 +63,9 @@ export function ArticleDELueftungspfeifen() {
           Das ist die häufigste und harmloseste Ursache. Wenn sich der
           Filter mit Pollen, Blättern und Staub füllt, kommt die Luft
           schwerer durch und erzeugt ein Pfeifen am Eintritt. Das
-          Geräusch nimmt zu, wenn Sie die Lüftung hoeherstellen. Lösung:
+          Geräusch nimmt zu, wenn Sie die Lüftung höherstellen. Lösung:
           15&nbsp;EUR für den Filter und zehn Minuten Wechsel. Das
-          Problem: Wenn man es laufen lässt, zwingt man den Geblaesemotor
+          Problem: Wenn man es laufen lässt, zwingt man den Gebläsemotor
           zur Überlast, sein Lager wird heiss, und die Rechnung steigt
           von 15&nbsp;EUR auf 180&nbsp;EUR in wenigen Monaten.
         </p>
@@ -73,7 +73,7 @@ export function ArticleDELueftungspfeifen() {
         <h2>Die Luftverteilungsklappe</h2>
         <p>
           Ein Klackern oder sich wiederholendes Knarzen beim Wechsel der
-          Luftrichtung (Fuesse, Gesicht, Windschutzscheibe) deutet auf
+          Luftrichtung (Füsse, Gesicht, Windschutzscheibe) deutet auf
           einen ermüdeten Klappenmotor oder einen gebrochenen
           Kunststoff-Nocken hin. Bei vielen Fahrzeugen wird das Problem im
           Armaturenbrett unsichtbar, und Sie können die Luft nicht mehr
@@ -98,7 +98,7 @@ export function ArticleDELueftungspfeifen() {
 
         <h2>Warum Früherkennung einen Unterschied macht</h2>
         <p>
-          Ein ermüdeter Kompressor zwingt den Kaeltekreislauf zum
+          Ein ermüdeter Kompressor zwingt den Kältekreislauf zum
           Überhitzen, was das Öl zersetzt, die Dichtungen schneller
           verschleisst, eine Mikro-Leckage erzeugt, den Kompressor noch
           mehr belastet und noch stärker heizt. In sechs Monaten
@@ -123,7 +123,7 @@ export function ArticleDELueftungspfeifen() {
         <p>
           Ergänzen Sie Ihre Lektüre mit den{" "}
           <Link href="/de/blog/7-bruits-habitacle-jamais-ignorer">
-            7 Innenraumgeraeuschen, die man nie ignorieren darf
+            7 Innenraumgeräuschen, die man nie ignorieren darf
           </Link>{" "}
           und dem{" "}
           <Link href="/de/blog/controle-preventif-son-eviter-facture-cascade">

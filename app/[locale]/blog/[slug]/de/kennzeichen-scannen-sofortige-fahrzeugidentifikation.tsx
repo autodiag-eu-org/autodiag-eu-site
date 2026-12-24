@@ -18,7 +18,7 @@ export function ArticleDEKennzeichenScannen() {
     },
     {
       q: "Erkennt die Vision-KI, ob ein Kennzeichen manipuliert wurde?",
-      a: "Sie erkennt grundlegende Inkohaerenzen: Format nicht konform zum angegebenen Land, falsch ausgerichtete Zeichen, anormaler Hintergrund. Sie ersetzt aber keine vollständige behördliche Prüfung. Für eine Transaktion verlangen Sie immer Fahrzeugschein und Titelnachweis ergänzend.",
+      a: "Sie erkennt grundlegende Inkohärenzen: Format nicht konform zum angegebenen Land, falsch ausgerichtete Zeichen, anormaler Hintergrund. Sie ersetzt aber keine vollständige behördliche Prüfung. Für eine Transaktion verlangen Sie immer Fahrzeugschein und Titelnachweis ergänzend.",
     },
     {
       q: "Enthalten die abgerufenen Daten Kilometerstand und Historie?",
@@ -46,7 +46,7 @@ export function ArticleDEKennzeichenScannen() {
           VII, 1.6 TDI 110 PS, Erstzulassung 2014. Gespräch beendet. Sie
           haben gerade einen Betrug vermieden. Genau das macht der
           Kennzeichen-Scanner von AutoDiag EU, und es ist die
-          nützlichste Funktion, die wir je für Gebrauchtwagenkaeufer
+          nützlichste Funktion, die wir je für Gebrauchtwagenkäufer
           hinzugefügt haben.
         </p>
 
@@ -60,7 +60,7 @@ export function ArticleDEKennzeichenScannen() {
           O, die Eins vom I und korrigiert automatisch Verzerrungen durch
           den Aufnahmewinkel. Sobald die Zeichen gelesen sind, werden sie
           an die Referenz-API gesendet, die das technische Datenblatt in
-          wenigen hundert Millisekunden zurueckliefert.
+          wenigen hundert Millisekunden zurückliefert.
         </p>
 
         <h2>Was Sie in zwei Sekunden bekommen</h2>
@@ -111,7 +111,7 @@ export function ArticleDEKennzeichenScannen() {
           Personalisierung der OBD2-Diagnosen, zur Ausrichtung der{" "}
           <Link href="/de/blog/preparer-ct-2026">TUeV-Vorbereitung</Link>{" "}
           und zur Anpassung der Wartungsempfehlungen. Der Scan ist eine
-          Eingangstuer, keine blosse Neugier.
+          Eingangstür, keine blosse Neugier.
         </p>
 
         <h2>Wenn der Scan scheitert</h2>
@@ -123,7 +123,7 @@ export function ArticleDEKennzeichenScannen() {
           aber weniger vollständig. Ausländische Kennzeichen ausserhalb
           der EU (Norwegen, Serbien, Türkei) liegen ausserhalb des
           Bereichs. In diesen Fällen schlägt die App vor, direkt die
-          VIN zu scannen, um die gleichen, vollstaendigeren Informationen
+          VIN zu scannen, um die gleichen, vollständigeren Informationen
           zu erhalten.
         </p>
 
@@ -131,7 +131,7 @@ export function ArticleDEKennzeichenScannen() {
         <p>
           Für eine vollständige Prüfung vor dem Kauf kombiniert das
           AutoDiag-EU-Protokoll drei Schichten. Erste Schicht: das
-          Kennzeichen-Scannen in zehn Sekunden zur Basispruefung. Zweite
+          Kennzeichen-Scannen in zehn Sekunden zur Basisprüfung. Zweite
           Schicht: der{" "}
           <Link href="/de/blog/scanner-vin-decoder-historique-complet-voiture">
             VIN-Scan

@@ -9,20 +9,20 @@ export function ArticleDEZahnriemenKlang() {
       a: "Je nach Modell: zwischen 60&nbsp;000 und 180&nbsp;000&nbsp;km laut Hersteller, oder 5 bis 10&nbsp;Jahre. Prüfen Sie das Wartungsheft Ihres Fahrzeugs. Manche moderne Motoren haben Ketten statt Riemen, mit längerer Lebensdauer, die aber auch versagen können &mdash; und die ebenfalls eine Klangsignatur haben.",
     },
     {
-      q: "Was ist ein Motor mit Ventilueberschneidung?",
+      q: "Was ist ein Motor mit Ventilüberschneidung?",
       a: "Ein Motor, bei dem sich Ventile und Kolben treffen können, wenn die Distribution rutscht oder reisst. Die meisten modernen Motoren sind so. Bei diesen Motoren verbiegt ein reissender Riemen die Ventile und beschädigt manchmal die Kolben, was die Rechnung von 450&nbsp;EUR (Riemenwechsel) auf 2000 bis 8000&nbsp;EUR (Zylinderkopf oder Austauschmotor) treibt.",
     },
     {
       q: "Kann der Klang-Scan eine Distribution am Lebensende wirklich erkennen?",
-      a: "Ja, mit gewissen Grenzen. Er erkennt besonders gut die Verschleisszeichen des Spanners und der Umlenkrolle, die vor dem Bruch charakteristische Frequenzen erzeugen. Beim Riemen selbst sind die Zeichen subtiler, aber eine Spektralaenderung über 70&nbsp;% Konfidenz rechtfertigt eine mechanische Prüfung.",
+      a: "Ja, mit gewissen Grenzen. Er erkennt besonders gut die Verschleisszeichen des Spanners und der Umlenkrolle, die vor dem Bruch charakteristische Frequenzen erzeugen. Beim Riemen selbst sind die Zeichen subtiler, aber eine Spektraländerung über 70&nbsp;% Konfidenz rechtfertigt eine mechanische Prüfung.",
     },
     {
-      q: "Welche Warngeraeusche hat ein müdes Distributionsspiel?",
-      a: "Ein leichtes Stöhnen im Kalten, ein schnelles Ticken bei mittlerer Drehzahl, ein leises regelmaessiges Pfeifen, das mit der Drehzahl variiert. Diese Geräusche sind oft vom restlichen Motor verdeckt, weshalb das menschliche Ohr sie verpasst. Der Klang-Scan isoliert ihre spezifische Spektralsignatur.",
+      q: "Welche Warngeräusche hat ein müdes Distributionsspiel?",
+      a: "Ein leichtes Stöhnen im Kalten, ein schnelles Ticken bei mittlerer Drehzahl, ein leises regelmässiges Pfeifen, das mit der Drehzahl variiert. Diese Geräusche sind oft vom restlichen Motor verdeckt, weshalb das menschliche Ohr sie verpasst. Der Klang-Scan isoliert ihre spezifische Spektralsignatur.",
     },
     {
-      q: "Was ist der Unterschied zwischen Aggregatriemen- und Distributionsgeraeusch?",
-      a: "Der Aggregatriemen (Lichtmaschine, Klima, Servolenkung) sendet höhere, variablere und für das Ohr hoerbarere Geräusche. Der Zahnriemen ist hinter einer Abdeckung versteckt und sendet gedämpfte, tiefere Klänge, die sich ins allgemeine Motorgeraeusch mischen. Das SVM trennt sie dank der 40 MFCC-Koeffizienten.",
+      q: "Was ist der Unterschied zwischen Aggregatriemen- und Distributionsgeräusch?",
+      a: "Der Aggregatriemen (Lichtmaschine, Klima, Servolenkung) sendet höhere, variablere und für das Ohr hörbarere Geräusche. Der Zahnriemen ist hinter einer Abdeckung versteckt und sendet gedämpfte, tiefere Klänge, die sich ins allgemeine Motorgeräusch mischen. Das SVM trennt sie dank der 40 MFCC-Koeffizienten.",
     },
   ];
 
@@ -41,7 +41,7 @@ export function ArticleDEZahnriemenKlang() {
           Wenn Sie nur einen einzigen Vorteil des Klang-Scans im Kopf
           behalten wollten, wäre es dieser: einen Zahnriemen am
           Lebensende zu erkennen, bevor er reisst. Denn wenn ein Riemen
-          auf einem Motor mit Ventilueberschneidung reisst &mdash; und die
+          auf einem Motor mit Ventilüberschneidung reisst &mdash; und die
           meisten modernen Motoren sind so &mdash; startet die Rechnung
           bei 2000&nbsp;EUR und klettert schnell auf 5000, 6000, sogar
           8000&nbsp;EUR je nach Zahl der betroffenen Ventile und Zustand
@@ -54,21 +54,21 @@ export function ArticleDEZahnriemenKlang() {
         <p>
           Der Zahnriemen ist hinter einer Kunststoffabdeckung versteckt,
           meist an der linken Motorseite. Diese Abdeckung dämpft die
-          Klänge, und das Restgeraeusch vermischt sich mit dem Rest des
+          Klänge, und das Restgeräusch vermischt sich mit dem Rest des
           Motors: Explosionen, Ansaugung, Abgas, Lüfter. Für ein
           menschliches Ohr unmöglich, das spezifische
-          Distributionsgeraeusch zu isolieren. Deshalb wird ein Bruch
+          Distributionsgeräusch zu isolieren. Deshalb wird ein Bruch
           immer &laquo;plötzlich&raquo; erscheinen. In Wirklichkeit ist
           er es nicht: Die Zeichen waren seit Wochen im Spektrum da.
         </p>
 
-        <h2>Die Spektralsignatur muder Distribution</h2>
+        <h2>Die Spektralsignatur müder Distribution</h2>
         <p>
-          Ein neuer Riemen hat eine saubere Signatur: wenig Eigenlaerm,
-          stabile Oberschwingungen, keine Stoerpeaks. Mit dem Verschleiss
+          Ein neuer Riemen hat eine saubere Signatur: wenig Eigenlärm,
+          stabile Oberschwingungen, keine Störpeaks. Mit dem Verschleiss
           passieren mehrere Dinge. Der Spanner, der die Riemendehnung
           ausgleicht, arbeitet immer stärker, was einen Spektralpeak bei
-          4&ndash;6&nbsp;kHz erzeugt. Die Riemenzaehne verschleissen
+          4&ndash;6&nbsp;kHz erzeugt. Die Riemenzähne verschleissen
           ebenfalls, was gerade Oberschwingungen einführt, die an die
           Zahnpassfrequenz auf den Ritzeln gekoppelt sind. Schliesslich
           erscheint bei beginnender Verklemmung der Umlenkrolle ein
@@ -82,7 +82,7 @@ export function ArticleDEZahnriemenKlang() {
           Phase 1: leichte Drift. Die Konfidenz &laquo;belt noise&raquo;
           steigt von 5&nbsp;% (normal) auf 20&ndash;30&nbsp;%. Für den
           Nutzer nichts Sichtbares, aber die KI sieht eine
-          Spektralaenderung. Der ideale Moment, den Wechsel stressfrei zu
+          Spektraländerung. Der ideale Moment, den Wechsel stressfrei zu
           planen. Phase 2: gelber Alarm. Die Konfidenz erreicht
           50&ndash;70&nbsp;%. Es gibt eine klare Änderung. Wir empfehlen
           eine Mechaniker-Prüfung binnen zwei Wochen. Phase 3: roter
@@ -107,10 +107,10 @@ export function ArticleDEZahnriemenKlang() {
         <p>
           Ein für 120&nbsp;000&nbsp;km vorgesehener Riemen kann in
           bestimmten Fällen bei 60&nbsp;000&nbsp;km den Geist aufgeben.
-          Bekannte Verschleissbeschleuniger: Kühlmittel- oder Oelleck auf
+          Bekannte Verschleissbeschleuniger: Kühlmittel- oder Ölleck auf
           den Riemen (Gummi zersetzt sich), schwacher Originalspanner auf
           bestimmten Modellen, intensive Stadtnutzung mit vielen
-          Kaltstarts, Motorueberhitzung auch punktuell, oder ein schlecht
+          Kaltstarts, Motorüberhitzung auch punktuell, oder ein schlecht
           ausgeführter Vorwechsel mit Billigteilen. Wenn Ihr Fahrzeug
           eines dieser Ereignisse erfahren hat, ist ein monatlicher Scan
           besonders empfohlen.
@@ -124,7 +124,7 @@ export function ArticleDEZahnriemenKlang() {
           (Einlassvariable Distribution vorgeeilt) kann auf einen Riemen
           hindeuten, der einen Zahn übersprungen hat. Ein Code{" "}
           <Link href="/de/codes/p0300">P0300</Link>{" "}
-          mit generalisierten Zuendaussetzern kann aus demselben Problem
+          mit generalisierten Zündaussetzern kann aus demselben Problem
           resultieren. Schicht 5 der Pipeline fusioniert diese
           Informationen: Wenn einer dieser Codes präsent ist UND ein
           Belt Noise über 40&nbsp;% erkannt wird, erhöht das System die
@@ -134,9 +134,9 @@ export function ArticleDEZahnriemenKlang() {
 
         <h2>Die Kosten einer verpassten Erkennung</h2>
         <p>
-          Auf den häufigsten Motoren mit Ventilueberschneidung in Europa
+          Auf den häufigsten Motoren mit Ventilüberschneidung in Europa
           &mdash; Renault 1.5 dCi, Peugeot 1.6 HDi, VW 1.6 TDI, Fiat 1.3
-          MultiJet, BMW N47 &mdash; kostet ein Distributionsbruch regelmaessig
+          MultiJet, BMW N47 &mdash; kostet ein Distributionsbruch regelmässig
           2500 bis 5000&nbsp;EUR. Auf Premium- oder V6-Motoren über
           8000&nbsp;EUR. Im Vergleich zu 450&ndash;900&nbsp;EUR eines
           vorbeugenden Wechsels. Auch wenn Ihr Klang-Scan Sie nur einmal

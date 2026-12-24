@@ -14,7 +14,7 @@ export function ArticleDEVINScannen() {
     },
     {
       q: "Liefert ein VIN-Scan die vollständige Historie?",
-      a: "Er gibt Zugriff auf die von europäischen Datenbanken aggregierte Historie: Unfallmeldungen, aufeinanderfolgende Kilometerstaende bei TÜV/MFK, bei Vertragshaendlern gemeldete Wartungen, Herstellerrueckrufe. Die Tiefe hängt vom Herkunftsland und der Kooperation der Amtsstellen ab. Das ist unvergleichlich mit einem einfachen Kennzeichen-Scan.",
+      a: "Er gibt Zugriff auf die von europäischen Datenbanken aggregierte Historie: Unfallmeldungen, aufeinanderfolgende Kilometerstände bei TÜV/MFK, bei Vertragshändlern gemeldete Wartungen, Herstellerrückrufe. Die Tiefe hängt vom Herkunftsland und der Kooperation der Amtsstellen ab. Das ist unvergleichlich mit einem einfachen Kennzeichen-Scan.",
     },
     {
       q: "Warum ist die VIN beim Kauf zuverlässiger als das Kennzeichen?",
@@ -57,7 +57,7 @@ export function ArticleDEVINScannen() {
           in Deutschland. Die nächsten sechs Zeichen bilden den VDS
           (Vehicle Descriptor Section): Sie kodieren Modell,
           Karosserietyp, Motorisierung und manchmal das
-          Rueckhaltesystem. Die letzten acht Zeichen bilden den VIS
+          Rückhaltesystem. Die letzten acht Zeichen bilden den VIS
           (Vehicle Identifier Section): Das zehnte Zeichen ist das
           Modelljahr (A&nbsp;= 2010, B&nbsp;= 2011, usw., unter
           Auslassung von I, O, Q, U, Z), das elfte ist das Montagewerk,
@@ -91,21 +91,21 @@ export function ArticleDEVINScannen() {
           23&nbsp;000&nbsp;km zurückgedreht. Sie gehen. Dieser Betrug
           ist der häufigste im Gebrauchtmarkt, und die KI-Vision erkennt
           ihn in drei Sekunden. Bei 50&nbsp;Käufen zeigen Felddaten, dass
-          ein bis zwei Fahrzeuge solche Inkohaerenzen aufweisen.
+          ein bis zwei Fahrzeuge solche Inkohärenzen aufweisen.
         </p>
 
-        <h2>Die vergessenen Herstellerrueckrufe</h2>
+        <h2>Die vergessenen Herstellerrückrufe</h2>
         <p>
-          Jeder Hersteller veröffentlicht regelmaessig Rueckrufkampagnen
+          Jeder Hersteller veröffentlicht regelmässig Rückrufkampagnen
           für nach der Vermarktung identifizierte Mängel. Takata-Airbag,
           EGR-Ventil, Hochdruckpumpe, ABS-Modul, Injektoren &mdash; die
           Liste ist lang. Der Besitzer sollte ein Schreiben erhalten, aber
           mit Adresswechseln, Weiterverkäufen und verlorenen Schreiben
           fahren viele Fahrzeuge noch mit unkorrigierten Mängeln. Der
           VIN-Scan fragt die Herstellerdatenbanken ab und zeigt die Liste
-          der für dieses Fahrzeug anwendbaren Rueckrufe mit ihrem Status
+          der für dieses Fahrzeug anwendbaren Rückrufe mit ihrem Status
           (bearbeitet oder nicht). Ist ein Rückruf offen, können Sie
-          vor dem Kauf die kostenlose Durchführung beim Vertragshaendler
+          vor dem Kauf die kostenlose Durchführung beim Vertragshändler
           verlangen.
         </p>
 
@@ -118,7 +118,7 @@ export function ArticleDEVINScannen() {
           Ausstattung, exaktem Produktionsjahr. Die VIN übermittelt diese
           Info präzise an den Verkäufer, der die richtige Referenz im
           ersten Anlauf findet. Schluss mit Hin-und-her-Fahrten,
-          Schluss mit 30-Euro-Rueckversandgebuehren. Zur regelmaessigen
+          Schluss mit 30-Euro-Rückversandgebühren. Zur regelmässigen
           Wartung siehe auch den Artikel zur{" "}
           
           vorbeugenden Diagnose
@@ -134,7 +134,7 @@ export function ArticleDEVINScannen() {
           Ausstattung und eventuelle deklarierte Modifikationen
           berücksichtigen. Ein VIN-Scan vor dem Tarifvergleich kann das
           Angebot um 10 bis 25&nbsp;% in die eine oder andere Richtung
-          schwanken lassen. Bei typischen Jahrespraemien von 600 bis
+          schwanken lassen. Bei typischen Jahresprämien von 600 bis
           1200&nbsp;EUR sind das potenziell 60 bis 300&nbsp;EUR
           Jahresersparnis.
         </p>
@@ -143,7 +143,7 @@ export function ArticleDEVINScannen() {
         <p>
           Der VIN-Scan liefert nicht alles. Nicht gemeldete Unfälle
           tauchen in den Datenbanken nicht auf. Eingriffe bei freien
-          Werkstätten (nicht Vertragshaendler) werden nicht immer
+          Werkstätten (nicht Vertragshändler) werden nicht immer
           erfasst. Die Historientiefe hängt vom Land ab:
           Deutschland, Frankreich und Belgien haben solide TÜV-Datenbanken,
           andere Länder sind lückenhafter. Zum Datenschutz:

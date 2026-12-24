@@ -5,16 +5,16 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEOellampeLeuchtet() {
   const faq: FaqItem[] = [
     {
-      q: "Rot oder orange? Wie unterscheide ich die beiden Oellampen?",
-      a: "ROT: rote Ölkanne oder Symbol mit Text STOP &mdash; das ist eine Oeldruckwarnung. Sie müssen sofort anhalten, den Motor abschalten und nicht vor der Prüfung neu starten. ORANGE: gelbe Ölkanne oder Text OIL CHANGE &mdash; das ist eine Oelwechselerinnerung, nicht dringend, Sie können normal bis zur Werkstatt fahren.",
+      q: "Rot oder orange? Wie unterscheide ich die beiden Öllampen?",
+      a: "ROT: rote Ölkanne oder Symbol mit Text STOP &mdash; das ist eine Öldruckwarnung. Sie müssen sofort anhalten, den Motor abschalten und nicht vor der Prüfung neu starten. ORANGE: gelbe Ölkanne oder Text OIL CHANGE &mdash; das ist eine Ölwechselerinnerung, nicht dringend, Sie können normal bis zur Werkstatt fahren.",
     },
     {
-      q: "Wie lange darf ich mit roter Oellampe fahren?",
+      q: "Wie lange darf ich mit roter Öllampe fahren?",
       a: "Null Sekunden. Jede Umdrehung ohne Öldruck zerstört die Lager, den Zylinderkopf und die Kolben. Der Motor kann bei totalem Kreislaufverlust in weniger als 30&nbsp;Sekunden sterben. Sofort abstellen, abkühlen lassen, Ölstand prüfen, und wenn der Stand korrekt ist, abschleppen lassen.",
     },
     {
       q: "Was, wenn der Ölstand passt, die Lampe aber an bleibt?",
-      a: "Ernste Lage. Der Kreislauf baut keinen Druck mehr auf: defekte Oelpumpe, verstopfter Saugkorb, klemmendes Regelventil oder wirklich anormaler Druck. Auch ein defekter Sensor ist möglich. Abschleppen und diagnostizieren lassen. Eine Pumpe kostet 200 bis 600&nbsp;EUR, ein zerstörter Motor 10 bis 30-mal mehr.",
+      a: "Ernste Lage. Der Kreislauf baut keinen Druck mehr auf: defekte Ölpumpe, verstopfter Saugkorb, klemmendes Regelventil oder wirklich anormaler Druck. Auch ein defekter Sensor ist möglich. Abschleppen und diagnostizieren lassen. Eine Pumpe kostet 200 bis 600&nbsp;EUR, ein zerstörter Motor 10 bis 30-mal mehr.",
     },
     {
       q: "Wie oft soll ich den Ölstand prüfen?",
@@ -22,7 +22,7 @@ export function ArticleDEOellampeLeuchtet() {
     },
     {
       q: "Darf man im Notfall anderes Öl nachfüllen?",
-      a: "Ja, besser ein leicht anderes Öl als gar keines. Wenn möglich die Viskosität beachten (z. B. 5W30 bleibt bevorzugt), aber blockieren Sie die Situation nicht wegen der Marke. Nach dieser Notfuellung einen kompletten Oelwechsel bei nächster Gelegenheit.",
+      a: "Ja, besser ein leicht anderes Öl als gar keines. Wenn möglich die Viskosität beachten (z. B. 5W30 bleibt bevorzugt), aber blockieren Sie die Situation nicht wegen der Marke. Nach dieser Notfuellung einen kompletten Ölwechsel bei nächster Gelegenheit.",
     },
   ];
 
@@ -31,14 +31,14 @@ export function ArticleDEOellampeLeuchtet() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Oellampe leuchtet: weiterfahren oder sofort anhalten?"
+        title="Öllampe leuchtet: weiterfahren oder sofort anhalten?"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}
         category="Diagnose"
       >
         <p>
-          Die Oellampe ist die einzige Lampe, bei der die richtige Reaktion
+          Die Öllampe ist die einzige Lampe, bei der die richtige Reaktion
           allein von ihrer Farbe abhängt. Rot und Orange zu verwechseln,
           kann zwischen 5000 und 15&nbsp;000&nbsp;EUR Reparatur oder sogar
           den Totalausfall des Motors kosten. Diese Anleitung lehrt Sie,
@@ -53,7 +53,7 @@ export function ArticleDEOellampeLeuchtet() {
           korrekt zu schmieren. Ursache: zu niedriger Ölstand, defekte
           Pumpe, verstopfter Saugkorb oder defekter Sensor. In den ersten
           drei Fällen zählt jede Sekunde. Die Kurbelwellen- und
-          Nockenwellenlager laufen auf einem Oelfilm von etwa zehn
+          Nockenwellenlager laufen auf einem Ölfilm von etwa zehn
           Mikrometern. Ohne diesen Film reibt Metall auf Metall und die
           Teile zerstören sich in wenigen Dutzend Sekunden.
         </p>
@@ -71,17 +71,17 @@ export function ArticleDEOellampeLeuchtet() {
         <h2>Orange Lampe: keine Eile, nur Erinnerung</h2>
         <p>
           Die orange Lampe, oft mit Text OIL CHANGE oder SERVICE, ist eine
-          reine Oelwechsel-Erinnerung nach Kilometerstand oder Zeit. Sie
+          reine Ölwechsel-Erinnerung nach Kilometerstand oder Zeit. Sie
           zeigt kein mechanisches Problem an. Sie können normal
           weiterfahren und in den nächsten Wochen einen Werkstatttermin
-          ausmachen. Der Oelwechsel kostet allgemein 60 bis
+          ausmachen. Der Ölwechsel kostet allgemein 60 bis
           150&nbsp;EUR.
         </p>
 
         <h2>Typische Ursachen der roten Lampe</h2>
         <p>
           Sehr niedriger Ölstand: häufigste Ursache, oft durch ignorierten
-          Verbrauch. Ermüdete Oelpumpe: 200 bis 600&nbsp;EUR Ersatz.
+          Verbrauch. Ermüdete Ölpumpe: 200 bis 600&nbsp;EUR Ersatz.
           Durch Ablagerungen verstopfter Saugkorb: oft verbunden mit zu
           altem Öl. Defekter Drucksensor: 40 bis 150&nbsp;EUR, das
           beruhigendste Szenario. Klemmendes Regelventil: 150 bis
@@ -129,7 +129,7 @@ export function ArticleDEOellampeLeuchtet() {
         <h2>Sonderfall: Lampe beim Start</h2>
         <p>
           Viele Autos schalten alle Lampen beim Start 2 Sekunden ein zum
-          Test. Die rote Oellampe geht aus, sobald der Motor läuft. Bleibt
+          Test. Die rote Öllampe geht aus, sobald der Motor läuft. Bleibt
           sie mehr als 3 Sekunden nach Start an, als aktive Lampe
           behandeln und die Notprozedur anwenden.
         </p>

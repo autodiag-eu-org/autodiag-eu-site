@@ -26,12 +26,12 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnostiquez votre voiture en 2 minutes",
     ctaBody: (
       <>
-        Telechargez AutoDiag EU et lisez vos codes defaut, ecoutez votre moteur
+        Téléchargez AutoDiag EU et lisez vos codes défaut, écoutez votre moteur
         avec l&apos;IA, et comprenez ce qui se passe sous le capot. Gratuit,
         sans carte bancaire.
       </>
     ),
-    ctaButton: "Telecharger l'app gratuitement",
+    ctaButton: "Télécharger l'app gratuitement",
   },
   en: {
     home: "Home",
@@ -51,14 +51,14 @@ const LABELS: Record<Locale, LocaleLabels> = {
   },
   de: {
     home: "Startseite",
-    backToBlog: "Zurueck zum Blog",
+    backToBlog: "Zurück zum Blog",
     by: "Von",
     dateLocale: "de-DE",
     minRead: "Min. Lesezeit",
     ctaTitle: "Diagnostizieren Sie Ihr Auto in 2 Minuten",
     ctaBody: (
       <>
-        Laden Sie AutoDiag EU herunter, lesen Sie Ihre Fehlercodes, hoeren
+        Laden Sie AutoDiag EU herunter, lesen Sie Ihre Fehlercodes, hören
         Sie Ihren Motor mit KI ab und verstehen Sie, was wirklich unter der
         Haube passiert. Kostenlos, keine Kreditkarte erforderlich.
       </>
@@ -74,9 +74,9 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnostica tu coche en 2 minutos",
     ctaBody: (
       <>
-        Descarga AutoDiag EU para leer los codigos de fallo, escuchar tu
+        Descarga AutoDiag EU para leer los códigos de fallo, escuchar tu
         motor con IA y entender lo que realmente pasa bajo el capo. Gratis,
-        sin tarjeta de credito.
+        sin tarjeta de crédito.
       </>
     ),
     ctaButton: "Descargar la app gratis",
@@ -90,12 +90,12 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnostique o seu carro em 2 minutos",
     ctaBody: (
       <>
-        Descarregue o AutoDiag EU para ler os codigos de avaria, ouvir o
-        seu motor com IA e perceber o que se passa debaixo do capo. Gratis,
-        sem cartao de credito.
+        Descarregue o AutoDiag EU para ler os códigos de avaria, ouvir o
+        seu motor com IA e perceber o que se passa debaixo do capô. Grátis,
+        sem cartão de crédito.
       </>
     ),
-    ctaButton: "Descarregar a app gratis",
+    ctaButton: "Descarregar a app grátis",
   },
 };
 

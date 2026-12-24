@@ -14,11 +14,11 @@ export function ArticleDEVorbeugendeDiagnose() {
     },
     {
       q: "Welche Pannen lohnen sich am meisten zu verhindern?",
-      a: "In der Reihenfolge: Motorbruch durch vernachlässigten Zahnriemen (bis 5000&nbsp;EUR Ersparnis), durch müde Lambda zerstörter Katalysator (1500 bis 2500&nbsp;EUR), durch Oelmangel gegrillter Turbo (1500 bis 3000&nbsp;EUR), durch rutschende Kupplung überfordertes Getriebe (2000 bis 4500&nbsp;EUR), und durch Spurfehler oder Stossdaempfer verschlissene Reifen (300 bis 800&nbsp;EUR).",
+      a: "In der Reihenfolge: Motorbruch durch vernachlässigten Zahnriemen (bis 5000&nbsp;EUR Ersparnis), durch müde Lambda zerstörter Katalysator (1500 bis 2500&nbsp;EUR), durch Ölmangel gegrillter Turbo (1500 bis 3000&nbsp;EUR), durch rutschende Kupplung überfordertes Getriebe (2000 bis 4500&nbsp;EUR), und durch Spurfehler oder Stossdämpfer verschlissene Reifen (300 bis 800&nbsp;EUR).",
     },
     {
       q: "Wie priorisiert man bei mehreren Warnungen?",
-      a: "Nutzen Sie den Gesundheitsscore: behandeln Sie zuerst, was am meisten ins Gewicht fällt. Ein kritischer OBD2-Code geht vor einer Klang-Auffälligkeit mit 55&nbsp;% Konfidenz. Eine aktive visuelle Leckage geht vor leichter Oberflaechenkorrosion. Der Score gibt die Hierarchie auf einen Blick.",
+      a: "Nutzen Sie den Gesundheitsscore: behandeln Sie zuerst, was am meisten ins Gewicht fällt. Ein kritischer OBD2-Code geht vor einer Klang-Auffälligkeit mit 55&nbsp;% Konfidenz. Eine aktive visuelle Leckage geht vor leichter Oberflächenkorrosion. Der Score gibt die Hierarchie auf einen Blick.",
     },
     {
       q: "Muss man alles sofort reparieren?",
@@ -65,7 +65,7 @@ export function ArticleDEVorbeugendeDiagnose() {
         <h2>Fall 1: müde Lambda-Sonde</h2>
         <p>
           Eine Upstream-Lambda hat eine typische Lebensdauer von
-          150000&nbsp;km. Beim Muedewerden sendet sie verzerrte Werte an
+          150000&nbsp;km. Beim Müdewerden sendet sie verzerrte Werte an
           das Steuergerät, das durch Anreicherung kompensiert. Mehr
           Verbrauch, überlasteter Kat, dann ein{" "}
           <Link href="/de/codes/p0420">P0420</Link>, wenn der Kat
@@ -90,24 +90,24 @@ export function ArticleDEVorbeugendeDiagnose() {
         <p>
           Ein Turbo, der am Wellenlager Öl zu verlieren beginnt, endet
           mit Schmiermangel und Fresser. Eine visuelle Erkennung einer
-          Oelspur am Ladeluftschlauch plus anormales Pfeifen erlaubt
+          Ölspur am Ladeluftschlauch plus anormales Pfeifen erlaubt
           einen Eingriff für 400 bis 800&nbsp;EUR (Dichtheit oder
           Austausch-Kartusche). Ein hinüber gegangener Turbo: 1500 bis
-          3000&nbsp;EUR, plus Oelschaeden, wenn es weit geht.
+          3000&nbsp;EUR, plus Ölschäden, wenn es weit geht.
         </p>
 
-        <h2>Fall 4: Stossdaempfer und Folgeschäden</h2>
+        <h2>Fall 4: Stossdämpfer und Folgeschäden</h2>
         <p>
-          Ein undichter Stossdaempfer dämpft immer schlechter. Der
+          Ein undichter Stossdämpfer dämpft immer schlechter. Der
           Reifen springt statt der Strasse zu folgen, Abnutzung wird
           ungleich, Bremsscheiben heizen mehr, das Fahrwerk altert
-          schneller. Ein Paar Stossdaempfer: 300 bis 500&nbsp;EUR. Nicht
+          schneller. Ein Paar Stossdämpfer: 300 bis 500&nbsp;EUR. Nicht
           wechseln: 400&nbsp;EUR Reifen pro Jahr plus beschleunigter
           Verschleiss. Die Drive-Test-Accelerometer-Analyse misst den
           Daempfungskoeffizienten zeta ohne Demontage.
         </p>
 
-        <h2>Fall 5: verkokte Diesel-Einspritzduesen</h2>
+        <h2>Fall 5: verkokte Diesel-Einspritzdüsen</h2>
         <p>
           Eine Düse, die leicht leckt, sendet mehr Kraftstoff als
           vorgesehen in den Zylinder. Symptome: anormaler Verbrauch,

@@ -18,11 +18,11 @@ export function ArticleDEOBD2CodesHandy() {
     },
     {
       q: "Wo befindet sich die OBD2-Buchse?",
-      a: "In 90 Prozent der Fälle unter dem Lenkrad, links neben der Lenksaeule. Bei manchen Modellen hinter einer Klappe, in der Mittelkonsole oder im Handschuhfach. Im Bordbuch steht der genaue Ort.",
+      a: "In 90 Prozent der Fälle unter dem Lenkrad, links neben der Lenksäule. Bei manchen Modellen hinter einer Klappe, in der Mittelkonsole oder im Handschuhfach. Im Bordbuch steht der genaue Ort.",
     },
     {
       q: "Kann ich mit dem Handy auch Live-Daten sehen?",
-      a: "Ja. AutoDiag EU zeigt Live-Daten wie Drehzahl, Kuehlmitteltemperatur, Lambdasonde, Luftmassenmesser und Kraftstofftrimm. So können Sie Probleme erkennen, bevor ein Fehlercode gespeichert wird.",
+      a: "Ja. AutoDiag EU zeigt Live-Daten wie Drehzahl, Kühlmitteltemperatur, Lambdasonde, Luftmassenmesser und Kraftstofftrimm. So können Sie Probleme erkennen, bevor ein Fehlercode gespeichert wird.",
     },
   ];
 
@@ -39,7 +39,7 @@ export function ArticleDEOBD2CodesHandy() {
       >
         <p>
           Eine Fehlercodediagnose in der Werkstatt kostet in Deutschland
-          zwischen 30 und 80 EUR, beim Vertragshaendler bis zu 120 EUR. Das
+          zwischen 30 und 80 EUR, beim Vertragshändler bis zu 120 EUR. Das
           absurde daran: der Mechaniker verbindet einen Adapter, liest die
           Codes und stellt Ihnen die Rechnung. Mit 20 EUR für einen
           ELM327-Adapter und einer kostenlosen App wie AutoDiag EU erledigen
@@ -95,7 +95,7 @@ export function ArticleDEOBD2CodesHandy() {
         <h2>Schritt 3: Adapter einstecken</h2>
         <p>
           Suchen Sie die OBD2-Buchse. In 90 Prozent der Fälle befindet sie
-          sich unter dem Lenkrad, links neben der Lenksaeule. Bei manchen
+          sich unter dem Lenkrad, links neben der Lenksäule. Bei manchen
           Modellen ist sie hinter einer Klappe versteckt (BMW, Audi). Ziehen
           Sie den Zündschlüssel in Position II (Zündung an, Motor aus)
           oder starten Sie den Motor. Der Adapter sollte eine rote und eine
@@ -131,7 +131,7 @@ export function ArticleDEOBD2CodesHandy() {
           Kühlmittel, Lambdasonde, Luftmasse und vielen weiteren Parametern.
           Besonders nützlich: der Audio-Scan. Halten Sie das Handy neben den
           Motor, die KI analysiert das Geräusch und erkennt typische Probleme
-          wie Lagerschaeden, Klopfen oder Riemenquietschen.
+          wie Lagerschäden, Klopfen oder Riemenquietschen.
         </p>
 
         <h2>Schritt 7: Codes löschen &mdash; mit Vorsicht</h2>

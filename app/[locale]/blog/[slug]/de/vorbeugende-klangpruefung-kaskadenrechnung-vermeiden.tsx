@@ -17,8 +17,8 @@ export function ArticleDEVorbeugendeKlangpruefung() {
       a: "Zwischen 35 und 90&nbsp;EUR je nach Land und Prüfstelle. Dazu kommen 150 bis 400&nbsp;EUR Eilreparatur (teurer, weil man nur 48&nbsp;h Zeit hat). Ein vorbeugender Scan für null Euro erspart diese Doppelbelastung.",
     },
     {
-      q: "Erkennt der Scan auch elektrische Nachpruefungspunkte?",
-      a: "Indirekt. Eine defekte Beleuchtung hat keine Audio-Signatur, eine ermüdete Bremsservopumpe oder ein Lüfter, der kämpft, schon. Das ergänzt eine schnelle Sichtpruefung.",
+      q: "Erkennt der Scan auch elektrische Nachprüfungspunkte?",
+      a: "Indirekt. Eine defekte Beleuchtung hat keine Audio-Signatur, eine ermüdete Bremsservopumpe oder ein Lüfter, der kämpft, schon. Das ergänzt eine schnelle Sichtprüfung.",
     },
     {
       q: "Was tun, wenn der Scan kurz vor dem Termin ein Problem meldet?",
@@ -31,7 +31,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Vorbeugende Klangpruefung: Kaskadenrechnung vor dem TÜV vermeiden"
+        title="Vorbeugende Klangprüfung: Kaskadenrechnung vor dem TÜV vermeiden"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
@@ -51,7 +51,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
           Zwei Wochen ist der optimale Abstand aus drei Gründen. Erstens
           früh genug, um zwei oder drei Werkstätten anzufragen und
           Kostenvoranschläge zu vergleichen. Zweitens spät genug, damit der
-          Scan den Zustand am Prueftag widerspiegelt (unnötig, drei Monate
+          Scan den Zustand am Prüftag widerspiegelt (unnötig, drei Monate
           vorher zu scannen). Drittens bleibt Zeit, ein Originalteil oder ein
           qualitativ passendes Nachbauteil zu bestellen, statt das erste
           verfügbare zu akzeptieren.
@@ -60,16 +60,16 @@ export function ArticleDEVorbeugendeKlangpruefung() {
         <h2>Die Klang-Checkliste vor dem TÜV</h2>
         <p>
           Hier die fünf Aufnahmen, die ich empfehle, alle unter realen
-          Bedingungen, denn Ermuedungsgeraeusche treten im Leerlauf nicht
+          Bedingungen, denn Ermüdungsgeräusche treten im Leerlauf nicht
           auf.
         </p>
         <p>
           Erster Scan: dreissig Sekunden bei 80&nbsp;km/h auf flacher
-          Strasse. Ziel: Radlager, Saegezahnreifen, aerodynamisches Pfeifen.
+          Strasse. Ziel: Radlager, Sägezahnreifen, aerodynamisches Pfeifen.
           Zweiter Scan: dreissig Sekunden auf holpriger Strecke zwischen 40
           und 60&nbsp;km/h. Ziel: Fahrwerk, Gummilager, Koppelstangen.
-          Dritter Scan: zehn Sekunden Rangiermanoever im Parkplatz mit
-          vollem Lenkeinschlag. Ziel: Antriebswellen, Spurstangenkoepfe,
+          Dritter Scan: zehn Sekunden Rangiermanöver im Parkplatz mit
+          vollem Lenkeinschlag. Ziel: Antriebswellen, Spurstangenköpfe,
           hydraulische Servopumpe. Vierter Scan: drei weiche Bremsungen
           zwischen 60 und 30&nbsp;km/h. Ziel: Beläge, Scheiben, klemmende
           Sättel. Fünfter Scan: Drehzahlaufbau von 1000 auf 4000&nbsp;1/min
@@ -128,18 +128,18 @@ export function ArticleDEVorbeugendeKlangpruefung() {
 
         <h2>Weiterfuehrendes</h2>
         <p>
-          Diese Praeventionsstrategie ist auch in unserem Artikel{" "}
+          Diese Präventionsstrategie ist auch in unserem Artikel{" "}
           <Link href="/de/blog/unsichtbarer-verschleiss-ein-teil-zerstoert-ein-anderes">
             zu unsichtbarem Verschleiss und Kaskadeneffekt
           </Link>{" "}
-          vertieft. Für die Details der Zielgeraeusche siehe{" "}
+          vertieft. Für die Details der Zielgeräusche siehe{" "}
           <Link href="/de/blog/7-innenraumgeraeusche-niemals-ignorieren">
             die 7 Geräusche, die niemals zu ignorieren sind
           </Link>
           . Taucht ein Code{" "}
           <Link href="/de/codes/p0300">P0300</Link>{" "}
           während Ihrer Vorbereitung auf, bearbeiten Sie ihn zuerst:
-          Zuendaussetzer sind in den meisten europäischen Ländern ein
+          Zündaussetzer sind in den meisten europäischen Ländern ein
           Sofort-Ablehnungsgrund.
         </p>
       </ArticleLayoutV2>

@@ -5,20 +5,20 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEMotorlagerMuede() {
   const faq: FaqItem[] = [
     {
-      q: "Wie unterscheide ich ein Motorlagergeraeusch von einem Radlagergeraeusch?",
-      a: "Das Radlager variiert mit der Fahrzeuggeschwindigkeit und ändert sich in Kurven. Das Motorlager variiert mit der Motordrehzahl, nicht mit der Geschwindigkeit, und bleibt richtungsunabhaengig identisch. Einfacher Test: im Leerlauf, wenn das Geräusch beim Hochdrehen bleibt, ist es Motor. Verschwindet es, ist es wahrscheinlich Rad.",
+      q: "Wie unterscheide ich ein Motorlagergeräusch von einem Radlagergeräusch?",
+      a: "Das Radlager variiert mit der Fahrzeuggeschwindigkeit und ändert sich in Kurven. Das Motorlager variiert mit der Motordrehzahl, nicht mit der Geschwindigkeit, und bleibt richtungsunabhängig identisch. Einfacher Test: im Leerlauf, wenn das Geräusch beim Hochdrehen bleibt, ist es Motor. Verschwindet es, ist es wahrscheinlich Rad.",
     },
     {
       q: "Welche Lager im Motor können verschleissen?",
-      a: "Die Pleuel- und Kurbelwellenlagerschalen (am schwerwiegendsten), die Nockenwellenlager, die Wasserpumpenlager, die Oelpumpenlager und in bestimmten Fällen die Turboladerlager. Jedes hat eine andere Klangsignatur, lokalisiert an einer spezifischen Frequenz.",
+      a: "Die Pleuel- und Kurbelwellenlagerschalen (am schwerwiegendsten), die Nockenwellenlager, die Wasserpumpenlager, die Ölpumpenlager und in bestimmten Fällen die Turboladerlager. Jedes hat eine andere Klangsignatur, lokalisiert an einer spezifischen Frequenz.",
     },
     {
-      q: "Kann niedriger Ölstand Lagergeraeusche ohne echten Verschleiss verursachen?",
+      q: "Kann niedriger Ölstand Lagergeräusche ohne echten Verschleiss verursachen?",
       a: "Ja. Ein unzureichender Ölstand entzieht den Lagerschalen ihren Schmierfilm und erzeugt metallische Geräusche ähnlich beginnenden Verschleisses. Erste Prüfung vor jeder Diagnose: der Pegel. Verschwindet das Geräusch nach Nachfüllen, haben Sie eine Katastrophe vermieden. Sonst ist der Verschleiss real.",
     },
     {
       q: "Ab welchem Kilometerstand ermüden Lagerschalen?",
-      a: "Bei korrekt gewartetem Motor mit regelmaessigen Oelwechseln halten Lagerschalen 250&nbsp;000 bis 400&nbsp;000&nbsp;km problemlos. Mit vernachlässigten Oelwechseln kann es auf 120&nbsp;000&nbsp;km fallen. Manche Motoren haben bekannte Konstruktionsmaengel, die die Lebensdauer weiter reduzieren.",
+      a: "Bei korrekt gewartetem Motor mit regelmässigen Ölwechseln halten Lagerschalen 250&nbsp;000 bis 400&nbsp;000&nbsp;km problemlos. Mit vernachlässigten Ölwechseln kann es auf 120&nbsp;000&nbsp;km fallen. Manche Motoren haben bekannte Konstruktionsmängel, die die Lebensdauer weiter reduzieren.",
     },
     {
       q: "Warum erkennt der Scan ein Lager, bevor ich es höre?",
@@ -52,12 +52,12 @@ export function ArticleDEMotorlagerMuede() {
         <h2>Warum Lager die Ersten sind, die verraten</h2>
         <p>
           Ein gesundes Lager dreht sich nahezu geräuschlos. Ein
-          Oelfilm weniger Mikrometer trennt die beweglichen Flächen,
+          Ölfilm weniger Mikrometer trennt die beweglichen Flächen,
           und solange dieser Film da ist, ist der Verschleiss null.
           Sobald der Film dünner wird &mdash; zu altes Öl, zu
           niedriger Pegel, kurze Überhitzung &mdash; berühren die
-          Oberflaechenrauheiten. Diese Kontakte erzeugen schnelle
-          Mikro-Stoesse, die charakteristische akustische Wellen
+          Oberflächenrauheiten. Diese Kontakte erzeugen schnelle
+          Mikro-Stösse, die charakteristische akustische Wellen
           aussenden. Das Geräusch ist zu schwach, um sofort hörbar zu
           sein, aber das Mikrofon nimmt es auf und der Klassifizierer
           isoliert es in den MFCC-Koeffizienten.
@@ -123,7 +123,7 @@ export function ArticleDEMotorlagerMuede() {
           Kein Klassifizierer ist perfekt. Das SVM hat 91.3&nbsp;%
           Präzision, also wird etwa 1 von 11 Fällen falsch klassiert.
           Beim Bearing Noise sind die häufigsten Verwechslungen
-          leichtes Klopfen (knock) und Distributionsgeraeusche. Zur
+          leichtes Klopfen (knock) und Distributionsgeräusche. Zur
           Verwaltung machen Sie immer einen zweiten Scan 24&ndash;48&nbsp;h
           nach einem Alarm, idealerweise unter identischen Bedingungen.
           Stimmen beide Scans überein, ist das Ergebnis zuverlässig.

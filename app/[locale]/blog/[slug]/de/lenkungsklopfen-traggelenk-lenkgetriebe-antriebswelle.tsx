@@ -52,7 +52,7 @@ export function ArticleDELenkungsklopfen() {
           wenn Sie in einem Parkhaus voll einschlagen, ist ein
           Achsmanschette gerissen. Das Fett ist ausgelaufen, Wasser und
           Staub sind eingedrungen, die Kugeln des Tripoden verschleissen
-          und erzeugen dieses Ratschengeraeusch. Anfangs ist es kein
+          und erzeugen dieses Ratschengeräusch. Anfangs ist es kein
           Problem: Die Antriebswelle hält mehrere tausend Kilometer. Nach
           einer gewissen Zeit zerfallen die Kugeln und die Welle bricht.
           Kosten nur Manschette: 80&nbsp;EUR eingebaut. Kosten komplette
@@ -80,7 +80,7 @@ export function ArticleDELenkungsklopfen() {
           manchmal spürbares Spiel beim Hin- und Herbewegen des Lenkrads
           bei ausgeschaltetem Motor. Das Lenkgetriebe nimmt sein Spiel
           progressiv über zehntausende Kilometer auf, und genau hier
-          schadet die Hoergewoehnung des Fahrers am meisten: Sie merken
+          schadet die Hörgewöhnung des Fahrers am meisten: Sie merken
           es erst, wenn das Spiel enorm geworden ist.
         </p>
 
@@ -104,10 +104,10 @@ export function ArticleDELenkungsklopfen() {
           Sequenz. Zuerst drei volle Lenkradumdrehungen im Stand bei
           laufendem Motor: erkennt Antriebswellen und Federbeinlager.
           Dann dreissig Sekunden Fahrt bei niedriger Geschwindigkeit auf
-          leicht holpriger Strasse mit zwei oder drei Einparkmanoevern:
+          leicht holpriger Strasse mit zwei oder drei Einparkmanövern:
           erkennt die Traggelenke. Schliesslich dreissig Sekunden
           Geradeaus bei 90&nbsp;km/h auf abwechslungsreicher Strasse:
-          erkennt Lenkgetriebe und Lenksaeulenlager. Eine einzige
+          erkennt Lenkgetriebe und Lenksäulenlager. Eine einzige
           zusammenhängende Aufnahme reicht.
         </p>
 
@@ -117,7 +117,7 @@ export function ArticleDELenkungsklopfen() {
           die drei Quellen in 75&nbsp;% der Fälle trennen. Wenn die
           Konfidenz &laquo;Lenkung&raquo; bei 70&nbsp;% oder mehr liegt,
           muss gehandelt werden. Bei 30&ndash;50&nbsp;%: beim nächsten
-          Scan überwachen. Am nützlichsten ist der Laengsvergleich:
+          Scan überwachen. Am nützlichsten ist der Längsvergleich:
           Wenn die Konfidenz von einem Monat auf den anderen steigt, ist
           das das objektive Alarmsignal, das Ihr Ohr, gewöhnt an den
           Klang, Ihnen nie geben wird.

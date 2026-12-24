@@ -10,11 +10,11 @@ export function ArticleDEAutobatterieSchwaeche() {
     },
     {
       q: "Welche Zeichen deuten auf eine müde Batterie hin?",
-      a: "Langsamer Morgenstart besonders bei Kälte. Uhr und Einstellungen, die sich zurücksetzen. Scheinwerfer, die bei abgestelltem Motor schwächer werden. Batterieleuchte, die gelegentlich aufleuchtet. Start/Stopp, der dauerhaft aussetzt. Relaisgeraeusch, das klickt ohne zu starten. Der progressive Verlust an CCA (Kaltstartstrom) ist mit einem Tester ab 20&nbsp;EUR messbar.",
+      a: "Langsamer Morgenstart besonders bei Kälte. Uhr und Einstellungen, die sich zurücksetzen. Scheinwerfer, die bei abgestelltem Motor schwächer werden. Batterieleuchte, die gelegentlich aufleuchtet. Start/Stopp, der dauerhaft aussetzt. Relaisgeräusch, das klickt ohne zu starten. Der progressive Verlust an CCA (Kaltstartstrom) ist mit einem Tester ab 20&nbsp;EUR messbar.",
     },
     {
       q: "Wie testet man eine Batterie selbst?",
-      a: "Ein einfaches Multimeter gibt einen ersten Hinweis. Ruhespannung nach 2&nbsp;h Stillstand: muss über 12,6&nbsp;V sein (100&nbsp;% Ladung). Unter 12,4&nbsp;V ist die Batterie bei 75&nbsp;%. Unter 12,2&nbsp;V bei 50&nbsp;% und schon abgebaut. Beim Start darf die Spannung nie unter 10&nbsp;V fallen. Für einen echten Kapazitaetstest braucht es einen Lasttester oder CCA-Messer (20 bis 60&nbsp;EUR).",
+      a: "Ein einfaches Multimeter gibt einen ersten Hinweis. Ruhespannung nach 2&nbsp;h Stillstand: muss über 12,6&nbsp;V sein (100&nbsp;% Ladung). Unter 12,4&nbsp;V ist die Batterie bei 75&nbsp;%. Unter 12,2&nbsp;V bei 50&nbsp;% und schon abgebaut. Beim Start darf die Spannung nie unter 10&nbsp;V fallen. Für einen echten Kapazitätstest braucht es einen Lasttester oder CCA-Messer (20 bis 60&nbsp;EUR).",
     },
     {
       q: "Soll ich Blei oder AGM wählen?",
@@ -49,12 +49,12 @@ export function ArticleDEAutobatterieSchwaeche() {
 
         <h2>Die Drei-Jahres-Regel</h2>
         <p>
-          Eine Autobatterie beginnt um 3 Jahre Muedigkeitszeichen zu
+          Eine Autobatterie beginnt um 3 Jahre Müdigkeitszeichen zu
           geben und gibt um 4 bis 7 Jahre je nach Nutzung komplett auf.
           Ab 3 Jahren machen Sie jeden Herbst einen Lasttest &mdash;
           vor dem Winter, der anspruchsvollsten Zeit. Eine Batterie, die
           einen heissen Sommer mit vielen Halten überstanden hat, kann
-          muedermer sein als sie scheint.
+          müdermer sein als sie scheint.
         </p>
 
         <h2>Zeichen 1: langsamer Kaltstart</h2>
@@ -81,7 +81,7 @@ export function ArticleDEAutobatterieSchwaeche() {
         <p>
           Wenn die Batterie unter einer bestimmten Schwelle liegt,
           erschöpfen auch die Reserven für Speicher. Ergebnis:
-          rücksetzende Uhr, verlorene Radiosender, Wartungszaehler auf
+          rücksetzende Uhr, verlorene Radiosender, Wartungszähler auf
           Null, manchmal kurzzeitige Warnleuchten. Wenn Sie Ihre Sender
           jede Woche neu programmieren müssen, ist die Batterie tot.
         </p>
@@ -129,7 +129,7 @@ export function ArticleDEAutobatterieSchwaeche() {
           was der Start genommen hat. Täglicher Kurzstreckenbetrieb (5
           bis 10 Minuten) lässt sie dauerhaft im Defizit. Sie sulfatiert
           und stirbt vorzeitig. Sind Sie in diesem Fall, fahren Sie
-          einmal pro Woche weiter oder nutzen ein Erhaltungsladegeraet.
+          einmal pro Woche weiter oder nutzen ein Erhaltungsladegerät.
         </p>
 
         <h2>Zum richtigen Zeitpunkt wechseln</h2>
@@ -142,7 +142,7 @@ export function ArticleDEAutobatterieSchwaeche() {
           Batterie bei diesen Marken, sonst lädt der Generator sie
           schlecht und sie stirbt schnell. Siehe auch{" "}
           <Link href="/de/blog/oellampe-leuchtet-weiterfahren-oder-stoppen">
-            Oellampe leuchtet: weiterfahren oder stoppen
+            Öllampe leuchtet: weiterfahren oder stoppen
           </Link>
           .
         </p>

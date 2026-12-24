@@ -6,10 +6,10 @@ export function ArticleDEDieselVsBenziner() {
   const faq: FaqItem[] = [
     {
       q: "Mein Diesel ist im Leerlauf laut, ist das normal?",
-      a: "Ja, bis zu einem gewissen Punkt. Diesel erzeugen natürlicherweise ein charakteristisches Klopfen durch die Kompressionszuendung, besonders im Kalten. Das Geräusch ist bei modernen Common-Rail-Direkteinspritzern stärker. Es wird anormal, wenn es zunimmt, einen höheren metallischen Ton annimmt oder auch nach komplettem Aufwärmen anhält.",
+      a: "Ja, bis zu einem gewissen Punkt. Diesel erzeugen natürlicherweise ein charakteristisches Klopfen durch die Kompressionszündung, besonders im Kalten. Das Geräusch ist bei modernen Common-Rail-Direkteinspritzern stärker. Es wird anormal, wenn es zunimmt, einen höheren metallischen Ton annimmt oder auch nach komplettem Aufwärmen anhält.",
     },
     {
-      q: "Unterscheidet die KI ein normales Dieselgeraeusch von einer Panne?",
+      q: "Unterscheidet die KI ein normales Dieselgeräusch von einer Panne?",
       a: "Ja, genau dafür haben wir mehrere hundert Dieselaufnahmen in den Trainingsdatensatz aufgenommen. Das Modell lernt, dass dieses Grundklopfen die Norm für einen gesunden Diesel ist, und klassifiziert es nicht als Knock. Es reagiert nur auf Abweichungen von dieser Norm.",
     },
     {
@@ -18,7 +18,7 @@ export function ArticleDEDieselVsBenziner() {
     },
     {
       q: "Sind die erkannten Frequenzen je nach Kraftstoff unterschiedlich?",
-      a: "Ja. Diesel konzentriert seine Energie in den tiefen Frequenzen (50&ndash;400&nbsp;Hz) wegen hohen Verdichtungsverhaeltnisses und Verbrennungsgeraeusches. Benziner streut mehr in mittlere und hohe Frequenzen (200&nbsp;Hz &ndash; 3&nbsp;kHz). Das SVM lernt diese unterschiedlichen Signaturen und klassifiziert beide korrekt dank 40 MFCC-Koeffizienten, die die zwei Profile effizient trennen.",
+      a: "Ja. Diesel konzentriert seine Energie in den tiefen Frequenzen (50&ndash;400&nbsp;Hz) wegen hohen Verdichtungsverhältnisses und Verbrennungsgeräusches. Benziner streut mehr in mittlere und hohe Frequenzen (200&nbsp;Hz &ndash; 3&nbsp;kHz). Das SVM lernt diese unterschiedlichen Signaturen und klassifiziert beide korrekt dank 40 MFCC-Koeffizienten, die die zwei Profile effizient trennen.",
     },
     {
       q: "Und Hybride oder LPG-Bifuel?",
@@ -57,7 +57,7 @@ export function ArticleDEDieselVsBenziner() {
           Diesel dagegen spritzt den Kraftstoff in stark komprimierte
           Luft (14:1 bis 22:1 gegen 8:1 bis 11:1 für Benzin). Die
           Selbstzündung erzeugt einen schnellen, quasi-explosiven
-          Druckpeak, der ein sehr markantes Verbrennungsgeraeusch
+          Druckpeak, der ein sehr markantes Verbrennungsgeräusch
           erzeugt. Das gibt dem Diesel seinen typischen
           &laquo;klopfenden&raquo; Charakter.
         </p>
@@ -77,10 +77,10 @@ export function ArticleDEDieselVsBenziner() {
 
         <h2>Was der Diesel verbirgt</h2>
         <p>
-          Das Dieselverbrennungsgeraeusch ist so präsent, dass es viele
+          Das Dieselverbrennungsgeräusch ist so präsent, dass es viele
           Pannensignaturen maskiert. Ein beginnendes Pleuelklopfen auf
           einem Diesel ist schwer zu hören, da es sich im normalen
-          Motorgeraeusch auflöst. Hier bringt der Klang-Scan das meiste:
+          Motorgeräusch auflöst. Hier bringt der Klang-Scan das meiste:
           Er trennt mathematisch die Signatur der normalen Verbrennung
           von der der Panne, auch wenn sie sich teilweise dasselbe
           Frequenzband teilen. Auf Diesel sind die wichtigsten zu
@@ -117,7 +117,7 @@ export function ArticleDEDieselVsBenziner() {
           Derselbe Code hat nicht immer dieselbe Implikation bei Diesel
           und Benziner. Der Code{" "}
           <Link href="/de/codes/p0300">P0300</Link>{" "}
-          Zuendaussetzer existiert bei Diesel, deutet dort aber eher auf
+          Zündaussetzer existiert bei Diesel, deutet dort aber eher auf
           Injektions- oder Kompressionsprobleme, nicht auf Kerzen. Der
           Code{" "}
           <Link href="/de/codes/p0420">P0420</Link>{" "}
@@ -129,7 +129,7 @@ export function ArticleDEDieselVsBenziner() {
 
         <h2>Vergleichspraezision</h2>
         <p>
-          Auf dem Testset liegt die mittlere Modellpraezision bei
+          Auf dem Testset liegt die mittlere Modellpräzision bei
           91.3&nbsp;%. Nach Motortyp detailliert: etwa 92&nbsp;% auf
           Benziner und 90&nbsp;% auf Diesel. Der Abstand ist gering und
           erklärt sich durch die intrinsische Schwierigkeit, Anomalien

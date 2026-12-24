@@ -6,7 +6,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
   const faq: FaqItem[] = [
     {
       q: "Kann ein Handy wirklich ein professionelles Diagnosewerkzeug ersetzen?",
-      a: "Für die grosse Mehrheit alltäglicher Störungen, ja. Ein modernes Handy hat ein Qualitaetsmikrofon, einen leistungsfähigen Fotosensor, einen Beschleunigungssensor und GPS. Mit den richtigen Serveralgorithmen wird es zu einem Diagnosewerkzeug, das Profi-Scannern bei den häufigsten Störungen Konkurrenz macht. Für Reprogrammierungen und Steuergerät-Codierungen bleibt ein Werkstatttool nötig.",
+      a: "Für die grosse Mehrheit alltäglicher Störungen, ja. Ein modernes Handy hat ein Qualitätsmikrofon, einen leistungsfähigen Fotosensor, einen Beschleunigungssensor und GPS. Mit den richtigen Serveralgorithmen wird es zu einem Diagnosewerkzeug, das Profi-Scannern bei den häufigsten Störungen Konkurrenz macht. Für Reprogrammierungen und Steuergerät-Codierungen bleibt ein Werkstatttool nötig.",
     },
     {
       q: "Welche Handy-Sensoren werden wirklich genutzt?",
@@ -14,7 +14,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
     },
     {
       q: "Wird die Verarbeitung am Handy oder auf dem Server gemacht?",
-      a: "Hybrid. Audio-Vorverarbeitung, Aufnahme und OCR laufen am Handy. Die SVM-Klassifizierung und die Claude-Analyse laufen auf einem FastAPI-Server in Mitteleuropa. Das hält das Handy leicht und sorgt für homogene Modellqualitaet.",
+      a: "Hybrid. Audio-Vorverarbeitung, Aufnahme und OCR laufen am Handy. Die SVM-Klassifizierung und die Claude-Analyse laufen auf einem FastAPI-Server in Mitteleuropa. Das hält das Handy leicht und sorgt für homogene Modellqualität.",
     },
     {
       q: "Funktioniert es offline?",
@@ -59,7 +59,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
           Einen Dreiachs-Beschleunigungssensor, der bei 200&nbsp;Hz
           abtastet und Federwege misst. Ein GPS, das die reale
           Geschwindigkeit submetrisch präzise gibt. Ein Gyroskop, das
-          Rotationen erfasst. Und natürlich Prozessor und Konnektivitaet,
+          Rotationen erfasst. Und natürlich Prozessor und Konnektivität,
           um all das an einen Analyseserver zu senden.
         </p>
         <p>
@@ -72,7 +72,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
 
         <h2>Der Klang-Scan: 56 Merkmale pro Sekunde</h2>
         <p>
-          Wenn Sie einige Sekunden Motorgeraeusch aufnehmen, extrahiert
+          Wenn Sie einige Sekunden Motorgeräusch aufnehmen, extrahiert
           die Audio-Pipeline 40 MFCC-Koeffizienten und 16 zusätzliche
           spektrale Merkmale. Diese 56 Zahlen beschreiben die Klangfarbe
           des Motors mit einer Präzision, die Ihr Ohr nicht erreichen
@@ -86,7 +86,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
           Ein Foto des Bodens unter dem Auto enthält mehr Informationen
           als es scheint. Die Fluidfarbe (grün, rosa, orange, rot,
           braun, transparent) identifiziert die Art der Leckage. Die
-          Fleckgroesse gibt die Verlustrate. Ein Foto unter der Felge,
+          Fleckgrösse gibt die Verlustrate. Ein Foto unter der Felge,
           durch die Speichen, misst die Belagdicke auf wenige Millimeter
           genau. Ein Foto der Bodenplatte erkennt Korrosion, bevor sie
           strukturell wird. Jeder visuelle Checkup dauert weniger als
@@ -108,10 +108,10 @@ export function ArticleDEDiagnoseZukunftTasche() {
 
         <h2>Drive Test, Virtual Dyno und darüber hinaus</h2>
         <p>
-          Dasselbe Smartphone erlaubt Analysen, die früher Sonderbaenke
+          Dasselbe Smartphone erlaubt Analysen, die früher Sonderbänke
           brauchten. Ein Virtual Dyno berechnet die reale Leistung aus
           Beschleunigung, Gewicht und Luftwiderstand, mit GPS und
-          Beschleunigungssensor als Referenz. Die Stossdaempferanalyse
+          Beschleunigungssensor als Referenz. Die Stossdämpferanalyse
           erfolgt beim Fahren über eine Bodenwelle bei konstanter
           Geschwindigkeit: die vom Sensor gemessene Federung gibt den
           Daempfungskoeffizienten zeta. Kupplungsrutschen erkennt man
@@ -124,7 +124,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
           Ein Besitzer, der ein verdächtiges Geräusch hört, muss nicht
           mehr für eine bezahlte Diagnose in die Werkstatt. Er startet
           einen Scan, liest das Urteil, entscheidet. Ein
-          Gebrauchtwagenkaeufer prüft ein Auto in 30 Minuten. Der
+          Gebrauchtwagenkäufer prüft ein Auto in 30 Minuten. Der
           Verkäufer kann vier unabhängigen Datenquellen kaum lügen.
           Siehe{" "}
           <Link href="/de/codes/p0011">den Code P0011</Link> als Beispiel.

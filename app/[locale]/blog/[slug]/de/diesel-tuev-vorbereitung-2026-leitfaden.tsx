@@ -6,10 +6,10 @@ export function ArticleDEDieselTUVVorbereitung2026() {
   const faq: FaqItem[] = [
     {
       q: "Was ändert sich beim Diesel-TÜV 2026?",
-      a: "Die Opazimetergrenzen bleiben streng: 1,5&nbsp;m-1 für Diesel nach 2008 und 2,5&nbsp;m-1 für ältere. Die Sichtpruefung des DPF ist Pflicht: fehlender oder herausgeschnittener DPF bedeutet automatische Nachprüfung. AdBlue wird bei Euro&nbsp;6 kontrolliert, jeder SCR-Ausfall wird sanktioniert. 2026 gewinnen die verschärften Kontrollen an Abgassystemen nochmals an Bedeutung.",
+      a: "Die Opazimetergrenzen bleiben streng: 1,5&nbsp;m-1 für Diesel nach 2008 und 2,5&nbsp;m-1 für ältere. Die Sichtprüfung des DPF ist Pflicht: fehlender oder herausgeschnittener DPF bedeutet automatische Nachprüfung. AdBlue wird bei Euro&nbsp;6 kontrolliert, jeder SCR-Ausfall wird sanktioniert. 2026 gewinnen die verschärften Kontrollen an Abgassystemen nochmals an Bedeutung.",
     },
     {
-      q: "Wie vermeide ich eine Nachprüfung wegen Opazitaet?",
+      q: "Wie vermeide ich eine Nachprüfung wegen Opazität?",
       a: "Führen Sie zwei Wochen vorher mehrere forcierte Regenerationen durch: fahren Sie zweimal 30&nbsp;Minuten auf der Autobahn bei mindestens 3000&nbsp;U/min. Nutzen Sie einen Katalysator-Additiv, wenn Sie hauptsächlich Stadt fahren. Prüfen Sie, ob das AGR-Ventil nicht blockiert ist. Prüfen Sie Ansaugleckagen, die das Gemisch verfälschen.",
     },
     {
@@ -22,7 +22,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
     },
     {
       q: "Bestehen alte Dieselfahrzeuge 2026 noch den TÜV?",
-      a: "Ja, aber mit geringerer Toleranz. Euro&nbsp;3- und Euro&nbsp;4-Diesel werden visuell strenger auf DPF geprüft. Euro&nbsp;2 und ältere werden mit spezifischen Grenzwerten behandelt. In den Umweltzonen ist der Zugang eingeschränkt, der TÜV selbst bleibt aber zugänglich, solange das Fahrzeug die Opazitaets- und Geraeuschwerte einhält.",
+      a: "Ja, aber mit geringerer Toleranz. Euro&nbsp;3- und Euro&nbsp;4-Diesel werden visuell strenger auf DPF geprüft. Euro&nbsp;2 und ältere werden mit spezifischen Grenzwerten behandelt. In den Umweltzonen ist der Zugang eingeschränkt, der TÜV selbst bleibt aber zugänglich, solange das Fahrzeug die Opazitäts- und Geräuschwerte einhält.",
     },
   ];
 
@@ -38,7 +38,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         category="Praktischer Leitfaden"
       >
         <p>
-          Der Diesel-TÜV macht Angst. Die Opazitaetsgrenzen sind strenger als
+          Der Diesel-TÜV macht Angst. Die Opazitätsgrenzen sind strenger als
           bei Benzinern, die Abgasnachbehandlungssysteme sind fragil, und eine
           DPF-Nachprüfung kann bis zu 2500&nbsp;EUR kosten. Dennoch lassen
           sich mit guter Vorbereitung und gezielten Kontrollen die meisten
@@ -49,13 +49,13 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         <h2>Die 5 Punkte, an denen ein Diesel-TÜV scheitert</h2>
         <p>
           Statistisch betreffen 60&nbsp;% der Diesel-Nachprüfungen einen
-          dieser fünf Punkte: zu hohe Opazitaet, herausgeschnittener oder
+          dieser fünf Punkte: zu hohe Opazität, herausgeschnittener oder
           fehlender DPF, AdBlue-Ausfall (SCR), Auspuffleckage oder verstopfter
           Differenzdrucksensor. Die ersten vier sind gravierend, der letzte
           ist oft vorab per OBD2-Scan zu erkennen.
         </p>
 
-        <h2>Opazitaetsmessung: den Test verstehen</h2>
+        <h2>Opazitätsmessung: den Test verstehen</h2>
         <p>
           Der Prüfer montiert ein Opazimeter am Auspuffausgang und führt
           drei Freibeschleunigungen bei warmem Motor durch. Das Gerät misst
@@ -97,14 +97,14 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         <p>
           Eine Leckage vor dem Katalysator oder dem DPF verfälscht die
           Messungen und senkt die Entgiftungseffizienz. Der Prüfer inspiziert
-          optisch und testet mit dem Opazimeter. Häufige Lecks: Kruemmer
+          optisch und testet mit dem Opazimeter. Häufige Lecks: Krümmer
           (ermüdete Dichtung), Flexrohr nach dem Turbo (Risse) oder
           Schalldämpfer hinten (Korrosion). Eine kleine Schweissreparatur
           kostet 80 bis 150&nbsp;EUR. Ein kompletter Hinterteiltausch 400 bis
           900&nbsp;EUR. Der Klang-Scan erkennt Leckagen an ihrer Signatur
           &mdash; siehe{" "}
           
-          die vorbeugende Klangpruefung
+          die vorbeugende Klangprüfung
           
           .
         </p>
@@ -112,9 +112,9 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         <h2>Zusätzliche Sichtkontrollen</h2>
         <p>
           Über die reine Mechanik hinaus kontrolliert der Prüfer auch:
-          Oelspuren unter dem Motor, Turboschlauch-Zustand, fehlende
+          Ölspuren unter dem Motor, Turboschlauch-Zustand, fehlende
           Warnleuchten (Motor, ABS, Airbag, AdBlue), Lichtfunktion,
-          Reifenzustand, Spiel in Traggelenken und Silentbloecken. Eine
+          Reifenzustand, Spiel in Traggelenken und Silentblöcken. Eine
           visuelle Vorkontrolle mit unserer{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             5-Punkte-Methode
@@ -126,9 +126,9 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         <p>
           Tag T-14: zwei lange Autobahnfahrten zur DPF-Regeneration. Tag T-10:
           kompletter OBD2-Scan, Korrektur etwaiger Codes. Tag T-7: optische
-          Prüfung auf Auspuff- und Oellecks. Tag T-5: Reifen, Lichter,
+          Prüfung auf Auspuff- und Öllecks. Tag T-5: Reifen, Lichter,
           Scheibenwasser prüfen. Tag T-3: Klang-Scan auf anormale
-          Motorgeraeusche. Tag T: Termin bestätigt, Auto warm, AdBlue-Tank
+          Motorgeräusche. Tag T: Termin bestätigt, Auto warm, AdBlue-Tank
           mindestens halbvoll.
         </p>
 

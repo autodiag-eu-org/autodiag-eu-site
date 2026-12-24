@@ -69,7 +69,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
           18): müde Lambda, langanhaltend fettes oder mageres Gemisch,
           blockierte AGR. Mittel (6 bis 12): Katalysator am Limit,
           ABS-Sensor, Airbag. Niedrig (2 bis 5): informative Defekte,
-          Sekundaerleuchten. Ein Beispiel:{" "}
+          Sekundärleuchten. Ein Beispiel:{" "}
           <Link href="/de/codes/p0420">Code P0420</Link>, mittel
           eingestuft.
         </p>
@@ -94,8 +94,8 @@ export function ArticleDEFahrzeugGesundheitsscore() {
         <h2>Quelle 3: Vision KI</h2>
         <p>
           Jeder visuelle Befund ist in drei Stufen klassifiziert. Klein
-          (3 bis 5 Punkte Verlust): trockener Oelfleck, leichte
-          Oberflaechenkorrosion, Reifen mit ausreichender Tiefe aber
+          (3 bis 5 Punkte Verlust): trockener Ölfleck, leichte
+          Oberflächenkorrosion, Reifen mit ausreichender Tiefe aber
           sichtbarem Verschleiss. Mittel (8 bis 12): aktive Leckage,
           aktive Korrosion, Belag unter 4&nbsp;mm, Reifen nahe
           gesetzlicher Grenze. Stark (15 bis 20): grosse Leckage,
@@ -112,7 +112,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
           zeigen (z.&nbsp;B.{" "}
           <Link href="/de/codes/p0300">P0300</Link> plus klanglicher
           Misfire), wird nur die höchste Strafe gezählt, nicht
-          beide. Diese Regel vermeidet Ueberstrafe.
+          beide. Diese Regel vermeidet Überstrafe.
         </p>
 
         <h2>Ehrliche Intervalle</h2>

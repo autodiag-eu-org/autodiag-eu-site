@@ -13,12 +13,12 @@ export function ArticleDEKatalysatorKostenP0420() {
       a: "Nein, nicht unbedingt. In rund 40 Prozent der Fälle ist die nachgelagerte Lambdasonde (Bank 1 Sensor 2) die eigentliche Ursache. Die kostet 80 bis 180 EUR. Erst nach Tausch und weiterer Diagnose sollten Sie den Katalysator ersetzen.",
     },
     {
-      q: "Was kostet ein Nachruest-Katalysator in Deutschland?",
-      a: "Ein Nachruest-Kat (aftermarket) für gängige europäische Modelle kostet 2026 zwischen 250 und 500 EUR, plus 150 bis 300 EUR Arbeitszeit. Für Premium-Fahrzeuge 450 bis 800 EUR plus Einbau. Nachruest-Kats müssen ein EU-Pruefzeichen (e-Mark) haben, sonst besteht die HU nicht.",
+      q: "Was kostet ein Nachrüst-Katalysator in Deutschland?",
+      a: "Ein Nachrüst-Kat (aftermarket) für gängige europäische Modelle kostet 2026 zwischen 250 und 500 EUR, plus 150 bis 300 EUR Arbeitszeit. Für Premium-Fahrzeuge 450 bis 800 EUR plus Einbau. Nachrüst-Kats müssen ein EU-Prüfzeichen (e-Mark) haben, sonst besteht die HU nicht.",
     },
     {
       q: "Ist ein Original-Katalysator wirklich besser?",
-      a: "Originalteile sind teurer (800 bis 1800 EUR für Mittelklasse, bis 3000 EUR für Premium), halten aber meist länger und sind immer EU-konform. Für jüngere Fahrzeuge mit Restgarantie empfohlen, bei älteren Autos (ab 10 Jahren) lohnt sich ein Nachruest-Kat.",
+      a: "Originalteile sind teurer (800 bis 1800 EUR für Mittelklasse, bis 3000 EUR für Premium), halten aber meist länger und sind immer EU-konform. Für jüngere Fahrzeuge mit Restgarantie empfohlen, bei älteren Autos (ab 10 Jahren) lohnt sich ein Nachrüst-Kat.",
     },
     {
       q: "Darf ich den Katalysator einfach ausbauen?",
@@ -85,23 +85,23 @@ export function ArticleDEKatalysatorKostenP0420() {
         <p>
           Nach 180&thinsp;000 bis 250&thinsp;000 km verliert der Kat seine
           Wirkung. Die Keramikstruktur ist verstopft oder verglast.{" "}
-          <strong>Kosten mit Nachruest-Kat: 400 bis 800 EUR komplett.</strong>{" "}
+          <strong>Kosten mit Nachrüst-Kat: 400 bis 800 EUR komplett.</strong>{" "}
           Mit Original: 1000 bis 2000 EUR komplett. Prüfen Sie beim Kauf
-          das EU-Pruefzeichen (e-Mark)!
+          das EU-Prüfzeichen (e-Mark)!
         </p>
 
         <h3>4. Auspuffleck vor dem Kat (10 Prozent)</h3>
         <p>
           Falschluft verfälscht die Messungen der Lambdasonden.
           Reparaturkosten: Flanschdichtung 30 bis 80 EUR, Krummer 150 bis
-          400 EUR. Immer bei laufendem Motor auf Zischgeraeusche achten.
+          400 EUR. Immer bei laufendem Motor auf Zischgeräusche achten.
         </p>
 
         <h3>5. Steuergerät-Software-Problem (seltener, 10 Prozent)</h3>
         <p>
           Manche Hersteller (VW, Audi, BMW) haben Software-Updates
           herausgegeben, die die Schwellwerte für P0420 anpassen. Fragen
-          Sie beim Markenhaendler nach einem Service-Update. Kosten 0 bis 80
+          Sie beim Markenhändler nach einem Service-Update. Kosten 0 bis 80
           EUR.
         </p>
 
@@ -118,18 +118,18 @@ export function ArticleDEKatalysatorKostenP0420() {
             <strong>Beide Lambdasonden gleichzeitig:</strong> 240 bis 520 EUR
           </li>
           <li>
-            <strong>Nachruest-Kat komplett (VW Golf, Opel Astra, Peugeot 308):</strong>{" "}
+            <strong>Nachrüst-Kat komplett (VW Golf, Opel Astra, Peugeot 308):</strong>{" "}
             400 bis 800 EUR
           </li>
           <li>
-            <strong>Nachruest-Kat komplett (BMW, Audi, Mercedes):</strong>{" "}
+            <strong>Nachrüst-Kat komplett (BMW, Audi, Mercedes):</strong>{" "}
             600 bis 1200 EUR
           </li>
           <li>
             <strong>Original-Kat komplett:</strong> 1000 bis 2500 EUR
           </li>
           <li>
-            <strong>Flanschdichtung Abgaskruemmer:</strong> 80 bis 200 EUR
+            <strong>Flanschdichtung Abgaskrümmer:</strong> 80 bis 200 EUR
           </li>
         </ul>
 
@@ -142,8 +142,8 @@ export function ArticleDEKatalysatorKostenP0420() {
             Scanner.
           </li>
           <li>
-            <strong>Original statt Nachruest ohne Wahl:</strong> Sie haben das
-            Recht, einen gepruefen Nachruest-Kat zu verlangen. Das spart oft
+            <strong>Original statt Nachrüst ohne Wahl:</strong> Sie haben das
+            Recht, einen geprüfen Nachrüst-Kat zu verlangen. Das spart oft
             50 bis 70 Prozent.
           </li>
           <li>

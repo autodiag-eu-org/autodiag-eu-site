@@ -14,7 +14,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
     },
     {
       q: "Wie erkennt man einen manipulierten Tacho?",
-      a: "Kreuzen Sie drei Quellen ab: Scheckheft mit Daten und Kilometerstaenden, TÜV-Report oder ähnliches, und der reale Kilometerstand, den der OBD2-Scanner aus bestimmten Steuergeräten (ABS, Getriebe) auslesen kann. Eine Abweichung von mehr als 5000&nbsp;km ist ein klares Signal. Die groessten Manipulationen überschreiten die 50000&nbsp;km.",
+      a: "Kreuzen Sie drei Quellen ab: Scheckheft mit Daten und Kilometerständen, TÜV-Report oder ähnliches, und der reale Kilometerstand, den der OBD2-Scanner aus bestimmten Steuergeräten (ABS, Getriebe) auslesen kann. Eine Abweichung von mehr als 5000&nbsp;km ist ein klares Signal. Die grössten Manipulationen überschreiten die 50000&nbsp;km.",
     },
     {
       q: "Soll ich einen Ankauftest beim Mechaniker bezahlen?",
@@ -22,7 +22,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
     },
     {
       q: "Welche Dokumente sind zwingend zu verlangen?",
-      a: "Originalfahrzeugbrief, Unbedenklichkeitsbescheinigung, HU jünger als 6 Monate, Scheckheft, Rechnungen grosser Eingriffe (Zahnriemen, Kupplung, Turbo). Bei Importfahrzeug prüfen, dass die EU-Uebereinstimmungsbescheinigung vorliegt. Verweigern Sie jeden Kauf ohne diese Grunddokumente.",
+      a: "Originalfahrzeugbrief, Unbedenklichkeitsbescheinigung, HU jünger als 6 Monate, Scheckheft, Rechnungen grosser Eingriffe (Zahnriemen, Kupplung, Turbo). Bei Importfahrzeug prüfen, dass die EU-Übereinstimmungsbescheinigung vorliegt. Verweigern Sie jeden Kauf ohne diese Grunddokumente.",
     },
   ];
 
@@ -51,11 +51,11 @@ export function ArticleDEGebrauchtwagenKaufen() {
         <h2>Bevor Sie sich überhaupt auf den Weg machen</h2>
         <p>
           Scannen Sie das Kennzeichen oder die VIN per OCR aus dem Inserat,
-          um die Grundkonformitaet zu prüfen: Marke, Modell, Baujahr,
+          um die Grundkonformität zu prüfen: Marke, Modell, Baujahr,
           Kraftstoff, Motorisierung. Ein Verkäufer, der sich beim eigenen
           Auto irrt, ist ein Signal. Konsultieren Sie TÜV-Report
           (Deutschland), Car-Pass (Belgien) oder Äquivalent, um
-          Kilometerhistorie, gemeldete Unfälle und Rueckrufe zu prüfen.
+          Kilometerhistorie, gemeldete Unfälle und Rückrufe zu prüfen.
           Siehe{" "}
           <Link href="/blog/scanner-vin-decoder-historique-complet-voiture">
             die VIN scannen, um die Historie zu dekodieren
@@ -63,14 +63,14 @@ export function ArticleDEGebrauchtwagenKaufen() {
           .
         </p>
 
-        <h2>Sichtpruefung Karosserie</h2>
+        <h2>Sichtprüfung Karosserie</h2>
         <p>
           Beginnen Sie mit einer Runde ums Auto bei Tageslicht. Suchen Sie
           Farbtonunterschiede zwischen den Blechen (Zeichen einer
           Neulackierung), Spachtelspuren unter den Kotflügel-Kunststoffen,
           Ausrichtungsabweichungen an Motorhaube oder Türen. Messen Sie
-          die Lackdicke mit einem Lackschichtmessgeraet (15 bis 30&nbsp;EUR)
-          &mdash; eine Dicke über 250&nbsp;Mikron verrät eine groessere
+          die Lackdicke mit einem Lackschichtmessgerät (15 bis 30&nbsp;EUR)
+          &mdash; eine Dicke über 250&nbsp;Mikron verrät eine grössere
           Reparatur. Prüfen Sie die Fahrwerksschrauben am Radkasten: sind
           sie markiert, hatte das Auto einen Aufprall.
         </p>
@@ -78,9 +78,9 @@ export function ArticleDEGebrauchtwagenKaufen() {
         <h2>Unter dem Auto: was Lecks verraten</h2>
         <p>
           Schauen Sie auf den Boden, wo das Auto steht. Ein frischer brauner
-          Fleck signalisiert ein Oelleck. Grün, rosa oder orange: das ist
+          Fleck signalisiert ein Ölleck. Grün, rosa oder orange: das ist
           Kühlmittel. Rot: ATF des Automatikgetriebes. Transparent:
-          Bremsfluessigkeit oder Klima-Kondensat (harmlos). Die Farben
+          Bremsflüssigkeit oder Klima-Kondensat (harmlos). Die Farben
           sprechen.
         </p>
 
@@ -88,8 +88,8 @@ export function ArticleDEGebrauchtwagenKaufen() {
         <p>
           Reifen erzählen die Geometrie und den Verschleiss. Verschleiss
           Mitte: chronischer Überdruck. Verschleiss an den Schultern:
-          Unterdruck oder defekter Stossdaempfer. Schräger Verschleiss
-          (Cupping): Fahrwerk oder Achsvermessung. Gleichmaessiger
+          Unterdruck oder defekter Stossdämpfer. Schräger Verschleiss
+          (Cupping): Fahrwerk oder Achsvermessung. Gleichmässiger
           Verschleiss mit weniger als 3&nbsp;mm Profil: Reifen zum Wechseln,
           Verhandlungsfaktor. Prüfen Sie auch die Herstellungsdaten (DOT):
           Reifen über 6 Jahre verhärten und verlieren Grip, selbst mit
@@ -104,8 +104,8 @@ export function ArticleDEGebrauchtwagenKaufen() {
           (Readiness Tests) &mdash; sie müssen mehrheitlich auf ready
           stehen, Zeichen dass das Auto lange genug normal fährt, damit
           das Steuergerät alle Systeme testen konnte. Drittens: die
-          Kilometerstaende aus bestimmten Steuergeräten (ABS, Getriebe) zur
-          Kreuzpruefung mit dem Tacho. Ein anstehender Code{" "}
+          Kilometerstände aus bestimmten Steuergeräten (ABS, Getriebe) zur
+          Kreuzprüfung mit dem Tacho. Ein anstehender Code{" "}
           <Link href="/de/codes/p0300">P0300</Link> ist eine ernste
           Warnung.
         </p>

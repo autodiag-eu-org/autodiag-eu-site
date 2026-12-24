@@ -6,7 +6,7 @@ export function ArticleDETurboPfeift() {
   const faq: FaqItem[] = [
     {
       q: "Ist ein leichtes Turbopfeifen normal?",
-      a: "Ja, alle Turbos erzeugen beim Beschleunigen ein leichtes hohes Pfeifen. Es ist der Kompressor, der mit sehr hoher Drehzahl dreht (bis zu 200&nbsp;000&nbsp;U/min). Solange dieses Pfeifen dezent, gleichmaessig und proportional zur Drehzahl ansteigt, ist es gesund. Es wird verdächtig, wenn es sich verstärkt, verändert oder in ungewöhnlichen Drehzahlbereichen auftritt.",
+      a: "Ja, alle Turbos erzeugen beim Beschleunigen ein leichtes hohes Pfeifen. Es ist der Kompressor, der mit sehr hoher Drehzahl dreht (bis zu 200&nbsp;000&nbsp;U/min). Solange dieses Pfeifen dezent, gleichmässig und proportional zur Drehzahl ansteigt, ist es gesund. Es wird verdächtig, wenn es sich verstärkt, verändert oder in ungewöhnlichen Drehzahlbereichen auftritt.",
     },
     {
       q: "Mein Turbo pfeift, aber keine Leuchte geht an, sollte ich mir Sorgen machen?",
@@ -42,8 +42,8 @@ export function ArticleDETurboPfeift() {
           eine von den Abgasen angetriebene Turbine, mechanisch mit
           einem Kompressor gekoppelt, der Luft in den Ansaugtrakt
           bläst, das Ganze dreht manchmal mit 200&nbsp;000 Umdrehungen
-          pro Minute, im Motoroel gebadet. Diese Komplexität erklärt,
-          warum der Turbo akustisch zu den ausdrucksstaerksten
+          pro Minute, im Motoröl gebadet. Diese Komplexität erklärt,
+          warum der Turbo akustisch zu den ausdrucksstärksten
           Komponenten gehört. Er pfeift, bläst, klappert, knirscht.
           Einige dieser Geräusche sind normal. Andere kündigen eine
           Reparatur für zweitausend Euro an. Der Unterschied liegt in
@@ -66,7 +66,7 @@ export function ArticleDETurboPfeift() {
         <p>
           Ursache 1: ein Leck an der Luftleitung zwischen Turbo und
           Ansaugtrakt. Geplatzter Schlauch, gelöste Schelle, gerissener
-          Ladeluftkuehler. Das Pfeifen wird dauerhaft und auch bei
+          Ladeluftkühler. Das Pfeifen wird dauerhaft und auch bei
           Teillast vorhanden. Ursache 2: ein Axialspiel im Turbo. Die
           Welle, die Turbine und Kompressor trägt, bekommt Spiel in
           ihren Lagern, was die Signatur verändert und eine
@@ -96,13 +96,13 @@ export function ArticleDETurboPfeift() {
         <p>
           Ein Turbo, der anfängt Axialspiel zu bekommen, schickt
           irgendwann Öl in den Ansaugtrakt. Dieses Öl verschmutzt den
-          Ladeluftkuehler, reduziert die Leistung, verschmutzt die
+          Ladeluftkühler, reduziert die Leistung, verschmutzt die
           Lambdasonden und landet in den Zylindern, wo es mit dem
           Kraftstoff verbrennt. Ein Code{" "}
           <Link href="/de/codes/p0420">P0420</Link>{" "}
           am Katalysator kann als direkte Folge auftreten. Sie haben
           dann zwei Pannen zu bezahlen statt einer. Früherkennung:
-          400-700&nbsp;EUR Instandsetzung. Spaeterkennung:
+          400-700&nbsp;EUR Instandsetzung. Späterkennung:
           1500-2500&nbsp;EUR Turbo plus potenziell Katalysator und
           Sonden.
         </p>
@@ -112,7 +112,7 @@ export function ArticleDETurboPfeift() {
           Manche Turbos zeigen ein charakteristisches Geräusch, wenn
           Sie nach einer Beschleunigung abrupt vom Gas gehen: ein
           schnelles metallisches Ttttttt. Das ist das Wastegate, das in
-          den plötzlich umgekehrten Gasstroemen vibriert. Bei
+          den plötzlich umgekehrten Gasströmen vibriert. Bei
           Serienturbos ist dieses Phänomen fast immer ein Zeichen für
           ein mechanisches Problem. Bei modifizierten Autos mit lautem
           Blow-off-Ventil ist es gewollt. Der SVM, auf Serienturbos

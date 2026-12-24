@@ -5,16 +5,16 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEKIVisionLeckagen() {
   const faq: FaqItem[] = [
     {
-      q: "Wie unterscheidet die KI-Vision eine Öl-Leckage von einer Kuehlfluessigkeit?",
-      a: "Das Modell analysiert drei Signale: die Farbe des Flecks (braun-schwarz für Motoroel, grün/orange/rosa für Coolant), die aus der Randform geschätzte Viskosität, und die Position unter dem Fahrzeug. Ein fluoreszierend grüner Fleck vor dem Motor = Coolant zu 95&nbsp;%. Ein braun-schwarzer Fleck in der Mitte = Motoroel.",
+      q: "Wie unterscheidet die KI-Vision eine Öl-Leckage von einer Kühlflüssigkeit?",
+      a: "Das Modell analysiert drei Signale: die Farbe des Flecks (braun-schwarz für Motoröl, grün/orange/rosa für Coolant), die aus der Randform geschätzte Viskosität, und die Position unter dem Fahrzeug. Ein fluoreszierend grüner Fleck vor dem Motor = Coolant zu 95&nbsp;%. Ein braun-schwarzer Fleck in der Mitte = Motoröl.",
     },
     {
-      q: "Ab welcher Fleckgroesse soll ich mir Sorgen machen?",
+      q: "Ab welcher Fleckgrösse soll ich mir Sorgen machen?",
       a: "Unter 2&nbsp;cm spricht man von Schwitzen: beobachten, nicht dringend. Zwischen 2 und 10&nbsp;cm ermüdet die Dichtung oder der Schlauch wirklich, Intervention innerhalb 15 Tagen. Über 10&nbsp;cm oder wenn der Fleck in Stunden zurückkommt: nicht fahren, Abschleppen empfohlen.",
     },
     {
       q: "Darf ich fahren, wenn ich einen Tropfen pro Tag sehe?",
-      a: "Ja, aber prüfen Sie den betroffenen Stand alle drei Tage. Ein Tropfen Öl pro Tag macht etwa 30&nbsp;ml im Monat: Sie müssen ausgleichen. Ist es Bremsfluessigkeit, sofort nicht mehr fahren, der Kreis toleriert keinen Verlust.",
+      a: "Ja, aber prüfen Sie den betroffenen Stand alle drei Tage. Ein Tropfen Öl pro Tag macht etwa 30&nbsp;ml im Monat: Sie müssen ausgleichen. Ist es Bremsflüssigkeit, sofort nicht mehr fahren, der Kreis toleriert keinen Verlust.",
     },
     {
       q: "Muss man etwas unters Auto legen?",
@@ -59,15 +59,15 @@ export function ArticleDEKIVisionLeckagen() {
 
         <h2>Der Farbkatalog der Flüssigkeiten</h2>
         <p>
-          Jede Autofluessigkeit hat ihre Signatur. Motoroel startet
+          Jede Autoflüssigkeit hat ihre Signatur. Motoröl startet
           bernsteinfarben, wird nach einigen tausend Kilometern
           braun-schwarz: fettig, dicht, immer unter dem Block.
-          Kuehlfluessigkeit gibt es in Neon-Grün, Orange, Rosa oder
+          Kühlflüssigkeit gibt es in Neon-Grün, Orange, Rosa oder
           Gelb je nach Chemie (IAT, OAT, HOAT) — flüssig, leicht
-          suesslich, nahe Kühler oder Schläuche. Bremsfluessigkeit ist
+          süsslich, nahe Kühler oder Schläuche. Bremsflüssigkeit ist
           durchsichtig bis strohgelb, sehr dünnflüssig, leckt nahe
           Rädern oder Hauptzylinder. Automatikgetriebeoel ist
-          kirschrot (neu) oder braun (alt). Servolenkoel ist
+          kirschrot (neu) oder braun (alt). Servolenköl ist
           bernsteinrot. Scheibenreiniger hellblau. Das ist die Palette.
         </p>
 
@@ -84,11 +84,11 @@ export function ArticleDEKIVisionLeckagen() {
 
         <h2>Die Dichtung vor dem Bruch</h2>
         <p>
-          Dieses Fruehwarnen ist nicht ästhetisch. Ein schwitzender
+          Dieses Frühwarnen ist nicht ästhetisch. Ein schwitzender
           Kurbelwellen-Simmerring kostet 180 bis 350&nbsp;EUR Wechsel.
           Sechs Monate ignoriert, läuft er bis zum Schwungrad und
           verunreinigt die Kupplung: Rechnung springt auf
-          1400&nbsp;EUR. Ein tropfender Kuehlerschlauch kostet
+          1400&nbsp;EUR. Ein tropfender Kühlerschlauch kostet
           60&nbsp;EUR. Derselbe Schlauch, der auf der Autobahn
           nachgibt, überhitzt den Motor und sprengt die Kopfdichtung:
           2000&nbsp;EUR. Die KI-Vision gibt Ihnen ein bis zwei Wochen
@@ -102,7 +102,7 @@ export function ArticleDEKIVisionLeckagen() {
           Werkstatt. Langsame Leckage: Stand vor jeder Fahrt prüfen,
           Reparatur binnen 15 Tagen. Moderate Leckage: Fahrten auf das
           Nötigste, Reparatur in 48 Stunden. Kritische Leckage von
-          Brems- oder wichtiger Kuehlfluessigkeit: nicht mehr fahren,
+          Brems- oder wichtiger Kühlflüssigkeit: nicht mehr fahren,
           Abschleppen Pflicht. Derselbe Logik wie beim{" "}
           <Link href="/de/codes/p0128">Code P0128</Link> —
           antizipieren kostet immer weniger.
@@ -119,7 +119,7 @@ export function ArticleDEKIVisionLeckagen() {
           
             Motor-Klang-Scan
           
-          : er hört die Mikro-Klappergeraeusche, die interne Leckagen
+          : er hört die Mikro-Klappergeräusche, die interne Leckagen
           an den Lagern erzeugen.
         </p>
 
@@ -147,7 +147,7 @@ export function ArticleDEKIVisionLeckagen() {
           der Haube, Aussenbeleuchtung. Wenn Sie zusätzlich einen
           OBD2-Dongle haben, denken Sie an den{" "}
           <Link href="/de/codes/p0420">Code P0420</Link>, der oft eine
-          Oelleckage begleitet, die den Kat erreicht hat. Beide
+          Ölleckage begleitet, die den Kat erreicht hat. Beide
           Technologien — Vision und Klang-Scan — ergänzen sich.
         </p>
       </ArticleLayoutV2>

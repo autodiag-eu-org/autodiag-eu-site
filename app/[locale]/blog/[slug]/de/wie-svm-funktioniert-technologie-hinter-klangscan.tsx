@@ -54,7 +54,7 @@ export function ArticleDEWieSVMFunktioniert() {
           Vor jeder Analyse prüfen wir, ob die Aufnahme auswertbar ist.
           Lautstärke zu niedrig? Ablehnung. Sättigung erkannt?
           Ablehnung. Dauer zu kurz (unter 3&nbsp;Sekunden)? Ablehnung.
-          Hintergrundgeraeusch überdeckt Motorsignal? Warnung an den
+          Hintergrundgeräusch überdeckt Motorsignal? Warnung an den
           Nutzer. Diese mit librosa implementierte Qualitätsprüfung
           verhindert, dass fantasievolle Ergebnisse aus schlechten
           Aufnahmen entstehen. Eine Investition, die die effektive
@@ -65,7 +65,7 @@ export function ArticleDEWieSVMFunktioniert() {
         <p>
           Auch mit guter Aufnahme gibt es immer Störgeräusche: Wind,
           Verkehr, Heizung, Stimmen. Schicht 2 wendet einen Wiener-Filter
-          via die noisereduce-Bibliothek an, um das Hintergrundgeraeusch
+          via die noisereduce-Bibliothek an, um das Hintergrundgeräusch
           zu schätzen und zu entfernen, ohne das Nutzsignal zu
           beschädigen. Der Filter arbeitet auf spektraler Schätzung: Er
           identifiziert die von stationärem Rauschen dominierten
@@ -119,7 +119,7 @@ export function ArticleDEWieSVMFunktioniert() {
           Die Rohausgabe des SVM ist nützlich für einen Mechaniker,
           aber schwer lesbar für einen Fahrer. Schicht 6 nutzt die
           Claude API, um die Vorhersage in eine klare Nachricht zu
-          verwandeln: Pannenerklaerung, wahrscheinliche Ursachen, Schwere,
+          verwandeln: Pannenerklärung, wahrscheinliche Ursachen, Schwere,
           ungefähre Kosten, sofortige Massnahmen. Wichtig: Claude
           erhält nie das Rohaudio. Es erhält nur die vorhergesagte
           Klasse, die Konfidenz und den OBD2-Kontext. Der
@@ -142,9 +142,9 @@ export function ArticleDEWieSVMFunktioniert() {
         <h2>Warum diese Architekturwahl</h2>
         <p>
           Wir hätten auf ein tiefes CNN setzen können, seit zehn Jahren
-          Mode. Haben wir nicht gemacht aus drei Gründen: Groesse unseres
+          Mode. Haben wir nicht gemacht aus drei Gründen: Grösse unseres
           Datensatzes (3963 ist komfortabel für SVM, knapp für CNN),
-          Latenzbeschraenkung (30&nbsp;ms für SVM, mehrere hundert ms
+          Latenzbeschränkung (30&nbsp;ms für SVM, mehrere hundert ms
           für klassisches CNN), und Interpretierbarkeit (man kann mit
           SVM zu den einflussreichen Frequenzen zurückgehen, mit tiefem
           Netz schwieriger). SVM ist eine pragmatische Wahl, keine

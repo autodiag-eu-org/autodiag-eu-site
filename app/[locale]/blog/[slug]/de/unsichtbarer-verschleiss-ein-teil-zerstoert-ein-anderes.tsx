@@ -6,7 +6,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
   const faq: FaqItem[] = [
     {
       q: "Was ist der Kaskadeneffekt in der Mechanik?",
-      a: "Das Phänomen, bei dem ein abgenutztes, aber noch funktionsfähiges Teil andere Teile um sich herum zerstört. Ein ermüdeter Motorhalter vibriert, die Vibration reisst den Abgaskruemmer ein, das Leck verfälscht die Lambdasonde, und der Motor läuft schlecht. Ein 80&nbsp;EUR-Teil wird zu einer 1200&nbsp;EUR-Rechnung.",
+      a: "Das Phänomen, bei dem ein abgenutztes, aber noch funktionsfähiges Teil andere Teile um sich herum zerstört. Ein ermüdeter Motorhalter vibriert, die Vibration reisst den Abgaskrümmer ein, das Leck verfälscht die Lambdasonde, und der Motor läuft schlecht. Ein 80&nbsp;EUR-Teil wird zu einer 1200&nbsp;EUR-Rechnung.",
     },
     {
       q: "Wie erkennt der Klang-Scan unsichtbaren Verschleiss?",
@@ -18,7 +18,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
     },
     {
       q: "Warum verpasst das menschliche Ohr diese Signale?",
-      a: "Die Hoeradaption. Das Gehirn klassifiziert wiederkehrende Klänge automatisch als Hintergrundgeraeusch. Ein Klang an Tag 1 nehmen Sie wahr. Derselbe Klang an Tag 30 ist unsichtbar geworden. Die KI hat diesen Bias nicht.",
+      a: "Die Höradaption. Das Gehirn klassifiziert wiederkehrende Klänge automatisch als Hintergrundgeräusch. Ein Klang an Tag 1 nehmen Sie wahr. Derselbe Klang an Tag 30 ist unsichtbar geworden. Die KI hat diesen Bias nicht.",
     },
     {
       q: "Ersetzt der Klang-Scan den Werkstattbesuch?",
@@ -55,7 +55,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
           Millimeter mehr bewegen als ursprünglich. Zu diesem Zeitpunkt
           kein Symptom für den Fahrer, nur eine sehr leichte Vibration im
           Leerlauf. Diese Vibration überträgt sich aber auf den
-          Abgaskruemmer, der an einem Ende starr am Motor und am anderen
+          Abgaskrümmer, der an einem Ende starr am Motor und am anderen
           am Katalysator flexibel befestigt ist, und beginnt an seinem
           Schweisspunkt zu ermüden. Sechs Monate später erscheint ein
           Mikroriss. Kalte Luft tritt in den Auspuff ein, verfälscht die
@@ -74,7 +74,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
           spezifisches Geräusch: ein dumpfes &laquo;floc&raquo; beim
           Schaltwechsel und eine durch Drehzahl modulierte Vibration um
           25-40&nbsp;Hz im Leerlauf. Diese Signaturen erscheinen lange
-          bevor der Kruemmer reisst, bevor die Lambdasonde betroffen ist,
+          bevor der Krümmer reisst, bevor die Lambdasonde betroffen ist,
           bevor die Motorkontrollleuchte kommt. Der Klang-Scan erfasst sie
           unter seinen 138 spektralen und zeitlichen Merkmalen.
         </p>
@@ -82,12 +82,12 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         <h2>Die häufigsten Kaskaden</h2>
         <p>
           Ich sehe sehr oft dieselben Muster. Erstens: ermüdeter
-          Stossdaempfer, der den Reifen zerstört, dann beansprucht der
+          Stossdämpfer, der den Reifen zerstört, dann beansprucht der
           verschlissene Reifen die Geometrie, die die Lenkung ruiniert.
           Ausgangsbudget 180&nbsp;EUR, Kaskadenbudget 1400&nbsp;EUR.
           Zweitens: Bremsbelag, der die Scheibe verschleisst, verzogene
           Scheibe, die den Sattel erhitzt, klemmender Sattel, der die
-          Bremsfluessigkeit erhitzt, degradierte Flüssigkeit, die den
+          Bremsflüssigkeit erhitzt, degradierte Flüssigkeit, die den
           Hauptbremszylinder angreift. Ausgangsbudget 60&nbsp;EUR,
           Kaskadenbudget 900&nbsp;EUR. Drittens: gerissene Achsmanschette,
           die Wasser und Staub hereinlässt, verschlissenes Tripode-Gelenk,
@@ -97,7 +97,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
 
         <h2>Die Rolle der mechanischen Objektivität</h2>
         <p>
-          Das Drama der Hoeradaption, ich wiederhole es nie genug: sie
+          Das Drama der Höradaption, ich wiederhole es nie genug: sie
           lässt Sie genau den Moment verpassen, in dem die Kaskade
           beginnt. Ein leises Geräusch erscheint, Sie nehmen es einmal
           wahr, Ihr Gehirn klassifiziert es als &laquo;normal&raquo;, und
@@ -113,7 +113,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
           kalter Motor, dreissig Sekunden Leerlauf, dann dreissig Sekunden
           bei 50&nbsp;km/h. Einmal pro Quartal ein längerer Scan: fünf
           Minuten mit variierender Drehzahl und Geschwindigkeit, mit
-          Bremsungen und Kurven. Einmal jährlich ein Vorpruefungs-
+          Bremsungen und Kurven. Einmal jährlich ein Vorprüfungs-
           Komplettscan mit allen Szenarien (Parkplatz, Bodenwelle,
           konstante Geschwindigkeit, Bremsen, Kurve).
         </p>
@@ -132,7 +132,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         <p>
           Lesen Sie{" "}
           <Link href="/de/blog/fahrwerksgeraeusch-ki-erkennt-stossdaempfer">
-            den Artikel zum Fahrwerksgeraeusch
+            den Artikel zum Fahrwerksgeräusch
           </Link>{" "}
           für ein konkretes Kaskadenbeispiel und{" "}
           <Link href="/de/blog/vorbeugende-klangpruefung-kaskadenrechnung-vermeiden">

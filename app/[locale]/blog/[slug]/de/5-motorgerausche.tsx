@@ -4,7 +4,7 @@ export function ArticleDE5Motorgerausche() {
   return (
     <ArticleLayout
       locale="de"
-      title="Die 5 Motorgeraeuschen, die Sie nicht ignorieren sollten"
+      title="Die 5 Motorgeräuschen, die Sie nicht ignorieren sollten"
       date="2026-03-05"
       author="AutoDiag EU"
       readingTime={7}
@@ -15,7 +15,7 @@ export function ArticleDE5Motorgerausche() {
         Geräusch ist eine Botschaft &mdash; manchmal eine dringende. Das
         Problem: Die meisten Autofahrer hören ein Geräusch, machen das
         Radio lauter und hoffen, dass es von allein verschwindet. Spoiler:
-        Das tut es fast nie. Hier sind die fünf Motorgeraeuschen, die Sie
+        Das tut es fast nie. Hier sind die fünf Motorgeräuschen, die Sie
         ernst nehmen müssen &mdash; mit Ursachen, Risiken und geschätzten
         Reparaturkosten.
       </p>
@@ -25,13 +25,13 @@ export function ArticleDE5Motorgerausche() {
         Sie starten Ihren Motor morgens und hören für 2&ndash;5 Sekunden
         ein metallisches Klappern oder Rasseln, das nach dem Warmwerden
         verschwindet. Das ist ein typisches Symptom für eine{" "}
-        <strong>gelaengte Steuerkette</strong> oder einen verschlissenen
+        <strong>gelängte Steuerkette</strong> oder einen verschlissenen
         Kettenspanner.
       </p>
       <p>
         <strong>Betroffene Motoren:</strong> VW/Audi 1.4 TSI (EA111),
         BMW N47 Diesel, PSA 1.2 PureTech (EB-Baureihe). Besonders der
-        VW 1.4 TSI vor Baujahr 2013 ist berühmt-beruchtigt für
+        VW 1.4 TSI vor Baujahr 2013 ist berühmt-berüchtigt für
         Steuerkettenprobleme.
       </p>
       <p>
@@ -50,7 +50,7 @@ export function ArticleDE5Motorgerausche() {
 
       <h2>2. Brummen bei höherer Geschwindigkeit &mdash; Radlager</h2>
       <p>
-        Ab etwa 60&ndash;80&nbsp;km/h hören Sie ein tiefes, gleichmaessiges
+        Ab etwa 60&ndash;80&nbsp;km/h hören Sie ein tiefes, gleichmässiges
         Brummen oder Summen, das bei Kurvenfahrt leiser oder lauter wird.
         Das deutet fast immer auf ein <strong>verschlissenes Radlager</strong>
         {" "}hin. Einfacher Test: Wird das Geräusch in der Linkskurve
@@ -99,7 +99,7 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Der Klang-Scan von AutoDiag EU ist speziell
-        darauf trainiert, Riemengeraeuschen zu erkennen. Aufnahme machen,
+        darauf trainiert, Riemengeräuschen zu erkennen. Aufnahme machen,
         analysieren lassen, und bei bestaaetigtem Befund einen
         Werkstatttermin vereinbaren. Oft reicht eine Nachspannung oder
         ein neuer Riemen &mdash; beides günstig und schnell erledigt.
@@ -114,7 +114,7 @@ export function ArticleDE5Motorgerausche() {
       <ul>
         <li>
           <strong>Klopfsensor/Klingeln (Detonation):</strong> Der Motor
-          klopft wegen minderwertigem Kraftstoff, falschem Zuendzeitpunkt
+          klopft wegen minderwertigem Kraftstoff, falschem Zündzeitpunkt
           oder Verkokung. Bei modernen Motoren regelt der Klopfsensor nach,
           aber wenn er selbst defekt ist, kann es zu Motorschäden kommen.
           Kosten: Klopfsensor 60&ndash;200&nbsp;EUR, Entkokung
@@ -122,11 +122,11 @@ export function ArticleDE5Motorgerausche() {
         </li>
         <li>
           <strong>Pleuellager:</strong> Das schwerwiegendere Szenario. Ein
-          verschlissenes Pleuellager klopft stärker und gleichmaessiger.
+          verschlissenes Pleuellager klopft stärker und gleichmässiger.
           Wenn Sie dieses Geräusch hören, handeln Sie sofort &mdash; ein
           Pleuellagerschaden führt unausweichlich zum Motorschaden.
           Kosten: <strong>1.500&ndash;5.000&nbsp;EUR</strong> für eine
-          Motorueberholung.
+          Motorüberholung.
         </li>
       </ul>
       <p>
@@ -144,10 +144,10 @@ export function ArticleDE5Motorgerausche() {
 
       <h2>5. Schleifen beim Bremsen &mdash; Bremsbeläge am Limit</h2>
       <p>
-        Ein metallisches Schleif- oder Kratzgeraeusch beim Bremsen ist das
+        Ein metallisches Schleif- oder Kratzgeräusch beim Bremsen ist das
         unmissverständliche Zeichen für <strong>völlig verschlissene
         Bremsbeläge</strong>. In diesem Fall schleift bereits der
-        Metalltraeger auf der Bremsscheibe &mdash; das beschädigt die
+        Metallträger auf der Bremsscheibe &mdash; das beschädigt die
         Scheibe und reduziert die Bremsleistung dramatisch.
       </p>
       <p>
@@ -161,7 +161,7 @@ export function ArticleDE5Motorgerausche() {
         TÜV-Durchfall garantiert, im schlimmsten Fall Bremsversagen.
         Kosten: Nur Beläge <strong>80&ndash;150&nbsp;EUR</strong> pro Achse.
         Beläge und Scheiben zusammen 150&ndash;350&nbsp;EUR. Wenn Sie zu
-        lange warten, kommen möglicherweise neue Bremssaettel dazu:
+        lange warten, kommen möglicherweise neue Bremssättel dazu:
         200&ndash;500&nbsp;EUR extra pro Seite.
       </p>
       <p>

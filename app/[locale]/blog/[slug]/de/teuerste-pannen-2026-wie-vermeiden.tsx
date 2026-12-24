@@ -10,7 +10,7 @@ export function ArticleDETeuerstePannen2026() {
     },
     {
       q: "Welches Alter ist am riskantesten für grosse Pannen?",
-      a: "Zwischen 8 und 14 Jahren für die Mehrheit der schweren mechanischen Pannen. Das ist die Periode, in der der Zahnriemen das Ende erreicht, der Turbo zu ermüden beginnt, und Zwischenverschleissteile (Kupplung, Stossdaempfer) ihre Schäden kumulieren.",
+      a: "Zwischen 8 und 14 Jahren für die Mehrheit der schweren mechanischen Pannen. Das ist die Periode, in der der Zahnriemen das Ende erreicht, der Turbo zu ermüden beginnt, und Zwischenverschleissteile (Kupplung, Stossdämpfer) ihre Schäden kumulieren.",
     },
     {
       q: "Kann man all diese Pannen vorhersehen?",
@@ -68,10 +68,10 @@ export function ArticleDETeuerstePannen2026() {
         <h2>3 &mdash; DSG und Automatisiertes Getriebe</h2>
         <p>
           Spanne: 1500 bis 4500&nbsp;EUR je nach Modell. Das DSG 7
-          Trockenkupplung hat einen schlechten Ruf, das DSG 6 im Oelbad
+          Trockenkupplung hat einen schlechten Ruf, das DSG 6 im Ölbad
           altert besser, ist aber teurer im Unterhalt. Zeichen: Rucken
           beim Schalten, Vibrationen beim Anfahren, PRNDS-Lampe. Ein
-          Oelwechsel bei 60&nbsp;000&nbsp;km verlängert die Lebensdauer
+          Ölwechsel bei 60&nbsp;000&nbsp;km verlängert die Lebensdauer
           deutlich.
         </p>
 
@@ -109,8 +109,8 @@ export function ArticleDETeuerstePannen2026() {
         <h2>7 &mdash; Zylinderkopfdichtung</h2>
         <p>
           Spanne: 1200 bis 3500&nbsp;EUR. Oft Folge einer Überhitzung,
-          selbst wegen eines Kuehlkreisproblems. Zeichen: weisser Rauch,
-          Blasen im Ausgleichsbehaelter, instabile Motortemperatur,
+          selbst wegen eines Kühlkreisproblems. Zeichen: weisser Rauch,
+          Blasen im Ausgleichsbehälter, instabile Motortemperatur,
           emulgiertes Öl. Nie auf die leichte Schulter nehmen &mdash;
           längeres Fahren zerstört den Block.
         </p>
@@ -118,7 +118,7 @@ export function ArticleDETeuerstePannen2026() {
         <h2>8 &mdash; Hybrid-Hochvoltbatterie</h2>
         <p>
           Spanne: 3500 bis 12&nbsp;000&nbsp;EUR. Die grosse Sorge von
-          Gebrauchthybridkaeufern. Gute Nachricht: ausgezeichnete
+          Gebrauchthybridkäufern. Gute Nachricht: ausgezeichnete
           Lebensdauer auf Toyota Prius, Lexus, Honda. Schlecht: weniger
           erprobte Modelle können früher versagen.
         </p>
@@ -139,7 +139,7 @@ export function ArticleDETeuerstePannen2026() {
         <p>
           Spanne: 700 bis 1800&nbsp;EUR. Ein fressender Kompressor
           beschädigt den ganzen Kreislauf (Expansionsventil, Verdampfer,
-          Kondensator), erzwingt eine Komplettspuelung und manchmal den
+          Kondensator), erzwingt eine Komplettspülung und manchmal den
           Ersatz mehrerer Komponenten. Vorzeichen: metallisches Geräusch
           beim Einschalten der Klima.
         </p>

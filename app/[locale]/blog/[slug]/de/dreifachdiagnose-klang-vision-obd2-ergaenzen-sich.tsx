@@ -10,7 +10,7 @@ export function ArticleDEDreifachdiagnose() {
     },
     {
       q: "Was ist eine typische Panne, die eine einzelne Technologie verpasst?",
-      a: "Ein Kurbelwellenlager, das ermüdet: OBD2 sieht nichts, weil kein Code ausgelöst wird, die Vision-KI kommt nicht an das Oelwannenbauteil, aber der Klang-Scan erkennt die akustische Signatur von 5&nbsp;% anormalem Verschleiss. Umgekehrt hört man eine Bremsfluessigkeitsleckage am Hauptzylinder nicht, sieht sie aber sofort.",
+      a: "Ein Kurbelwellenlager, das ermüdet: OBD2 sieht nichts, weil kein Code ausgelöst wird, die Vision-KI kommt nicht an das Ölwannenbauteil, aber der Klang-Scan erkennt die akustische Signatur von 5&nbsp;% anormalem Verschleiss. Umgekehrt hört man eine Bremsflüssigkeitsleckage am Hauptzylinder nicht, sieht sie aber sofort.",
     },
     {
       q: "Brauche ich zwingend einen OBD2-Dongle?",
@@ -18,7 +18,7 @@ export function ArticleDEDreifachdiagnose() {
     },
     {
       q: "Wie fusioniert die App die drei Quellen?",
-      a: "Schicht 5 der Pipeline, die Sensorfusion, wendet Expertenregeln an: Tritt ein Code P0300 gleichzeitig mit einer Audio-Signatur von Fehlzündungen bei über 75&nbsp;% Konfidenz auf, wechselt das Urteil von &laquo;beobachten&raquo; zu &laquo;sicher&raquo;. Wird visuell ein grünes Leck erkannt und steigt die OBD2-Motortemperatur, wird die Kuehlmittelwarnung vorrangig.",
+      a: "Schicht 5 der Pipeline, die Sensorfusion, wendet Expertenregeln an: Tritt ein Code P0300 gleichzeitig mit einer Audio-Signatur von Fehlzündungen bei über 75&nbsp;% Konfidenz auf, wechselt das Urteil von &laquo;beobachten&raquo; zu &laquo;sicher&raquo;. Wird visuell ein grünes Leck erkannt und steigt die OBD2-Motortemperatur, wird die Kühlmittelwarnung vorrangig.",
     },
     {
       q: "Funktioniert die Dreifachdiagnose bei allen Marken?",
@@ -51,7 +51,7 @@ export function ArticleDEDreifachdiagnose() {
           Das Motorsteuergeraet spricht seit 2001 in Europa eine normierte
           Sprache. Über einen kleinen ELM327-BLE-Dongle unter dem Lenkrad
           kann jedes Telefon die gespeicherten Fehlercodes, die PID-Werte
-          in Echtzeit (Drehzahl, Temperatur, Lambda, Zuendwinkel) lesen und
+          in Echtzeit (Drehzahl, Temperatur, Lambda, Zündwinkel) lesen und
           gezielte Tests auslösen. Schnell, chirurgisch, und ein Code wie{" "}
           <Link href="/de/codes/p0420">P0420</Link> sagt Ihnen direkt, dass
           der Katalysator am Ende ist.
@@ -59,7 +59,7 @@ export function ArticleDEDreifachdiagnose() {
         <p>
           Aber OBD2 hat einen grossen Mangel: Es sieht nur, was das
           Steuergerät sieht. Ein verschlissenes Radlager, ein rutschender
-          Riemen, ein undichter Stossdaempfer lösen keinen Code aus. Die
+          Riemen, ein undichter Stossdämpfer lösen keinen Code aus. Die
           Sensoren konzentrieren sich auf Verbrennung und Abgasreinigung.
           Alles andere ist für sie unsichtbar.
         </p>
@@ -89,7 +89,7 @@ export function ArticleDEDreifachdiagnose() {
         <p>
           Ein Foto des Bodens unter dem Auto kann mehr Informationen
           enthalten als ein kompletter Scan. Die Farbe der Flüssigkeit
-          verrät die Art des Lecks, die Groesse des Flecks die
+          verrät die Art des Lecks, die Grösse des Flecks die
           Verlustgeschwindigkeit, die Position unter dem Fahrzeug das
           schuldige Bauteil. Die Vision-KI macht das in zwei Sekunden und
           geht dann zu den Reifen, den Belägen durch die Speichen der
@@ -102,7 +102,7 @@ export function ArticleDEDreifachdiagnose() {
           Turbo Unterdrehzahl. Allein hat dieser Code fünf mögliche
           Ursachen. Der direkt danach gestartete Klang-Scan zeigt 82&nbsp;%
           Konfidenz auf einem anormalen Turbopfeifen. Die Vision-KI auf
-          einem Motorfoto erkennt eine Oelspur auf dem Ansaugschlauch auf
+          einem Motorfoto erkennt eine Ölspur auf dem Ansaugschlauch auf
           der Turbo-Seite. Konsolidiertes Urteil: durchgebohrter Schlauch
           hinter dem Turbo. Gesamtdiagnosezeit: weniger als fünf Minuten.
           Werkstattzeit für dasselbe Urteil: ein bis zwei Stunden, in

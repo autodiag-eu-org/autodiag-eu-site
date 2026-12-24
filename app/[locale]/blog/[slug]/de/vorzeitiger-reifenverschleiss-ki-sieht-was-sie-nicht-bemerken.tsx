@@ -6,7 +6,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
   const faq: FaqItem[] = [
     {
       q: "Wie erkenne ich anormalen Reifenverschleiss?",
-      a: "Betrachten Sie das Profil der Lauflaeche: Ist die Mitte stärker abgenutzt als die Ränder, sind die Reifen zu stark aufgepumpt. Sind die Schultern stärker abgenutzt als die Mitte, chronischer Luftmangel. Ist die Innenseite glatt und die Aussenseite unbeschädigt, liegt ein Spur- oder Sturzproblem vor. Die Vision-KI erkennt diese fünf Muster in einem Foto.",
+      a: "Betrachten Sie das Profil der Laufläche: Ist die Mitte stärker abgenutzt als die Ränder, sind die Reifen zu stark aufgepumpt. Sind die Schultern stärker abgenutzt als die Mitte, chronischer Luftmangel. Ist die Innenseite glatt und die Aussenseite unbeschädigt, liegt ein Spur- oder Sturzproblem vor. Die Vision-KI erkennt diese fünf Muster in einem Foto.",
     },
     {
       q: "Ist einseitiger Verschleiss immer ein mechanisches Problem?",
@@ -14,7 +14,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
     },
     {
       q: "Was ist Cupping und wie erkenne ich es?",
-      a: "Cupping, Wellenverschleiss, zeigt welliges Profil auf der Lauflaeche. Sie spüren es auch beim Fahren: ein regelmaessiges Brummen, das mit der Geschwindigkeit steigt. Das ist die Signatur eines ermüdeten Stossdaempfers, der das Rad bei jeder Unebenheit abspringen lässt.",
+      a: "Cupping, Wellenverschleiss, zeigt welliges Profil auf der Laufläche. Sie spüren es auch beim Fahren: ein regelmässiges Brummen, das mit der Geschwindigkeit steigt. Das ist die Signatur eines ermüdeten Stossdämpfers, der das Rad bei jeder Unebenheit abspringen lässt.",
     },
     {
       q: "Wie oft sollte ich den Reifenverschleiss prüfen?",
@@ -43,26 +43,26 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
           Verschleissmuster ist die Signatur eines präzisen mechanischen
           Problems, und meist sieht der Besitzer nichts, bis der TÜV
           ablehnt. Die Vision-KI von AutoDiag EU liest dieses Logbuch für
-          Sie. Sie machen ein Foto der Lauflaeche, sie identifiziert das
+          Sie. Sie machen ein Foto der Laufläche, sie identifiziert das
           Muster, sie sagt Ihnen, woher es kommt.
         </p>
 
         <h2>Fünf Muster, fünf Ursachen</h2>
         <p>
           In 90&nbsp;% der Fälle fallen anormale Verschleisse in fünf
-          Familien. Mittenverschleiss: der Reifen ist ueberpumpt, der
+          Familien. Mittenverschleiss: der Reifen ist überpumpt, der
           Kontakt konzentriert sich in der Mitte. Schulterverschleiss: der
           Reifen ist chronisch unter Druck, die Flanken flachen ab.
           Ausgeprägter Innenverschleiss: zu negativer Sturz oder
           geschlossene Vorspur, oft nach einem Bordsteinkontakt.
           Aussenverschleiss: offene Vorspur oder ermüdeter Querlenkerkopf.
-          Cupping: ermüdeter Stossdaempfer, der das Rad bei jeder
+          Cupping: ermüdeter Stossdämpfer, der das Rad bei jeder
           Unebenheit abspringen lässt.
         </p>
 
         <h2>Was das Foto erfasst, das das Auge ignoriert</h2>
         <p>
-          Nehmen Sie ein senkrechtes Foto der Lauflaeche bei guter
+          Nehmen Sie ein senkrechtes Foto der Laufläche bei guter
           Beleuchtung. Die KI macht drei Dinge, die Sie nicht tun. Erstens
           misst sie die Restprofiltiefe in jeder Rille mit 0,3&nbsp;mm
           Genauigkeit, während Ihr Auge vage schätzt. Zweitens vergleicht
@@ -91,9 +91,9 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
         <p>
           Cupping verdient seinen eigenen Abschnitt. Es ist das
           Geständnis, dass das Fahrwerk nicht mehr richtig dämpft: das
-          Rad springt, der Reifen reibt ungleichmaessig, das Wellenmuster
+          Rad springt, der Reifen reibt ungleichmässig, das Wellenmuster
           entsteht. Sehen Sie Cupping, ist das Problem nicht der Reifen,
-          sondern der Stossdaempfer. Den Reifen ohne das Fahrwerk zu
+          sondern der Stossdämpfer. Den Reifen ohne das Fahrwerk zu
           tauschen, garantiert, dass der neue Reifen dasselbe Muster in
           sechs Monaten reproduziert. Die Vision-KI macht die Verbindung
           automatisch und leitet Sie zur richtigen Massnahme. Sie können
@@ -122,23 +122,23 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
         <h2>Was die KI nicht sehen kann</h2>
         <p>
           Das Foto erkennt keine inneren Hernien, keine feuchtigkeits-
-          geschwächten Karkassenfaeden und keine feinen Flankenrisse. Dafür
+          geschwächten Karkassenfäden und keine feinen Flankenrisse. Dafür
           bleibt eine taktische Inspektion einmal pro Jahr nötig, am
-          besten zum Saisonwechsel. Die KI ist sehr gut auf der Lauflaeche,
+          besten zum Saisonwechsel. Die KI ist sehr gut auf der Laufläche,
           aber sie sieht das Reifeninnere nicht. Betrachten Sie die
           Vision-KI als hochfrequente kontinuierliche Überwachung und den
-          jährlichen Besuch beim Reifenhaendler als Tiefenkontrolle.
+          jährlichen Besuch beim Reifenhändler als Tiefenkontrolle.
         </p>
 
         <h2>Die empfohlene Routine</h2>
         <p>
           Alle zwei Monate vier Fotos: eines pro Reifen, senkrecht zur
-          Lauflaeche, immer am selben Punkt (Markierung am Ventil zum
+          Laufläche, immer am selben Punkt (Markierung am Ventil zum
           Beispiel). Die Historie erscheint als Grafik in der App, und Sie
           sehen die Kurve der Restprofiltiefe fallen. Wenn ein Rad hinter
           die anderen zurückfällt, kommt die Warnung. Sie greifen ein,
           bevor sich das Problem ausbreitet. Dieselbe Philosophie wie bei{" "}
-          <Link href="/de/codes/p0300">Code P0300 Zuendaussetzer</Link>:
+          <Link href="/de/codes/p0300">Code P0300 Zündaussetzer</Link>:
           früh erkennen, wenig zahlen.
         </p>
       </ArticleLayoutV2>

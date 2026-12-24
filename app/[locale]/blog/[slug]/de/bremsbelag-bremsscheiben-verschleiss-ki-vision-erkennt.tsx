@@ -5,7 +5,7 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEBremsbelagVerschleissKI() {
   const faq: FaqItem[] = [
     {
-      q: "Wie misst man die Belagstaerke ohne das Rad abzubauen?",
+      q: "Wie misst man die Belagstärke ohne das Rad abzubauen?",
       a: "Die KI-Vision fotografiert den Belag durch die Speichen der Felge, mit der Handylampe zur Beleuchtung. Sie misst den sichtbaren Teil des Belages mit etwa 0.5&nbsp;mm Genauigkeit, kalibriert am erkannten Scheibendurchmesser. Das ist präzise, sofern die Aufnahme scharf und gut ausgeleuchtet ist.",
     },
     {
@@ -18,7 +18,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
     },
     {
       q: "Was bedeutet eine blaue Färbung auf der Scheibe?",
-      a: "Die Blaufaerbung entsteht, wenn die Scheibe schwere Überhitzung erfahren hat. Die Oxidation des Metalls bei hoher Temperatur ergibt diesen blau-violetten Ton. Das ist die Signatur eines festen Bremssattels, einer verstopften Leitung oder intensiver Bergnutzung. Die Scheibe muss ersetzt werden, da ihre mechanischen Eigenschaften verändert sind.",
+      a: "Die Blaufärbung entsteht, wenn die Scheibe schwere Überhitzung erfahren hat. Die Oxidation des Metalls bei hoher Temperatur ergibt diesen blau-violetten Ton. Das ist die Signatur eines festen Bremssattels, einer verstopften Leitung oder intensiver Bergnutzung. Die Scheibe muss ersetzt werden, da ihre mechanischen Eigenschaften verändert sind.",
     },
     {
       q: "Was kostet ein Belag- und Scheibenwechsel?",
@@ -72,7 +72,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           Scheibe und Sie werden bald ein charakteristisches Quietschen
           hören &mdash; die App zeigt roten Alarm. Bei 2&nbsp;mm oder
           weniger ist es kritisch: Das Belagmaterial nähert sich
-          gefährlich der Metalltraegerplatte. Das{" "}
+          gefährlich der Metallträgerplatte. Das{" "}
           
           Bremsenquietschen
           {" "}
@@ -85,13 +85,13 @@ export function ArticleDEBremsbelagVerschleissKI() {
           die alten Scheiben. Manchmal ist das ein Fehler. Die KI-Vision
           analysiert auch die im Bild sichtbare Scheibe und erkennt drei
           Defekte. Erster Defekt: tiefe Riefen. Zeigt die
-          Scheibenoberflaeche deutliche Rillen, hat der vorherige Belag
+          Scheibenoberfläche deutliche Rillen, hat der vorherige Belag
           bis ins Metall verschlissen, die Scheibe kann nicht mehr
           überdreht werden. Zweiter Defekt: Verzug. Eine verzogene
           Scheibe verursacht Vibrationen bei jedem Bremsen. Die
           Fotoanalyse misst den Verzug nicht direkt, aber sie erkennt
           Spuren asymmetrischen Verschleisses als Folge. Dritter Defekt:
-          Blaufaerbung. Ist die Scheibe bis zur Blaufaerbung überhitzt,
+          Blaufärbung. Ist die Scheibe bis zur Blaufärbung überhitzt,
           hat ihre Kristallstruktur sich verändert, sie muss ersetzt
           werden.
         </p>
@@ -103,7 +103,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           eine glatte, glänzende Oberfläche, manchmal mit lackartigen
           Reflexen: Das ist ein überhitzter Belag, oft wegen eines teils
           festen Bremssattels. Ein markanter Unterschied zwischen innerem
-          und aeusserem Belag ist die Signatur eines Sattelkolbens, der
+          und äusserem Belag ist die Signatur eines Sattelkolbens, der
           nicht mehr korrekt zurückkehrt. Asymmetrischer Verschleiss
           zwischen links und rechts derselben Achse deutet auf ein
           hydraulisches Problem oder einen unter Druck sich aufblähenden
@@ -111,11 +111,11 @@ export function ArticleDEBremsbelagVerschleissKI() {
           ihrer mechanischen Interpretation.
         </p>
 
-        <h2>Der Bezug zum Bremsgeraeusch</h2>
+        <h2>Der Bezug zum Bremsgeräusch</h2>
         <p>
           Die KI-Vision erkennt, was sichtbar ist, der{" "}
           
-          Klang-Scan der Bremsgeraeusche
+          Klang-Scan der Bremsgeräusche
           {" "}
           erkennt, was hörbar ist. Zusammen decken beide Technologien
           95&nbsp;% der Bremsprobleme ab. Sehen Sie einen Belag bei
@@ -130,7 +130,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
         <p>
           Mit dem Verlauf aufeinanderfolgender Messungen berechnet die App
           Ihre Verschleissgeschwindigkeit in Millimetern pro tausend
-          Kilometer. Dieser Wert ist fahrerabhaengig stark variabel: Ein
+          Kilometer. Dieser Wert ist fahrerabhängig stark variabel: Ein
           Stadtfahrer verbraucht 1.5&nbsp;mm pro 10&nbsp;000&nbsp;km, ein
           Autobahnfahrer 0.7, ein Bergfahrer kann 2&nbsp;mm pro
           10&nbsp;000&nbsp;km übersteigen. Sobald Ihre persönliche
@@ -153,9 +153,9 @@ export function ArticleDEBremsbelagVerschleissKI() {
           
             TUeV-Vorbereitung
           {" "}
-          und einem regelmaessigen OBD2-Scan (achten Sie auf den{" "}
+          und einem regelmässigen OBD2-Scan (achten Sie auf den{" "}
           <Link href="/de/codes/p0325">Code P0325 Klopfen</Link>, der auf
-          anormale Systemerwaermung hindeuten kann), haben Sie die
+          anormale Systemerwärmung hindeuten kann), haben Sie die
           vollständige Gleichung: KI-Vision&nbsp;+ Klang-Scan&nbsp;+
           OBD2&nbsp;= ein Fahrzeug ohne böse Überraschungen.
         </p>

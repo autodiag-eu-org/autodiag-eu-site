@@ -18,7 +18,7 @@ export function ArticleDEMotorSpricht() {
     },
     {
       q: "Welche Pannentypen erkennt der Klang-Scan?",
-      a: "Elf Pannenklassen: Motorklopfen, Ticken, Lagergeraeusch, Luftleck, Abgasleck, Turbopfeifen, Riemengeraeusch, Injektorgeraeusch, Zuendaussetzer, normaler Motor und Distributionsgeraeusch. Jede Klasse deckt mehrere reale mechanische Defekte ab.",
+      a: "Elf Pannenklassen: Motorklopfen, Ticken, Lagergeräusch, Luftleck, Abgasleck, Turbopfeifen, Riemengeräusch, Injektorgeräusch, Zündaussetzer, normaler Motor und Distributionsgeräusch. Jede Klasse deckt mehrere reale mechanische Defekte ab.",
     },
     {
       q: "Ersetzt der Klang-Scan eine klassische OBD2-Diagnose?",
@@ -41,12 +41,12 @@ export function ArticleDEMotorSpricht() {
           Ihr Motor ist gesprächig. Bei jeder Explosion in einem Zylinder,
           bei jeder Kurbelwellenumdrehung, bei jedem Riemendurchlauf
           sendet er Klänge aus. Einige sind normal &mdash; das
-          regelmaessige Schnurren im Leerlauf, das leise Pfeifen des
+          regelmässige Schnurren im Leerlauf, das leise Pfeifen des
           Turboladers. Andere sind Warnsignale, die Ihr Ohr schlicht nicht
           dekodieren kann. Ein Klopfen bei 3&nbsp;kHz zweimal pro
           Umdrehung, eine Resonanz bei 80&nbsp;Hz im Leerlauf, ein Hauch
           bei 12&nbsp;kHz beim Beschleunigen: All das hört Ihr Gehirn,
-          aber es klassifiziert es als &laquo;normales Motorgeraeusch&raquo;.
+          aber es klassifiziert es als &laquo;normales Motorgeräusch&raquo;.
           Die KI lässt sich nicht täuschen.
         </p>
 
@@ -100,7 +100,7 @@ export function ArticleDEMotorSpricht() {
           durchläuft zuerst sechs Vor- und Fusionsstufen. Schicht 1:
           Qualitätsprüfung (ausreichende Lautstärke, keine Sättigung,
           korrekte Dauer). Schicht 2: Entstörung durch Wiener-Filter,
-          um Hintergrundgeraeusche zu entfernen. Schicht 3: Extraktion der
+          um Hintergrundgeräusche zu entfernen. Schicht 3: Extraktion der
           56 Merkmale. Schicht 4: Klassifikation durch SVM. Schicht 5:
           Fusion mit OBD2-Daten, wenn ein Dongle verbunden ist &mdash; ein
           P0300-Code verstärkt eine Misfire-Vorhersage. Schicht 6:
