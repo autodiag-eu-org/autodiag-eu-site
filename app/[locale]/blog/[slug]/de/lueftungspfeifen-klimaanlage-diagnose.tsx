@@ -54,7 +54,7 @@ export function ArticleDELueftungspfeifen() {
           4. Spektral addiert ein ermüdetes Lager Oberschwingungen um
           2&ndash;5&nbsp;kHz, die bei einem gesunden Motor nicht
           existieren. Der Innenraum-SVM erkennt diese Signatur in seiner
-          Klasse &laquo;Lüftung&raquo; und trennt sie von anderen
+          Klasse „Lüftung“ und trennt sie von anderen
           Geräuschen.
         </p>
 
@@ -78,8 +78,8 @@ export function ArticleDELueftungspfeifen() {
           Kunststoff-Nocken hin. Bei vielen Fahrzeugen wird das Problem im
           Armaturenbrett unsichtbar, und Sie können die Luft nicht mehr
           lenken. Der Austausch kostet je nach Zugänglichkeit zwischen
-          200 und 600&nbsp;EUR. Im Stadium &laquo;gelegentliches
-          Klackern&raquo; erkannt, reicht oft eine einfache Reinigung und
+          200 und 600&nbsp;EUR. Im Stadium „gelegentliches
+          Klackern“ erkannt, reicht oft eine einfache Reinigung und
           Schmierung.
         </p>
 
@@ -110,7 +110,7 @@ export function ArticleDELueftungspfeifen() {
 
         <h2>SVM 7 Klassen und die Lüftung</h2>
         <p>
-          Die Klasse &laquo;Lüftung&raquo; unseres Innenraummodells ist
+          Die Klasse „Lüftung“ unseres Innenraummodells ist
           eine der präzisesten, weil ihre Geräusche sehr charakteristisch
           und wenig mit anderen vermischt sind. Auf unserem Testdatensatz
           erreicht sie über 80&nbsp;% Einzelgenauigkeit (während die
@@ -119,7 +119,7 @@ export function ArticleDELueftungspfeifen() {
           einzigen Messung vertrauen können.
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Ergänzen Sie Ihre Lektüre mit den{" "}
           <Link href="/de/blog/7-bruits-habitacle-jamais-ignorer">

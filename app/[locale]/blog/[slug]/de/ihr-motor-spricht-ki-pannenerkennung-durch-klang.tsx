@@ -46,7 +46,7 @@ export function ArticleDEMotorSpricht() {
           dekodieren kann. Ein Klopfen bei 3&nbsp;kHz zweimal pro
           Umdrehung, eine Resonanz bei 80&nbsp;Hz im Leerlauf, ein Hauch
           bei 12&nbsp;kHz beim Beschleunigen: All das hört Ihr Gehirn,
-          aber es klassifiziert es als &laquo;normales Motorgeräusch&raquo;.
+          aber es klassifiziert es als „normales Motorgeräusch“.
           Die KI lässt sich nicht täuschen.
         </p>
 
@@ -133,13 +133,13 @@ export function ArticleDEMotorSpricht() {
           markieren, zeigt sich ab 5&nbsp;% anormalem Verschleiß im
           Spektrum, lange bevor Sie etwas hören. Wenn Sie Ihren Motor
           einmal pro Monat scannen, wiederholen Sie die Messung und sehen
-          die Entwicklung. Steigt die Konfidenz &laquo;bearing noise&raquo;
+          die Entwicklung. Steigt die Konfidenz „bearing noise“
           in drei Monaten von 15&nbsp;% auf 60&nbsp;%, ist es klar: Etwas
           verschlimmert sich. Sie greifen bei 150&nbsp;EUR Reparatur ein
           statt bei 2000&nbsp;EUR Motorschaden.
         </p>
 
-        <h2>Weiterfuehrend</h2>
+        <h2>Weiterführend</h2>
         <p>
           Wenn Sie im Detail verstehen wollen, welche Pannen das System
           erkennt, lesen Sie unseren Artikel:{" "}
@@ -148,7 +148,7 @@ export function ArticleDEMotorSpricht() {
           </Link>
           . Für den wissenschaftlichen Teil &mdash; Frequenzen, Filter,
           Mathematik &mdash; siehe{" "}
-          <Link href="/de/blog/unhoerbare-geraeusche-ki-erkennt-was-ohr-nicht-hoert">
+          <Link href="/de/blog/unhörbare-geraeusche-ki-erkennt-was-ohr-nicht-hört">
             die unhörbaren Klänge
           </Link>
           . Und wenn Sie einen{" "}

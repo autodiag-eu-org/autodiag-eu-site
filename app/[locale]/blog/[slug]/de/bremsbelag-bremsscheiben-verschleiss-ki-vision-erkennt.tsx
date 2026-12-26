@@ -151,7 +151,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           Nutzung in Europa sind das 300 bis 600&nbsp;EUR Ersparnis allein
           bei den Bremsen. Kombiniert mit der{" "}
           
-            TUeV-Vorbereitung
+            TÜV-Vorbereitung
           {" "}
           und einem regelmässigen OBD2-Scan (achten Sie auf den{" "}
           <Link href="/de/codes/p0325">Code P0325 Klopfen</Link>, der auf

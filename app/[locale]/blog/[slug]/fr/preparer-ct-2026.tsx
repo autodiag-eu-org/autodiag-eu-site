@@ -18,11 +18,11 @@ export function ArticlePreparerCT2026() {
     },
     {
       q: "Combien de temps à l'avance faut-il préparer son CT ?",
-      a: "Idéalement, commencez à préparer votre CT 3 à 4 semaines à l'avance. Cela laisse le temps de corriger les petits défauts (éclairage, essuie-glaces, pneus) et, surtout, de résoudre d'éventuels codes défaut lies aux émissions qui nécessitent plusieurs cycles de conduite pour que les moniteurs OBD redeviennent prêts.",
+      a: "Idéalement, commencez à préparer votre CT 3 à 4 semaines à l'avance. Cela laisse le temps de corriger les petits défauts (éclairage, essuie-glaces, pneus) et, surtout, de résoudre d'éventuels codes défaut liés aux émissions qui nécessitent plusieurs cycles de conduite pour que les moniteurs OBD redeviennent prêts.",
     },
     {
       q: "Quels sont les motifs de contre-visite les plus fréquents ?",
-      a: "Les quatre motifs qui reviennent le plus sont : l'éclairage (ampoules grillées, feux mal règles), le freinage (disques uses, plaquettes, écarts de freinage gauche/droite), les émissions (codes défaut moteur actifs, fumée diesel) et les pneus (usure inégale, profondeur insuffisante). À eux quatre, ils représentent près de 70% des contre-visites en France.",
+      a: "Les quatre motifs qui reviennent le plus sont : l'éclairage (ampoules grillées, feux mal règles), le freinage (disques usés, plaquettes, écarts de freinage gauche/droite), les émissions (codes défaut moteur actifs, fumée diesel) et les pneus (usure inégale, profondeur insuffisante). À eux quatre, ils représentent près de 70% des contre-visites en France.",
     },
   ];
 
@@ -161,7 +161,7 @@ export function ArticlePreparerCT2026() {
             ou éblouissants, ampoules de mauvaise couleur.
           </li>
           <li>
-            <strong>Freinage</strong> : disques trop uses (épaisseur
+            <strong>Freinage</strong> : disques trop usés (épaisseur
             minimale dépassée), écarts de freinage gauche/droite supérieurs
             à 30%, frein à main inefficace.
           </li>
@@ -197,7 +197,7 @@ export function ArticlePreparerCT2026() {
           le freinage et les émissions. La veille pour les détails. Le jour
           J avec un moteur chaud. Avec cette méthode et l&apos;app
           AutoDiag EU pour le pré-diagnostic, vous mettez toutes les
-          chances de votre cote et vous évitez les contre-visites qui
+          chances de votre côté et vous évitez les contre-visites qui
           coûtent souvent plus cher que le CT lui-même.
         </p>
       </ArticleLayoutV2>

@@ -22,7 +22,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <h2>C&apos;est quoi l&apos;OBD2, concrètement ?</h2>
       <p>
         OBD2, ça veut dire <em>On-Board Diagnostics, version 2</em>. C&apos;est
-        un système standardise qui est présent dans toutes les voitures
+        un système standardisé qui est présent dans toutes les voitures
         vendues en Europe depuis 2001 (et aux États-Unis depuis 1996). En
         gros, votre voiture a un petit ordinateur à bord — le calculateur, ou
         ECU — qui surveille en permanence le moteur, la transmission, les
@@ -100,7 +100,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <h3>Le deuxième caractère — générique ou constructeur</h3>
       <ul>
         <li>
-          <strong>0</strong> — Code générique (standardise SAE). Tous les
+          <strong>0</strong> — Code générique (standardisé SAE). Tous les
           constructeurs utilisent le même code pour le même problème. P0420,
           c&apos;est toujours le catalyseur, que ce soit une Renault, une
           BMW ou une Fiat.
@@ -152,7 +152,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         qui hésite à l&apos;accélération, ou une consommation anormale. Les
         causes les plus fréquentes : une prise d&apos;air au niveau du
         collecteur d&apos;admission (un joint qui vieillit, un tuyau de
-        dépression fissure), un capteur de débit d&apos;air (MAF) encrassé,
+        dépression fissuré), un capteur de débit d&apos;air (MAF) encrassé,
         ou un injecteur qui ne dose plus correctement. Premier réflexe : si
         votre voiture a plus de 100 000 km, nettoyez le capteur MAF avec un
         nettoyant spécifique (environ 10 euros en magasin auto). Ça résout le

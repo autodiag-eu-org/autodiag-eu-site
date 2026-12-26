@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESCatalizadorObstruido() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Que diferencia entre catalizador obstruido e ineficaz?",
+      q: "¿Qué diferencia entre catalizador obstruido e ineficaz?",
       a: "Un catalizador ineficaz ya no hace su trabajo de descontaminacion: deja pasar contaminantes, lo que dispara el código P0420. Un catalizador obstruido está físicamente bloqueado: la sección de paso se reduce, la contrapresion de escape sube, el motor se ahoga. Los síntomas son totalmente distintos: pérdida masiva de potencia en el segundo caso, nada en el primero.",
     },
     {
-      q: "&iquest;Cuáles son los síntomas típicos de un catalizador obstruido?",
-      a: "Perdida de potencia progresiva sobre todo en subida, motor que no sube de vueltas, calor anormal bajo el vehículo (a veces hasta fundir la alfombra térmica), olor a huevo podrido en el escape (azufre), consumo al alza y en casos extremos calado al ralenti. El ruido de escape puede volverse sordo y ahogado.",
+      q: "¿Cuáles son los síntomas típicos de un catalizador obstruido?",
+      a: "Perdida de potencia progresiva sobre todo en subida, motor que no sube de vueltas, calor anormal bajo el vehículo (a veces hasta fundir la alfombra térmica), olor a huevo podrido en el escape (azufre), consumo al alza y en casos extremos calado al ralentí. El ruido de escape puede volverse sordo y ahogado.",
     },
     {
-      q: "&iquest;Se puede desatascar un catalizador sin cambiarlo?",
+      q: "¿Se puede desatascar un catalizador sin cambiarlo?",
       a: "En algunos casos, sí. Los aditivos para catalizador (20 a 40&nbsp;EUR el bote) funcionan si la suciedad es química y moderada. Un paso por taller para regeneración térmica (100 a 250&nbsp;EUR) también puede tener éxito. Pero si el monolito está roto o fundido, el cambio es inevitable. No avalamos el cambio por un tubo vacío &mdash; es ilegal en la ITV.",
     },
     {
-      q: "&iquest;Cuál es la causa más frecuente de un catalizador obstruido?",
+      q: "¿Cuál es la causa más frecuente de un catalizador obstruido?",
       a: "El sobrecalentamiento por mezcla demasiado rica prolongada. Causas previas: inyector que gotea, sonda lambda aguas arriba al final de vida, bujía muerta que deja pasar combustible sin quemar, falta de compresión. El catalizador nunca es la causa primera, es la víctima de otra avería que el propietario ha ignorado.",
     },
     {
-      q: "&iquest;Cuanto cuesta cambiar un catalizador?",
+      q: "¿Cuánto cuesta cambiar un catalizador?",
       a: "Horquilla amplia: 400 a 1500&nbsp;EUR para un catalizador aftermarket de calidad correcta en coche común, 1000 a 2500&nbsp;EUR para una pieza de fabricante, y más de 3000&nbsp;EUR en ciertas premium alemanas o híbridas. El coste incluye pieza, montaje (1 a 2 horas) y reset de los aprendizajes de la centralita.",
     },
   ];
@@ -89,7 +89,7 @@ export function ArticleESCatalizadorObstruido() {
         <p>
           El test definitivo es la medida de contrapresion. Se desmonta
           la sonda lambda aguas arriba y se monta un manómetro en su
-          lugar. Motor al ralenti: la presión debe ser inferior a
+          lugar. Motor al ralentí: la presión debe ser inferior a
           0,2&nbsp;bar. A 2500&nbsp;rpm mantenidas: inferior a 0,5&nbsp;bar.
           Más allá de estos valores, el catalizador opone resistencia
           anormal. Intervención de taller de 30 a 80&nbsp;EUR que zanja

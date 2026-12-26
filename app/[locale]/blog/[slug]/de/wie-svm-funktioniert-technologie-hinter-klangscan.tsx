@@ -39,7 +39,7 @@ export function ArticleDEWieSVMFunktioniert() {
       >
         <p>
           Wenn Sie neugierig sind, was wirklich passiert, wenn Sie auf
-          den &laquo;Scan starten&raquo;-Knopf der AutoDiag-EU-App
+          den „Scan starten“-Knopf der AutoDiag-EU-App
           drücken, ist das Folgende für Sie. Keine Marketing-Allgemeinheiten:
           eine echte Pipeline-Tour, Schicht für Schicht, mit den
           technischen Entscheidungen und den Gründen dahinter. Das System
@@ -82,7 +82,7 @@ export function ArticleDEWieSVMFunktioniert() {
           diskrete Kosinustransformation, die die 40 MFCC-Koeffizienten
           liefert. Dann 5 spektrale Merkmale (Spektralzentroid,
           Bandbreite, Rolloff, Spektralfluss, Bandkontrast), und einige
-          zeitliche Metriken wie die Energiehuellkurve und die
+          zeitliche Metriken wie die Energiehüllkurve und die
           Nulldurchgangsrate. Total: 56 numerische Werte pro Aufnahme.
         </p>
 
@@ -152,7 +152,7 @@ export function ArticleDEWieSVMFunktioniert() {
           erreicht, werden wir wahrscheinlich auf ein Hybrid CNN&nbsp;+
           SVM umsteigen, aber die 7-Schichten-Architektur bleibt. Zum
           Weiterlesen:{" "}
-          <Link href="/de/blog/unhoerbare-geraeusche-ki-erkennt-was-ohr-nicht-hoert">
+          <Link href="/de/blog/unhörbare-geraeusche-ki-erkennt-was-ohr-nicht-hört">
             die unhörbaren Klänge, die die KI erfasst
           </Link>{" "}
           und die{" "}

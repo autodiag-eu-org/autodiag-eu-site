@@ -6,15 +6,15 @@ export function ArticleUsurePlaquettesVision() {
   const faq: FaqItem[] = [
     {
       q: "Comment mesurer l&apos;épaisseur d&apos;une plaquette sans démonter la roue ?",
-      a: "La Vision IA photographie la plaquette à travers les rayons de la jante, en utilisant la lampe du téléphone pour éclairer la zone. Elle mesure la partie visible de la garniture avec une précision de plus ou moins 0.5 mm en calibrant sur la taille du disque détecté dans l&apos;image. C&apos;est précis à condition que la prise de vue soit nette et bien éclairée.",
+      a: "La Vision IA photographie la plaquette à travers les rayons de la jante, en utilisant la lampe du téléphone pour éclairer la zone. Elle mesure la partie visible de la garniture avec une précision de plus ou moins 0,5 mm en calibrant sur la taille du disque détecté dans l&apos;image. C&apos;est précis à condition que la prise de vue soit nette et bien éclairée.",
     },
     {
       q: "À partir de quelle épaisseur faut-il changer les plaquettes ?",
       a: "Une plaquette neuve mesure entre 10 et 12 mm. À 4 mm, vous devez planifier le changement dans les trois mois. À 3 mm, le témoin d&apos;usure va bientôt frotter le disque et déclencher un grincement. À 2 mm, vous roulez sur la plaque support et vous abîmez le disque : changement immédiat et probablement remplacement du disque aussi.",
     },
     {
-      q: "Qu&apos;est-ce que le disque voile où scored ?",
-      a: "Un disque en bon état est lisse et brillant avec quelques stries fines. Un disque scored présente des rainures profondes causées par des plaquettes usées jusqu&apos;à la plaque métallique. Un disque voilé est déformé, ce qui provoque des vibrations dans la pédale à chaque freinage. La Vision IA détecte les deux défauts sur une photo.",
+      q: "Qu&apos;est-ce qu'un disque voilé ou rayé ?",
+      a: "Un disque en bon état est lisse et brillant avec quelques stries fines. Un disque rayé présente des rainures profondes causées par des plaquettes usées jusqu&apos;à la plaque métallique. Un disque voilé est déformé, ce qui provoque des vibrations dans la pédale à chaque freinage. La Vision IA détecte les deux défauts sur une photo.",
     },
     {
       q: "Que signifie une teinte bleue sur un disque ?",
@@ -82,7 +82,7 @@ export function ArticleUsurePlaquettesVision() {
           mérite son article complet à ce sujet.
         </p>
 
-        <h2>Le disque : le grand oublie</h2>
+        <h2>Le disque : le grand oublié</h2>
         <p>
           Un problème courant : les conducteurs changent leurs plaquettes
           mais gardent les anciens disques. C&apos;est parfois une erreur.
@@ -96,7 +96,7 @@ export function ArticleUsurePlaquettesVision() {
           détecte les traces d&apos;usure asymétrique qui en résultent.
           Troisième défaut : le bleuissement. Quand le disque a chauffé
           au point de bleuir, sa structure cristalline a changé, il doit
-          être remplacé même s&apos;il parait lisse.
+          être remplacé même s&apos;il paraît lisse.
         </p>
 
         <h2>Les signes qui accompagnent la mesure</h2>
@@ -136,8 +136,8 @@ export function ArticleUsurePlaquettesVision() {
           Avec l&apos;historique des mesures successives, l&apos;application
           calcule votre vitesse d&apos;usure en millimètres par mille
           kilomètres. Cette valeur est très variable selon le
-          conducteur : un citadin use 1.5 mm par 10 000 km, un
-          autoroutier 0.7 mm par 10 000 km, un conducteur montagneux
+          conducteur : un citadin use 1,5 mm par 10 000 km, un
+          autoroutier 0,7 mm par 10 000 km, un conducteur montagneux
           peut dépasser 2 mm par 10 000 km. Une fois votre vitesse
           personnelle connue, l&apos;application projette le moment où
           vous atteindrez 3 mm, puis 2 mm. Vous planifiez votre

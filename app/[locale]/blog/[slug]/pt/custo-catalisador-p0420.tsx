@@ -14,7 +14,7 @@ export function ArticlePTCustoCatalisadorP0420() {
     },
     {
       q: "Quanto custa um catalisador adaptável em Portugal?",
-      a: "Um catalisador adaptável homologado para carros europeus comuns custa em 2026 entre 200 a 460 EUR, mais 120 a 240 EUR de mão-de-obra. Para marcas premium, 400 a 700 EUR mais instalação. Deve ter marca europeia (e-Mark) para passar a IPO.",
+      a: "Um catalisador adaptável homologado para carros europeus comuns custa em 2026 entre 200 e 460 EUR, mais 120 a 240 EUR de mão de obra. Para marcas premium, 400 a 700 EUR mais instalação. Deve ter marca europeia (e-Mark) para passar a IPO.",
     },
     {
       q: "Vale a pena um catalisador original?",
@@ -67,7 +67,7 @@ export function ArticlePTCustoCatalisadorP0420() {
         <p>
           A causa mais comum. Uma sonda envelhecida envia valores
           errados. Preços 2026 Portugal: sonda universal 30 a 100 EUR,
-          sonda OEM 70 a 150 EUR. Mão-de-obra 30 a 80 EUR. Total:{" "}
+          sonda OEM 70 a 150 EUR. Mão de obra 30 a 80 EUR. Total:{" "}
           <strong>90 a 230 EUR</strong>. Verifique sempre isto primeiro!
         </p>
 
@@ -140,8 +140,8 @@ export function ArticlePTCustoCatalisadorP0420() {
           <li>
             <strong>&laquo;É preciso trocar o catalisador&raquo;:</strong>{" "}
             sem testar antes as sondas lambda é pouco sério. Exija um
-            teste de dados em tempo real com o AutoDiag EU ou um scanner
-            de oficina.
+            teste de dados em tempo real com o AutoDiag EU ou um aparelho
+            de diagnóstico de oficina.
           </li>
           <li>
             <strong>Original sem alternativa:</strong> tem direito a
@@ -149,7 +149,7 @@ export function ArticlePTCustoCatalisadorP0420() {
             cento.
           </li>
           <li>
-            <strong>Mão-de-obra excessiva:</strong> trocar uma sonda
+            <strong>Mão de obra excessiva:</strong> trocar uma sonda
             lambda leva 20 a 40 minutos. Faturas acima de 120 EUR só
             pela instalação são exageradas.
           </li>
@@ -170,9 +170,9 @@ export function ArticlePTCustoCatalisadorP0420() {
           dos casos é apenas uma sonda lambda &mdash; reparação abaixo
           de 230 EUR. Só se as sondas estiverem bem deve considerar o
           catalisador. Com o AutoDiag EU e um adaptador de 25 EUR
-          verifica os valores lambda por si próprio e chega a oficina
+          verifica os valores lambda por si próprio e chega à oficina
           bem informado. Poupança média face a uma troca de catalisador
-          as cegas: 320 a 650 EUR.
+          às cegas: 320 a 650 EUR.
         </p>
       </ArticleLayout>
     </>

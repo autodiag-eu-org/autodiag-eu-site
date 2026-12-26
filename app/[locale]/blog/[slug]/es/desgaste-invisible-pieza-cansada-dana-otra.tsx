@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESDesgasteInvisible() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Que es el efecto cascada en mecánica?",
+      q: "¿Qué es el efecto cascada en mecánica?",
       a: "Es el fenómeno por el que una pieza gastada pero aún funcional acaba destruyendo a otras a su alrededor. Un soporte de motor cansado vibra, la vibración agrieta el colector de escape, la fuga enganna al lambda, y el motor va mal. Una pieza de 80&nbsp;EUR se convierte en una factura de 1200&nbsp;EUR.",
     },
     {
-      q: "&iquest;Como detecta el escaneo sonoro un desgaste aún invisible?",
+      q: "¿Cómo detecta el escaneo sonoro un desgaste aún invisible?",
       a: "Porque las piezas que empiezan a fatigarse cambian su firma acústica mucho antes de romperse. Un aumento del 5&nbsp;% en una zona espectral específica, imperceptible al oído, basta para que el SVM cambie su clasificación.",
     },
     {
-      q: "&iquest;Es realmente necesario un escaneo mensual?",
+      q: "¿Es realmente necesario un escaneo mensual?",
       a: "Para un coche reciente con menos de 60&nbsp;000&nbsp;km, un escaneo cada dos meses basta. Por encima de 100&nbsp;000&nbsp;km se justifica mensual, porque la probabilidad de degradación progresiva es mayor.",
     },
     {
-      q: "&iquest;Por qué el oído humano pierde esas señales?",
+      q: "¿Por qué el oído humano pierde esas señales?",
       a: "La adaptación auditiva. El cerebro clasifica automáticamente los sonidos recurrentes como ruido de fondo. Un sonido que aparece el día 1, lo percibes. El mismo sonido el día 30 se ha vuelto invisible. La IA no tiene ese sesgo.",
     },
     {
-      q: "&iquest;El escaneo sonoro sustituye a la revisión del taller?",
+      q: "¿El escaneo sonoro sustituye a la revisión del taller?",
       a: "No, la prepara. El escaneo identifica las zonas prioritarias a revisar, el mecánico válida con inspección visual y mecánica. Herramienta de orientación, no diagnóstico final.",
     },
   ];
@@ -53,7 +53,7 @@ export function ArticleESDesgasteInvisible() {
           una vida media de 120&nbsp;000 a 180&nbsp;000&nbsp;km. Cuando
           empieza a agrietarse, deja al bloque moverse unos milímetros de
           más. A ese estadio, ningún síntoma para el conductor, solo una
-          vibración muy ligera al ralenti. Sin embargo, esa vibración se
+          vibración muy ligera al ralentí. Sin embargo, esa vibración se
           transmite al colector de escape que, fijado rígidamente al
           motor de un lado y flexiblemente al cat del otro, empieza a
           fatigarse en su punto de soldadura. Seis meses después aparece
@@ -72,7 +72,7 @@ export function ArticleESDesgasteInvisible() {
           Un soporte de motor que empieza a ceder produce un ruido muy
           específico: un &laquo;floc&raquo; sordo al cambiar de marcha y
           una vibración modulada por el régimen en torno a 25-40&nbsp;Hz
-          al ralenti. Esas firmas aparecen mucho antes de que el colector
+          al ralentí. Esas firmas aparecen mucho antes de que el colector
           se fisure. El Escaneo Sonoro las capta entre sus 138
           características. Una confianza &laquo;soporte de motor&raquo;
           del 65&nbsp;% es la señal para intervenir ahora, cuando cuesta
@@ -109,7 +109,7 @@ export function ArticleESDesgasteInvisible() {
         <h2>Una estrategia de escaneo por capas</h2>
         <p>
           Así recomiendo proceder. Una vez al mes, un escaneo de
-          referencia: motor frío, treinta segundos al ralenti, luego
+          referencia: motor frío, treinta segundos al ralentí, luego
           treinta segundos rodando a 50&nbsp;km/h. Una vez al trimestre,
           un escaneo más largo: cinco minutos variando régimen y
           velocidad, con frenadas y curvas. Una vez al año, un escaneo

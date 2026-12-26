@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESBateriaDebilidad() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuanto dura una batería de coche de media?",
+      q: "¿Cuánto dura una batería de coche de media?",
       a: "Entre 4 y 7 años para una batería de plomo clásica en uso normal, 6 a 10 años para una AGM de calidad. Las baterías duran cada vez menos en los coches modernos por culpa del Start/Stop y los equipamientos electrónicos. En zona fría la vida cae 1 a 2 años. En ciudad con trayectos cortos, puede reducirse a 3 años.",
     },
     {
-      q: "&iquest;Cuáles son los signos de una batería fatigada?",
+      q: "¿Cuáles son los signos de una batería fatigada?",
       a: "Arranque lento por la mañana, sobre todo con frío. Reloj y ajustes que se resetean. Faros que se debilitan con motor parado. Testigo de batería que se enciende a veces. Corte del Start/Stop que se vuelve permanente. Ruido de relé que suena sin arrancar. La pérdida progresiva de CCA es medible con un tester de 20&nbsp;EUR.",
     },
     {
-      q: "&iquest;Como testear una batería uno mismo?",
+      q: "¿Cómo testear una batería uno mismo?",
       a: "Un simple multímetro da una primera indicación. Tensión en reposo tras 2&nbsp;h de parada: debe ser superior a 12,6&nbsp;V (100&nbsp;% carga). Por debajo de 12,4&nbsp;V la batería está al 75&nbsp;%. Bajo 12,2&nbsp;V está al 50&nbsp;% y ya degradada. Durante el arranque, la tensión no debe bajar nunca de 10&nbsp;V. Para un test real de capacidad hace falta un tester de carga o CCA (20 a 60&nbsp;EUR).",
     },
     {
-      q: "&iquest;Debo elegir plomo o AGM?",
+      q: "¿Debo elegir plomo o AGM?",
       a: "Depende del coche. Un coche sin Start/Stop y poca electrónica acepta una plomo clásica de 80 a 150&nbsp;EUR. Un coche con Start/Stop exige AGM o EFB (130 a 300&nbsp;EUR) &mdash; una plomo clásica no aguantará 18 meses. Nunca ponga una plomo clásica en un coche concebido para AGM, danaria también el alternador.",
     },
     {
-      q: "&iquest;Se puede recuperar una batería ya descargada?",
+      q: "¿Se puede recuperar una batería ya descargada?",
       a: "Si no está muy degradada, sí. Una carga lenta (amperaje bajo durante 10 horas) puede despertar una batería que ha cogido frío o ha sido descargada por accesorio olvidado. Un cargador inteligente es indispensable. Pero si la batería está sulfatada (más de 3 años, descargada completamente varias veces), ya no hay gran cosa que hacer.",
     },
   ];
@@ -120,7 +120,7 @@ export function ArticleESBateriaDebilidad() {
         <h2>Alternador: el segundo sospechoso</h2>
         <p>
           Una batería que no aguanta carga puede ocultar un alternador
-          fatigado. Motor al ralenti, tensión en bornes debe estar
+          fatigado. Motor al ralentí, tensión en bornes debe estar
           entre 13,8 y 14,4&nbsp;V. Más baja: carga insuficiente. Más
           alta (sobre 15&nbsp;V): regulador loco que sobrecarga y mata
           la batería prematuramente. El Escaneo Sonoro puede detectar

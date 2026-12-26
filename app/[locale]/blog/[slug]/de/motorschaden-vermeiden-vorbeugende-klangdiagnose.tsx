@@ -35,7 +35,7 @@ export function ArticleDEMotorschadenVermeiden() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={10}
-        category="Praevention"
+        category="Prävention"
       >
         <p>
           Eine Zahl, die mehr Aufmerksamkeit verdient: 70&nbsp;% aller

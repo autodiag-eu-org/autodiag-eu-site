@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESPuntuacionSaludVehiculo() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como se calcula la puntuación?",
+      q: "¿Cómo se calcula la puntuación?",
       a: "Se parte de 100 puntos. Cada anomalía detectada resta un número de puntos según su gravedad, su fuente y la confianza asociada. Un código OBD2 crítico resta entre 15 y 25 puntos. Una firma sonora anormal con más del 80&nbsp;% de confianza resta entre 8 y 15 puntos. Un elemento visual como una fuga mayor resta entre 10 y 20 puntos. La puntuación final está topada en 100 y nunca es negativa.",
     },
     {
-      q: "&iquest;Que nota corresponde a qué salud?",
+      q: "¿Qué nota corresponde a qué salud?",
       a: "90 a 100: excelente, ninguna acción. 75 a 89: buen estado, algunos puntos a vigilar. 60 a 74: correcto pero varios elementos requieren atención. 40 a 59: preocupante, reparar rápido. 0 a 39: degradado, intervención urgente. Los umbrales están calibrados para no alarmar sin razón a un coche que rueda normalmente.",
     },
     {
-      q: "&iquest;Por qué la confianza del SVM influye en la puntuación?",
+      q: "¿Por qué la confianza del SVM influye en la puntuación?",
       a: "Porque una detección al 55&nbsp;% no debe tratarse como una al 92&nbsp;%. El peso de la penalidad es proporcional a la confianza. Al 55&nbsp;%, se resta el 40&nbsp;% de la penalidad base. Al 92&nbsp;%, el 100&nbsp;%. Así se evitan falsos positivos que harían caer una nota injustamente.",
     },
     {
-      q: "&iquest;Evoluciona la puntuación en el tiempo?",
+      q: "¿Evoluciona la puntuación en el tiempo?",
       a: "Sí, cada escaneo se historiza. Verá la curva de salud de su coche sobre las últimas semanas o meses. Una tendencia descendente habla más que un valor puntual. Si su puntuación cae de 92 a 78 en tres meses, es una señal clara de que algo se degrada progresivamente.",
     },
     {
-      q: "&iquest;Sustituye la puntuación a una ITV?",
+      q: "¿Sustituye la puntuación a una ITV?",
       a: "No, la complementa. La ITV sigue siendo la referencia legal y no queremos sustituirla. La puntuación salud es un indicador pedagógico que le ayuda a preparar su coche antes de la ITV y a evitar sorpresas el día D.",
     },
   ];

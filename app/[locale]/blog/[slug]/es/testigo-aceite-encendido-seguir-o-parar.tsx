@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESTestigoAceite() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Rojo o naranja? &iquest;Como distinguir los dos testigos de aceite?",
+      q: "¿Rojo o naranja? ¿Cómo distinguir los dos testigos de aceite?",
       a: "ROJO: aceitera roja o icono con texto STOP &mdash; es una alerta de presión de aceite. Debes parar inmediatamente, apagar el motor y no volver a arrancar antes de comprobar. NARANJA: aceitera amarilla o texto OIL CHANGE &mdash; es un aviso de cambio de aceite, sin urgencia, puedes seguir con normalidad hasta el taller.",
     },
     {
-      q: "&iquest;Cuanto tiempo puedo rodar con el testigo rojo encendido?",
+      q: "¿Cuánto tiempo puedo rodar con el testigo rojo encendido?",
       a: "Cero minutos. Cada segundo de rotación sin presión de aceite destruye los cojinetes, la culata y los pistones. El motor puede romperse en menos de 30 segundos en caso de rotura total del circuito. Apaga inmediatamente, deja enfriar, comprueba el nivel y si está bien, llama a la grúa.",
     },
     {
-      q: "&iquest;Que pasa si el nivel está bien pero el testigo sigue encendido?",
+      q: "¿Qué pasa si el nivel está bien pero el testigo sigue encendido?",
       a: "Es una situación grave. Significa que el circuito no presuriza: bomba de aceite fallando, colador obstruido, válvula reguladora agarrotada o presión real anormal. También puede ser el sensor defectuoso. No corras el riesgo de circular para comprobar &mdash; llama a la grúa y diagnóstica. Reparar una bomba cuesta 200 a 600&nbsp;EUR, reparar un motor roto cuesta 10 a 30 veces más.",
     },
     {
-      q: "&iquest;Con qué frecuencia revisar el nivel de aceite?",
+      q: "¿Con qué frecuencia revisar el nivel de aceite?",
       a: "Una vez al mes como mínimo, una vez por semana si el coche consume. Motor frío, en llano, esperar 5 minutos tras apagar para que el aceite baje. El nivel debe estar entre min y máx. Una diferencia mayor de 1 litro entre dos controles mensuales es anormal.",
     },
     {
-      q: "&iquest;Se puede poner un aceite diferente en emergencia?",
+      q: "¿Se puede poner un aceite diferente en emergencia?",
       a: "Sí, mejor un aceite algo distinto que nada. Respeta si puedes la viscosidad (por ejemplo 5W30 preferible) pero no bloquees la situación por una marca. Tras ese relleno de emergencia, haz un cambio completo a la siguiente intervención.",
     },
   ];
@@ -31,7 +31,7 @@ export function ArticleESTestigoAceite() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Testigo de aceite encendido: &iquest;seguir o parar inmediatamente?"
+        title="Testigo de aceite encendido: ¿seguir o parar inmediatamente?"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}

@@ -35,7 +35,7 @@ export function ArticleDEZahnriemenKlang() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Praevention"
+        category="Prävention"
       >
         <p>
           Wenn Sie nur einen einzigen Vorteil des Klang-Scans im Kopf
@@ -58,7 +58,7 @@ export function ArticleDEZahnriemenKlang() {
           Motors: Explosionen, Ansaugung, Abgas, Lüfter. Für ein
           menschliches Ohr unmöglich, das spezifische
           Distributionsgeräusch zu isolieren. Deshalb wird ein Bruch
-          immer &laquo;plötzlich&raquo; erscheinen. In Wirklichkeit ist
+          immer „plötzlich“ erscheinen. In Wirklichkeit ist
           er es nicht: Die Zeichen waren seit Wochen im Spektrum da.
         </p>
 
@@ -74,12 +74,12 @@ export function ArticleDEZahnriemenKlang() {
           erscheint bei beginnender Verklemmung der Umlenkrolle ein
           zyklisches Geräusch bei der Rollendrehfrequenz. Diese drei
           Signale zusammen bilden einen Fingerabdruck, den das SVM mit
-          wachsender Konfidenz als &laquo;belt noise&raquo; erkennt.
+          wachsender Konfidenz als „belt noise“ erkennt.
         </p>
 
         <h2>Die 3 erkennbaren Degradationsphasen</h2>
         <p>
-          Phase 1: leichte Drift. Die Konfidenz &laquo;belt noise&raquo;
+          Phase 1: leichte Drift. Die Konfidenz „belt noise“
           steigt von 5&nbsp;% (normal) auf 20&ndash;30&nbsp;%. Für den
           Nutzer nichts Sichtbares, aber die KI sieht eine
           Spektraländerung. Der ideale Moment, den Wechsel stressfrei zu

@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESCorreaDistribucionSonido() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;A cuantos kilómetros hay que cambiar la correa de distribución?",
+      q: "¿A cuántos kilómetros hay que cambiar la correa de distribución?",
       a: "Depende del modelo: entre 60&nbsp;000 y 180&nbsp;000&nbsp;km según el fabricante, o 5 a 10 años. Consulta el libro de mantenimiento. Algunos motores recientes llevan cadena en lugar de correa, con vida mayor pero que también puede fallar &mdash; y también tiene firma sonora.",
     },
     {
-      q: "&iquest;Que es un motor de interferencia?",
+      q: "¿Qué es un motor de interferencia?",
       a: "Un motor en el que las válvulas y los pistones pueden encontrarse si la distribución salta o se rompe. La mayoría de motores modernos son de interferencia. En ellos, una correa que salta dobla válvulas y a veces danna pistones, pasando la factura de 450&nbsp;EUR (cambio correa) a 2000-8000&nbsp;EUR (rectificado culata o cambio motor).",
     },
     {
-      q: "&iquest;El Escaneo Sonoro puede realmente detectar una distribución en fin de vida?",
+      q: "¿El Escaneo Sonoro puede realmente detectar una distribución en fin de vida?",
       a: "Sí, con ciertos límites. Detecta especialmente bien los signos de desgaste del tensor y del rodillo de reenvío, que producen frecuencias características antes de la rotura. Para la correa en sí, los signos son más sutiles, pero un cambio de firma espectral por encima del 70&nbsp;% de confianza justifica una verificación mecánica.",
     },
     {
-      q: "&iquest;Cuáles son los ruidos de alerta de una distribución fatigada?",
+      q: "¿Cuáles son los ruidos de alerta de una distribución fatigada?",
       a: "Un gemido leve en frío, un tecleo rápido a régimen medio, un ligero silbido regular que varía con el régimen. Esos ruidos los enmascara el resto del motor, por eso el oído humano los pierde. El Escaneo Sonoro aísla su firma espectral específica.",
     },
     {
-      q: "&iquest;Cuál es la diferencia entre ruido de correa de accesorios y ruido de distribución?",
+      q: "¿Cuál es la diferencia entre ruido de correa de accesorios y ruido de distribución?",
       a: "La correa de accesorios (alternador, clima, dirección) emite sonidos más agudos, más variados y más audibles. La correa de distribución está escondida tras un cárter y emite sonidos sordos, más graves, que se mezclan con el ruido general. El SVM los separa gracias a los 40 coeficientes MFCC.",
     },
   ];

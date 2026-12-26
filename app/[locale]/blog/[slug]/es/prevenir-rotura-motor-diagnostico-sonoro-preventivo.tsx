@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESPrevenirRoturaMotor() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Con qué frecuencia hay que hacer un escaneo sonoro preventivo?",
+      q: "¿Con qué frecuencia hay que hacer un escaneo sonoro preventivo?",
       a: "Una vez al mes basta para un uso diario. Eso establece una línea base y detecta las derivas. Si haces muchos kilómetros (más de 30&nbsp;000 al año), pasa a dos veces al mes. Antes de un viaje largo o de las vacaciones, escanea sistemáticamente.",
     },
     {
-      q: "&iquest;Basta con un escaneo al ralenti?",
-      a: "No. Un ralenti muestra los juegos mecánicos pero no las averías bajo carga (turbo, fugas de aire). Lo ideal es grabar al ralenti caliente y luego manteniendo 2500&nbsp;rpm. Esas dos capturas cubren la mayoría de las averías detectables.",
+      q: "¿Basta con un escaneo al ralentí?",
+      a: "No. Un ralenti muestra los juegos mecánicos pero no las averías bajo carga (turbo, fugas de aire). Lo ideal es grabar al ralentí caliente y luego manteniendo 2500&nbsp;rpm. Esas dos capturas cubren la mayoría de las averías detectables.",
     },
     {
-      q: "&iquest;Cuanto dinero ahorra de media un escaneo preventivo?",
+      q: "¿Cuánto dinero ahorra de media un escaneo preventivo?",
       a: "Muy variable. En 100 conductores seguidos durante un año, los ahorros medios son de unos 340&nbsp;EUR gracias a reparaciones hechas pronto. Para quienes han cogido una avería grande antes de la rotura, el ahorro supera los 2000&nbsp;EUR.",
     },
     {
-      q: "&iquest;La IA puede decirme cuanto tiempo me queda antes de la rotura?",
+      q: "¿La IA puede decirme cuanto tiempo me queda antes de la rotura?",
       a: "No directamente, pero te da una tendencia. Si escaneas una vez al mes, ves si una predicción empeora. Un ruido de rodamiento que pasa del 20&nbsp;% al 55&nbsp;% en tres meses es una señal clara.",
     },
     {
-      q: "&iquest;El diagnóstico preventivo sustituye a las revisiones?",
+      q: "¿El diagnóstico preventivo sustituye a las revisiones?",
       a: "No, las completa. Las revisiones oficiales siguen siendo obligatorias para el cambio de aceite, filtros, líquido de frenos, correas. El escaneo sonoro te alerta entre dos revisiones sobre las derivas que el fabricante solo verifica cada 20 o 30&nbsp;000&nbsp;km.",
     },
   ];
@@ -53,7 +53,7 @@ export function ArticleESPrevenirRoturaMotor() {
         <p>
           Una biela nunca se rompe de golpe. Da señales durante cientos de
           kilómetros: un ligero golpeteo bajo carga, luego un golpeteo al
-          ralenti, luego un consumo de aceite creciente, luego la rotura.
+          ralentí, luego un consumo de aceite creciente, luego la rotura.
           Una correa de distribución que salta tampoco es sorpresa: el
           tensor emite un ruido específico semanas antes, la propia correa
           cambia ligeramente su firma espectral.

@@ -228,7 +228,7 @@ export function ArticleOBD2Comprendre() {
 
       <h2>Ce que l&apos;OBD2 ne peut pas faire</h2>
       <p>
-        Soyons honnêtes — l&apos;OBD2 à ses limites :
+        Soyons honnêtes — l&apos;OBD2 a ses limites :
       </p>
       <ul>
         <li>
@@ -269,9 +269,9 @@ export function ArticleOBD2Comprendre() {
         AutoDiag EU avec le diagnostic multi-capteurs : OBD2 + audio IA +
         vision IA + accéléromètre + GPS. En combinant toutes ces sources
         d&apos;information, on peut détecter des problèmes que l&apos;OBD2
-        seul ne voit pas. Un amortisseur fatigue ne génère aucun code défaut,
+        seul ne voit pas. Un amortisseur fatigué ne génère aucun code défaut,
         mais notre analyse du rebond (via l&apos;accéléromètre) le détecte.
-        Un disque de frein voile ne déclenche aucun voyant, mais notre
+        Un disque de frein voilé ne déclenche aucun voyant, mais notre
         analyse fréquentielle du freinage le révèle.
       </p>
 

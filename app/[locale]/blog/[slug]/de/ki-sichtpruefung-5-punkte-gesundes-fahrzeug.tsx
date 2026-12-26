@@ -35,7 +35,7 @@ export function ArticleDECheckup5Punkte() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
-        category="Praevention"
+        category="Prävention"
       >
         <p>
           Die beste Panne ist die, die man erwischt, bevor sie eine Panne
@@ -104,7 +104,7 @@ export function ArticleDECheckup5Punkte() {
           herausgezogenem Peilstab zur Niveaukontrolle, der
           Kühlmittelausgleichsbehälter, der Bremsflüssigkeitsbehälter
           und eine Gesamtansicht der sichtbaren Riemen. Die KI misst die
-          Fuellstaende über die Position der Flüssigkeit in den
+          Füllstände über die Position der Flüssigkeit in den
           lichtdurchlässigen Behältern, erkennt beginnende Risse an den
           Nebenaggregateriemen, sieht Sickerspuren an einem Schlauch. Ist
           Ihr Kühlmittel von sattem Grün auf Rostbraun gewechselt, ist das
@@ -133,7 +133,7 @@ export function ArticleDECheckup5Punkte() {
           Beobachtung erfordert, rot, wenn ein Punkt Handeln verlangt.
           Dieser Bericht wird im Verlauf Ihres Fahrzeugs archiviert. Monat
           für Monat sehen Sie die Kurven: Profiltiefe, die sinkt,
-          Belagstärke, die abnimmt, Fuellstaende, die schwanken. An dem
+          Belagstärke, die abnimmt, Füllstände, die schwanken. An dem
           Tag, an dem eine Kurve ins Anormale kippt, werden Sie gewarnt,
           bevor Sie selbst etwas bemerken.
         </p>

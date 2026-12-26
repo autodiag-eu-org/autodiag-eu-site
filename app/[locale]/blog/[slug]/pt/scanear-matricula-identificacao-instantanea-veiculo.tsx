@@ -139,7 +139,7 @@ export function ArticlePTScanearMatricula() {
           uma inspeção tradicional leva uma hora a encontrar. E o
           poder do{" "}
           <Link href="/pt/blog/autodiag-vs-oficina-poupancas">
-            autodiagnostico face à visita à oficina
+            autodiagnóstico face à visita à oficina
           </Link>
           .
         </p>

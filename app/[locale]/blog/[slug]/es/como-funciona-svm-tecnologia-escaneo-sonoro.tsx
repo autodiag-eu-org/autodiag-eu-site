@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESComoFuncionaSVM() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Que es un SVM en términos simples?",
+      q: "¿Qué es un SVM en términos simples?",
       a: "Un SVM (Support Vector Machine, máquina de vectores soporté) es un algoritmo de clasificación que busca trazar fronteras óptimas entre varias categorías en un espacio de gran dimensión. Imagina 3963 puntos dispersos en un espacio de 56 dimensiones: el SVM encuentra las superficies que separan mejor los 11 grupos de averías. Un sonido nuevo se clasifica mirando a qué lado de las superficies cae.",
     },
     {
-      q: "&iquest;Por qué 56 características exactamente?",
+      q: "¿Por qué 56 características exactamente?",
       a: "Porque es el número que da el mejor compromiso precisión/velocidad para nuestra pipeline. 40 coeficientes MFCC cubren el timbre perceptivo, 5 características espectrales añaden info general (centroide, ancho de banda, rolloff, flujo, contraste) y algunas métricas temporales completan el conjunto. Más allá, la precisión se estanca pero el tiempo de cálculo aumenta.",
     },
     {
-      q: "&iquest;Por qué kernel RBF y no lineal?",
+      q: "¿Por qué kernel RBF y no lineal?",
       a: "Porque las clases de averías no son separables por rectas en el espacio de 56 dimensiones. El kernel RBF (Radial Basis Function) proyecta implícitamente los datos a un espacio de dimensión infinita donde las fronteras se vuelven lineales. Es matemáticamente elegante y concretamente eficaz: la precisión pasa del 78&nbsp;% con kernel lineal al 91.3&nbsp;% con RBF.",
     },
     {
-      q: "&iquest;Qué tamaño tiene el modelo final?",
+      q: "¿Qué tamaño tiene el modelo final?",
       a: "Unos 12&nbsp;MB para el archivo .pkl serializado. Es pequeño comparado con una red neuronal profunda (a menudo varios cientos de MB). Esa ligereza es una ventaja concreta: el modelo se carga en memoria en menos de un segundo y una predicción tarda unos 30&nbsp;ms en servidor estándar.",
     },
     {
-      q: "&iquest;Como se gestiona el equilibrio entre las 11 clases?",
+      q: "¿Cómo se gestiona el equilibrio entre las 11 clases?",
       a: "El dataset no está perfectamente equilibrado: ciertas clases tienen más ejemplos que otras (air leak con 1005, normal engine con 269). Usamos una ponderación por clase durante el entrenamiento para compensar ese desequilibrio, lo que evita que el modelo favorezca las clases mayoritarias en detrimento de las minoritarias.",
     },
   ];

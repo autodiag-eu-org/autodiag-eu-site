@@ -70,7 +70,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
           Umdrehung oder einmal, für Sie ist es dasselbe tack tack). Es
           trennt die Frequenzen nicht. Schließlich gewöhnt es sich
           schnell: nach drei Minuten klassifiziert Ihr Gehirn das
-          Geräusch als &laquo;Hintergrund&raquo;. Der SVM hat keinen
+          Geräusch als „Hintergrund“. Der SVM hat keinen
           dieser Nachteile: er misst präzise, trennt die Bänder in den
           40 MFCC-Koeffizienten und gewöhnt sich an nichts.
         </p>
@@ -127,7 +127,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
         <h2>Was zu tun ist</h2>
         <p>
           Hören Sie etwas, starten Sie einen Klang-Scan. Zeigt das System
-          &laquo;Knock&raquo; mit über 60&nbsp;% Konfidenz, vergleichen Sie
+          „Knock“ mit über 60&nbsp;% Konfidenz, vergleichen Sie
           einen Kaltscan mit einem Warmscan. Bleibt die Konfidenz hoch,
           schnell in die Werkstatt, auch ohne Kontrollleuchte. Siehe{" "}
           <Link href="/de/blog/11-pannes-detectables-analyse-sonore-moteur">

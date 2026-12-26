@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESPrepararITVDiesel2026() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Que cambia en la ITV diésel en 2026?",
+      q: "¿Qué cambia en la ITV diésel en 2026?",
       a: "Los umbrales de opacimetro siguen siendo exigentes: 1,5&nbsp;m-1 para diésel posteriores a 2008 y 2,5&nbsp;m-1 para los más antiguos. El control visual del FAP es obligatorio: FAP ausente o recortado significa segunda visita automática. El AdBlue se verifica en Euro&nbsp;6, cualquier fallo SCR se penaliza. En 2026 los controles reforzados sobre los sistemas de descontaminacion toman aún más importancia.",
     },
     {
-      q: "&iquest;Como evitar una segunda visita por opacidad?",
+      q: "¿Cómo evitar una segunda visita por opacidad?",
       a: "Haga varias regeneraciones forzadas del FAP dos semanas antes: conduzca 30 minutos por autovía a 3000 rpm mínimo, dos veces. Use un aditivo catalizador si hace sobre todo ciudad. Compruebe que su válvula EGR no esté bloqueada. Controle las fugas de admisión que falsean la mezcla.",
     },
     {
-      q: "&iquest;Cuanto cuesta reparar un FAP obstruido?",
+      q: "¿Cuánto cuesta reparar un FAP obstruido?",
       a: "Una limpieza profesional en estación especializada cuesta entre 200 y 400&nbsp;EUR. Una regeneración forzada en taller se factura 80 a 150&nbsp;EUR. Un cambio completo de FAP varía entre 1000 y 2500&nbsp;EUR según el vehículo. La prevención cuesta mucho menos que la intervención curativa.",
     },
     {
-      q: "&iquest;Que hacer si el coche es rechazado por AdBlue?",
+      q: "¿Qué hacer si el coche es rechazado por AdBlue?",
       a: "Nunca conducir en modo degradado durante mucho tiempo: la centralita acaba bloqueando el arranque. Compruebe primero el sensor NOx (cambio 200 a 450&nbsp;EUR), luego el inyector AdBlue (180 a 350&nbsp;EUR). Un código P229F o P2BAD en el OBD2 apunta directamente a la avería. Luego haga un ciclo completo de descontaminacion antes de volver a pasar la ITV.",
     },
     {
-      q: "&iquest;Los diésel antiguos siguen pasando la ITV en 2026?",
+      q: "¿Los diésel antiguos siguen pasando la ITV en 2026?",
       a: "Sí, pero con menor tolerancia. Los diésel Euro&nbsp;3 y Euro&nbsp;4 son objeto de un control visual de FAP más estricto. Los Euro&nbsp;2 y anteriores se gestionan con umbrales específicos. En las ZBE el acceso está restringido, pero la ITV en sí sigue siendo accesible mientras el vehículo respete los umbrales de opacidad y ruido.",
     },
   ];

@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESGolpeteoDireccion() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Un golpeteo de dirección es peligroso?",
+      q: "¿Un golpeteo de dirección es peligroso?",
       a: "Sí, potencialmente. Una rótula que cede en movimiento líbera la rueda de su eje de giro y vuelve incontrolable el vehículo. Es uno de los pocos fallos que pueden provocar un accidente inmediato sin previo aviso.",
     },
     {
-      q: "&iquest;Como distinguir junta homocinetica, rótula y cremallera de oído?",
+      q: "¿Cómo distinguir junta homocinetica, rótula y cremallera de oído?",
       a: "Junta homocinetica: clic-clic-clic rápido al girar a tope a baja velocidad (aparcamiento). Rótula: &laquo;toc&raquo; seco al pasar un bache o al frenar. Cremalleta: golpeteo mate en el volante en línea recta sobre carretera bacheada. Las tres tienen firmas espectrales bien diferenciadas que la IA aísla con 138 características.",
     },
     {
-      q: "&iquest;Puedo conducir unos días con una rótula que golpea?",
+      q: "¿Puedo conducir unos días con una rótula que golpea?",
       a: "Hay que evitarlo. Una rótula anunciadora puede durar dos meses o ceder mañana, no hay modo fiable de saberlo. La reparación cuesta 90 a 180 euros, el accidente potencial cuesta infinitamente más.",
     },
     {
-      q: "&iquest;Se puede reparar una cremallera o hay que sustituirla?",
+      q: "¿Se puede reparar una cremallera o hay que sustituirla?",
       a: "En la mayoría de modelos europeos modernos es un intercambio estándar. Solo algunos vehículos de colección o industriales conservan cremalleras desmontables. Presupuesto típico: 600 a 1200 euros montada.",
     },
     {
-      q: "&iquest;Funciona el Escaneo Sonoro girando el volante parado?",
+      q: "¿Funciona el Escaneo Sonoro girando el volante parado?",
       a: "Si para detectar juntas homocineticas, menos para rótulas que necesitan carga dinámica. El mejor protocolo es un escaneo mixto: diez segundos parado girando el volante a tope, luego treinta segundos rodando en carretera variada.",
     },
   ];
@@ -31,7 +31,7 @@ export function ArticleESGolpeteoDireccion() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Golpeteo en la dirección: &iquest;rótula, cremallera o junta homocinetica?"
+        title="Golpeteo en la dirección: ¿rótula, cremallera o junta homocinetica?"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
@@ -137,7 +137,7 @@ export function ArticleESGolpeteoDireccion() {
           dirección asistida, un código{" "}
           <Link href="/es/codes/p0171">P0171</Link>{" "}
           junto con una bomba hidráulica ruidosa puede orientar hacia
-          una entrada de aire motor que falsea el ralenti.
+          una entrada de aire motor que falsea el ralentí.
         </p>
       </ArticleLayoutV2>
     </>

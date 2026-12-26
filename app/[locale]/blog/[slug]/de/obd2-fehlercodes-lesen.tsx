@@ -36,8 +36,8 @@ export function ArticleDEOBD2FehlercodesLesen() {
       </p>
       <p>
         Stellen Sie sich OBD2 als das Gesundheitsheft Ihres Autos vor. Statt
-        &laquo;&nbsp;Erkältung&nbsp;&raquo; oder
-        &laquo;&nbsp;Grippe&nbsp;&raquo; schreibt es Codes wie P0420 oder
+        „Erkältung“ oder
+        „Grippe“ schreibt es Codes wie P0420 oder
         P0171. Jeder Code entspricht einem bestimmten Problem.
       </p>
 
@@ -65,7 +65,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       </ul>
       <p>
         Tipp: Wenn Sie die Buchse nicht finden, suchen Sie online nach
-        &laquo;&nbsp;OBD2-Buchse Standort&nbsp;&raquo; gefolgt von Ihrem
+        „OBD2-Buchse Standort“ gefolgt von Ihrem
         Fahrzeugmodell. In 90&nbsp;% der Fälle ist sie aber unter dem
         Lenkrad, direkt griffbereit.
       </p>
@@ -81,7 +81,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <ul>
         <li>
           <strong>P (Powertrain)</strong> &mdash; Motor und Getriebe. Das ist
-          der häufigste Typ, etwa 70&nbsp;% aller Codes. Alles was den
+          der häufigste Typ, etwa 70&nbsp;% aller Codes. Alles, was den
           Antrieb betrifft: Einspritzung, Zündung, Turbolader,
           Schaltgetriebe, Kupplung.
         </li>
@@ -136,8 +136,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <h3>P0171 &mdash; Gemisch zu mager (Bank 1)</h3>
       <p>
         Ihr Motor bekommt zu viel Luft im Verhältnis zum Kraftstoff.
-        Häufige Ursachen: Unterdruckschlauch undicht, Ansaugkrümmer-
-        Dichtung defekt, Kraftstoffpumpe schwächelt, oder der
+        Häufige Ursachen: Unterdruckschlauch undicht, Ansaugkrümmerdichtung defekt, Kraftstoffpumpe schwächelt, oder der
         Luftmassenmesser (MAF) ist verschmutzt. Ein verschmutzter MAF lässt
         sich oft mit speziellem Reiniger für unter 15&nbsp;EUR beheben.
         Reparaturkosten insgesamt: 50&ndash;400&nbsp;EUR je nach Ursache.
@@ -187,8 +186,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <ul>
         <li>
           <strong>Rote Codes (kritisch):</strong> Motor abstellen, nicht
-          weiterfahren. Beispiele: Öldruck zu niedrig, Kühlmittel-
-          temperatur kritisch. Sofort in die Werkstatt oder ADAC rufen.
+          weiterfahren. Beispiele: Öldruck zu niedrig, Kühlmitteltemperatur kritisch. Sofort in die Werkstatt oder ADAC rufen.
         </li>
         <li>
           <strong>Orange Codes (wichtig):</strong> Zeitnah abklären lassen,
@@ -202,7 +200,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
         </li>
       </ul>
 
-      <h2>Fehler die man vermeiden sollte</h2>
+      <h2>Fehler, die man vermeiden sollte</h2>
       <p>
         Beim Umgang mit Fehlercodes machen viele Autobesitzer immer wieder
         dieselben Fehler. Hier die häufigsten:
@@ -210,8 +208,8 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <ul>
         <li>
           <strong>Fehlercodes blind löschen:</strong> Das Löschen eines
-          Codes behebt nicht das Problem. Es ist wie Fieberthermometer
-          zurücksetzen, ohne den Infekt zu behandeln. Außerdem setzt das
+          Codes behebt nicht das Problem. Es ist, als würde
+          man das Fieberthermometer zurücksetzen, ohne den Infekt zu behandeln. Außerdem setzt das
           Löschen die Readiness-Monitore zurück, was beim TÜV zu einer
           Wiedervorstellung führen kann.
         </li>
@@ -223,7 +221,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
         <li>
           <strong>Codes ignorieren:</strong> Ein kleiner Fehler heute kann
           ein großer Schaden morgen sein. P0300 (Fehlzündung) wird
-          ungefiltert zum Katalysatorschaden &mdash; statt 80&nbsp;EUR für
+          unbehandelt zum Katalysatorschaden &mdash; statt 80&nbsp;EUR für
           eine Zündspule zahlen Sie plötzlich 1.200&nbsp;EUR für einen
           neuen Kat.
         </li>

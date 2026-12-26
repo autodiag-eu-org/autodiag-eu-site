@@ -16,13 +16,13 @@ export function ArticleES5RuidosMotor() {
         El problema es que la mayoría de conductores no saben interpretar esas
         señales &mdash; y acaban ignorando ruidos que podrían evitarles
         averías de miles de euros. En este artículo te enseñamos a reconocer
-        los 5 ruidos más peligrosos que puede hacer tu motor y que debes
+        los 5 ruidos más peligrosos que puede hacer tu motor y qué debes
         hacer en cada caso.
       </p>
 
       <h2>1. Traqueteo metálico al arrancar en frío</h2>
       <p>
-        <strong>Como suena:</strong> Un repiqueteo rápido y metálico durante
+        <strong>Cómo suena:</strong> Un repiqueteo rápido y metálico durante
         los primeros segundos tras arrancar el motor, que desaparece cuando se
         calienta.
       </p>
@@ -46,7 +46,7 @@ export function ArticleES5RuidosMotor() {
 
       <h2>2. Zumbido grave que aumenta con la velocidad</h2>
       <p>
-        <strong>Como suena:</strong> Un ronroneo grave y constante que se
+        <strong>Cómo suena:</strong> Un ronroneo grave y constante que se
         intensifica al acelerar y cambia de tono en las curvas.
       </p>
       <p>
@@ -56,7 +56,7 @@ export function ArticleES5RuidosMotor() {
         diferencial en coches con tracción trasera.
       </p>
       <p>
-        <strong>Riesgo:</strong> Alto. Un rodamiento de rueda que se gripea
+        <strong>Riesgo:</strong> Alto. Un rodamiento de rueda que sé gripa
         mientras conduces puede bloquear la rueda y provocar un accidente
         grave, sobre todo a alta velocidad.
       </p>
@@ -67,7 +67,7 @@ export function ArticleES5RuidosMotor() {
 
       <h2>3. Silbido agudo al acelerar</h2>
       <p>
-        <strong>Como suena:</strong> Un silbido fino y agudo, sobre todo al
+        <strong>Cómo suena:</strong> Un silbido fino y agudo, sobre todo al
         pisar el acelerador con fuerza, que puede ir acompañado de pérdida de
         potencia.
       </p>
@@ -81,7 +81,7 @@ export function ArticleES5RuidosMotor() {
       <p>
         <strong>Riesgo:</strong> Medio. El coche pierde rendimiento y consume
         más, pero no vas a quedarte tirado inmediatamente. Sin embargo, si la
-        turbina está dañada y sueltas esquirlas metálicas en la admisión, el
+        turbina está dañada y suelta esquirlas metálicas en la admisión, el
         daño puede extenderse al motor.
       </p>
       <p>
@@ -92,7 +92,7 @@ export function ArticleES5RuidosMotor() {
 
       <h2>4. Golpeteo fuerte y rítmico</h2>
       <p>
-        <strong>Como suena:</strong> Un golpe seco, profundo y rítmico que
+        <strong>Cómo suena:</strong> Un golpe seco, profundo y rítmico que
         coincide con las revoluciones del motor. Puede sentirse como si
         alguien golpeara el bloque motor con un martillo desde dentro.
       </p>
@@ -117,7 +117,7 @@ export function ArticleES5RuidosMotor() {
 
       <h2>5. Chirrido al arrancar o al encender el aire acondicionado</h2>
       <p>
-        <strong>Como suena:</strong> Un chirrido agudo y estridente al
+        <strong>Cómo suena:</strong> Un chirrido agudo y estridente al
         arrancar el motor o al activar el aire acondicionado. Suele durar
         unos segundos y a veces desaparece al calentarse.
       </p>
@@ -139,7 +139,7 @@ export function ArticleES5RuidosMotor() {
         80&ndash;200&nbsp;&euro;.
       </p>
 
-      <h2>Como te ayuda el Escaneo Sonoro de AutoDiag EU</h2>
+      <h2>Cómo te ayuda el Escaneo Sonoro de AutoDiag EU</h2>
       <p>
         AutoDiag EU integra una función única en el mercado: el{" "}
         <strong>Escaneo Sonoro</strong>. Graba el sonido de tu motor con el
@@ -159,7 +159,7 @@ export function ArticleES5RuidosMotor() {
         Un coche que hace ruidos raros no es un coche que haya que ignorar
         &mdash; es un coche que te está pidiendo atención. Traqueteo, zumbido,
         silbido, golpeteo o chirrido: cada sonido tiene un significado, y
-        ahora ya sabes cuál. Escucha a tu coche, actúalo a tiempo y ahórrate
+        ahora ya sabes cuál. Escucha a tu coche, actúa a tiempo y ahórrate
         averías costosas. Con AutoDiag EU, tienes un mecánico en el bolsillo
         que entiende cada ruido.
       </p>

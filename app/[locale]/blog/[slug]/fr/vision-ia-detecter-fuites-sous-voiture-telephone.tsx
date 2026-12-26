@@ -18,7 +18,7 @@ export function ArticleVisionFuitesSousVoiture() {
     },
     {
       q: "Faut-il placer quelque chose sous la voiture pour la détection ?",
-      a: "Un simple carton blanc A4 pose au sol avant de garer la voiture toute la nuit suffit. Au matin, vous photographiez le carton : l&apos;IA gère mieux les contrastes sur fond clair et elle mesure la tache avec précision.",
+      a: "Un simple carton blanc A4 posé au sol avant de garer la voiture toute la nuit suffit. Au matin, vous photographiez le carton : l&apos;IA gère mieux les contrastes sur fond clair et elle mesure la tache avec précision.",
     },
     {
       q: "La Vision IA remplace-t-elle une visite chez le garagiste ?",
@@ -91,7 +91,7 @@ export function ArticleVisionFuitesSousVoiture() {
         <p>
           L&apos;intérêt de cette détection précoce n&apos;est pas esthétique.
           Un joint spi de vilebrequin qui commence à suinter coûte 180 à 350
-          euros à remplacer. Le même joint ignore pendant six mois descend
+          euros à remplacer. Le même joint ignoré pendant six mois descend
           jusqu&apos;au volant moteur et contamine l&apos;embrayage : la
           facture saute à 1400 euros. Une durite de radiateur qui goutte
           coûte 60 euros en main d&apos;œuvre. La même durite qui lâche sur
@@ -152,7 +152,7 @@ export function ArticleVisionFuitesSousVoiture() {
           que vous pouvez faire en cinq minutes chaque mois. Les autres
           points : usure des pneus, plaquettes à travers les rayons de jante,
           niveaux sous le capot, éclairage extérieur. Si vous avez en plus
-          un dongle OBD2 connecte, pensez aussi au{" "}
+          un dongle OBD2 connecté, pensez aussi au{" "}
           <Link href="/codes/p0420">code P0420</Link> qui accompagne
           souvent une fuite d&apos;huile qui a atteint le catalyseur. Les
           deux technologies — Vision et Scan Sonore — se complètent.

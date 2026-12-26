@@ -88,7 +88,7 @@ export function ArticleUsureInvisibleCascade() {
         <h2>Les cascades les plus courantes</h2>
         <p>
           Je vois très souvent les mêmes schémas. Premier : amortisseur
-          fatigue qui détruit le pneu, puis le pneu usé fait travailler
+          fatigué qui détruit le pneu, puis le pneu usé fait travailler
           la géométrie, qui ruine la crémaillère. Budget initial 180
           euros, budget cascade 1 400 euros. Deuxième : plaquette de
           frein qui use le disque, disque voile qui chauffe

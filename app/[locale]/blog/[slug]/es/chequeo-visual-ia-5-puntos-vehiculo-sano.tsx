@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESChequeo5Puntos() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuanto tarda el chequeo visual en cinco puntos?",
+      q: "¿Cuánto tarda el chequeo visual en cinco puntos?",
       a: "Cinco minutos si sigues el protocolo, diez si empiezas. La app te guía punto por punto, reconoce cada toma y confirma cuando la imagen es utilizable. Es menos de lo que tardas en llenar el depósito.",
     },
     {
-      q: "&iquest;Con qué frecuencia debo hacerlo?",
+      q: "¿Con qué frecuencia debo hacerlo?",
       a: "Una vez al mes para uso diario. Cada quince días si ruedas mucho o el vehículo tiene más de doce años. Antes de un viaje largo es la rutina más rentable que puedes hacer &mdash; cinco minutos para detectar un problema que te habría costado el viaje.",
     },
     {
-      q: "&iquest;Necesito material especial?",
+      q: "¿Necesito material especial?",
       a: "Solo un teléfono y una linterna para zonas oscuras (la del móvil basta). Un cartón blanco A4 ayuda con las fugas, pero no es obligatorio. Sin herramientas, sin desmontaje.",
     },
     {
-      q: "&iquest;Que hace la app con mis fotos?",
+      q: "¿Qué hace la app con mis fotos?",
       a: "Se analizan en el servidor, el resultado vuelve como diagnóstico y las imágenes se borran en 48&nbsp;horas salvo que autorices su conservación para mejorar el modelo. Solo conservas el informe, no las fotos.",
     },
     {
-      q: "&iquest;El chequeo detecta todo?",
+      q: "¿El chequeo detecta todo?",
       a: "Detecta lo visible desde fuera. Para averías electrónicas o problemas internos del motor hay que combinar con escaneo OBD2 o Escaneo Sonoro. Las tres tecnologías se completan y cubren juntas más del 90&nbsp;% de las averías comunes.",
     },
   ];

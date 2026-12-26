@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESComprarSegundaManoVerifs() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuál es la verificación más importante antes de comprar?",
+      q: "¿Cuál es la verificación más importante antes de comprar?",
       a: "El escaneo OBD2 completo, seguido inmediatamente de un Escaneo Sonoro de motor. El primero revela códigos ocultos y valores de envejecimiento (lambda, catalizador, fuel trims). El segundo detecta desgastes mecánicos que el vendedor no puede ocultar ni borrando códigos. Juntos dan una foto fiable de la salud real del vehículo en menos de diez minutos.",
     },
     {
-      q: "&iquest;Se puede borrar un testigo justo antes de la venta?",
+      q: "¿Se puede borrar un testigo justo antes de la venta?",
       a: "Sí, y muchos vendedores poco escrupulosos lo hacen. Pero algunos códigos vuelven tras pocos kilómetros, y sobre todo los valores de readiness (monitores OBD2) están entonces a cero. Un vendedor honesto no borra los códigos justo antes de la visita: los monitores están listos, lo que significa que la centralita ha tenido tiempo de reinicializarse tras las reparaciones.",
     },
     {
-      q: "&iquest;Como detectar un cuentakilómetros manipulado?",
+      q: "¿Cómo detectar un cuentakilómetros manipulado?",
       a: "Cruce tres fuentes: el libro de mantenimiento con fechas y kilometrajes, el historial ITV o equivalente, y el kilometraje real medido por el escáner OBD2 en ciertas centralitas (ABS, caja). Una diferencia de más de 5000&nbsp;km entre fuentes es una señal clara. Las manipulaciones más grandes superan los 50000&nbsp;km.",
     },
     {
-      q: "&iquest;Debo pagar una precompra en un mecánico?",
+      q: "¿Debo pagar una precompra en un mecánico?",
       a: "Para un coche de más de 10000&nbsp;EUR, si es buena idea, cuente 100 a 200&nbsp;EUR. Por debajo, un escaneo completo con la app más una prueba atenta cubre el 85&nbsp;% de los casos. Si tiene una duda concreta (embrague, caja), pasar por un taller especialista de la marca sigue siendo tranquilizador.",
     },
     {
-      q: "&iquest;Qué documentos exigir imperativamente?",
+      q: "¿Qué documentos exigir imperativamente?",
       a: "Permiso de circulación original, informe de la DGT, ITV de menos de 6 meses, libro de mantenimiento, facturas de grandes intervenciones (distribución, embrague, turbo). Para un coche importado, verifique que el certificado de conformidad europeo este presente. Rechace cualquier compra sin estos documentos básicos.",
     },
   ];
@@ -106,7 +106,7 @@ export function ArticleESComprarSegundaManoVerifs() {
 
         <h2>Escaneo Sonoro: una pista más</h2>
         <p>
-          Aunque el vendedor haya borrado los códigos de avería, el desgaste mecánico a menudo se oye. Grabe 30 segundos al ralenti con motor caliente y otros 30 a 2500&nbsp;rpm. El Escaneo Sonoro (función en beta) puede señalar un ruido anómalo: es una pista que debe confirmar un mecánico, no un veredicto.
+          Aunque el vendedor haya borrado los códigos de avería, el desgaste mecánico a menudo se oye. Grabe 30 segundos al ralentí con motor caliente y otros 30 a 2500&nbsp;rpm. El Escaneo Sonoro (función en beta) puede señalar un ruido anómalo: es una pista que debe confirmar un mecánico, no un veredicto.
         </p>
 
         <h2>Prueba de carretera metódica</h2>

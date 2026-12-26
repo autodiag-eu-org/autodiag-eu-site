@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESAveriasMasCaras2026() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuál es la avería más cara en un coche moderno?",
+      q: "¿Cuál es la avería más cara en un coche moderno?",
       a: "En un térmico, es la rotura de motor tras fallo de distribución en un motor de interferencia: entre 4500 y 9000&nbsp;EUR para un cambio completo. En un híbrido o eléctrico, es la batería de alta tensión: de 3500 a 12&nbsp;000&nbsp;EUR sin mano de obra según modelo.",
     },
     {
-      q: "&iquest;Qué edad es la más arriesgada para las grandes averías?",
+      q: "¿Qué edad es la más arriesgada para las grandes averías?",
       a: "Entre 8 y 14 años para la mayoría de las averías mecánicas pesadas. Es el período en que la distribución llega al final en muchos modelos, el turbo empieza a fatigarse, y las piezas de desgaste intermedio acumulan sus daños.",
     },
     {
-      q: "&iquest;Se pueden anticipar todas esas averías?",
+      q: "¿Se pueden anticipar todas esas averías?",
       a: "La mayoría, sí. Un escaneo preventivo mensual combinando OBD2, sonido y visual coge las señales débiles en el 80&nbsp;% de los casos. El 20&nbsp;% restante son defectos brutales imposibles de anticipar.",
     },
     {
-      q: "&iquest;Las averías de híbridos son todas caras?",
+      q: "¿Las averías de híbridos son todas caras?",
       a: "No. Un híbrido no enchufable se comporta a menudo mejor que un térmico clásico en averías corrientes: menos desgaste del motor de arranque, frenos regenerativos que cuidan las pastillas. La batería HV sigue siendo el punto caro, pero su vida supera a menudo 15 años o 300&nbsp;000&nbsp;km.",
     },
     {
-      q: "Garantía mecánica: &iquest;merece la pena?",
+      q: "Garantía mecánica: ¿merece la pena?",
       a: "En un seminuevo de 6 a 10 años, sí, a condición de leer bien las exclusiones. Las buenas cubren turbo, caja, motor, sin piezas de desgaste. Cuenta 30 a 60&nbsp;EUR al mes para una cobertura correcta.",
     },
   ];

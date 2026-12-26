@@ -6,7 +6,7 @@ export function ArticleConsommationExcessiveCarburant() {
   const faq: FaqItem[] = [
     {
       q: "À partir de quelle différence une consommation est-elle anormale ?",
-      a: "Au-delà de 15% d&apos;écart par rapport à la consommation annoncée (WLTP ou constructeur), ou au-delà de 20% de la moyenne que vous aviez habituellement, c&apos;est un signal. Par exemple si votre voiture consomme normalement 6L pour 100 km et qu&apos;elle passe à 7.5L sans changement d&apos;usage, quelque chose a dérivé. Les variations saisonnières expliquent 5 à 10%, au-delà il faut chercher.",
+      a: "Au-delà de 15% d&apos;écart par rapport à la consommation annoncée (WLTP ou constructeur), ou au-delà de 20% de la moyenne que vous aviez habituellement, c&apos;est un signal. Par exemple si votre voiture consomme normalement 6L pour 100 km et qu&apos;elle passe à 7,5L sans changement d&apos;usage, quelque chose a dérivé. Les variations saisonnières expliquent 5 à 10%, au-delà il faut chercher.",
     },
     {
       q: "Quelle est la cause la plus fréquente de surconsommation ?",
@@ -49,10 +49,10 @@ export function ArticleConsommationExcessiveCarburant() {
         <h2>Vérifier d&apos;abord ce qui coûte zéro</h2>
         <p>
           Avant de sortir l&apos;OBD2, éliminer les fausses alertes.
-          Pression des pneus : un sous-gonflage de 0.5 bar augmente la
+          Pression des pneus : un sous-gonflage de 0,5 bar augmente la
           consommation de 3 à 5%. Filtre à air : un filtre colmaté peut
-          coûter 0.3 à 0.5 litres aux cent. Barres de toit ou coffre de
-          toit : jusqu&apos;à 1.5 litres de plus sur autoroute. Essence
+          coûter 0,3 à 0,5 litre aux 100 km. Barres de toit ou coffre de
+          toit : jusqu&apos;à 1,5 litres de plus sur autoroute. Essence
           de mauvaise qualité ou mélange avec de l&apos;E85 non prévu :
           ça existe plus souvent qu&apos;on ne le croit. Conditions
           météo : l&apos;hiver, le froid et les pneus neige ajoutent
@@ -91,8 +91,8 @@ export function ArticleConsommationExcessiveCarburant() {
           La sonde amont pilote la régulation du mélange à chaque
           seconde. Une sonde fatiguée (plus de 150000 km) réagit
           lentement, le calculateur régulé moins bien, la consommation
-          dérive. Le remplacement coûte 80 à 200 euros la pièce plus
-          posé. Les sondes universelles (NTK, Bosch) sont aussi
+          dérive. Le remplacement coûte 80 à 200 euros la pièce, plus
+          la pose. Les sondes universelles (NTK, Bosch) sont aussi
           performantes que les pièces constructeur à prix divisé par
           deux. Voir{" "}
           
@@ -115,7 +115,7 @@ export function ArticleConsommationExcessiveCarburant() {
         <h2>EGR et systèmes de dépollution</h2>
         <p>
           Une vanne EGR bloquée ouverte dilue l&apos;air admis et fait
-          monter la consommation. Une EGR bloquée fermée saturé les NOx
+          monter la consommation. Une EGR bloquée fermée sature les NOx
           mais ne touche pas la consommation. Un FAP colmaté augmente
           la contre-pression d&apos;échappement et donc le travail
           moteur : consommation en hausse notable. Un diagnostic OBD2
@@ -129,7 +129,7 @@ export function ArticleConsommationExcessiveCarburant() {
           crée une résistance permanente — chauffe excessive d&apos;un
           côté, usure inégale, consommation en hausse. Un roulement très
           fatigué produit aussi de la résistance au roulement. Des
-          pneus-neige laissés en été font monter la conso de 0.5 litre.
+          pneus-neige laissés en été font monter la conso de 0,5 litre.
           Voir{" "}
           
           détecter un bruit de roulement
@@ -144,7 +144,7 @@ export function ArticleConsommationExcessiveCarburant() {
           Faites-vous plus de courts trajets ? L&apos;eco-conduite
           économise facilement 15% sur un même véhicule. Anticiper,
           lever le pied à temps, rouler à 110 plutôt que 130, couper le
-          moteur à l&apos;arrêt prolonge, tout ça cumule fait une vraie
+          moteur à l&apos;arrêt prolongé, tout ça cumule fait une vraie
           différence. Voir aussi{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             le diagnostic préventif et ses économies concrètes
@@ -156,7 +156,7 @@ export function ArticleConsommationExcessiveCarburant() {
         <p>
           Si après vérification des points ci-dessus la consommation
           reste anormale, un passage chez un mécanicien avec outil
-          diagnostic avance permet de lire les modes constructeur et
+          diagnostic avancé permet de lire les modes constructeur et
           d&apos;accéder à des paramètres que l&apos;OBD2 standard
           n&apos;expose pas. Comptez 50 à 100 euros pour un diagnostic
           motorisé sérieux, largement rentable sur la facture de

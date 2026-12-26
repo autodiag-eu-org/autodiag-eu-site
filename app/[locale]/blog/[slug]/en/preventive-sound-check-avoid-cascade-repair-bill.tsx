@@ -10,7 +10,7 @@ export function ArticlePreventiveSoundCheck() {
     },
     {
       q: "Which countries does this protocol cover?",
-      a: "UK (MOT), France (CT), Germany (TUV), Spain (ITV), Portugal (IPO), Switzerland (MFK). The checkpoints differ slightly but the core mechanical parts are identical and sound scan works everywhere.",
+      a: "UK (MOT), France (CT), Germany (TÜV), Spain (ITV), Portugal (IPO), Switzerland (MFK). The checkpoints differ slightly but the core mechanical parts are identical and sound scan works everywhere.",
     },
     {
       q: "How much does a retest cost on average?",
@@ -107,7 +107,7 @@ export function ArticlePreventiveSoundCheck() {
           In the UK the MOT covers lights, brakes, steering,
           suspension, tyres and emissions. In France the CT looks at
           133 points including suspension, braking, steering, and
-          emissions. In Germany the TUV is stricter on corrosion and
+          emissions. In Germany the TÜV is stricter on corrosion and
           chassis integrity. In Spain and Portugal the ITV and IPO
           follow EU norms with a focus on emissions. The sound scan
           is useful in all five because the mechanical parts are

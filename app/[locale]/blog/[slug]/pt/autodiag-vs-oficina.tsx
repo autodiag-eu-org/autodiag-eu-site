@@ -4,7 +4,7 @@ export function ArticlePTAutodiagVsOficina() {
   return (
     <ArticleLayout
       locale="pt"
-      title="AutoDiag EU vs oficina: quanto poupa realmente?"
+      title="AutoDiag EU ou oficina: quanto poupa realmente?"
       date="2026-02-20"
       author="AutoDiag EU"
       readingTime={8}
@@ -22,7 +22,7 @@ export function ArticlePTAutodiagVsOficina() {
       <h2>Quanto custa um diagnóstico na oficina?</h2>
       <p>
         Os preços variam consideravelmente consoante o país, o tipo de
-        oficina (independente vs concessionário) e a complexidade do
+        oficina (independente ou concessionário) e a complexidade do
         diagnóstico. Aqui estão os valores médios que levantamos:
       </p>
       <ul>
@@ -72,7 +72,7 @@ export function ArticlePTAutodiagVsOficina() {
         casa, em dois minutos. A aplicação traduz o código, explica a
         causa provável e estima o custo da reparação. Se o problema for
         menor (como um sensor de oxigénio envelhecido), poupa a deslocação
-        a oficina. Se for grave, vai à oficina já sabendo o que esperar
+        à oficina. Se for grave, vai à oficina já sabendo o que esperar
         &mdash; o que lhe dá poder de negociação.
       </p>
       <p>
@@ -105,7 +105,7 @@ export function ArticlePTAutodiagVsOficina() {
         Scan Sonoro do AutoDiag EU analisa o som do motor com inteligência
         artificial e diz-lhe em segundos se é algo preocupante ou normal.
         Na oficina, só para ouvir e dar uma opinião, muitos mecânicos
-        cobram uma hora de mão-de-obra: entre{" "}
+        cobram uma hora de mão de obra: entre{" "}
         <strong>30&euro; e 60&euro;</strong> em Portugal. Se a IA indicar
         que o som é normal (funcionamento típico do motor), poupou uma
         deslocação e o custo do diagnóstico.
@@ -126,7 +126,7 @@ export function ArticlePTAutodiagVsOficina() {
       </p>
       <p>
         O AutoDiag EU Premium custa{" "}
-        <strong>55&euro; por ano</strong> (equivalente a 49 CHF). Isto
+        <strong>49&euro; por ano</strong>. Isto
         inclui leituras OBD2 ilimitadas, Scan Sonoro ilimitado, IA
         mecânico, dados em tempo real completos, pré-IPO para 5 países,
         histórico ilimitado e exportação de relatórios em PDF. E o dongle
@@ -134,7 +134,7 @@ export function ArticlePTAutodiagVsOficina() {
       </p>
       <p>
         <strong>Poupança líquida anual:</strong> entre{" "}
-        <strong>25&euro; e 105&euro;</strong>, dependendo da frequência
+        <strong>31&euro; e 111&euro;</strong>, dependendo da frequência
         com que precisa de diagnosticar o carro. E isto sem contar com o
         valor da tranquilidade de poder verificar o carro a qualquer hora,
         em qualquer lugar, sem marcar hora na oficina.
@@ -164,13 +164,13 @@ export function ArticlePTAutodiagVsOficina() {
           <strong>OBDeleven</strong> &mdash; Preço: gratuito + créditos
           (1&euro; por função avançada) + dongle proprietário (50&euro;).
           Forte no grupo VAG (Volkswagen, Audi, Skoda, SEAT). Sem
-          cobertura multi-marca significativa fora do grupo VAG.
+          cobertura multimarca significativa fora do grupo VAG.
         </li>
       </ul>
       <p>
         O que distingue o AutoDiag EU é a combinação única de{" "}
         <strong>scan áudio por IA</strong>,{" "}
-        <strong>leitura OBD2 multi-marca</strong>,{" "}
+        <strong>leitura OBD2 multimarca</strong>,{" "}
         <strong>IA mecânico personalizada</strong> e{" "}
         <strong>pré-inspeção adaptada a 5 países europeus</strong> &mdash;
         tudo numa única aplicação, a um preço único. Nenhuma outra
@@ -193,10 +193,10 @@ export function ArticlePTAutodiagVsOficina() {
       <h2>Em resumo</h2>
       <p>
         Uma aplicação de diagnóstico como o AutoDiag EU custa cerca de{" "}
-        <strong>55&euro; por ano</strong>. Um único diagnóstico na oficina
+        <strong>49&euro; por ano</strong>. Um único diagnóstico na oficina
         custa entre <strong>15&euro; e 80&euro;</strong>. Ao longo de um
         ano, o condutor médio português poupa entre{" "}
-        <strong>25&euro; e 105&euro;</strong>, com acesso 24 horas por dia
+        <strong>31&euro; e 111&euro;</strong>, com acesso 24 horas por dia
         a ferramentas de diagnóstico, análise de áudio por IA, dados em
         tempo real e orientação clara em português.
       </p>
@@ -205,9 +205,9 @@ export function ArticlePTAutodiagVsOficina() {
         substituir. Os mecânicos trazem experiência prática insubstituível.
         Mas uma aplicação de diagnóstico é a defesa perfeita na primeira
         linha &mdash; detetando problemas cedo, evitando deslocações
-        desnecessárias a oficina e garantindo que, quando lá vai, vai como
+        desnecessárias à oficina e garantindo que, quando lá vai, vai como
         cliente informado e não como cliente preocupado. A{" "}
-        <strong>55&euro; por ano</strong>, é um dos melhores investimentos
+        <strong>49&euro; por ano</strong>, é um dos melhores investimentos
         que pode fazer como proprietário de um carro em Portugal.
       </p>
     </ArticleLayout>

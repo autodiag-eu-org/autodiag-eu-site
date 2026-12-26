@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESControlPreventivoSonido() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuando hay que escanear antes de la ITV?",
+      q: "¿Cuándo hay que escanear antes de la ITV?",
       a: "Idealmente dos semanas antes de la fecha de la ITV. Te deja tiempo para ir al taller, pedir una pieza si hace falta y rehacer el escaneo para verificar la reparación. Más tarde, te ves atrapado por el tiempo y obligado a aceptar un presupuesto urgente.",
     },
     {
-      q: "&iquest;Qué países cubre este protocolo?",
-      a: "España (ITV), Francia (CT), Alemania (TUeV), Portugal (IPO), Suiza (MFK), Reino Unido (MOT). Los puntos de control varían, pero las piezas mecánicas fundamentales son idénticas y el escaneo sonoro funciona en todas partes.",
+      q: "¿Qué países cubre este protocolo?",
+      a: "España (ITV), Francia (CT), Alemania (TÜV), Portugal (IPO), Suiza (MFK), Reino Unido (MOT). Los puntos de control varían, pero las piezas mecánicas fundamentales son idénticas y el escaneo sonoro funciona en todas partes.",
     },
     {
-      q: "&iquest;Cuanto cuesta una reinspección de media?",
+      q: "¿Cuánto cuesta una reinspección de media?",
       a: "Entre 35 y 90&nbsp;EUR según país y centro. A eso se suman 150 a 400&nbsp;EUR de reparación urgente (tarifas más altas con 48&nbsp;h para repasar). Un escaneo preventivo a cero euros evita esa doble dosis.",
     },
     {
-      q: "&iquest;El escaneo detecta los puntos de rechazo eléctricos?",
+      q: "¿El escaneo detecta los puntos de rechazo eléctricos?",
       a: "Indirectamente. Un alumbrado fallido no tiene firma audio, pero una bomba de asistencia al frenado agonizando o un motor de ventilador forzando sí. Es complementario a un control visual rápido.",
     },
     {
-      q: "&iquest;Que hacer si el escaneo detecta un problema a última hora?",
+      q: "¿Qué hacer si el escaneo detecta un problema a última hora?",
       a: "Llama a un mecánico de confianza con los resultados del escaneo. Puede priorizar tu vehículo si sabe exactamente qué pieza mirar. Sin escaneo empieza con un diagnóstico a ciegas que tarda más y cuesta más.",
     },
   ];
@@ -59,7 +59,7 @@ export function ArticleESControlPreventivoSonido() {
         <h2>La lista de escaneos antes de la ITV</h2>
         <p>
           Aquí las cinco grabaciones que recomiendo, todas en condiciones
-          reales porque los ruidos de fatiga no salen al ralenti.
+          reales porque los ruidos de fatiga no salen al ralentí.
         </p>
         <p>
           Primer escaneo: treinta segundos en marcha a 80&nbsp;km/h en
@@ -102,7 +102,7 @@ export function ArticleESControlPreventivoSonido() {
         <h2>Los países y sus especificidades</h2>
         <p>
           En España la ITV controla suspensión, frenado, dirección,
-          emisiones. En Alemania el TUeV es más estricto con la corrosión
+          emisiones. En Alemania el TÜV es más estricto con la corrosión
           y el chasis. En Reino Unido el MOT vigila especialmente emisiones
           e iluminación. En Portugal la IPO sigue las normas europeas con
           foco en emisiones. El escaneo sonoro es útil en los cinco casos

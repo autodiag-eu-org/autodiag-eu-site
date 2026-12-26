@@ -14,7 +14,7 @@ export function ArticleDEKatalysatorKostenP0420() {
     },
     {
       q: "Was kostet ein Nachrüst-Katalysator in Deutschland?",
-      a: "Ein Nachrüst-Kat (aftermarket) für gängige europäische Modelle kostet 2026 zwischen 250 und 500 EUR, plus 150 bis 300 EUR Arbeitszeit. Für Premium-Fahrzeuge 450 bis 800 EUR plus Einbau. Nachrüst-Kats müssen ein EU-Prüfzeichen (e-Mark) haben, sonst besteht die HU nicht.",
+      a: "Ein Nachrüst-Kat (aftermarket) für gängige europäische Modelle kostet 2026 zwischen 250 und 500 EUR, plus 150 bis 300 EUR Arbeitszeit. Für Premium-Fahrzeuge 450 bis 800 EUR plus Einbau. Nachrüst-Kats müssen ein EU-Prüfzeichen (e-Mark) haben, sonst besteht das Fahrzeug die HU nicht.",
     },
     {
       q: "Ist ein Original-Katalysator wirklich besser?",
@@ -22,7 +22,7 @@ export function ArticleDEKatalysatorKostenP0420() {
     },
     {
       q: "Darf ich den Katalysator einfach ausbauen?",
-      a: "Nein. Fahren ohne Katalysator ist in Deutschland strafbar. Bei der HU fallen Sie durch, bei der nächsten Abgasuntersuchung werden die Truebungswerte nicht stimmen, und das Fahrzeug verliert seine Zulassung. Bussgelder bis 135 EUR sind möglich.",
+      a: "Nein. Fahren ohne Katalysator ist in Deutschland strafbar. Bei der HU fallen Sie durch, bei der nächsten Abgasuntersuchung werden die Trübungswerte nicht stimmen, und das Fahrzeug verliert seine Zulassung. Bußgelder bis 135 EUR sind möglich.",
     },
   ];
 
@@ -67,8 +67,7 @@ export function ArticleDEKatalysatorKostenP0420() {
         <h3>1. Nachgelagerte Lambdasonde defekt (40 Prozent der Fälle)</h3>
         <p>
           Die häufigste Ursache. Eine alternde Sonde liefert falsche Werte.
-          Kosten 2026 in Deutschland: Sonde 40 bis 120 EUR für Universal-
-          typen, 80 bis 180 EUR für OEM. Einbau 40 bis 100 EUR. Gesamt:{" "}
+          Kosten 2026 in Deutschland: Sonde 40 bis 120 EUR für Universaltypen, 80 bis 180 EUR für OEM. Einbau 40 bis 100 EUR. Gesamt:{" "}
           <strong>120 bis 280 EUR</strong>. Immer zuerst prüfen!
         </p>
 
@@ -136,14 +135,13 @@ export function ArticleDEKatalysatorKostenP0420() {
         <h2>3 Fallen beim Kostenvoranschlag</h2>
         <ol>
           <li>
-            <strong>&laquo;Wir müssen den Kat tauschen&raquo;:</strong> ohne
+            <strong>„Wir müssen den Kat tauschen“:</strong> ohne
             vorherigen Test der Lambdasonden ist das unseriös. Verlangen
-            Sie einen Live-Datentest mit AutoDiag EU oder einem Werkstatt-
-            Scanner.
+            Sie einen Live-Datentest mit AutoDiag EU oder einem Werkstatt-Diagnosegerät.
           </li>
           <li>
             <strong>Original statt Nachrüst ohne Wahl:</strong> Sie haben das
-            Recht, einen geprüfen Nachrüst-Kat zu verlangen. Das spart oft
+            Recht, einen geprüften Nachrüst-Kat zu verlangen. Das spart oft
             50 bis 70 Prozent.
           </li>
           <li>

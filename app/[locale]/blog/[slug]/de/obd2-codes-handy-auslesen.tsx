@@ -6,11 +6,11 @@ export function ArticleDEOBD2CodesHandy() {
   const faq: FaqItem[] = [
     {
       q: "Welcher ELM327-Adapter ist in Deutschland empfehlenswert?",
-      a: "Ein Bluetooth-Adapter der Marke Vgate (iCar 2 oder iCar Pro) kostet 20 bis 40 EUR und funktioniert zuverlässig mit Android. Billige 10-EUR-China-Clones arbeiten oft nur mit älteren Protokollen. Für iPhone benötigen Sie einen BLE-Adapter (Bluetooth Low Energy), kein klassisches Bluetooth.",
+      a: "Ein Bluetooth-Adapter der Marke Vgate (iCar 2 oder iCar Pro) kostet 20 bis 40 EUR und funktioniert zuverlässig mit Android. Billige 10-EUR-China-Klone arbeiten oft nur mit älteren Protokollen. Für iPhone benötigen Sie einen BLE-Adapter (Bluetooth Low Energy), kein klassisches Bluetooth.",
     },
     {
       q: "Ist es legal, OBD2-Codes selbst auszulesen?",
-      a: "Ja, vollkommen. Die OBD2-Buchse ist ein gesetzlich vorgeschriebener Standard für Diagnose. Sie können lesen so viel Sie wollen. Beim Löschen von Codes kurz vor der HU ist Vorsicht geboten: die Readiness-Monitore werden zurückgesetzt und der Prüfer kann das erkennen.",
+      a: "Ja, vollkommen. Die OBD2-Buchse ist ein gesetzlich vorgeschriebener Standard für Diagnose. Sie können so oft auslesen, wie Sie wollen. Beim Löschen von Codes kurz vor der HU ist Vorsicht geboten: die Readiness-Monitore werden zurückgesetzt und der Prüfer kann das erkennen.",
     },
     {
       q: "Ab welchem Baujahr hat mein Auto eine OBD2-Buchse?",
@@ -49,7 +49,7 @@ export function ArticleDEOBD2CodesHandy() {
 
         <h2>Was ist OBD2 überhaupt?</h2>
         <p>
-          OBD2 steht für &laquo;On-Board Diagnostics 2&raquo;. Seit 2001
+          OBD2 steht für „On-Board Diagnostics 2“. Seit 2001
           (Benziner) bzw. 2004 (Diesel) müssen alle in der EU neu
           zugelassenen PKW über eine standardisierte 16-polige
           Diagnosebuchse verfügen. Darüber können Werkstätten (und Sie!)
@@ -80,15 +80,14 @@ export function ArticleDEOBD2CodesHandy() {
         </ul>
         <p>
           Vermeiden Sie Billigadapter unter 15 EUR. Sie haben oft Fake-Chips,
-          liefern ungenaue Daten und sind inkompatibel mit neueren CAN-Bus-
-          Protokollen.
+          liefern ungenaue Daten und sind inkompatibel mit neueren CAN-Bus-Protokollen.
         </p>
 
         <h2>Schritt 2: AutoDiag EU installieren</h2>
         <p>
           Laden Sie die App kostenlos aus dem Google Play Store. Keine
           Kreditkarte, keine Registrierung für die Basisfunktionen. Starten
-          Sie die App. Sie erhalten eine kurze Einführung in drei Screens
+          Sie die App. Sie erhalten eine kurze Einführung in drei Bildschirmen
           und stehen direkt vor dem Startbildschirm.
         </p>
 
@@ -96,7 +95,7 @@ export function ArticleDEOBD2CodesHandy() {
         <p>
           Suchen Sie die OBD2-Buchse. In 90 Prozent der Fälle befindet sie
           sich unter dem Lenkrad, links neben der Lenksäule. Bei manchen
-          Modellen ist sie hinter einer Klappe versteckt (BMW, Audi). Ziehen
+          Modellen ist sie hinter einer Klappe versteckt (BMW, Audi). Drehen
           Sie den Zündschlüssel in Position II (Zündung an, Motor aus)
           oder starten Sie den Motor. Der Adapter sollte eine rote und eine
           blaue LED aufleuchten lassen.
@@ -105,7 +104,7 @@ export function ArticleDEOBD2CodesHandy() {
         <h2>Schritt 4: Bluetooth koppeln</h2>
         <p>
           Gehen Sie in die Bluetooth-Einstellungen Ihres Handys und suchen
-          Sie das Gerät &laquo;OBDII&raquo; oder &laquo;Vgate&raquo;. Der
+          Sie das Gerät „OBDII“ oder „Vgate“. Der
           Standard-Code ist meistens <strong>1234</strong> oder{" "}
           <strong>0000</strong>. Einmal gekoppelt, verbindet sich der Adapter
           automatisch. Öffnen Sie nun AutoDiag EU &mdash; die App erkennt
@@ -114,7 +113,7 @@ export function ArticleDEOBD2CodesHandy() {
 
         <h2>Schritt 5: Fehlercodes lesen</h2>
         <p>
-          Tippen Sie auf &laquo;Fehlercodes lesen&raquo;. Innerhalb von fünf
+          Tippen Sie auf „Fehlercodes lesen“. Innerhalb von fünf
           Sekunden sehen Sie alle aktiven und gespeicherten Codes. Jeder Code
           ist auf Deutsch erklärt, mit typischen Ursachen und
           Reparaturkostenspanne. Beispiele:{" "}
@@ -146,7 +145,7 @@ export function ArticleDEOBD2CodesHandy() {
 
         <h2>Was Sie jährlich sparen</h2>
         <p>
-          Ein durchschnittlicher deutscher Autofahrer lost seine MKL zwei- bis
+          Ein durchschnittlicher deutscher Autofahrer löst seine MKL zwei- bis
           dreimal pro Jahr aus. Bei 50 EUR pro Diagnose-Scan sind das 100 bis
           150 EUR jährlich. Der Adapter für 25 EUR amortisiert sich nach
           der ersten Nutzung. Nach fünf Jahren: über 500 EUR Ersparnis
@@ -156,7 +155,7 @@ export function ArticleDEOBD2CodesHandy() {
         <h2>Fazit</h2>
         <p>
           Ein 25-EUR-Adapter plus eine kostenlose App ersetzt jeden
-          Werkstattbesuch zum reinen Auslesen. AutoDiag EU macht das ganze
+          Werkstattbesuch zum reinen Auslesen. AutoDiag EU macht das Ganze
           auf Deutsch und erklärt jeden Code in verständlicher Sprache. Sie
           bleiben Herr Ihres Fahrzeugs &mdash; und Ihres Geldbeutels.
         </p>

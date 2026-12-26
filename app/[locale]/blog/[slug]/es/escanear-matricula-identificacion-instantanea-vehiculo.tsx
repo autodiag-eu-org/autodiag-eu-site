@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESEscanearMatricula() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuanto tarda el escaneo de una matrícula?",
+      q: "¿Cuánto tarda el escaneo de una matrícula?",
       a: "Menos de dos segundos en condiciones normales. El OCR lee los caracteres, consulta la base europea y devuelve marca, modelo, año, cilindrada y combustible. Si la luz es mala o la matrícula está sucia, el tiempo puede subir a cuatro segundos pero el resultado sigue siendo fiable a más del 95&nbsp;%.",
     },
     {
-      q: "&iquest;El escaneo de matrícula funciona en todos los países europeos?",
+      q: "¿El escaneo de matrícula funciona en todos los países europeos?",
       a: "Funciona en los formatos estándar de la UE más Suiza y Reino Unido. Algunas matrículas personalizadas o diplomáticas no devuelven datos técnicos, pero el OCR identifica correctamente los caracteres. Las bases técnicas están cubiertas para Francia, Alemania, Bélgica, España, Italia, Portugal, Reino Unido, Países Bajos y Suiza.",
     },
     {
-      q: "&iquest;Puedo escanear la matrícula de un coche que quiero comprar de ocasión?",
+      q: "¿Puedo escanear la matrícula de un coche que quiero comprar de ocasión?",
       a: "Es precisamente el uso principal. Llega delante del vehículo, escanea la matrícula, compara instantáneamente con el anuncio. Marca, modelo, año, energía: todo debe cuadrar. Si el anuncio dice gasolina y la base dice diésel, se da la vuelta antes incluso de negociar el precio.",
     },
     {
-      q: "&iquest;La Visión IA detecta si una matrícula ha sido manipulada?",
+      q: "¿La Visión IA detecta si una matrícula ha sido manipulada?",
       a: "Detecta las incoherencias básicas: formato no conforme al país declarado, caracteres mal alineados, fondo anormal. Pero no sustituye una verificación administrativa completa. Para una transacción, exija siempre el permiso de circulación y el informe de cargas como complemento.",
     },
     {
-      q: "&iquest;Los datos recuperados incluyen el kilometraje y el historial?",
+      q: "¿Los datos recuperados incluyen el kilometraje y el historial?",
       a: "No, el escaneo de matrícula solo da las características técnicas del vehículo: marca, modelo, motorización, año, combustible, emisiones. Para el historial completo (accidentes, km, mantenimiento) hay que escanear el VIN que contiene 17 caracteres únicos.",
     },
   ];

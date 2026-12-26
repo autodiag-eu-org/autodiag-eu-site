@@ -104,7 +104,7 @@ export function ArticleDEVorbeugendeDiagnose() {
           schneller. Ein Paar Stoßdämpfer: 300 bis 500&nbsp;EUR. Nicht
           wechseln: 400&nbsp;EUR Reifen pro Jahr plus beschleunigter
           Verschleiß. Die Drive-Test-Accelerometer-Analyse misst den
-          Daempfungskoeffizienten zeta ohne Demontage.
+          Dämpfungskoeffizienten zeta ohne Demontage.
         </p>
 
         <h2>Fall 5: verkokte Diesel-Einspritzdüsen</h2>

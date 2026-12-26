@@ -114,7 +114,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
           Beschleunigungssensor als Referenz. Die Stossdämpferanalyse
           erfolgt beim Fahren über eine Bodenwelle bei konstanter
           Geschwindigkeit: die vom Sensor gemessene Federung gibt den
-          Daempfungskoeffizienten zeta. Kupplungsrutschen erkennt man
+          Dämpfungskoeffizienten zeta. Kupplungsrutschen erkennt man
           durch Korrelation zwischen realer GPS-Geschwindigkeit und
           OBD2-Drehzahl. Alles in der App.
         </p>

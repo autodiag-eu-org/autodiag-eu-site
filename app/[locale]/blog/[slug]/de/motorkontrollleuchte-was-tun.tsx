@@ -10,7 +10,7 @@ export function ArticleDEMotorkontrollleuchte() {
     },
     {
       q: "Was kostet das Auslesen eines Fehlercodes in Deutschland?",
-      a: "In einer freien Werkstatt kostet das reine Auslesen zwischen 30 und 80 EUR, beim Vertragshändler bis zu 120 EUR. Mit einem ELM327-Adapter (ab 20 EUR) und der AutoDiag EU App lesen Sie Ihre Codes gratis und so oft Sie wollen.",
+      a: "In einer freien Werkstatt kostet das reine Auslesen zwischen 30 und 80 EUR, beim Vertragshändler bis zu 120 EUR. Mit einem ELM327-Adapter (ab 20 EUR) und der AutoDiag EU App lesen Sie Ihre Codes gratis und so oft, wie Sie wollen.",
     },
     {
       q: "Bleibt die MKL nach dem Löschen dauerhaft aus?",

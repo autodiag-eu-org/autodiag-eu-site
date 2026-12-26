@@ -4,7 +4,7 @@ export function ArticleESAutodiagVsTaller() {
   return (
     <ArticleLayout
       locale="es"
-      title="AutoDiag EU vs taller: &iquest;cuanto ahorras realmente?"
+      title="AutoDiag EU o taller: ¿cuánto ahorras realmente?"
       date="2026-02-20"
       author="AutoDiag EU"
       readingTime={8}
@@ -87,7 +87,7 @@ export function ArticleESAutodiagVsTaller() {
         <strong>Con AutoDiag EU:</strong> Carlos graba el sonido con el
         Escaneo Sonoro. La IA identifica un &laquo;chirrido de correa&raquo;
         con un 87% de confianza. Carlos compra la correa por
-        35&nbsp;&euro; y la cambia el mismo siguiendo un tutorial de YouTube.
+        35&nbsp;&euro; y la cambia él mismo siguiendo un tutorial de YouTube.
         Ahorro: 135&nbsp;&euro;.
       </p>
 
@@ -111,22 +111,22 @@ export function ArticleESAutodiagVsTaller() {
 
       <h2>Cálculo anual: España</h2>
       <p>
-        Un conductor español medio lleva su coche al taller para diagnóstico
+        Un conductor español medio lleva el coche al taller para diagnóstico
         entre 2 y 4 veces al año (testigo del motor, ruido extraño,
         pre-ITV, revisión periódica). A un coste medio de
         40&ndash;60&nbsp;&euro; por visita, eso supone entre
         <strong> 100 y 200&nbsp;&euro; al año</strong> solo en diagnósticos.
       </p>
       <p>
-        Con AutoDiag EU Premium a <strong>49 CHF/año</strong> (unos
-        55&nbsp;&euro;), tienes diagnósticos ilimitados: lectura y borrado de
+        Con AutoDiag EU Premium a <strong>49&nbsp;&euro;/año</strong>
+        tienes diagnósticos ilimitados: lectura y borrado de
         códigos, datos en tiempo real, Escaneo Sonoro con IA, pre-ITV y
         asistente mecánico inteligente. Y la versión gratuita ya cubre la
         lectura de códigos básica.
       </p>
       <p>
-        <strong>Ahorro medio anual: 45&ndash;145&nbsp;&euro;.</strong> Sin
-        contar las reparaciones que puedes hacer tu mismo gracias al
+        <strong>Ahorro medio anual: 51&ndash;151&nbsp;&euro;.</strong> Sin
+        contar las reparaciones que puedes hacer tú mismo gracias al
         diagnóstico preciso.
       </p>
 
@@ -156,7 +156,7 @@ export function ArticleESAutodiagVsTaller() {
         <li>
           <strong>AutoDiag EU</strong> &mdash; Compatible con todas las marcas,
           diagnóstico audio con IA, pre-ITV 5 países, Drive Test sin dongle,
-          fusión de datos multi-sensor. 49 CHF/año todo incluido, sin créditos
+          fusión de datos multisensor. 49&nbsp;&euro;/año todo incluido, sin créditos
           ni compras ocultas en la app.
         </li>
       </ul>
@@ -172,7 +172,7 @@ export function ArticleESAutodiagVsTaller() {
       </p>
       <p>
         Piensa en ello como ir al médico: AutoDiag EU es tu farmacia de
-        guardia y tu termomentro inteligente. Para una operación quirúrgica,
+        guardia y tu termómetro inteligente. Para una operación quirúrgica,
         vas al hospital. Pero para saber si tienes fiebre o un resfriado, no
         necesitas urgencias.
       </p>

@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESSilbidoVentilacion() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Es peligroso un silbido de ventilación?",
+      q: "¿Es peligroso un silbido de ventilación?",
       a: "No, nunca directamente. Pero suele ser señal precursora de un problema más caro: filtro colmatado, rodamiento de soplador muerto o embrague del compresor de clima al final de su vida. Detectarlo a tiempo evita pasar de una reparación de 30 euros a una factura de 900 euros.",
     },
     {
-      q: "&iquest;Como diferenciar un ruido de compresor y uno de soplador?",
+      q: "¿Cómo diferenciar un ruido de compresor y uno de soplador?",
       a: "El compresor de clima chasquea al engancharse (al encender el AC) y su ruido es constante en velocidad. El soplador, en cambio, cambia de frecuencia al subir la velocidad de ventilación. El Escaneo Sonoro separa ambos gracias a la modulación temporal.",
     },
     {
-      q: "&iquest;Por qué mi ventilación silba más en invierno?",
+      q: "¿Por qué mi ventilación silba más en invierno?",
       a: "Dos razones: el aire frío es más denso y pasa peor por un filtro colmatado, y el sistema funciona casi continuamente para desempañar. Un filtro de habitáculo de 15 euros resuelve el 60&nbsp;% de los casos.",
     },
     {
-      q: "&iquest;Detecta el escaneo una fuga de clima?",
+      q: "¿Detecta el escaneo una fuga de clima?",
       a: "Indirectamente. Una fuga se traduce en un compresor que se engancha con más frecuencia (ruido repetido) y a veces en un silbido del válvula de expansión por baja carga. El SVM no clasifica directamente una fuga, pero señala la anomalía de firma.",
     },
     {
-      q: "&iquest;Puede venir un silbido constante de otro sitio?",
+      q: "¿Puede venir un silbido constante de otro sitio?",
       a: "Sí: una junta de puerta defectuosa que silba a 110 km/h, una toma de aire motor que sube por el salpicadero o un retrovisor mal ajustado. La IA distingue por la zona espectral: 2-4 kHz para las juntas, 6-10 kHz para la ventilación.",
     },
   ];

@@ -10,7 +10,7 @@ export function ArticlePTPrepararInspecao2026() {
     },
     {
       q: "Quanto custa a IPO em Portugal em 2026?",
-      a: "A tarifa básica ligeiros custa entre 30 e 40 EUR em 2026. Uma reinspeção nos 30 dias seguintes custa entre 10 e 20 EUR. Centros no norte costumam ser mais baratos que em Lisboa.",
+      a: "A tarifa básica para ligeiros custa entre 30 e 40 EUR em 2026. Uma reinspeção nos 30 dias seguintes custa entre 10 e 20 EUR. Centros no norte costumam ser mais baratos que em Lisboa.",
     },
     {
       q: "O que acontece se a luz do motor estiver acesa na IPO?",
@@ -18,7 +18,7 @@ export function ArticlePTPrepararInspecao2026() {
     },
     {
       q: "Quanto tempo tenho para a reinspeção?",
-      a: "Tem 30 dias para reapresentar o veículo após uma reprovação. Ultrapassado esse prazo, é preciso fazer uma IPO completa nova a tarifa cheia. Com reprovação grave só pode circular para ir à oficina ou a IPO.",
+      a: "Tem 30 dias para reapresentar o veículo após uma reprovação. Ultrapassado esse prazo, é preciso fazer uma IPO completa nova à tarifa cheia. Com reprovação grave só pode circular para ir à oficina ou à IPO.",
     },
     {
       q: "Pode o AutoDiag EU substituir a IPO oficial?",
@@ -59,7 +59,7 @@ export function ArticlePTPrepararInspecao2026() {
         <h2>Passo 1: Pré-diagnóstico OBD &mdash; o teste mais importante</h2>
         <p>
           Quatro semanas antes do agendamento: ligue um adaptador ELM327
-          a porta OBD2 e inicie o AutoDiag EU. Verifique três coisas:
+          à porta OBD2 e inicie o AutoDiag EU. Verifique três coisas:
           códigos de erro ativos, monitores de prontidão (readiness) e
           valores das sondas lambda. Qualquer código deve ser resolvido
           ANTES do teste &mdash; não apenas apagado. Candidatos
@@ -143,9 +143,9 @@ export function ArticlePTPrepararInspecao2026() {
           A IPO não precisa de ser uma fonte de stress. Começando 4
           semanas antes com um scan OBD, resolvendo os códigos mais
           comuns, forçando a regeneração do DPF e verificando a
-          iluminação, passa a IPO 2026 a primeira. O AutoDiag EU é a sua
+          iluminação, passa a IPO 2026 à primeira. O AutoDiag EU é a sua
           ferramenta gratuita de preparação &mdash; não substitui a IPO,
-          mas é a melhor forma de evitar reinspecoes dispendiosas.
+          mas é a melhor forma de evitar reinspeções dispendiosas.
         </p>
       </ArticleLayout>
     </>

@@ -106,7 +106,7 @@ export function Article7BruitsHabitacle() {
         <p>
           Un pneu usé en dents de scie produit un ronflement particulier qui
           varie quand vous changez de voie. C&apos;est en général le signe
-          d&apos;un amortisseur fatigue qui fait rebondir la roue au lieu de
+          d&apos;un amortisseur fatigué qui fait rebondir la roue au lieu de
           l&apos;appuyer au sol. C&apos;est aussi le début de l&apos;effet
           cascade : un amortisseur mort détruit le pneu, le pneu use tué la
           géométrie, la géométrie ruine la crémaillère de direction. Un

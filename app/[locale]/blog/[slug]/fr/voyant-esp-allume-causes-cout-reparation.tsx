@@ -42,7 +42,7 @@ export function ArticleVoyantESPAllume() {
           sur votre tableau de bord, inquiète à juste titre. Il signale
           que la stabilité électronique est désactivée, partiellement ou
           totalement. Contrairement au voyant moteur qui peut rester
-          allumé des mois sans drame, le voyant ESP doit être traite
+          allumé des mois sans drame, le voyant ESP doit être traité
           rapidement : il concerne directement la sécurité active du
           véhicule.
         </p>

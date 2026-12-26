@@ -59,7 +59,7 @@ export function ArticleDEDieselVsBenziner() {
           Selbstzündung erzeugt einen schnellen, quasi-explosiven
           Druckpeak, der ein sehr markantes Verbrennungsgeräusch
           erzeugt. Das gibt dem Diesel seinen typischen
-          &laquo;klopfenden&raquo; Charakter.
+          „klopfenden“ Charakter.
         </p>
 
         <h2>Die dominanten Frequenzen</h2>
@@ -127,7 +127,7 @@ export function ArticleDEDieselVsBenziner() {
           Audio-Vorhersage.
         </p>
 
-        <h2>Vergleichspraezision</h2>
+        <h2>Vergleichspräzision</h2>
         <p>
           Auf dem Testset liegt die mittlere Modellpräzision bei
           91.3&nbsp;%. Nach Motortyp detailliert: etwa 92&nbsp;% auf

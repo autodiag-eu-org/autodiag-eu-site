@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESVisionFugasBajoCoche() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como distingue la Visión IA una fuga de aceite de una de refrigerante?",
+      q: "¿Cómo distingue la Visión IA una fuga de aceite de una de refrigerante?",
       a: "El modelo analiza tres señales a la vez: el color de la mancha (marrón-negro para aceite motor, verde/naranja/rosa para refrigerante), la viscosidad estimada por la forma de la aureola, y la posición bajo el vehículo. Una mancha verde flúor delante del motor = refrigerante al 95&nbsp;%. Una mancha marrón-negra en el centro = aceite motor.",
     },
     {
-      q: "&iquest;A partir de qué tamaño debo preocuparme?",
+      q: "¿A partir de qué tamaño debo preocuparme?",
       a: "Por debajo de 2&nbsp;cm hablamos de rezumado: vigilar, no urgente. Entre 2 y 10&nbsp;cm, la junta o el manguito fatiga de verdad, prevea intervención en 15 días. Más de 10&nbsp;cm o si la mancha reaparece en horas: no ruede, se aconseja grúa.",
     },
     {
-      q: "&iquest;Puedo rodar si veo una gota al día bajo mi coche?",
+      q: "¿Puedo rodar si veo una gota al día bajo mi coche?",
       a: "Sí, pero verifiqué el nivel afectado cada tres días. Una gota de aceite al día son unos 30&nbsp;ml al mes: debe compensar. Si es líquido de frenos, deje de rodar de inmediato, el circuito no tolera ninguna pérdida.",
     },
     {
-      q: "&iquest;Hay que poner algo bajo el coche para la detección?",
+      q: "¿Hay que poner algo bajo el coche para la detección?",
       a: "Un simple cartón blanco A4 puesto en el suelo antes de aparcar toda la noche basta. Por la mañana fotografía el cartón: la IA maneja mejor los contrastes sobre fondo claro y mide la mancha con precisión.",
     },
     {
-      q: "&iquest;Sustituye la Visión IA una visita al taller?",
+      q: "¿Sustituye la Visión IA una visita al taller?",
       a: "No, le avisa. Le dice que fuga, donde y con qué gravedad, y le orienta a la reparación correcta. El taller sigue siendo indispensable para intervenir, pero llega con un dossier claro en vez de un presupuesto abierto.",
     },
   ];

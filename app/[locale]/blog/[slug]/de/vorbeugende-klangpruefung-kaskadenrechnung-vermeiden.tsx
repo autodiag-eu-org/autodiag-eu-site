@@ -10,7 +10,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
     },
     {
       q: "Welche Länder deckt dieses Protokoll ab?",
-      a: "Frankreich (CT), Deutschland (TÜV), Schweiz (MFK), Spanien (ITV), Portugal (IPO), Grossbritannien (MOT). Die Prüfpunkte variieren, die mechanischen Grundteile sind überall gleich, und der Klang-Scan funktioniert in allen Ländern.",
+      a: "Frankreich (CT), Deutschland (TÜV), Schweiz (MFK), Spanien (ITV), Portugal (IPO), Großbritannien (MOT). Die Prüfpunkte variieren, die mechanischen Grundteile sind überall gleich, und der Klang-Scan funktioniert in allen Ländern.",
     },
     {
       q: "Was kostet eine Nachprüfung im Schnitt?",
@@ -35,7 +35,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Praevention"
+        category="Prävention"
       >
         <p>
           Der TÜV wird oft als Lotterie erlebt. Man fährt hin, drückt die
@@ -104,7 +104,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
         <h2>Länder und ihre Besonderheiten</h2>
         <p>
           In Deutschland ist der TÜV besonders streng bei Korrosion und
-          Fahrwerk. In Frankreich prüft der CT 133 Punkte. In Grossbritannien
+          Fahrwerk. In Frankreich prüft der CT 133 Punkte. In Großbritannien
           achtet der MOT besonders auf Emissionen und Beleuchtung. In Spanien
           und Portugal folgen ITV und IPO den europäischen Normen mit Fokus
           auf Emissionen. Der Klang-Scan ist in allen Fällen hilfreich, denn
@@ -114,7 +114,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
         <h2>Ein konkreter Fall, der einen TÜV gerettet hat</h2>
         <p>
           Ein typisches Beispiel aus der Praxis. Ein Beta-Nutzer scannt zehn
-          Tage vor dem TÜV. Klasse &laquo;Lenkung&raquo; bei 68&nbsp;%. Er
+          Tage vor dem TÜV. Klasse „Lenkung“ bei 68&nbsp;%. Er
           konsultiert seinen Stammmechaniker, der einen Spurstangenkopf mit
           Spiel bestätigt. Reparatur: 130&nbsp;EUR, Teil bestellt und am
           nächsten Tag verbaut. Am TÜV-Tag ohne Mängel durch. Ohne Scan
@@ -126,10 +126,10 @@ export function ArticleDEVorbeugendeKlangpruefung() {
           1500&nbsp;EUR und mehr).
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Diese Präventionsstrategie ist auch in unserem Artikel{" "}
-          <Link href="/de/blog/unsichtbarer-verschleiss-ein-teil-zerstoert-ein-anderes">
+          <Link href="/de/blog/unsichtbarer-verschleiss-ein-teil-zerstört-ein-anderes">
             zu unsichtbarem Verschleiß und Kaskadeneffekt
           </Link>{" "}
           vertieft. Für die Details der Zielgeräusche siehe{" "}

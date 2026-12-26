@@ -9,20 +9,20 @@ export function ArticleUsurePrematureePneus() {
       a: "Regardez le profil de la bande de roulement : si le centre est plus usé que les bords, c&apos;est de la surgonflage. Si les épaules sont plus usées que le centre, c&apos;est un sous-gonflage chronique. Si l&apos;intérieur est lisse et l&apos;extérieur intact, c&apos;est un problème de parallélisme ou de carrossage. La Vision IA reconnaît ces cinq motifs en une photo.",
     },
     {
-      q: "Un pneu qui s&apos;use d&apos;un seul cote est-il toujours un problème mécanique ?",
-      a: "Presque toujours. Une usure unilatérale signifie que l&apos;angle de contact n&apos;est pas droit : carrossage négatif excessif, silent-blocs de triangle fatigues, rotule de direction avec du jeu, ou ressort affaissé. Un réglage géométrique règle le symptôme, mais la cause mécanique doit être traitée en amont.",
+      q: "Un pneu qui s&apos;use d&apos;un seul côté est-il toujours un problème mécanique ?",
+      a: "Presque toujours. Une usure unilatérale signifie que l&apos;angle de contact n&apos;est pas droit : carrossage négatif excessif, silentblocs de triangle fatigués, rotule de direction avec du jeu, ou ressort affaissé. Un réglage géométrique règle le symptôme, mais la cause mécanique doit être traitée en amont.",
     },
     {
       q: "Qu&apos;est-ce que le cupping et comment le reconnaître ?",
-      a: "Le cupping, ou usure en creux, donne un aspect de vaguelettes sur la bande de roulement. On le sent aussi à la conduite : bourdonnement régulier qui monte avec la vitesse. C&apos;est la signature d&apos;un amortisseur fatigue qui laisse la roue rebondir à chaque bosse.",
+      a: "Le cupping, ou usure en creux, donne un aspect de vaguelettes sur la bande de roulement. On le sent aussi à la conduite : bourdonnement régulier qui monte avec la vitesse. C&apos;est la signature d&apos;un amortisseur fatigué qui laisse la roue rebondir à chaque bosse.",
     },
     {
       q: "À quelle fréquence faut-il vérifier l&apos;usure des pneus ?",
       a: "Une photo par pneu tous les deux mois suffit pour tracer l&apos;évolution. Dix secondes par roue, quarante secondes au total. L&apos;IA compare les clichés successifs et vous alerte dès que le profil change de nature.",
     },
     {
-      q: "Un pneu use à 1.8 mm doit-il être changé immédiatement ?",
-      a: "La limite légale en Europe est 1.6 mm, mais les performances en freinage sur mouille chutent des 3 mm. À 1.8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. L&apos;IA mesure la profondeur résiduelle via la photo avec une tolérance de plus ou moins 0.3 mm.",
+      q: "Un pneu usé à 1,8 mm doit-il être changé immédiatement ?",
+      a: "La limite légale en Europe est 1,6 mm, mais les performances en freinage sur mouillé chutent dès 3 mm. À 1,8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. L&apos;IA mesure la profondeur résiduelle via la photo avec une tolérance de plus ou moins 0,3 mm.",
     },
   ];
 
@@ -54,12 +54,12 @@ export function ArticleUsurePrematureePneus() {
           Dans quatre-vingt-dix pour cent des cas d&apos;usure anormale, on
           retombe sur cinq familles. Usure centrale : le pneu est surgonfle,
           le contact se concentre au milieu et épargné les épaules. Usure des
-          épaules : le pneu est sous-gonfle en permanence, les flancs
+          épaules : le pneu est sous-gonflé en permanence, les flancs
           s&apos;écrasent et déforment le contact. Usure interne marquée :
           carrossage négatif excessif ou parallélisme en pincement fermé, souvent
           après un choc de trottoir. Usure externe : parallélisme en pince
           ouverte ou rotule de triangle fatiguée. Cupping en creux : un
-          amortisseur fatigue qui laisse la roue rebondir à chaque
+          amortisseur fatigué qui laisse la roue rebondir à chaque
           imperfection de la chaussée.
         </p>
 
@@ -70,8 +70,8 @@ export function ArticleUsurePrematureePneus() {
           elle mesure la profondeur résiduelle dans chaque sillon avec une
           précision de trois dixièmes de millimètre, alors que votre œil
           estime vaguement en regardant les témoins. Deuxième chose, elle
-          compare la profondeur interne et externe — si vous avez 3.2 mm à
-          droite et 1.4 mm à gauche, l&apos;écart est énorme et invisible au
+          compare la profondeur interne et externe — si vous avez 3,2 mm à
+          droite et 1,4 mm à gauche, l&apos;écart est énorme et invisible au
           premier regard. Troisième chose, elle détecte les débuts de cupping
           bien avant que vous n&apos;entendiez le bourdonnement en cabine.
         </p>
@@ -83,7 +83,7 @@ export function ArticleUsurePrematureePneus() {
           la géométrie parce que la voiture roulait droit. Quatre mois plus
           tard, le pneu avant gauche est lisse sur l&apos;intérieur et
           presque neuf sur l&apos;extérieur. La photo de Vision IA détecte un
-          écart de 2.4 mm entre les deux bords, estime le carrossage à moins
+          écart de 2,4 mm entre les deux bords, estime le carrossage à moins
           de deux degrés et alerte immédiatement. Coût : 80 euros de
           géométrie et un pneu avant à 120 euros. Si le conducteur avait
           attendu six mois de plus, c&apos;étaient deux pneus et
@@ -100,7 +100,7 @@ export function ArticleUsurePrematureePneus() {
           l&apos;amortisseur. Changer le pneu sans toucher à la suspension,
           c&apos;est garantir que le nouveau pneu reproduira le même motif
           en six mois. La Vision IA fait le lien automatiquement et vous
-          redirigé vers la bonne intervention. Vous pouvez aussi croiser avec
+          redirige vers la bonne intervention. Vous pouvez aussi croiser avec
           une écoute de{" "}
           
           bruit de suspension
@@ -114,7 +114,7 @@ export function ArticleUsurePrematureePneus() {
           <Link href="/blog/preparer-controle-technique">
             contrôle technique
           </Link>
-          . Si vous passez le CT avec des pneus à 1.8 mm, vous avez une contre
+          . Si vous passez le CT avec des pneus à 1,8 mm, vous avez une contre
           visite quasi garantie dès qu&apos;une inégalité droite-gauche
           dépassé quelques dixièmes. Avec la Vision IA, vous pouvez anticiper
           deux mois à l&apos;avance, commander le train de pneus quand vous

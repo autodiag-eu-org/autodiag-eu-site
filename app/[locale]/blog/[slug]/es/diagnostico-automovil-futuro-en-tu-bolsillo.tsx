@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESDiagnosticoFuturoBolsillo() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Puede un móvil sustituir realmente una herramienta de diagnóstico profesional?",
+      q: "¿Puede un móvil sustituir realmente una herramienta de diagnóstico profesional?",
       a: "Para la gran mayoría de averías cotidianas, sí. Un móvil moderno tiene un micrófono de calidad, un sensor foto potente, un acelerómetro y GPS. Con los algoritmos adecuados en el servidor, se convierte en una herramienta que rivaliza con los escáneres profesionales en las averías más frecuentes. Para reprogramaciones y codificaciones de centralitas sigue haciendo falta un útil de taller.",
     },
     {
-      q: "&iquest;Qué sensores del móvil se usan en realidad?",
+      q: "¿Qué sensores del móvil se usan en realidad?",
       a: "El micrófono para el Escaneo Sonoro motor e habitáculo, la cámara para la Visión IA y el OCR matrícula/VIN, el acelerómetro para el Drive Test y el análisis de suspensiones, el GPS para el Virtual Dyno y el análisis de embrague, el giroscopio para el comportamiento dinámico. Seis sensores presentes en cualquier smartphone de menos de 5 años.",
     },
     {
-      q: "&iquest;El tratamiento ocurre en el móvil o en el servidor?",
+      q: "¿El tratamiento ocurre en el móvil o en el servidor?",
       a: "Híbrido. Preprocesamiento audio, captura y OCR corren en el móvil. La clasificación SVM y el análisis Claude corren en un servidor FastAPI en Europa central. Eso mantiene el móvil ligero y asegura una calidad de modelo homogénea para todos los usuarios.",
     },
     {
-      q: "&iquest;Funciona sin conexión?",
+      q: "¿Funciona sin conexión?",
       a: "Parcialmente. El checkup visual local y la lectura básica OBD2 funcionan sin red. El Escaneo Sonoro completo y el análisis Claude necesitan conexión para enviar datos al backend. Una versión offline total está planeada como mejora.",
     },
     {
-      q: "&iquest;Cuál es la diferencia con una dashcam o un OBD2 sobre el salpicadero?",
+      q: "¿Cuál es la diferencia con una dashcam o un OBD2 sobre el salpicadero?",
       a: "Esas herramientas capturan datos pero no los entienden. Una dashcam graba una imagen, no le dice si la correa visible está gastada. Un OBD2 sobre el salpicadero muestra cifras pero no le dice si son anormales para su vehículo. La inteligencia viene del par sensor + IA, no del sensor solo.",
     },
   ];

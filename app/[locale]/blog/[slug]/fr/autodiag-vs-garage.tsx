@@ -42,7 +42,7 @@ export function ArticleAutodiagVsGarage() {
       <h3>Allemagne</h3>
       <ul>
         <li>Fehlerspeicher auslesen (lecture codes) : 25 à 50 euros</li>
-        <li>Diagnose complet : 80 à 180 euros</li>
+        <li>Diagnostic complet : 80 à 180 euros</li>
         <li>Diagnose en concession (Vertragswerkstatt) : 120 à 250 euros</li>
         <li>Les concessions premium (BMW, Mercedes, Audi) : 150 à 300 euros</li>
       </ul>
@@ -97,7 +97,7 @@ export function ArticleAutodiagVsGarage() {
         première année : 25 euros.
       </p>
 
-      <h3>La version Premium — 49 CHF par an</h3>
+      <h3>La version Premium — 49 euros par an</h3>
       <p>
         Pour les passionnés ou ceux qui veulent tout, le Premium débloque :
       </p>
@@ -113,7 +113,7 @@ export function ArticleAutodiagVsGarage() {
         <li>Historique illimité</li>
       </ul>
       <p>
-        Coût : 49 CHF/an (environ 50 euros), soit 4,08 CHF par mois. Avec
+        Coût : 49 euros par an (49 CHF en Suisse), soit 4,08 euros par mois. Avec
         7 jours d&apos;essai gratuit, sans carte bancaire.
       </p>
 
@@ -135,7 +135,7 @@ export function ArticleAutodiagVsGarage() {
         L&apos;app lui explique que P0420 peut aussi être causé par une sonde
         lambda défaillante (coût : 80 à 150 euros) et lui conseille de
         vérifier les données de la sonde en temps réel. Elle regarde les
-        données live, constate que la sonde arrière ne réagit presque plus,
+        données en direct, constate que la sonde arrière ne réagit presque plus,
         et fait remplacer uniquement la sonde pour 120 euros.
       </p>
       <p>
@@ -159,7 +159,7 @@ export function ArticleAutodiagVsGarage() {
       </p>
       <p>
         <strong>Économie : 150 CHF</strong> de pré-diagnostic garage + stress
-        évité. En comptant le Premium à 49 CHF/an, il est déjà gagnant dès
+        évité. En comptant le Premium à 49 CHF par an, il est déjà gagnant dès
         la première utilisation.
       </p>
 
@@ -199,8 +199,8 @@ export function ArticleAutodiagVsGarage() {
       <h3>Avec AutoDiag EU</h3>
       <ul>
         <li>Dongle ELM327 : 25 euros (achat unique, amorti sur 5+ ans = 5 euros/an)</li>
-        <li>Premium : 49 CHF/an (environ 50 euros)</li>
-        <li>Total annuel : 55 euros (version Premium) ou 5 euros (version gratuite)</li>
+        <li>Premium : 49 euros par an</li>
+        <li>Total annuel : 54 euros (version Premium) ou 5 euros (version gratuite)</li>
       </ul>
 
       <h3>Économie annuelle</h3>
@@ -249,7 +249,7 @@ export function ArticleAutodiagVsGarage() {
       <p>
         L&apos;idée, c&apos;est que vous arriviez au garage en sachant déjà
         ce qui ne va pas. Vous gagnez du temps, le mécanicien aussi, et la
-        facture s&apos;en ressent. Un client informe est un client qui paie
+        facture s&apos;en ressent. Un client informé est un client qui paie
         le juste prix.
       </p>
 
@@ -271,12 +271,12 @@ export function ArticleAutodiagVsGarage() {
         </li>
         <li>
           <strong>OBDeleven</strong> : très bien pour le groupe VAG
-          (Volkswagen, Audi, Skoda, Seat), mais limite pour les autres
+          (Volkswagen, Audi, Skoda, Seat), mais limité pour les autres
           marques. Le dongle coûte 59,95 euros.
         </li>
       </ul>
       <p>
-        AutoDiag EU : 49 CHF/an Premium (ou gratuit), dongle standard à 25
+        AutoDiag EU : 49 euros par an en Premium (ou gratuit), dongle standard à 25
         euros, scan audio IA unique sur le marché, pré-CT 5 pays, IA
         mécanicien personnalisée, 677 véhicules européens supportés. Le
         meilleur rapport qualité/prix, et des fonctionnalités qu&apos;aucun
@@ -287,7 +287,7 @@ export function ArticleAutodiagVsGarage() {
       <p>
         Le plus gros risque financier, ce n&apos;est pas le coût du
         diagnostic. C&apos;est le coût de l&apos;absence de diagnostic. Un
-        voyant moteur ignore pendant 6 mois, c&apos;est potentiellement :
+        voyant moteur ignoré pendant 6 mois, c&apos;est potentiellement :
       </p>
       <ul>
         <li>Un catalyseur détruit : 800 à 2 500 euros</li>

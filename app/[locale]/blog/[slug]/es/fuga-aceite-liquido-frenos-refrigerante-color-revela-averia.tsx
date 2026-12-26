@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESFugaColorRevela() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Por qué los líquidos del coche tienen colores diferentes?",
+      q: "¿Por qué los líquidos del coche tienen colores diferentes?",
       a: "Cada líquido tiene función específica y química adaptada, lo que da coloraciones naturales o añadidas. El aceite motor se pone marrón por oxidación, el refrigerante se colorea a propósito para ser identificable y detectar fugas, el líquido de frenos es casi transparente para mantenerse químicamente neutro. Son índices valiosos para el diagnóstico.",
     },
     {
-      q: "&iquest;Una fuga rojo cereza siempre es de transmisión automática?",
+      q: "¿Una fuga rojo cereza siempre es de transmisión automática?",
       a: "Casi siempre. La transmisión automática usa ATF (Automatic Transmission Fluid) rojo cereza cuando es nuevo. La dirección asistida a veces comparte ese color pero más ámbar. La posición bajo el vehículo decide: caja&nbsp;= centro, dirección&nbsp;= cerca de la cremallera.",
     },
     {
-      q: "Mi refrigerante se vuelve marrón, &iquest;es grave?",
+      q: "Mi refrigerante se vuelve marrón, ¿es grave?",
       a: "Sí. Un refrigerante que tira a marrón está contaminado por depósitos de óxido interno (radiador, bloque motor) o mezclado con aceite si una junta de culata empieza a ceder. En todo caso es una alerta: purgar rápido e inspección profunda.",
     },
     {
-      q: "&iquest;El líquido de frenos transparente puede estar igualmente mal?",
+      q: "¿El líquido de frenos transparente puede estar igualmente mal?",
       a: "Sí, totalmente. El líquido de frenos nuevo es transparente a amarillo paja, pero absorbe humedad con el tiempo y se oscurece progresivamente. Un líquido marrón oscuro ha perdido sus propiedades y debe cambiarse, aunque no haya fuga visible.",
     },
     {
-      q: "&iquest;El limpiaparabrisas azul puede confundirse con otro líquido?",
+      q: "¿El limpiaparabrisas azul puede confundirse con otro líquido?",
       a: "Raramente. El azul franco del limpiaparabrisas es muy distintivo. Algunos anticongelantes son también azules pero más oscuros y densos. En caso de duda, la posición de la mancha decide: una fuga de limpiaparabrisas está cerca del depósito delantero o bajo el maletero (modelos con surtidores traseros).",
     },
   ];
@@ -65,7 +65,7 @@ export function ArticleESFugaColorRevela() {
         <h2>El refrigerante: el camaleón coloreado</h2>
         <p>
           Las formulaciones varían según constructor y edad. Los viejos
-          IAT son verdes flúor, aún usados en viejos Peugeot o Citroen.
+          IAT son verdes flúor, aún usados en viejos Peugeot o Citroën.
           Los OAT son naranja o rosa: G12+ rosa de Volkswagen, Dex-Cool
           naranja de General Motors. Los HOAT mezclan ambos: amarillo o
           turquesa. Cada color señala una química diferente, y mezclar

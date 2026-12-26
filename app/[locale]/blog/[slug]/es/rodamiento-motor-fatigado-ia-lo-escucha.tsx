@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESRodamientoMotorFatigado() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como diferenciar un ruido de rodamiento motor de un rodamiento de rueda?",
+      q: "¿Cómo diferenciar un ruido de rodamiento motor de un rodamiento de rueda?",
       a: "El rodamiento de rueda varía con la velocidad del vehículo y cambia en curvas. El rodamiento motor varía con el régimen, no con la velocidad, y se mantiene idéntico sea cual sea la dirección. Test simple: en punto muerto, si el ruido persiste al subir régimen, es motor. Si desaparece, probablemente es rueda.",
     },
     {
-      q: "&iquest;Qué rodamientos internos del motor pueden desgastarse?",
+      q: "¿Qué rodamientos internos del motor pueden desgastarse?",
       a: "Los cojinetes de biela y cigueenal (los más graves), los apoyos de árbol de levas, los rodamientos de bomba de agua, bomba de aceite y en ciertos casos los del turbo. Cada uno tiene firma sonora distinta, localizada en una frecuencia específica ligada a su posición geométrica en el motor.",
     },
     {
-      q: "&iquest;El nivel de aceite bajo puede hacer ruido de rodamiento sin desgaste real?",
+      q: "¿El nivel de aceite bajo puede hacer ruido de rodamiento sin desgaste real?",
       a: "Sí. Un nivel de aceite insuficiente priva a los cojinetes de su película lubricante y produce ruidos metálicos similares a un principio de desgaste. Primero a comprobar antes de cualquier diagnóstico: el nivel. Si desaparece tras rellenar, has evitado una catástrofe. Si no, el desgaste es real.",
     },
     {
-      q: "&iquest;A qué kilometraje empiezan a fatigarse los cojinetes?",
+      q: "¿A qué kilometraje empiezan a fatigarse los cojinetes?",
       a: "En un motor correctamente mantenido con cambios de aceite regulares, los cojinetes aguantan 250&nbsp;000 a 400&nbsp;000&nbsp;km sin problema. Con cambios descuidados puede caer a 120&nbsp;000&nbsp;km. Algunos motores tienen defectos de diseño conocidos que reducen aún más la vida útil. Consulta los retornos sobre tu motorización.",
     },
     {
-      q: "&iquest;Por qué el escaneo detecta un rodamiento antes de que yo lo oiga?",
+      q: "¿Por qué el escaneo detecta un rodamiento antes de que yo lo oiga?",
       a: "Porque el desgaste produce primero un pico espectral estrecho, débil en amplitud, en una banda que tu oído procesa mal (50-300&nbsp;Hz o 8-14&nbsp;kHz según tipo de rodamiento). El clasificador, entrenado sobre 3963 grabaciones, localiza ese pico antes de que sea lo bastante fuerte para ser percibido conscientemente por un humano.",
     },
   ];

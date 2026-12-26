@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleES11AveriasSonoras() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Por qué 11 clases y no más?",
+      q: "¿Por qué 11 clases y no más?",
       a: "Porque es el número de clases para las que tenemos suficientes datos etiquetados (mínimo 250 grabaciones por clase) para entrenar un modelo SVM fiable. Por debajo de ese umbral, el riesgo de falsos positivos es muy alto. Añadimos una clase cada vez que el dataset alcanza el mínimo.",
     },
     {
-      q: "&iquest;El escaneo puede confundir dos averías?",
+      q: "¿El escaneo puede confundir dos averías?",
       a: "Sí, es el límite natural de cualquier clasificador. Un ruido de rodamiento de baja frecuencia puede confundirse con juego de biela en un 8&nbsp;% de los casos. Por eso el sistema muestra siempre una confianza: por debajo del 60&nbsp;%, el resultado se marca &laquo;a vigilar&raquo; y se recomienda un segundo escaneo.",
     },
     {
-      q: "&iquest;Cuál es la avería más fácil de detectar?",
+      q: "¿Cuál es la avería más fácil de detectar?",
       a: "Las fugas de aire de admisión (air leak) tienen la mejor precisión, en torno al 96&nbsp;%. El silbido agudo y continuo es muy distinto de los otros sonidos del motor. Al contrario, los fallos de encendido (misfire) son más difíciles con 87&nbsp;% porque a veces se confunden con un ralenti irregular normal en motor diésel.",
     },
     {
-      q: "&iquest;Cuanto cuesta ignorar un ruido sospechoso?",
+      q: "¿Cuánto cuesta ignorar un ruido sospechoso?",
       a: "Depende de la avería. Una correa de distribución que se rompe en motor de interferencia cuesta entre 2000 y 8000&nbsp;EUR de reparación. Un rodamiento de cigueenal que cede destruye el motor completo, a menudo más de 4000&nbsp;EUR. Un silbido turbo ignorado puede costar 1500&nbsp;EUR de sustitución.",
     },
     {
-      q: "&iquest;Motor frío o caliente para el escaneo?",
+      q: "¿Motor frío o caliente para el escaneo?",
       a: "Ambos son útiles pero responden a preguntas distintas. En frío detectas juegos mecánicos y ruidos de arranque. En caliente a temperatura normal detectas fugas de aceite, desgastes de rodamiento calientes y estado del turbo. Ideal: hacer los dos y comparar.",
     },
   ];
@@ -70,7 +70,7 @@ export function ArticleES11AveriasSonoras() {
 
         <h2>3. Fuga de aire de admisión (air leak)</h2>
         <p>
-          Un silbido agudo, continuo, a menudo más fuerte al ralenti que
+          Un silbido agudo, continuo, a menudo más fuerte al ralentí que
           a alto régimen. Un manguito de admisión fisurado, una junta
           de colector fatigada, una toma de aire en el cuerpo de
           mariposa. A menudo correlado con un código{" "}

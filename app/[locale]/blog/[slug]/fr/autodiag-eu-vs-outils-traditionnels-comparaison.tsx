@@ -119,7 +119,7 @@ export function ArticleAutoDiagVsTraditionnels() {
           adaptation : Bosch KTS et Launch X431. Prix : Torque Pro 4 euros,
           Car Scanner gratuit avec achats, EOBD Facile 50 euros, Bosch KTS
           3000 à 6000, Launch X431 2500, AutoDiag EU gratuit avec Premium
-          optionnel à 49 CHF par an.
+          optionnel à 49 euros par an.
         </p>
 
         <h2>Quel outil pour quel profil</h2>

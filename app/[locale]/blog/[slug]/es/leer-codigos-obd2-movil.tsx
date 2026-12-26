@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESLeerCodigosOBD2Movil() {
   const faq: FaqItem[] = [
     {
-      q: "Qué adaptador ELM327 es recomendable en España?",
+      q: "¿Qué adaptador ELM327 es recomendable en España?",
       a: "Un adaptador Bluetooth Vgate (iCar 2 o iCar Pro) cuesta de 20 a 40 EUR y funciona bien con Android. Los adaptadores chinos de 10 EUR suelen ser clones imprecisos. Para iPhone necesitas un adaptador BLE (Bluetooth Low Energy), no Bluetooth clásico.",
     },
     {
-      q: "Es legal leer los códigos OBD2 uno mismo?",
+      q: "¿Es legal leer los códigos OBD2 uno mismo?",
       a: "Sí, totalmente. El puerto OBD2 es un estándar legal obligatorio para diagnóstico. Puedes leer todas las veces que quieras. Al borrar códigos antes de la ITV hay que tener cuidado: los monitores de preparación se reinician y el inspector puede detectarlo.",
     },
     {
-      q: "Desde que año tiene mi coche puerto OBD2?",
+      q: "¿Desde qué año tiene mi coche puerto OBD2?",
       a: "En Europa, los coches de gasolina desde 2001 y los diésel desde 2004 llevan OBD2 obligatorio. Los anteriores solo tienen conectores propios de marca que no funcionan con ELM327.",
     },
     {
-      q: "Donde está el puerto OBD2?",
+      q: "¿Dónde está el puerto OBD2?",
       a: "En el 90 por ciento de los casos, debajo del volante a la izquierda de la columna de dirección. En algunos modelos tras una tapa, en la consola central o en la guantera. El manual del coche indica la ubicación exacta.",
     },
     {
-      q: "Puedo ver datos en tiempo real también?",
-      a: "Sí. AutoDiag EU muestra datos en vivo: rpm, temperatura del refrigerante, sonda lambda, caudalímetro y trim de combustible. Así puedes detectar problemas antes de que se guarde un código de avería.",
+      q: "¿Puedo ver datos en tiempo real también?",
+      a: "Sí. AutoDiag EU muestra datos en vivo: rpm, temperatura del refrigerante, sonda lambda, caudalímetro y corrección de combustible. Así puedes detectar problemas antes de que se guarde un código de avería.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleESLeerCodigosOBD2Movil() {
       <FaqJsonLd items={faq} />
       <ArticleLayout
         locale="es"
-        title="Como leer códigos OBD2 con tu móvil"
+        title="Cómo leer códigos OBD2 con tu móvil"
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={9}
@@ -46,12 +46,12 @@ export function ArticleESLeerCodigosOBD2Movil() {
           está la guía paso a paso.
         </p>
 
-        <h2>Que es el OBD2?</h2>
+        <h2>¿Qué es el OBD2?</h2>
         <p>
           OBD2 significa &laquo;On-Board Diagnostics 2&raquo;. Desde 2001
           (gasolina) y 2004 (diésel), todos los coches nuevos matriculados
           en la UE llevan un puerto estándar de 16 pines. A través de él,
-          talleres (y tú!) pueden leer códigos de avería, datos en tiempo
+          talleres (¡y tú!) pueden leer códigos de avería, datos en tiempo
           real y valores de emisiones. Los códigos son internacionales: un
           P0420 en un SEAT significa lo mismo que en un Ford o un Renault.
         </p>
@@ -131,7 +131,7 @@ export function ArticleESLeerCodigosOBD2Movil() {
         <h2>Paso 7: Borrar códigos &mdash; con cuidado</h2>
         <p>
           Borrar es posible pero recuerda: la causa no desaparece. El
-          código volverá en 50 a 200 km. Sobre todo NO borres justo antes
+          código volverá en 50 a 200 km. ¡Sobre todo NO borres justo antes
           de la ITV! Los monitores se reinician y el inspector lo detecta
           al instante. Primero arregla la causa, luego borra, luego conduce
           200 km.

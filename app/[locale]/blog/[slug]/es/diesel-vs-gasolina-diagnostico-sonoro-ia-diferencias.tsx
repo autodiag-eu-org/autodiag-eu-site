@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESDieselVsGasolinaSon() {
   const faq: FaqItem[] = [
     {
-      q: "Mi diésel suena mucho al ralenti, &iquest;es normal?",
+      q: "Mi diésel suena mucho al ralentí, ¿es normal?",
       a: "Sí, hasta cierto punto. Los diésel producen naturalmente un claqueo característico debido a la combustión por compresión, sobre todo en frío. Ese ruido es más marcado en inyección directa common rail moderna. Se vuelve anormal cuando aumenta, cuando toma tono metálico más agudo o cuando persiste incluso tras chauffe completa.",
     },
     {
-      q: "&iquest;La IA diferencia entre ruido normal de diésel y una avería?",
+      q: "¿La IA diferencia entre ruido normal de diésel y una avería?",
       a: "Sí, precisamente por eso incluimos varios cientos de grabaciones diésel en el dataset. El modelo aprende que ese claqueo base es la norma para un diésel sano y no lo clasifica como knock. Solo reacciona a las desviaciones sobre esa norma.",
     },
     {
-      q: "&iquest;Un motor gasolina muy silencioso puede esconder una avería?",
+      q: "¿Un motor gasolina muy silencioso puede esconder una avería?",
       a: "Sí, absolutamente. Los motores gasolina modernos son tan silenciosos que los principios de averías mecánicas pasan por debajo del umbral de percepción humana. Un rodamiento que empieza a marcar puede ser inaudible durante meses. El Escaneo Sonoro es particularmente útil en motores gasolina por esa razón: compensa el silencio relativo de la mecánica con un análisis fino de armónicos sutiles.",
     },
     {
-      q: "&iquest;Las frecuencias detectadas son diferentes según el carburante?",
+      q: "¿Las frecuencias detectadas son diferentes según el carburante?",
       a: "Sí. El diésel concentra su energía en bajas frecuencias (50-400&nbsp;Hz) por el alto ratio de compresión y el ruido de combustión. La gasolina se extiende hacia medias y altas (200&nbsp;Hz - 3&nbsp;kHz). El SVM aprende estas firmas distintas y las clasifica correctamente en ambos casos gracias a los 40 coeficientes MFCC que separan eficazmente los dos perfiles.",
     },
     {
-      q: "&iquest;Y los híbridos o GLP bicombustible?",
+      q: "¿Y los híbridos o GLP bicombustible?",
       a: "Los híbridos son caso particular: escanea siempre el motor térmico en marcha, no en modo eléctrico. La bicombustion GLP puede modificar ligeramente la firma por combustión más limpia y lenta, pero el modelo se mantiene fiable en la mayoría de casos. Recogemos activamente datos adicionales para esas motorizaciones.",
     },
   ];

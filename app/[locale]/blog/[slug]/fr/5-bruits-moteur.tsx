@@ -117,7 +117,7 @@ export function Article5BruitsMoteur() {
           climatisation (charge supplémentaire).
         </li>
         <li>
-          <strong>Galet tendeur fatigue</strong> : le galet qui maintient la
+          <strong>Galet tendeur fatigué</strong> : le galet qui maintient la
           tension de la courroie à un roulement qui s&apos;use aussi. Le bruit
           est alors plus un sifflement continu qu&apos;un crissement
           intermittent.
@@ -177,7 +177,7 @@ export function Article5BruitsMoteur() {
         Un claquement de bielle, c&apos;est un moteur en sursis. Si vous
         continuez à rouler, la bielle peut percer le bloc moteur. Coût :
         moteur d&apos;échange 2 000 à 5 000 euros. Un injecteur diesel : 200
-        à 500 euros. Un pré-allumage non traite peut endommager les pistons.
+        à 500 euros. Un pré-allumage non traité peut endommager les pistons.
       </p>
 
       <h2>5. Le grincement — &laquo; crrrr &raquo;</h2>

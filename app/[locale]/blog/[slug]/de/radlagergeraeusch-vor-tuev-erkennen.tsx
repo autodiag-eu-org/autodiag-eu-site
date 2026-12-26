@@ -10,7 +10,7 @@ export function ArticleDERadlagergeraeusch() {
     },
     {
       q: "Ist das Radlager ein TÜV-Ausschlusskriterium?",
-      a: "Ja, seit 2019 in Frankreich und ebenso beim TÜV in Deutschland. Übermässiges Lagerspiel oder ein anormales Geräusch auf dem Rollenprüfstand führt zur Nachprüfung. Gleiches gilt für MOT in Grossbritannien.",
+      a: "Ja, seit 2019 in Frankreich und ebenso beim TÜV in Deutschland. Übermässiges Lagerspiel oder ein anormales Geräusch auf dem Rollenprüfstand führt zur Nachprüfung. Gleiches gilt für MOT in Großbritannien.",
     },
     {
       q: "Was kostet ein Radlagerwechsel?",
@@ -35,7 +35,7 @@ export function ArticleDERadlagergeraeusch() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
-        category="Praevention"
+        category="Prävention"
       >
         <p>
           Das Radlager ist eines der heimtückischsten Bauteile am Auto. Es
@@ -43,7 +43,7 @@ export function ArticleDERadlagergeraeusch() {
           110.000&nbsp;km erste hörbare Signale und läuft bis
           150.000&nbsp;km weiter, bevor es wirklich gefährlich wird. Das
           Problem: Während dieser ganzen Zeit gewöhnt sich der Fahrer an
-          den Klang. Ein Jahr später ist er das &laquo;normale Geräusch&raquo;
+          den Klang. Ein Jahr später ist er das „normale Geräusch“
           seines Autos. Der Klang-Scan dagegen vergisst das Referenzgeräusch
           nie.
         </p>
@@ -51,7 +51,7 @@ export function ArticleDERadlagergeraeusch() {
         <h2>Physik des ermüdeten Radlagers</h2>
         <p>
           Ein intaktes Kugel- oder Rollenlager läuft nahezu geräuschlos. Das
-          sogenannte &laquo;Brummen&raquo; entsteht, wenn die Kontaktflächen
+          sogenannte „Brummen“ entsteht, wenn die Kontaktflächen
           zu markieren beginnen: Das Fett zersetzt sich, die inneren Laufbahnen
           zeigen Mikro-Absplitterungen, und jede Umdrehung erzeugt einen
           akustischen Schlag, der durch die Geschwindigkeit moduliert wird.
@@ -72,7 +72,7 @@ export function ArticleDERadlagergeraeusch() {
           Entwicklung über die dreißig Sekunden der Aufnahme.
         </p>
 
-        <h2>TUeV-Relevanz</h2>
+        <h2>TÜV-Relevanz</h2>
         <p>
           Seit der Neuregelung der Hauptuntersuchung sind die Prüfpunkte für
           Fahrwerk und Antrieb strenger. Ein mit der Messuhr festgestelltes
@@ -116,10 +116,10 @@ export function ArticleDERadlagergeraeusch() {
           vergleicht jeden Scan objektiv mit dem vorherigen. Ist die
           Radlager-Konfidenz innerhalb von zwei Monaten von 20&nbsp;% auf
           55&nbsp;% gestiegen, muss gehandelt werden &mdash; auch wenn Ihr
-          Ohr sagt &laquo;alles in Ordnung&raquo;.
+          Ohr sagt „alles in Ordnung“.
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Lesen Sie auch{" "}
           <Link href="/de/blog/controle-preventif-son-eviter-facture-cascade">

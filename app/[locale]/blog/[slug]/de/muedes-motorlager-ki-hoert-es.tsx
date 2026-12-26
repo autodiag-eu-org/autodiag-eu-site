@@ -83,8 +83,8 @@ export function ArticleDEMotorlagerMuede() {
           Riemen zu und verlieren so Wochen oder Monate. Die KI macht
           diesen Fehler nicht: Sie vergleicht die Signatur mit ihren
           11&nbsp;Klassen und gibt die am besten passende aus, mit
-          einem Konfidenzwert pro Klasse. Wenn Sie &laquo;bearing
-          noise&raquo; bei 65&nbsp;% und &laquo;belt noise&raquo; bei
+          einem Konfidenzwert pro Klasse. Wenn Sie „bearing
+          noise“ bei 65&nbsp;% und „belt noise“ bei
           20&nbsp;% sehen, ist die Interpretation klar: primär Lager,
           sekundär Riemen oder partielle Ähnlichkeit.
         </p>

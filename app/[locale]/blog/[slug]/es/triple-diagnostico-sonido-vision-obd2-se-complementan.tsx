@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESTripleDiagnostico() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Por qué combinar tres tecnologías en vez de una?",
+      q: "¿Por qué combinar tres tecnologías en vez de una?",
       a: "Porque ninguna tecnología por sí sola cubre todas las averías. El OBD2 lee los códigos de fallo guardados por la centralita, el escaneo sonoro oye los desgastes mecánicos que la ECU ignora, y la visión IA detecta las anomalías visibles (fugas, óxido, neumáticos). Juntas, las tres capas se cruzan y producen un diagnóstico que supera con frecuencia el 90&nbsp;% de confianza.",
     },
     {
-      q: "&iquest;Cuál es una avería típica que una sola tecnología falla?",
+      q: "¿Cuál es una avería típica que una sola tecnología falla?",
       a: "Un rodamiento de cigueenal que empieza a fatigarse: el OBD2 no ve nada porque no se dispara ningún código, la visión IA no accede al interior del cárter, pero el escaneo sonoro detecta la firma acústica del 5&nbsp;% de desgaste anormal. A la inversa, una fuga de líquido de frenos en el cilindro principal no se oye pero se ve al instante.",
     },
     {
-      q: "&iquest;Necesito obligatoriamente un adaptador OBD2?",
+      q: "¿Necesito obligatoriamente un adaptador OBD2?",
       a: "No, puedes empezar solo con el escaneo sonoro y la visión IA. El adaptador ELM327 añade una tercera capa que mejora la confianza cuando hay un código, pero la app funciona perfectamente sin.",
     },
     {
-      q: "&iquest;Como fusiona la app las tres fuentes?",
+      q: "¿Cómo fusiona la app las tres fuentes?",
       a: "La capa 5 del pipeline, llamada fusión de sensores, aplica reglas expertas: si un código P0300 llega al mismo tiempo que una firma sonora de fallo de encendido con más del 75&nbsp;% de confianza, el veredicto pasa de vigilar a certero.",
     },
     {
-      q: "&iquest;Funciona el triple diagnóstico en todas las marcas?",
+      q: "¿Funciona el triple diagnóstico en todas las marcas?",
       a: "Si para la parte sonora y visión, que solo dependen del teléfono. Para el OBD2, la compatibilidad depende del protocolo: más de 677 vehículos europeos soportados, con capas de fallback para protocolos antiguos.",
     },
   ];

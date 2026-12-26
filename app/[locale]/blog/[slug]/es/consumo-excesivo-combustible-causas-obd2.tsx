@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESConsumoExcesivoCombustible() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;A partir de qué diferencia es anormal un consumo?",
+      q: "¿A partir de qué diferencia es anormal un consumo?",
       a: "Más del 15&nbsp;% de desviación respecto al consumo anunciado (WLTP o fabricante), o más del 20&nbsp;% respecto a su media habitual, es una señal. Si su coche consume normalmente 6&nbsp;L/100&nbsp;km y pasa a 7,5&nbsp;L sin cambios de uso, algo ha derivado. Las variaciones estacionales explican 5 a 10&nbsp;%, más allá hay que buscar.",
     },
     {
-      q: "&iquest;Cuál es la causa más frecuente de sobreconsumo?",
+      q: "¿Cuál es la causa más frecuente de sobreconsumo?",
       a: "El sensor MAF (caudalímetro de aire) sucio. Envía un valor sesgado a la centralita que compensa enriqueciendo la mezcla. Limpieza con spray específico: 15&nbsp;EUR y 10 minutos. Si no basta, cambio: 80 a 250&nbsp;EUR. Tras el MAF están las sondas lambda fatigadas y las presiones de combustible fuera de rango.",
     },
     {
-      q: "&iquest;El estilo de conducción cuenta de verdad?",
+      q: "¿El estilo de conducción cuenta de verdad?",
       a: "Enormemente. Un pie pesado puede doblar el consumo en ciudad. Aceleraciones francas, frenadas bruscas y altas velocidades en autovía son los tres factores principales. A 130&nbsp;km/h se consume típicamente 30&nbsp;% más que a 110. Un conductor atento ahorra fácilmente 1 a 2 litros a los 100&nbsp;km sin cambiar nada.",
     },
     {
-      q: "&iquest;Como diagnosticar vía OBD2?",
+      q: "¿Cómo diagnosticar vía OBD2?",
       a: "Los valores clave: short term fuel trim (STFT) y long term fuel trim (LTFT). Normal entre -5&nbsp;% y +5&nbsp;%. Más allá de +10&nbsp;% duraderamente, la centralita enriquece para compensar una toma de aire o un sensor que lee bajo. Más allá de +20&nbsp;% es crítico. Mire también el valor MAF en g/s a distintos regímenes y compare con los valores esperados.",
     },
     {
-      q: "&iquest;Puede un cambio de aceite reducir el consumo?",
+      q: "¿Puede un cambio de aceite reducir el consumo?",
       a: "Moderadamente, 1 a 3&nbsp;%. Un aceite demasiado viejo aumenta las fricciones internas. Si ha superado el intervalo en mucho, hágalo, ganará algunas décimas. No cuente con ello para compensar una deriva grande &mdash; si el consumo ha dado un salto, busque en otro lado.",
     },
   ];

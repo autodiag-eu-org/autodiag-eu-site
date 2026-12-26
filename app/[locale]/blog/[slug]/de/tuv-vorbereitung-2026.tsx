@@ -35,7 +35,7 @@ export function ArticleDETUVVorbereitung2026() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={10}
-        category="TUeV-Ratgeber"
+        category="TÜV-Ratgeber"
       >
         <p>
           Alle zwei Jahre steht der TÜV an, und jedes Jahr fallen in
@@ -68,17 +68,17 @@ export function ArticleDETUVVorbereitung2026() {
           <Link href="/de/codes/p0171">P0171</Link> und{" "}
           <Link href="/de/codes/p0128">P0128</Link>. Ist ein Code gelöscht,
           müssen die Readiness-Monitore durch eine längere Fahrstrecke wieder
-          auf &laquo;ready&raquo; gesetzt werden.
+          auf „ready“ gesetzt werden.
         </p>
 
         <h2>Schritt 2: Dieselpartikelfilter und Abgaswerte</h2>
         <p>
-          Diesel-PKW haben es 2026 besonders schwer. Die Truebungsmessung
+          Diesel-PKW haben es 2026 besonders schwer. Die Trübungsmessung
           (Opazität) ist strenger geworden. Ein verstopfter DPF führt fast
           immer zum Durchfallen. Vor dem Termin: mindestens 30 Minuten
           Autobahnfahrt bei 2500 bis 3000 Umdrehungen, um eine
           Regeneration auszulösen. Mit AutoDiag EU können Sie den
-          DPF-Russbeladungswert live auslesen. Liegt er über 70 Prozent,
+          DPF-Rußbeladungswert live auslesen. Liegt er über 70 Prozent,
           müssen Sie zwingend handeln. Benziner: Katalysator mindestens 20
           Minuten warmfahren vor dem Termin.
         </p>
@@ -87,8 +87,7 @@ export function ArticleDETUVVorbereitung2026() {
         <p>
           Nach der Beleuchtung sind Bremsen, Achsen und Reifen die Top-Gründe
           für Beanstandungen. Der Rollenprüfstand fordert 58 Prozent
-          Bremswirkung an der Betriebsbremse und 16 Prozent an der Feststell-
-          bremse. Prüfen Sie: Bremsbeläge (Verschleissanzeiger), Scheiben
+          Bremswirkung an der Betriebsbremse und 16 Prozent an der Feststellbremse. Prüfen Sie: Bremsbeläge (Verschleißanzeiger), Scheiben
           auf Rillen, Bremsflüssigkeit (DOT4 alle 2 Jahre wechseln). Beim
           Fahrwerk achten Sie auf ausgeschlagene Spurstangenköpfe, defekte
           Koppelstangen und ölfeuchte Stoßdämpfer. Kosten in Deutschland
@@ -129,8 +128,7 @@ export function ArticleDETUVVorbereitung2026() {
             <strong>3 Wochen vorher:</strong> Reparaturen in der Werkstatt.
           </li>
           <li>
-            <strong>2 Wochen vorher:</strong> Beleuchtung, Wischer, Reifen-
-            profil.
+            <strong>2 Wochen vorher:</strong> Beleuchtung, Wischer, Reifenprofil.
           </li>
           <li>
             <strong>1 Woche vorher:</strong> Flüssigkeiten (Brems, Kühl,

@@ -35,7 +35,7 @@ export function ArticleDEKorrosionKIVision() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Praevention"
+        category="Prävention"
       >
         <p>
           Rost ist der stille Killer europäischer Fahrzeuge. In
@@ -120,7 +120,7 @@ export function ArticleDEKorrosionKIVision() {
         <p>
           Bei einem{" "}
           <Link href="/de/blog/diesel-tuev-vorbereitung-2026-leitfaden">
-            TUeV 2026
+            TÜV 2026
           </Link>{" "}
           hat der Prüfer eine präzise Liste. Major-Defekte durch
           Korrosion: durchgehender Rost an einer strukturellen Zone,

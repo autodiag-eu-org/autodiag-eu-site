@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESDiagnosticoPreventivo() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuanto se puede ahorrar realmente con un diagnóstico preventivo?",
+      q: "¿Cuánto se puede ahorrar realmente con un diagnóstico preventivo?",
       a: "En un uso normal con un coche de más de cinco años, se observan fácilmente entre 800 y 2500&nbsp;EUR de ahorro al año. Procede de averías detectadas antes de romper (rodamientos, distribución, lambda) y de piezas cambiadas en el buen momento. El ahorro no viene de una sola pieza grande sino de la acumulación de pequeñas decisiones a tiempo.",
     },
     {
-      q: "&iquest;Es útil un Escaneo Sonoro mensual?",
+      q: "¿Es útil un Escaneo Sonoro mensual?",
       a: "Sí. La mayoría de los desgastes mecánicos evolucionan durante semanas o meses. Un escaneo mensual muestra la curva y no solo la foto. Una confianza que pasa del 15&nbsp;% al 60&nbsp;% en bearing noise en tres meses es una señal clara imposible de detectar con un solo escaneo.",
     },
     {
-      q: "&iquest;Que averías son más rentables de prevenir?",
+      q: "¿Qué averías son más rentables de prevenir?",
       a: "En orden: rotura motor por distribución olvidada (hasta 5000&nbsp;EUR de ahorro), catalizador destruido por lambda cansada (1500 a 2500&nbsp;EUR), turbo roto por falta de aceite (1500 a 3000&nbsp;EUR), caja de cambios quemada por embrague que pátina demasiado (2000 a 4500&nbsp;EUR), y neumáticos destruidos por defecto de alineación o amortiguador (300 a 800&nbsp;EUR).",
     },
     {
-      q: "&iquest;Como priorizar con varias alertas?",
+      q: "¿Cómo priorizar con varias alertas?",
       a: "Use la puntuación de salud: trate primero lo que más pesa. Un código OBD2 crítico va antes que una anomalía sonora al 55&nbsp;% de confianza. Una fuga visual activa va antes que una corrosión superficial ligera. La puntuación da la jerarquía de un vistazo.",
     },
     {
-      q: "&iquest;Hay que repararlo todo de inmediato?",
+      q: "¿Hay que repararlo todo de inmediato?",
       a: "No. Algunas anomalías pueden vigilarse antes de tratarse, siempre que se vigilen de verdad. La app sigue la evolución y alerta cuando se cruza un umbral. La reparación inmediata solo hace falta en averías críticas o de seguridad.",
     },
   ];

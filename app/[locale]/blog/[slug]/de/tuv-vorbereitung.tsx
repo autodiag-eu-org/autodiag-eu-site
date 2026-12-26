@@ -24,9 +24,9 @@ export function ArticleDETUVVorbereitung() {
       <p>
         Die Hauptuntersuchung (HU) ist in Deutschland gesetzlich
         vorgeschrieben und wird von zugelassenen Prüforganisationen
-        durchgeführt: <strong>TUeV</strong> (Süd, Nord, Rheinland,
-        Hessen, Thüringen), <strong>DEKRA</strong>, <strong>GTUe</strong>
-        und <strong>KUeS</strong>. Die HU umfasst eine umfangreiche
+        durchgeführt: <strong>TÜV</strong> (Süd, Nord, Rheinland,
+        Hessen, Thüringen), <strong>DEKRA</strong>, <strong>GTÜ</strong>
+        und <strong>KÜS</strong>. Die HU umfasst eine umfangreiche
         technische Prüfung des Fahrzeugs. Seit 2010 ist die
         Abgasuntersuchung (AU) in die HU integriert &mdash; Sie erhalten
         also beides in einem Termin.
@@ -42,7 +42,7 @@ export function ArticleDETUVVorbereitung() {
       </p>
       <p>
         Zum Vergleich: In der Schweiz heißt die Prüfung MFK
-        (Motorfahrzeugkontrolle), in Frankreich Controle Technique (CT). Die
+        (Motorfahrzeugkontrolle), in Frankreich Contrôle Technique (CT). Die
         Anforderungen sind ähnlich, aber die Prüfintervalle und Kosten
         variieren leicht.
       </p>
@@ -66,8 +66,7 @@ export function ArticleDETUVVorbereitung() {
         Der Prüfer misst die Bremsleistung auf einem Rollenprüfstand. Die
         Betriebsbremse muss mindestens <strong>58&nbsp;% Bremswirkung</strong>
         {" "}erreichen, die Feststellbremse mindestens{" "}
-        <strong>16&nbsp;%</strong>. Prüfen Sie: Bremsbel&auml;ge (Verschleiß-
-        anzeiger beachten), Bremsscheiben auf Rillen oder Riefen,
+        <strong>16&nbsp;%</strong>. Prüfen Sie: Bremsbel&auml;ge (Verschleißanzeiger beachten), Bremsscheiben auf Rillen oder Riefen,
         Bremsflüssigkeitsstand, Handbremse (muss das Fahrzeug auf einer
         Steigung halten). Kosten: Bremsbeläge 80&ndash;150&nbsp;EUR pro
         Achse, Scheiben und Beläge zusammen 150&ndash;300&nbsp;EUR.
@@ -101,8 +100,7 @@ export function ArticleDETUVVorbereitung() {
       <p>
         Spurstangenköpfe, Traggelenke, Stabilisatorkoppelstangen,
         Stoßdämpfer und Federn werden geprüft. Achten Sie auf: Klapper-
-        oder Poltergeräuschen beim Überfahren von Bodenwellen, ungleich-
-        mäßigen Reifenverschleiß, ölfeuchte Stoßdämpfer. Kosten:
+        oder Poltergeräusche beim Überfahren von Bodenwellen, ungleichmäßigen Reifenverschleiß, ölfeuchte Stoßdämpfer. Kosten:
         Stoßdämpfer 150&ndash;350&nbsp;EUR pro Paar, Koppelstangen
         40&ndash;100&nbsp;EUR pro Seite, Federn 80&ndash;200&nbsp;EUR pro
         Ecke.
@@ -120,7 +118,7 @@ export function ArticleDETUVVorbereitung() {
 
       <h3>Karosserie</h3>
       <p>
-        Rost an tragenden Teilen (Schweller, Längsbräger, Radaufnahmen)
+        Rost an tragenden Teilen (Schweller, Längsträger, Radaufnahmen)
         ist ein häufiger Durchfallgrund, besonders bei älteren Fahrzeugen
         und Autos aus Küstenregionen oder mit viel Salzbelastung. Scharfe
         Kanten an der Karosserie, die Fußgänger verletzen könnten, werden
@@ -160,7 +158,7 @@ export function ArticleDETUVVorbereitung() {
         </li>
         <li>
           <strong>KI-Audio-Scan:</strong> Der Klang-Scan erkennt
-          verdächtige Motorgeräuse (Lagerschaden, Klopfen, Riemen),
+          verdächtige Motorgeräusche (Lagerschaden, Klopfen, Riemen),
           bevor sie zum TÜV-Problem werden.
         </li>
       </ul>

@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESRodamientoRueda() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como identificar el lado del rodamiento averiado?",
+      q: "¿Cómo identificar el lado del rodamiento averiado?",
       a: "Gire ligeramente el volante a la derecha en carretera libre: si el ruido disminuye, es el rodamiento IZQUIERDO (la carga pasa a la derecha, que está sana). Si el ruido aumenta, es el DERECHO. El Escaneo Sonoro aporta la objetividad, pero esta prueba manual ayuda a confirmar.",
     },
     {
-      q: "&iquest;Es el rodamiento motivo de rechazo en la ITV?",
+      q: "¿Es el rodamiento motivo de rechazo en la ITV?",
       a: "Sí, desde 2019 en Francia y también en la ITV española. Un juego excesivo de rodamiento o un ruido anormal audible en el banco de rodillos provoca una segunda visita. Lo mismo ocurre con el TUV alemán y el MOT británico.",
     },
     {
-      q: "&iquest;Cuanto cuesta cambiar un rodamiento?",
+      q: "¿Cuánto cuesta cambiar un rodamiento?",
       a: "Entre 180 y 450 euros por rueda, según el vehículo y el tipo (rodamiento integrado al buje o separado). En algunos modelos alemanés hay que recodificar el ABS, lo que añade de 30 a 60 euros de mano de obra.",
     },
     {
-      q: "&iquest;Puedo seguir conduciendo con un rodamiento que zumba?",
+      q: "¿Puedo seguir conduciendo con un rodamiento que zumba?",
       a: "Unos cientos de kilómetros sin riesgo inmediato si el ruido es leve. Más allá, el anillo del rodamiento se calienta, el juego aumenta y, al final, la rueda puede tomar un ángulo anormal. En ese punto, el accidente es posible.",
     },
     {
-      q: "&iquest;Detecta el escaneo un rodamiento que empieza a fallar?",
+      q: "¿Detecta el escaneo un rodamiento que empieza a fallar?",
       a: "Sí, ese es precisamente su punto fuerte. Un rodamiento incipiente produce un zumbido leve entre 200-400 Hz que el oído humano, sentado en un habitáculo ruidoso, no percibe. El SVM lo aísla entre sus 138 características.",
     },
   ];

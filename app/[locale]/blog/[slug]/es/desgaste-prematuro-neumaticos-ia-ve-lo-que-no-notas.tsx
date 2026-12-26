@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESDesgastePrematuroNeumaticos() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como saber si mis neumáticos se desgastan de forma anormal?",
+      q: "¿Cómo saber si mis neumáticos se desgastan de forma anormal?",
       a: "Mira el perfil de la banda: si el centro está más gastado que los bordes, es sobreinflado. Si los hombros están más gastados que el centro, es subinflado crónico. Si el interior está liso y el exterior intacto, es problema de alineación o de caída. La visión IA reconoce esos cinco patrones en una foto.",
     },
     {
-      q: "&iquest;Un neumático que se gasta de un solo lado es siempre un problema mecánico?",
+      q: "¿Un neumático que se gasta de un solo lado es siempre un problema mecánico?",
       a: "Casi siempre. Un desgaste unilateral significa que el ángulo de contacto no es recto: caída negativa excesiva, silentblocks de brazo cansados, rótula de dirección con holgura, o un muelle hundido.",
     },
     {
-      q: "&iquest;Que es el cupping y como reconocerlo?",
+      q: "¿Qué es el cupping y como reconocerlo?",
       a: "El cupping, o desgaste en ondas, da aspecto de olitas en la banda. También se siente al conducir: zumbido regular que sube con la velocidad. Es la firma de un amortiguador cansado que deja rebotar la rueda.",
     },
     {
-      q: "&iquest;Cada cuanto revisar el desgaste de los neumáticos?",
+      q: "¿Cada cuánto revisar el desgaste de los neumáticos?",
       a: "Una foto por neumático cada dos meses basta para seguir la evolución. Diez segundos por rueda, cuarenta en total. La IA compara las fotos sucesivas y avisa en cuanto el perfil cambia de naturaleza.",
     },
     {
-      q: "&iquest;Un neumático gastado a 1,8&nbsp;mm hay que cambiarlo ya?",
+      q: "&iquest;Un neumático gastado a 1,8&nbsp;¿mm hay que cambiarlo ya?",
       a: "El límite legal en Europa es 1,6&nbsp;mm, pero el rendimiento en frenada en mojado cae desde 3&nbsp;mm. A 1,8&nbsp;mm estas en zona roja: pide tus neumáticos la semana siguiente. La IA mide la profundidad residual con una tolerancia de más menos 0,3&nbsp;mm.",
     },
   ];

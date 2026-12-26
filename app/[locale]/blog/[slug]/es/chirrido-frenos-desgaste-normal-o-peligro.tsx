@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESChirridoFrenos() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Un chirrido de frenos es siempre señal de desgaste?",
+      q: "¿Un chirrido de frenos es siempre señal de desgaste?",
       a: "No. Un chirrido que aparece solo los primeros kilómetros de la mañana suele ser corrosión superficial en los discos, que desaparece en pocos frenados. Un chirrido permanente o que empeora al pisar, en cambio, casi siempre indica desgaste real.",
     },
     {
-      q: "&iquest;Cuanta vida útil queda cuando empieza el chirrido?",
+      q: "¿Cuánta vida útil queda cuando empieza el chirrido?",
       a: "Depende del tipo de indicador. Con un testigo metálico integrado en las pastillas, quedan entre 500 y 2000 km. Si el chirrido viene de pastillas vitrificadas o de una pinza pegada, la urgencia es más inmediata.",
     },
     {
-      q: "&iquest;Detecta el Escaneo Sonoro un problema de freno estacionado?",
-      a: "Parcialmente. Algunas firmas (pinza pegada, backplate corroído) son audibles al ralenti. Pero para un análisis fiable hay que grabar en condiciones reales: tres o cuatro frenados suaves entre 50 y 80 km/h dan el mejor resultado.",
+      q: "¿Detecta el Escaneo Sonoro un problema de freno estacionado?",
+      a: "Parcialmente. Algunas firmas (pinza pegada, backplate corroído) son audibles al ralentí. Pero para un análisis fiable hay que grabar en condiciones reales: tres o cuatro frenados suaves entre 50 y 80 km/h dan el mejor resultado.",
     },
     {
-      q: "&iquest;Por qué mis frenos chirrían solo marcha atrás?",
+      q: "¿Por qué mis frenos chirrían solo marcha atrás?",
       a: "Es típico de una pastilla descentrada en su pinza o de un sentido de rotación asimétrico de las ranuras del disco. Suele ser benigno pero hay que verificar, porque también puede anunciar una columna de pinza agarrotada.",
     },
     {
-      q: "&iquest;Puedo pasar la ITV con frenos que chirrían?",
+      q: "¿Puedo pasar la ITV con frenos que chirrían?",
       a: "Sí, el chirrido en sí no es motivo de rechazo. Pero el desgaste que señala puede provocar un defecto de eficacia en el banco de frenado, y eso es rechazo inmediato.",
     },
   ];
@@ -31,7 +31,7 @@ export function ArticleESChirridoFrenos() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Chirrido de frenos: &iquest;desgaste normal o peligro real?"
+        title="Chirrido de frenos: ¿desgaste normal o peligro real?"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
@@ -113,7 +113,7 @@ export function ArticleESChirridoFrenos() {
 
         <h2>El protocolo de escaneo eficaz</h2>
         <p>
-          Para un diagnóstico de freno fiable, no escanee al ralenti.
+          Para un diagnóstico de freno fiable, no escanee al ralentí.
           Lance la app, conduzca por una carretera con poco tráfico,
           haga tres frenados suaves entre 60 y 30 km/h separados cinco
           segundos, luego un frenado más apoyado. La grabación captura

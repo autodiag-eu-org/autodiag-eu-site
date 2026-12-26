@@ -41,12 +41,12 @@ export function ArticleESPrepararITV() {
           del vehículo. Coste: 70&ndash;90&nbsp;&euro;.
         </li>
         <li>
-          <strong>Alemania (TUV)</strong> &mdash; Cada 2 años (HU +
-          AU). Coste: 100&ndash;150&nbsp;&euro;.
+          <strong>Alemania (TÜV)</strong> &mdash; A los 3 años, luego
+          cada 2 años (HU + AU). Coste: 100&ndash;150&nbsp;&euro;.
         </li>
         <li>
-          <strong>Suiza (MFK)</strong> &mdash; A los 4 años, luego cada 3
-          años. Coste: 50&ndash;80 CHF.
+          <strong>Suiza (MFK)</strong> &mdash; A los 5 años, luego a los
+          3 años y después cada 2 años. Coste: 50&ndash;80 CHF.
         </li>
         <li>
           <strong>Portugal (IPO)</strong> &mdash; Régimen similar al español.
@@ -79,7 +79,7 @@ export function ArticleESPrepararITV() {
       <h3>3. Emisiones</h3>
       <p>
         Este es uno de los puntos más críticos, especialmente en diésel. El
-        inspector medirá las emisiones del escape (opacimetria en diésel,
+        inspector medirá las emisiones del escape (opacimetría en diésel,
         análisis de gases en gasolina). Si tu coche tiene filtro de
         partículas (FAP/DPF), asegúrate de que no está obstruido. Un viaje
         largo por autopista a buen régimen antes de la ITV ayuda a regenerar
@@ -133,7 +133,7 @@ export function ArticleESPrepararITV() {
         neumáticos), el testigo no debe estar encendido.
       </p>
 
-      <h2>Como el OBD2 te ayuda a preparar la ITV</h2>
+      <h2>Cómo el OBD2 te ayuda a preparar la ITV</h2>
       <p>
         Con AutoDiag EU puedes hacer un pre-chequeo completo antes de ir a la
         ITV. La app lee todos los códigos de avería almacenados en la

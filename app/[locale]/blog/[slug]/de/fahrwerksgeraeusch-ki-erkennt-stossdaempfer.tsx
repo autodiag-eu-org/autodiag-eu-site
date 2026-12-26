@@ -68,7 +68,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           Impuls ohne Nachhall.
         </p>
         <p>
-          Zweite Familie: das &laquo;Ploppen&raquo; beim Nachschwingen.
+          Zweite Familie: das „Ploppen“ beim Nachschwingen.
           Stoßdämpfer, der Öl verliert, oder verschlissenes inneres
           Ventil. Signatur: Impuls gefolgt von einer niederfrequenten
           Resonanz, die 150 bis 300 Millisekunden dauert. Das ist genau
@@ -126,7 +126,7 @@ export function ArticleDEFahrwerksgeraeusch() {
         <h2>Wenn der Scan wirklich rettet</h2>
         <p>
           Der häufigste Fall: ein Fahrer, der zwei Wochen vor dem TÜV
-          scannen lässt und einen &laquo;Fahrwerk&raquo;-Score von
+          scannen lässt und einen „Fahrwerk“-Score von
           62&nbsp;% entdeckt. Er lässt prüfen, der vordere linke
           Stoßdämpfer leckt. Reparatur 350&nbsp;EUR, TÜV ohne
           Probleme bestanden. Wäre er am TÜV-Tag angekommen: sofortige
@@ -134,7 +134,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           Reifen zu tauschen ist.
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Lesen Sie weiter mit dem Artikel zum{" "}
           <Link href="/de/blog/usure-invisible-composant-fatigue-endommage-autre">

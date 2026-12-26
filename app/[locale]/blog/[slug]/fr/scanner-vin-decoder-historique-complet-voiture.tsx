@@ -6,7 +6,7 @@ export function ArticleScannerVIN() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qu&apos;un VIN et où le trouver ?",
-      a: "Le VIN (Vehicle Identification Number) est un numéro unique de 17 caractères grave sur chaque véhicule depuis 1981. On le trouve grave au bas du pare-brise cote conducteur, sur l&apos;encadrement de portière conducteur, sous le capot sur une plaque constructeur, et sur la carte grise en case E. La Vision IA lit directement les 17 caractères en photographiant la plaque ou la grave.",
+      a: "Le VIN (Vehicle Identification Number) est un numéro unique de 17 caractères gravé sur chaque véhicule depuis 1981. On le trouve gravé au bas du pare-brise côté conducteur, sur l&apos;encadrement de portière conducteur, sous le capot sur une plaque constructeur, et sur la carte grise en case E. La Vision IA lit directement les 17 caractères en photographiant la plaque ou la grave.",
     },
     {
       q: "Que contient exactement le VIN ?",
@@ -18,11 +18,11 @@ export function ArticleScannerVIN() {
     },
     {
       q: "Pourquoi le VIN est-il plus fiable que la plaque pour un achat ?",
-      a: "Parce que la plaque peut être remplacée, changée, falsifiée. Le VIN est grave dans le métal, il suit le véhicule pour toute sa vie. Un véhicule dont le VIN ne correspond pas à la carte grise est probablement volé ou trafique. C&apos;est le numéro de sécurité de la voiture.",
+      a: "Parce que la plaque peut être remplacée, changée, falsifiée. Le VIN est gravé dans le métal, il suit le véhicule pour toute sa vie. Un véhicule dont le VIN ne correspond pas à la carte grise est probablement volé ou trafiqué. C&apos;est le numéro de sécurité de la voiture.",
     },
     {
       q: "Y a-t-il des risques de confidentialité à scanner un VIN ?",
-      a: "Pour votre propre véhicule, aucun. Pour un véhicule que vous voulez acheter, vous êtes dans votre droit de consulter son historique — le vendeur est même tenu de vous communiquer certaines informations en Europe. AutoDiag EU ne stocke pas les VIN scannés dans un profil lie à votre identité.",
+      a: "Pour votre propre véhicule, aucun. Pour un véhicule que vous voulez acheter, vous êtes dans votre droit de consulter son historique — le vendeur est même tenu de vous communiquer certaines informations en Europe. AutoDiag EU ne stocke pas les VIN scannés dans un profil lié à votre identité.",
     },
   ];
 
@@ -68,8 +68,8 @@ export function ArticleScannerVIN() {
 
         <h2>Ce que l&apos;OCR Vision IA capte</h2>
         <p>
-          Le VIN est grave ou appose à plusieurs endroits sur une voiture.
-          Le plus accessible est la partie basse du pare-brise cote
+          Le VIN est gravé ou apposé à plusieurs endroits sur une voiture.
+          Le plus accessible est la partie basse du pare-brise côté
           conducteur, visible de l&apos;extérieur à travers la vitre. La
           gravure est petite, réfléchissante, parfois masquée par une
           touche de saletés. La Vision IA gère ces conditions : elle
@@ -85,7 +85,7 @@ export function ArticleScannerVIN() {
         <p>
           Scénario typique : vous répondez à une annonce pour une Audi A4
           Avant 2.0 TDI de 2016, 145 000 km annoncés. Le vendeur a des
-          factures d&apos;entretien, la voiture parait propre, tout semble
+          factures d&apos;entretien, la voiture paraît propre, tout semble
           bon. Vous scannez le VIN avec votre téléphone. La réponse arrive
           en trois secondes : l&apos;année modèle est bien 2016, mais le
           kilométrage moyen enregistré au dernier CT (il y a 14 mois)
@@ -106,7 +106,7 @@ export function ArticleScannerVIN() {
           recevoir un courrier, mais avec les changements d&apos;adresse,
           les ventes successives et les courriers perdus, beaucoup de
           véhicules roulent encore avec des défauts non corrigés. Le scan
-          VIN interroge les bases constructeurs et vous affiche la liste
+          VIN interroge les bases des constructeurs et vous affiche la liste
           des rappels applicables à ce véhicule précis, avec leur statut
           (traité ou non). Si un rappel est toujours ouvert, vous pouvez
           exiger sa prise en charge gratuite chez un concessionnaire avant
@@ -142,7 +142,7 @@ export function ArticleScannerVIN() {
           peut faire varier le devis de 10 à 25% dans un sens ou
           l&apos;autre. Pour un budget annuel typique de 600 à 1200 euros
           d&apos;assurance, c&apos;est 60 à 300 euros par an
-          potentiellement économises.
+          potentiellement économisés.
         </p>
 
         <h2>Les limites et la confidentialité</h2>
@@ -152,7 +152,7 @@ export function ArticleScannerVIN() {
           des garages indépendants (non concessionnaires) ne sont pas
           toujours remontées. La profondeur d&apos;historique dépend du
           pays : la France, l&apos;Allemagne et la Belgique ont des bases
-          CT solides, d&apos;autres pays sont plus lacunaires. Cote
+          CT solides, d&apos;autres pays sont plus lacunaires. Côté
           confidentialité, AutoDiag EU n&apos;associe pas le VIN scanné
           à votre compte personnel, et les requêtes sont purgées au bout
           de sept jours. Vous consultez, vous décidez, vous oubliez. Pour

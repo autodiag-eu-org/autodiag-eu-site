@@ -14,7 +14,7 @@ export function ArticleBruitSuspension() {
     },
     {
       q: "Des amortisseurs usés peuvent-ils provoquer une usure de pneu ?",
-      a: "Oui, et c&apos;est même la première étape de l&apos;effet cascade. Un amortisseur fatigue laisse la roue rebondir, le pneu use en dents de scie (cupping), et l&apos;adhérence s&apos;effondre. Le même pneu usé finit par désaligner la géométrie, qui ruine la crémaillère.",
+      a: "Oui, et c&apos;est même la première étape de l&apos;effet cascade. Un amortisseur fatigué laisse la roue rebondir, le pneu use en dents de scie (cupping), et l&apos;adhérence s&apos;effondre. Le même pneu usé finit par désaligner la géométrie, qui ruine la crémaillère.",
     },
     {
       q: "Quand faut-il remplacer les amortisseurs par paire ?",
@@ -31,7 +31,7 @@ export function ArticleBruitSuspension() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Bruit de suspension : comment l&apos;IA identifie l&apos;amortisseur fatigue"
+        title="Bruit de suspension : comment l&apos;IA identifie l&apos;amortisseur fatigué"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
@@ -94,7 +94,7 @@ export function ArticleBruitSuspension() {
         <h2>L&apos;effet cascade pneu-géométrie-crémaillère</h2>
         <p>
           Voici la séquence que je vois le plus souvent en atelier. Un
-          amortisseur fatigue depuis dix-huit mois. Le conducteur ne s&apos;en
+          amortisseur fatigué depuis dix-huit mois. Le conducteur ne s&apos;en
           rend pas compte. Les pneus commencent à marquer un cupping
           irrégulier. Au bout d&apos;un an de plus, l&apos;un des pneus
           avant est à changer alors qu&apos;il a 20 000 km de moins que

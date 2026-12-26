@@ -18,7 +18,7 @@ export function ArticleDEDreifachdiagnose() {
     },
     {
       q: "Wie fusioniert die App die drei Quellen?",
-      a: "Schicht 5 der Pipeline, die Sensorfusion, wendet Expertenregeln an: Tritt ein Code P0300 gleichzeitig mit einer Audio-Signatur von Fehlzündungen bei über 75&nbsp;% Konfidenz auf, wechselt das Urteil von &laquo;beobachten&raquo; zu &laquo;sicher&raquo;. Wird visuell ein grünes Leck erkannt und steigt die OBD2-Motortemperatur, wird die Kühlmittelwarnung vorrangig.",
+      a: "Schicht 5 der Pipeline, die Sensorfusion, wendet Expertenregeln an: Tritt ein Code P0300 gleichzeitig mit einer Audio-Signatur von Fehlzündungen bei über 75&nbsp;% Konfidenz auf, wechselt das Urteil von „beobachten“ zu „sicher“. Wird visuell ein grünes Leck erkannt und steigt die OBD2-Motortemperatur, wird die Kühlmittelwarnung vorrangig.",
     },
     {
       q: "Funktioniert die Dreifachdiagnose bei allen Marken?",

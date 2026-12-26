@@ -14,7 +14,7 @@ export function ArticlePTLerCodigosOBD2Telemovel() {
     },
     {
       q: "A partir de que ano o meu carro tem porta OBD2?",
-      a: "Na Europa, os carros a gasolina desde 2001 e os diesel desde 2004 tem OBD2 obrigatório. Os anteriores só têm conectores próprios da marca que não funcionam com ELM327.",
+      a: "Na Europa, os carros a gasolina desde 2001 e os diesel desde 2004 têm OBD2 obrigatório. Os anteriores só têm conectores próprios da marca que não funcionam com ELM327.",
     },
     {
       q: "Onde fica a porta OBD2?",
@@ -22,7 +22,7 @@ export function ArticlePTLerCodigosOBD2Telemovel() {
     },
     {
       q: "Posso ver dados em tempo real também?",
-      a: "Sim. O AutoDiag EU mostra dados em tempo real: rpm, temperatura do líquido de refrigeração, sonda lambda, caudalímetro e trim de combustível. Assim pode detetar problemas antes de serem guardados como código.",
+      a: "Sim. O AutoDiag EU mostra dados em tempo real: rpm, temperatura do líquido de refrigeração, sonda lambda, caudalímetro e correção de combustível. Assim pode detetar problemas antes de serem guardados como código.",
     },
   ];
 
@@ -50,7 +50,7 @@ export function ArticlePTLerCodigosOBD2Telemovel() {
         <p>
           OBD2 significa &laquo;On-Board Diagnostics 2&raquo;. Desde 2001
           (gasolina) e 2004 (diesel), todos os carros novos matriculados
-          na UE tem uma porta padronizada de 16 pinos. Por ela, oficinas
+          na UE têm uma porta padronizada de 16 pinos. Por ela, oficinas
           (e você!) podem ler códigos de erro, dados em tempo real e
           valores de emissões. Os códigos são internacionais: um P0420
           num SEAT significa o mesmo que num Renault.

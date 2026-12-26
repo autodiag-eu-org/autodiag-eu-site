@@ -112,10 +112,10 @@ export function ArticleDEOBD2Verstehen() {
       <h3>Readiness-Monitore</h3>
       <p>
         Das OBD2-System führt selbständig Überprüfungen durch (Monitore):
-        Katalysator, beheizter Sauerstoffsensor, Verdampfungssystem,
+        Katalysator, beheizte Lambdasonde, Verdampfungssystem,
         Sekundärluftsystem und mehr. Der Status dieser Monitore wird beim
         TÜV ausgelesen. Wenn zu viele Monitore den Status
-        &laquo;&nbsp;nicht abgeschlossen&nbsp;&raquo; haben (z.&nbsp;B.
+        „nicht abgeschlossen“ haben (z.&nbsp;B.
         nach einer Batterietrennung), kann die HU verweigert werden.
       </p>
 

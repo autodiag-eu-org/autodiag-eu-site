@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESTurboSilbando() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Un ligero silbido de turbo es normal?",
+      q: "¿Un ligero silbido de turbo es normal?",
       a: "Sí, todos los turbos hacen un ligero silbido agudo al acelerar. Es el compresor girando a muy alta velocidad (hasta 200&nbsp;000&nbsp;rpm). Mientras ese silbido sea discreto, regular y suba proporcionalmente al régimen motor, es sano. Se vuelve sospechoso cuando se amplifica, se modifica o aparece a regímenes inusuales.",
     },
     {
-      q: "&iquest;Mi turbo silba pero ningún testigo se enciende, debo preocuparme?",
+      q: "¿Mi turbo silba pero ningún testigo se enciende, debo preocuparme?",
       a: "Sí, el testigo motor solo se enciende cuando el calculador detecta un fallo vía sus sensores de presión o posición de wastegate. Un juego de eje mecánico no produce forzosamente un código OBD2, y sin embargo puede llevar a la destrucción del turbo y al envío de aceite a la admisión. El escaneo sonoro detecta este tipo de avería antes que el OBD2.",
     },
     {
-      q: "&iquest;Cuál es el coste de una sustitución de turbo?",
+      q: "¿Cuál es el coste de una sustitución de turbo?",
       a: "Muy variable. Un turbo de intercambio estándar cuesta entre 400 y 1200&nbsp;euros la pieza sola. La mano de obra añade 300 a 800&nbsp;euros según la accesibilidad. En algunos motores premium, la factura total supera los 2500&nbsp;euros. Detectado a tiempo, un turbo puede a veces repararse por 400-700&nbsp;euros, división por 3 o 4.",
     },
     {
-      q: "&iquest;Por qué el turbo hace más ruido en frío?",
+      q: "¿Por qué el turbo hace más ruido en frío?",
       a: "Porque el aceite está más viscoso en frío y las tolerancias mecánicas son diferentes. Un ligero ruido al arrancar que desaparece en 30&nbsp;segundos es normal. Un ruido persistente en frío que disminuye pero permanece en caliente indica un inicio de problema. Un ruido que se agrava en caliente es muy preocupante.",
     },
     {
-      q: "&iquest;El escaneo sonoro distingue entre un wastegate que golpea y un juego de eje?",
+      q: "¿El escaneo sonoro distingue entre un wastegate que golpea y un juego de eje?",
       a: "Sí, son dos firmas espectrales diferentes. El wastegate produce un golpeteo metálico breve, repetitivo, sincronizado con la carga motor. El juego de eje produce un silbido modificado por una oscilación de baja frecuencia que viene del balanceo del eje en sus casquillos. Las 56 características extraídas bastan al SVM para separarlos.",
     },
   ];
@@ -31,7 +31,7 @@ export function ArticleESTurboSilbando() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Turbo silbando: &iquest;avería inminente o ruido normal?"
+        title="Turbo silbando: ¿avería inminente o ruido normal?"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={8}
@@ -121,7 +121,7 @@ export function ArticleESTurboSilbando() {
         <h2>Lo que hay que hacer concretamente</h2>
         <p>
           Si oye un cambio en el sonido de su turbo, lance un escaneo
-          sonoro con el motor caliente, primero al ralenti y luego
+          sonoro con el motor caliente, primero al ralentí y luego
           manteniendo 2500&nbsp;rpm durante unos segundos (con total
           seguridad, vehículo parado, freno de mano puesto, punto
           muerto). Si la predicción turbo whistle supera el 60&nbsp;%,

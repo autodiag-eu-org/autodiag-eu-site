@@ -14,11 +14,11 @@ export function ArticleBatterieFaiblesse() {
     },
     {
       q: "Comment tester une batterie soi-même ?",
-      a: "Un simple multimètre donne une première indication. Tension au repos après 2h d&apos;arrêt : doit être supérieure à 12.6V (100% charge). En dessous de 12.4V la batterie est à 75%. Sous 12.2V elle est à 50% et déjà dégradée. Pendant le démarrage, la tension ne doit jamais descendre sous 10V. Pour un test de capacité réel, il faut un testeur de charge ou un outil qui mesure la CCA (20 à 60 euros).",
+      a: "Un simple multimètre donne une première indication. Tension au repos après 2h d&apos;arrêt : doit être supérieure à 12,6V (100% charge). En dessous de 12,4V la batterie est à 75%. Sous 12,2V elle est à 50% et déjà dégradée. Pendant le démarrage, la tension ne doit jamais descendre sous 10V. Pour un test de capacité réel, il faut un testeur de charge ou un outil qui mesure la CCA (20 à 60 euros).",
     },
     {
       q: "Dois-je choisir une batterie plomb ou AGM ?",
-      a: "Dépend de votre voiture. Une voiture sans Start/Stop et avec peu d&apos;électronique accepte une plomb classique à 80 à 150 euros. Une voiture avec Start/Stop exige une AGM ou EFB (130 à 300 euros) — une plomb classique ne tiendra pas 18 mois. Ne mettez jamais une plomb classique sur une voiture conçue pour AGM, vous abîmeriez aussi l&apos;alternateur.",
+      a: "Dépend de votre voiture. Une voiture sans Start/Stop et avec peu d&apos;électronique accepte une batterie au plomb classique à 80 à 150 euros. Une voiture avec Start/Stop exige une AGM ou EFB (130 à 300 euros) — une batterie au plomb classique ne tiendra pas 18 mois. Ne mettez jamais une plomb classique sur une voiture conçue pour AGM, vous abîmeriez aussi l&apos;alternateur.",
     },
     {
       q: "Peut-on récupérer une batterie déjà à plat ?",
@@ -115,8 +115,8 @@ export function ArticleBatterieFaiblesse() {
         <h2>Voltage au repos : le test de base</h2>
         <p>
           Moteur coupe depuis au moins 2 heures, mesurez aux bornes.
-          12.7V ou plus : batterie à 100%. 12.5V : 80%. 12.3V : 60%.
-          12.0V : 30%. Sous 11.8V : batterie déchargée ou en panne.
+          12,7V ou plus : batterie à 100%. 12,5V : 80%. 12,3V : 60%.
+          12,0V : 30%. Sous 11,8V : batterie déchargée ou en panne.
           Ces valeurs supposent une batterie 12V classique. Pour une
           AGM, les paliers sont légèrement différents mais le
           principe reste identique.
@@ -125,8 +125,8 @@ export function ArticleBatterieFaiblesse() {
         <h2>Alternateur : le second suspect</h2>
         <p>
           Une batterie qui ne tient pas la charge peut cacher un
-          alternateur fatigue. Moteur tournant au ralenti, la tension
-          aux bornes doit être entre 13.8 et 14.4V. Plus basse : charge
+          alternateur fatigué. Moteur tournant au ralenti, la tension
+          aux bornes doit être entre 13,8 et 14,4V. Plus basse : charge
           insuffisante, l&apos;alternateur est fatigué. Plus haute
           (au-dessus de 15V) : régulateur fou qui surcharge et tue la
           batterie prématurément. Le scan sonore peut détecter un

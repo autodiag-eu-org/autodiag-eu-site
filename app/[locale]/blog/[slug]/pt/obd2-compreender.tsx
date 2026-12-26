@@ -21,9 +21,9 @@ export function ArticlePTOBD2Compreender() {
 
       <h2>Uma breve história</h2>
       <p>
-        Tudo começou na Califórnia nos anos 80. A CARB (Califórnia Air
+        Tudo começou na Califórnia nos anos 80. A CARB (California Air
         Resources Board) exigiu que os fabricantes de automóveis instalassem
-        sistemas de autodiagnostico nos veículos para monitorizar as emissões
+        sistemas de autodiagnóstico nos veículos para monitorizar as emissões
         poluentes. A primeira versão &mdash; OBD1 &mdash; era rudimentar e
         cada fabricante usava o seu próprio protocolo e conector. Resultado:
         era preciso uma ferramenta diferente para cada marca de carro.
@@ -39,14 +39,14 @@ export function ArticlePTOBD2Compreender() {
 
       <h2>O que faz a centralina (ECU)?</h2>
       <p>
-        A centralina elétrica do motor (ECU &mdash; Engine Control Unit) é
+        A centralina eletrónica do motor (ECU &mdash; Engine Control Unit) é
         o cérebro do seu carro. Recebe informações de dezenas de sensores em
         tempo real: temperatura do líquido de arrefecimento, posição do
         acelerador, massa de ar aspirada, pressão no coletor de admissão,
         velocidade do veículo, rotações do motor (RPM), sinal das sondas
         lambda, e muitos mais. Com base nestes dados, a ECU ajusta
         continuamente a injeção de combustível, o avanço da ignição e o
-        funcionamento de sistemas auxiliares como o EGR (recirculacao de
+        funcionamento de sistemas auxiliares como o EGR (recirculação de
         gases de escape).
       </p>
       <p>
@@ -60,8 +60,8 @@ export function ArticlePTOBD2Compreender() {
       <p>
         PID significa Parameter ID &mdash; são os identificadores dos dados
         que a centralina pode partilhar em tempo real. Por exemplo, o PID
-        0x0C corresponde as rotações do motor (RPM), o PID 0x0D a velocidade
-        do veículo e o PID 0x05 a temperatura do líquido de arrefecimento.
+        0x0C corresponde às rotações do motor (RPM), o PID 0x0D à velocidade
+        do veículo e o PID 0x05 à temperatura do líquido de arrefecimento.
         Existem centenas de PIDs definidos no padrão SAE J1979, mas cada
         veículo suporta apenas um subconjunto. O AutoDiag EU deteta
         automaticamente quais os PIDs suportados pelo seu carro e apresenta
@@ -103,7 +103,7 @@ export function ArticlePTOBD2Compreender() {
       <h2>Dongles: o que precisa para ler os dados</h2>
       <p>
         Para aceder aos dados OBD2, precisa de um dongle &mdash; um pequeno
-        dispositivo que se liga a ficha OBD2 do carro e comunica com o seu
+        dispositivo que se liga à ficha OBD2 do carro e comunica com o seu
         telemóvel via Bluetooth. O mais popular é o <strong>ELM327</strong>,
         um chip que funciona como tradutor entre os protocolos OBD2 e o
         Bluetooth. Existem dezenas de versões no mercado, mas nem todas são
@@ -127,7 +127,7 @@ export function ArticlePTOBD2Compreender() {
         <li>Ver dados em tempo real (RPM, temperatura, velocidade, etc.)</li>
         <li>Verificar o estado do sistema de emissões antes da IPO</li>
         <li>Monitorizar o desempenho do motor ao longo do tempo</li>
-        <li>Identificar problemas antes de irem à oficina</li>
+        <li>Identificar problemas antes de ir à oficina</li>
       </ul>
       <p>
         O que o OBD2 padrão <strong>não</strong> faz:
@@ -140,7 +140,7 @@ export function ArticlePTOBD2Compreender() {
 
       <h2>Porque é que isto interessa ao condutor comum?</h2>
       <p>
-        Imagine que a luz de avaria se acende a um domingo a noite. Sem um
+        Imagine que a luz de avaria se acende a um domingo à noite. Sem um
         leitor OBD2, só tem duas opções: ignorar e esperar que não seja
         grave, ou ligar para o reboque. Com o AutoDiag EU, pode saber em
         dois minutos se é um problema crítico (parar imediatamente) ou algo

@@ -11,18 +11,18 @@ export function ArticleESOBD2Entender() {
       category="Tutorial"
     >
       <p>
-        Seguro que has oído hablar del OBD2, pero &iquest;sabes realmente que
+        Seguro que has oído hablar del OBD2, pero &iquest;sabes realmente qué
         es y para qué sirve? En este artículo te lo explicamos todo de forma
         clara y rápida, sin jerga técnica innecesaria. En 5 minutos tendrás
         una visión completa del sistema que lleva tu coche bajo el capó
-        &mdash; y como puedes aprovecharlo para ahorrar dinero y evitar
+        &mdash; y cómo puedes aprovecharlo para ahorrar dinero y evitar
         sustos.
       </p>
 
       <h2>Un poco de historia</h2>
       <p>
         Todo empezó en California en los años 80. La CARB (California Air
-        Resources Board) obligo a los fabricantes a incluir un sistema de
+        Resources Board) obligó a los fabricantes a incluir un sistema de
         autodiagnóstico en los coches para controlar las emisiones
         contaminantes. Ese primer sistema se llamó <strong>OBD1</strong>, y
         cada fabricante tenía su propio formato &mdash; un auténtico caos.
@@ -68,7 +68,7 @@ export function ArticleESOBD2Entender() {
         uno de ellos:
       </p>
       <ul>
-        <li><strong>ISO 9141-2</strong> &mdash; Coches europeos antiguos (Mercedes, Peugeot, Citroen)</li>
+        <li><strong>ISO 9141-2</strong> &mdash; Coches europeos antiguos (Mercedes, Peugeot, Citroën)</li>
         <li><strong>ISO 14230 (KWP2000)</strong> &mdash; Europeos (BMW, Volkswagen, Renault)</li>
         <li><strong>ISO 15765 (CAN)</strong> &mdash; Todos los coches desde 2008 (el más común hoy en día)</li>
         <li><strong>SAE J1850 PWM</strong> &mdash; Ford (EEUU principalmente)</li>

@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESCorrosionVisionIA() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Diferencia entre óxido de superficie y óxido estructural?",
+      q: "¿Diferencia entre óxido de superficie y óxido estructural?",
       a: "El óxido de superficie es oxidación marrón limitada a la capa más externa del metal: se va cepillando y se repara con tratamiento antioxido. El óxido estructural ataca el espesor de la chapa, provoca perforaciones, fragiliza la pieza y es motivo de rechazo en ITV. La Visión IA clasifica en cuatro niveles para que sepa si tiene seis meses o ninguno.",
     },
     {
-      q: "&iquest;Qué zonas fotografiar con prioridad?",
+      q: "¿Qué zonas fotografiar con prioridad?",
       a: "El triángulo óxido de un coche europeo: bajos de puerta, pasos de rueda traseros, bajos del piso, travesero trasero, silentblocks de tren, y todos los puntos de fijación de la suspensión. Añada las tuberías de freno metálicas que bordean el chasis: un punto de corrosión sobre ellas implica rechazo inmediato.",
     },
     {
-      q: "&iquest;Mi coche de 15 años va a rechazar la ITV seguro?",
+      q: "¿Mi coche de 15 años va a rechazar la ITV seguro?",
       a: "No, muchos vehículos de 15 a 20 años pasan sin problema si la corrosión está vigilada. El problema llega cuando se ignora. Un control Visión IA cada seis meses detecta la propagación pronto y permite tratamiento por 80 a 150&nbsp;EUR en vez de una reparación de carrocería por 600 a 1200&nbsp;EUR.",
     },
     {
-      q: "&iquest;La pintura que burbujea es siempre signo de óxido activo?",
+      q: "¿La pintura que burbujea es siempre signo de óxido activo?",
       a: "En el 95&nbsp;% de los casos, sí. Una burbuja de pintura significa que debajo un punto de óxido se hincha y levanta la capa. La Visión IA detecta esas burbujas incluso muy pequeñas, a veces invisibles a simple vista, analizando variaciones de tono y reflejo en la superficie pintada.",
     },
     {
-      q: "&iquest;Puedo tratar yo mismo la corrosión detectada?",
+      q: "¿Puedo tratar yo mismo la corrosión detectada?",
       a: "Para óxido nivel 1 (superficial), sí: cepillado, convertidor de óxido, pintura antioxido, 40&nbsp;EUR de materiales. Para niveles 2 y superiores, o si la zona es estructural (larguero, punto de suspensión), la reparación debe hacerla un chapista competente.",
     },
   ];

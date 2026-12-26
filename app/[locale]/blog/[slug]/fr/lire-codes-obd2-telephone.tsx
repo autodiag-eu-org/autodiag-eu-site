@@ -18,7 +18,7 @@ export function ArticleLireCodesOBD2Telephone() {
     },
     {
       q: "Est-ce que lire les codes avec un téléphone peut endommager ma voiture ?",
-      a: "Non, pas si vous utilisez un dongle ELM327 de qualité et une application réputée. La lecture OBD2 est une opération passive : l'app interroge le calculateur sans rien modifier. Les risques apparaissent seulement si vous utilisez une app qui force des réglages (programmation, codage avance) sur une ECU incompatible. AutoDiag EU ne fait jamais de codage, uniquement de la lecture et de l'effacement standard.",
+      a: "Non, pas si vous utilisez un dongle ELM327 de qualité et une application réputée. La lecture OBD2 est une opération passive : l'app interroge le calculateur sans rien modifier. Les risques apparaissent seulement si vous utilisez une app qui force des réglages (programmation, codage avancé) sur une ECU incompatible. AutoDiag EU ne fait jamais de codage, uniquement de la lecture et de l'effacement standard.",
     },
     {
       q: "Puis-je laisser le dongle branché en permanence ?",
@@ -65,7 +65,7 @@ export function ArticleLireCodesOBD2Telephone() {
           supporte le Bluetooth Low Energy (compatible iPhone sans
           restriction), il a un mode veille qui ne vide pas la batterie, et
           il gère tous les protocoles OBD2 modernes y compris CAN-FD. Si
-          vous avez un budget serre, le Vgate iCar 2 Bluetooth classique à
+          vous avez un budget serré, le Vgate iCar 2 Bluetooth classique à
           20 euros est un bon compromis pour Android.
         </p>
 
@@ -97,7 +97,7 @@ export function ArticleLireCodesOBD2Telephone() {
         <h2>Étape 4 : Brancher et apparier le dongle</h2>
         <p>
           Coupez le contact, branchez le dongle sur la prise OBD2, puis
-          mettez le contact (position 2, moteur arrête). Le dongle doit
+          mettez le contact (position 2, moteur arrêté). Le dongle doit
           s&apos;allumer (LED rouge ou bleue). Dans AutoDiag EU, appuyez
           sur &laquo; Connecter un dongle &raquo;. L&apos;app scanne les
           appareils Bluetooth à proximité et propose le ELM327. Tapez

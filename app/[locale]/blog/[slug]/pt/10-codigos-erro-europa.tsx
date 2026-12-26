@@ -6,7 +6,7 @@ export function ArticlePT10CodigosErroEuropa() {
   const faq: FaqItem[] = [
     {
       q: "Qual é o código OBD2 mais frequente na Europa?",
-      a: "P0420 (eficácia do catalisador abaixo do limite) e de longe o mais frequente em carros europeus com mais de 8 anos. É causado muitas vezes por uma sonda lambda envelhecida ou por um catalisador fatigado.",
+      a: "P0420 (eficácia do catalisador abaixo do limite) é de longe o mais frequente em carros europeus com mais de 8 anos. É causado muitas vezes por uma sonda lambda envelhecida ou por um catalisador fatigado.",
     },
     {
       q: "Posso passar a IPO com um código ativo?",
@@ -40,7 +40,7 @@ export function ArticlePT10CodigosErroEuropa() {
         <p>
           De Lisboa a Berlim: os mesmos dez códigos OBD2 são responsáveis
           por cerca de 75 por cento das luzes do motor acesas na Europa.
-          Graças a norma OBD2 imposta pela UE, os códigos significam o
+          Graças à norma OBD2 imposta pela UE, os códigos significam o
           mesmo num Renault em Paris, num Fiat em Roma ou num Opel em
           Lisboa. Aqui está o nosso top 10 para 2026, com causas
           habituais e preços reais em Portugal.
@@ -89,7 +89,7 @@ export function ArticlePT10CodigosErroEuropa() {
           O sistema de recuperação de vapores de combustível tem uma
           pequena fuga. A causa mais comum: tampão do depósito mal
           fechado (0 EUR para apertar, 15 EUR para um novo). Outras
-          causas: válvulas EVAP defeituosas (50 a 130 EUR), canister com
+          causas: válvulas EVAP defeituosas (50 a 130 EUR), cânister com
           fuga.
         </p>
 
@@ -99,7 +99,7 @@ export function ArticlePT10CodigosErroEuropa() {
         </h2>
         <p>
           O motor não aquece o suficiente. Quase sempre um termóstato
-          bloqueado aberto (peça 20 a 70 EUR, mão-de-obra 70 a 130 EUR).
+          bloqueado aberto (peça 20 a 70 EUR, mão de obra 70 a 130 EUR).
           Às vezes um sensor de temperatura defeituoso. Este código
           provoca consumo excessivo.
         </p>
@@ -113,7 +113,7 @@ export function ArticlePT10CodigosErroEuropa() {
 
         <h2>7. P0401 &mdash; Fluxo EGR insuficiente</h2>
         <p>
-          A válvula de recirculacao de gases está carbonizada ou
+          A válvula de recirculação de gases está carbonizada ou
           bloqueada. Limpeza 70 a 170 EUR, substituição 260 a 620 EUR.
           Típico em diesel com muito uso urbano.
         </p>
@@ -121,7 +121,7 @@ export function ArticlePT10CodigosErroEuropa() {
         <h2>8. P0455 &mdash; Fuga EVAP grande</h2>
         <p>
           Como P0442 mas maior. Tampão defeituoso, tubo EVAP partido ou
-          canister rachado. Custo 25 a 260 EUR conforme a causa.
+          cânister rachado. Custo 25 a 260 EUR conforme a causa.
         </p>
 
         <h2>9. P0172 &mdash; Mistura rica (banco 1)</h2>

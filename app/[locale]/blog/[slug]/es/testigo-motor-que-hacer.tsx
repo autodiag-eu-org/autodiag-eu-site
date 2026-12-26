@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESTestigoMotorQueHacer() {
   const faq: FaqItem[] = [
     {
-      q: "El testigo del motor está encendido, puedo seguir conduciendo?",
+      q: "El testigo del motor está encendido, ¿puedo seguir conduciendo?",
       a: "Si el testigo es naranja fijo, puedes seguir conduciendo con precaución y hacer un diagnóstico pronto. Si parpadea, conduce despacio hasta un taller: suele indicar fallos de encendido que pueden destruir el catalizador en pocos kilómetros. Si es rojo (temperatura, presión de aceite), detente inmediatamente.",
     },
     {
-      q: "Cuanto cuesta leer un código de avería en un taller en España?",
+      q: "¿Cuánto cuesta leer un código de avería en un taller en España?",
       a: "En España, la lectura de un código en un taller cuesta entre 25 y 60 EUR, y hasta 90 EUR en concesionarios oficiales. Con un adaptador ELM327 (desde 20 EUR) y la app AutoDiag EU, lees tus códigos gratis y las veces que quieras.",
     },
     {
-      q: "Borrar el código hace desaparecer el problema?",
+      q: "¿Borrar el código hace desaparecer el problema?",
       a: "No. Borrar apaga el testigo temporalmente, pero si la causa no se corrige, el código volverá en 50 a 200 km. Peor aún: justo antes de la ITV, borrar los códigos pone los monitores de preparación en estado 'no listo', lo que el inspector detecta al instante.",
     },
     {
-      q: "El testigo del motor puede apagarse solo?",
+      q: "¿El testigo del motor puede apagarse solo?",
       a: "Sí, en algunos casos. Si el problema era puntual (por ejemplo un tapón de depósito mal cerrado con código P0442), el testigo se apaga tras varios ciclos de arranque una vez resuelto. Pero no cuentes con ello: la mayoría de códigos requieren intervención.",
     },
     {
-      q: "Cuáles son los códigos más comunes cuando se enciende el testigo?",
-      a: "Los más frecuentes en coches europeos son P0420 (eficacia catalizador), P0171 (mezcla pobre), P0300 (fallos de encendido), P0442 (fuga EVAP pequeña) y P0128 (termostato). Juntos, representan cerca del 60 por ciento de los testigos encendidos.",
+      q: "¿Cuáles son los códigos más comunes cuando se enciende el testigo?",
+      a: "Los más frecuentes en coches europeos son P0420 (eficacia del catalizador), P0171 (mezcla pobre), P0300 (fallos de encendido), P0442 (fuga EVAP pequeña) y P0128 (termostato). Juntos, representan cerca del 60 por ciento de los testigos encendidos.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleESTestigoMotorQueHacer() {
       <FaqJsonLd items={faq} />
       <ArticleLayout
         locale="es"
-        title="Testigo del motor encendido: que hacer?"
+        title="Testigo del motor encendido: ¿qué hacer?"
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={8}
@@ -79,7 +79,7 @@ export function ArticleESTestigoMotorQueHacer() {
         <h2>2. Lee el código de avería</h2>
         <p>
           Un testigo del motor encendido es como una notificación del
-          móvil: te dice que hay algo, pero no que. Para saberlo realmente,
+          móvil: te dice que hay algo, pero no qué. Para saberlo realmente,
           hay que leer los códigos de avería almacenados en la centralita.
           Están estandarizados: empiezan por una letra (P para motor, C
           para chasis, B para carrocería, U para red) seguida de cuatro
@@ -102,7 +102,7 @@ export function ArticleESTestigoMotorQueHacer() {
         </p>
         <ul>
           <li>
-            <Link href="/es/codes/p0420">P0420 &mdash; eficacia catalizador</Link>
+            <Link href="/es/codes/p0420">P0420 &mdash; eficacia del catalizador</Link>
             : muy frecuente en coches de más de 8 años, ligado a la sonda
             lambda o al propio catalizador.
           </li>
@@ -133,13 +133,13 @@ export function ArticleESTestigoMotorQueHacer() {
           por ciento de los testigos encendidos en Europa. Luego verifica
           el nivel de aceite: un nivel bajo puede disparar el testigo.
           Después el líquido refrigerante. Escucha también ruidos raros al
-          ralenti &mdash; un silbido puede indicar entrada de aire, un
+          ralentí &mdash; un silbido puede indicar entrada de aire, un
           tintineo una bujía defectuosa. Por último, anota si has notado un
           cambio reciente: pérdida de potencia, consumo alto, arranque
           difícil.
         </p>
 
-        <h2>5. Cuando ir al taller?</h2>
+        <h2>5. ¿Cuándo ir al taller?</h2>
         <p>
           Todo lo que afecta a la seguridad (frenos, dirección, airbags) o
           a sistemas anticontaminación complejos (catalizador, FAP, válvula
@@ -151,7 +151,7 @@ export function ArticleESTestigoMotorQueHacer() {
           EU te ayuda a distinguir.
         </p>
 
-        <h2>6. Como evitar que vuelva a pasar</h2>
+        <h2>6. Cómo evitar que vuelva a pasar</h2>
         <p>
           La mejor manera de no ver el testigo encendido es el mantenimiento
           preventivo. Respeta los intervalos de cambio de aceite, cambia
@@ -159,7 +159,7 @@ export function ArticleESTestigoMotorQueHacer() {
           año, y sobre todo: usa combustible de calidad. Un diagnóstico
           mensual con AutoDiag EU dura dos minutos y permite detectar
           problemillas antes de que se vuelvan grandes. También te evita
-          sorpresas en la ITV: desde 2010, un testigo del motor encendido
+          sorpresas en la ITV: desde 2018, un testigo del motor encendido
           es causa directa de rechazo.
         </p>
 

@@ -18,7 +18,7 @@ export function ArticleVoyantMoteurQueFaire() {
     },
     {
       q: "Le voyant moteur peut-il s'éteindre tout seul ?",
-      a: "Oui, dans certains cas. Si le problème était passager (par exemple un bouchon de réservoir mal vissé provoquant un code P0442), le voyant s'éteint après quelques cycles de démarrage-arrêt une fois le problème résolu. Mais ne comptez pas la-dessus : la majorité des codes nécessitent une intervention.",
+      a: "Oui, dans certains cas. Si le problème était passager (par exemple un bouchon de réservoir mal vissé provoquant un code P0442), le voyant s'éteint après quelques cycles de démarrage-arrêt une fois le problème résolu. Mais ne comptez pas là-dessus : la majorité des codes nécessitent une intervention.",
     },
     {
       q: "Quels sont les codes défaut les plus courants quand le voyant s'allume ?",
@@ -66,7 +66,7 @@ export function ArticleVoyantMoteurQueFaire() {
         <p>
           <strong>Orange clignotant :</strong> ça devient sérieux. Le voyant
           clignotant signale presque toujours des ratés d&apos;allumage
-          importants. À chaque rate, du carburant non brûlé arrive dans
+          importants. À chaque raté, du carburant non brûlé arrive dans
           l&apos;échappement et surchauffe le catalyseur. En quelques dizaines
           de kilomètres, vous pouvez littéralement faire fondre votre
           catalyseur, ce qui transforme une réparation de 80 euros (bougies)

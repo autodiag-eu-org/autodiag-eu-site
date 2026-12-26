@@ -62,7 +62,7 @@ export function ArticleFuiteCouleurRevele() {
           toujours sous le bloc moteur ou sous le carter d&apos;huile.
           Coût de réparation typique : joint de carter 80 à 180 euros,
           joint spi vilebrequin côté distribution 250 à 450 euros, joint de
-          couvre culasse 120 à 220 euros.
+          couvre-culasse 120 à 220 euros.
         </p>
 
         <h2>Le liquide de refroidissement : le caméléon coloré</h2>
@@ -103,7 +103,7 @@ export function ArticleFuiteCouleurRevele() {
         <p>
           L&apos;ATF (Automatic Transmission Fluid) est teinté rouge cerise
           quand il est neuf, spécialement pour être reconnaissable.
-          Contamine, use, ou trop chauffé, il fonce vers un brun rougeâtre
+          Contaminé, usé, ou trop chauffé, il fonce vers un brun rougeâtre
           peu appétissant. L&apos;odeur devient alors brûlée — signe clair
           que votre convertisseur de couple a chauffé. Une fuite d&apos;ATF
           est rare mais sévère : boîte qui broute, passages de rapport

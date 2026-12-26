@@ -40,7 +40,7 @@ export function ArticleDEBremsenquietschen() {
         <p>
           Bremsenquietschen gehört zu den am häufigsten fehlinterpretierten
           Geräuschen. Manche leben monatelang damit in der Annahme, es sei
-          &laquo;normal bei Kälte&raquo;, andere geraten beim ersten
+          „normal bei Kälte“, andere geraten beim ersten
           Quietschen in Panik und wechseln die kompletten Scheiben, obwohl
           ein Wischer gereicht hätte. Die Wahrheit ist differenzierter, und
           der Klang-Scan enthüllt sie objektiv.
@@ -59,9 +59,9 @@ export function ArticleDEBremsenquietschen() {
 
         <h2>Die vier Hauptursachen</h2>
         <p>
-          Erstens der mechanische Verschleissanzeiger: ein Metallplättchen,
+          Erstens der mechanische Verschleißanzeiger: ein Metallplättchen,
           das die Scheibe absichtlich berührt, um Sie zu warnen. Das ist
-          das &laquo;freundlichste&raquo; Quietschen, denn es bedeutet, der
+          das „freundlichste“ Quietschen, denn es bedeutet, der
           Ingenieur hat vorgesorgt. Sie haben Zeit, zur Werkstatt zu
           fahren, ohne Panik.
         </p>
@@ -122,7 +122,7 @@ export function ArticleDEBremsenquietschen() {
           Leerlaufs.
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Dieser Artikel gehört zu unserer Serie über Innenraumgeräusche.
           Lesen Sie auch die{" "}

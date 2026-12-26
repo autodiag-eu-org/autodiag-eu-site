@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESMotorHabla() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como puede una IA oír lo que mi oído no oye?",
+      q: "¿Cómo puede una IA oír lo que mi oído no oye?",
       a: "Un micrófono de smartphone capta frecuencias mucho más amplias que el oído humano. El oído se detiene en torno a 20&nbsp;kHz y pierde sensibilidad desde 15&nbsp;kHz, mientras que un micrófono de móvil moderno se mantiene lineal hasta 22&nbsp;kHz y captura también bajas frecuencias sutiles. Nuestro modelo SVM entrenado sobre 3963 grabaciones analiza esas bandas que tu oído no procesa.",
     },
     {
-      q: "&iquest;Cuál es la tasa de acierto del Escaneo Sonoro de AutoDiag EU?",
+      q: "¿Cuál es la tasa de acierto del Escaneo Sonoro de AutoDiag EU?",
       a: "El modelo SVM alcanza 91.3&nbsp;% de precisión en test, sobre 11&nbsp;clases de averías diferentes. Esta precisión se calcula sobre un conjunto de test independiente. En la práctica, cuando la confianza mostrada supera el 80&nbsp;%, el diagnóstico es fiable.",
     },
     {
-      q: "&iquest;Hace falta un dongle OBD2 para usar el Escaneo Sonoro?",
+      q: "¿Hace falta un dongle OBD2 para usar el Escaneo Sonoro?",
       a: "No, funciona sin dongle. Usa solo el micrófono del móvil. Sin embargo, si tienes un dongle ELM327 conectado, el sistema fusiona los datos OBD2 con el análisis audio para un diagnóstico aún más preciso. Es la capa 5 de nuestra pipeline.",
     },
     {
-      q: "&iquest;Qué tipos de averías detecta?",
+      q: "¿Qué tipos de averías detecta?",
       a: "Once clases de averías: golpeteo motor, tecleo, ruido de rodamiento, fuga de aire, fuga de escape, silbido turbo, ruido de correa, ruido de inyector, fallos de encendido, motor sano y ruido de distribución. Cada clase cubre varios defectos mecánicos reales.",
     },
     {
-      q: "&iquest;Reemplaza al diagnóstico OBD2 clásico?",
+      q: "¿Reemplaza al diagnóstico OBD2 clásico?",
       a: "No, lo completa. El OBD2 lee los códigos almacenados por la centralita, el Escaneo Sonoro detecta los problemas mecánicos que la centralita no ve: desgaste de rodamiento, tensión de correa, juego de distribución, estado de cojinetes. Juntos cubren el 95&nbsp;% de las averías comunes.",
     },
   ];
@@ -41,10 +41,10 @@ export function ArticleESMotorHabla() {
           Tu motor es hablador. En cada explosión de un cilindro, en
           cada giro de cigueenal, en cada paso de correa, emite
           sonidos. Algunos son normales &mdash; el runrún regular al
-          ralenti, el silbido suave del turbo al subir de presión.
+          ralentí, el silbido suave del turbo al subir de presión.
           Otros son señales de alerta que tu oído simplemente no sabe
           decodificar. Un picado a 3&nbsp;kHz dos veces por vuelta, una
-          resonancia a 80&nbsp;Hz al ralenti, un soplo a 12&nbsp;kHz al
+          resonancia a 80&nbsp;Hz al ralentí, un soplo a 12&nbsp;kHz al
           acelerar: todo eso tu cerebro lo oye, pero lo clasifica como
           &laquo;ruido de motor normal&raquo;. La IA no se deja engañar.
         </p>

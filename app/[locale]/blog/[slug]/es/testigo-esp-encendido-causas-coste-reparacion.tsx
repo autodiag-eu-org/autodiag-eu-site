@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESTestigoESP() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Se puede conducir con el testigo ESP encendido?",
+      q: "¿Se puede conducir con el testigo ESP encendido?",
       a: "Sí, pero sin las asistencias electrónicas de estabilidad. La frenada clásica y las asistencias básicas siguen funcionando. Reduzca la velocidad, evite maniobras bruscas y repare rápido. En condiciones húmedas, con hielo o en curva cerrada, la ausencia de ESP aumenta significativamente el riesgo de pérdida de control.",
     },
     {
-      q: "&iquest;Cuál es la diferencia entre ESP y ABS?",
+      q: "¿Cuál es la diferencia entre ESP y ABS?",
       a: "El ABS impide el bloqueo de las ruedas al frenar. El ESP (control de trayectoria) corrige una pérdida de trayectoria frenando selectivamente una o varias ruedas y reduciendo el par motor. ESP y ABS comparten algunos sensores (velocidad de rueda), por lo que un fallo común puede encender ambos testigos. El ESP usa además un sensor de guiñada y un sensor de ángulo de volante.",
     },
     {
-      q: "&iquest;Cuanto cuesta una reparación del ESP?",
+      q: "¿Cuánto cuesta una reparación del ESP?",
       a: "Sensor de velocidad de rueda: 80 a 200 euros la pieza más mano de obra. Sensor de guiñada: 250 a 450 euros. Sensor de ángulo de volante: 150 a 400 euros. Bloque hidráulico ESP completo: 600 a 1800 euros. Interruptor de luces de freno (causa frecuente descuidada): 30 a 100 euros. Identifique con precisión la causa antes de pedir la pieza.",
     },
     {
-      q: "&iquest;Puede encenderse el testigo ESP sin fallo real?",
+      q: "¿Puede encenderse el testigo ESP sin fallo real?",
       a: "Sí, en algunos casos benignos. Una batería débil puede desencadenar un fallo transitorio. Un desmontaje reciente de neumático puede desadaptar temporalmente un sensor de velocidad. Una desactivación manual vía el botón ESP OFF enciende un testigo diferente. Puede ser necesario un reaprendizaje del sensor de ángulo de volante tras sustituir una rótula.",
     },
     {
-      q: "&iquest;Qué códigos OBD2 suelen acompañar a un testigo ESP?",
+      q: "¿Qué códigos OBD2 suelen acompañar a un testigo ESP?",
       a: "Los códigos C0035 a C0050 para los sensores de velocidad de rueda, C0196 para el sensor de ángulo de volante, C0265 para el bloque hidráulico ESP, C0710 para el sensor de guiñada. Un escaneo OBD2 con acceso a los módulos de chasis (no solo motor) es necesario para leerlos &mdash; no todos los escáneres de consumo lo permiten.",
     },
   ];

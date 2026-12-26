@@ -35,7 +35,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Praevention"
+        category="Prävention"
       >
         <p>
           Ich werde Ihnen eine Wahrheit erzählen, die wenige außerhalb
@@ -71,7 +71,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         <h2>Warum der Klang-Scan die Kaskade abschneidet</h2>
         <p>
           Ein Motorhalter, der beginnt nachzugeben, erzeugt ein sehr
-          spezifisches Geräusch: ein dumpfes &laquo;floc&raquo; beim
+          spezifisches Geräusch: ein dumpfes „floc“ beim
           Schaltwechsel und eine durch Drehzahl modulierte Vibration um
           25-40&nbsp;Hz im Leerlauf. Diese Signaturen erscheinen lange
           bevor der Krümmer reißt, bevor die Lambdasonde betroffen ist,
@@ -100,7 +100,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
           Das Drama der Höradaption, ich wiederhole es nie genug: sie
           lässt Sie genau den Moment verpassen, in dem die Kaskade
           beginnt. Ein leises Geräusch erscheint, Sie nehmen es einmal
-          wahr, Ihr Gehirn klassifiziert es als &laquo;normal&raquo;, und
+          wahr, Ihr Gehirn klassifiziert es als „normal“, und
           Sie hören es nicht mehr. Der Innenraum-SVM mit 75,05&nbsp;%
           Genauigkeit über 7 Klassen passt sich nicht an. Er vergleicht
           Ihren Scan mit Millionen etikettierter Audio-Fenster. Er ist per
@@ -121,14 +121,14 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         <h2>Der Scan als Ursachenfindung</h2>
         <p>
           Leuchtet die Motorkontrollleuchte, gibt Ihnen OBD2 einen
-          Symptomcode. Ein P0420 sagt &laquo;Kat ineffizient&raquo;, aber
+          Symptomcode. Ein P0420 sagt „Kat ineffizient“, aber
           nicht WARUM. Der Klang-Scan dagegen sucht die Wurzel: Motorhalter,
           Luftleck, rutschender Riemen, verrussete Düse. Die Kombination
           OBD2 + Audio ergibt das vollständige Bild. Die einzige Weise,
           ein für alle Mal zu reparieren.
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Lesen Sie{" "}
           <Link href="/de/blog/fahrwerksgeraeusch-ki-erkennt-stossdaempfer">

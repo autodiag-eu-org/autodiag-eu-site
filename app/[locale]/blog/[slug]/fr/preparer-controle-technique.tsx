@@ -34,7 +34,7 @@ export function ArticlePreparerControleTechnique() {
         pollution. Un véhicule peut recevoir une
         &laquo; défaillance critique &raquo; qui interdit de rouler
         immédiatement. Le coût moyen est de 78 euros, mais ça varie de 50 à
-        100 euros selon les centres et les régions. Si votre voiture échoué,
+        100 euros selon les centres et les régions. Si votre voiture échoue,
         vous avez 2 mois pour faire les réparations et passer la
         contre-visite (environ 15 à 30 euros).
       </p>
@@ -78,7 +78,7 @@ export function ArticlePreparerControleTechnique() {
         <li>Feux de croisement (les deux fonctionnent ?)</li>
         <li>Feux de route</li>
         <li>Feux de position avant et arrière</li>
-        <li>Clignotants avant, arrière, et latéraux (si équipe)</li>
+        <li>Clignotants avant, arrière, et latéraux (si équipé)</li>
         <li>Feux stop (les trois, y compris le troisième feu stop)</li>
         <li>Feux de recul</li>
         <li>Feux de brouillard arrière (obligatoire en France)</li>
@@ -135,7 +135,7 @@ export function ArticlePreparerControleTechnique() {
           avant le CT : roulez 20 minutes à 3 000 tours/min sur autoroute.
         </li>
         <li>
-          Essence : mesure du CO, CO2, HC et lambda. Un catalyseur fatigue ou
+          Essence : mesure du CO, CO2, HC et lambda. Un catalyseur fatigué ou
           une sonde lambda défaillante peut vous faire échouer.
         </li>
         <li>
@@ -271,8 +271,8 @@ export function ArticlePreparerControleTechnique() {
         <li><strong>Éclairage défaillant</strong> — 22% des refus. C&apos;est bête, c&apos;est facile à réparer, et pourtant c&apos;est la première cause.</li>
         <li><strong>Émissions polluantes excessives</strong> — 18% des refus. Surtout les diesel anciens.</li>
         <li><strong>Freinage insuffisant</strong> — 15% des refus. Plaquettes usées ou déséquilibre.</li>
-        <li><strong>Visibilité</strong> — 12% des refus. Pare-brise fissure, essuie-glaces morts.</li>
-        <li><strong>Suspension / direction</strong> — 10% des refus. Jeu dans la direction, amortisseurs fatigues.</li>
+        <li><strong>Visibilité</strong> — 12% des refus. Pare-brise fissuré, essuie-glaces morts.</li>
+        <li><strong>Suspension / direction</strong> — 10% des refus. Jeu dans la direction, amortisseurs fatigués.</li>
       </ul>
 
       <h2>En résume</h2>
@@ -282,7 +282,7 @@ export function ArticlePreparerControleTechnique() {
         maximisez vos chances de passer du premier coup et vous évitez les
         mauvaises surprises (et les dépensés inutiles). Un scan OBD2 avant le
         CT, c&apos;est comme réviser avant un examen : ça ne garantit pas le
-        résultat, mais ça met toutes les chances de votre cote.
+        résultat, mais ça met toutes les chances de votre côté.
       </p>
     </ArticleLayout>
   );

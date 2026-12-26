@@ -10,7 +10,7 @@ export function ArticleDELenkungsklopfen() {
     },
     {
       q: "Wie unterscheide ich Antriebswelle, Traggelenk und Lenkgetriebe nach Gehör?",
-      a: "Antriebswelle: schnelles Klick-Klick-Klick bei engem Einschlag im Parkhaus. Traggelenk: trockenes &laquo;Tock&raquo; beim Überfahren einer Welle oder beim Bremsen. Lenkgetriebe: dumpfes Klopfen im Lenkrad auf holpriger Strasse. Die drei haben gut unterscheidbare Spektralsignaturen, die die KI mit 138 Merkmalen trennt.",
+      a: "Antriebswelle: schnelles Klick-Klick-Klick bei engem Einschlag im Parkhaus. Traggelenk: trockenes „Tock“ beim Überfahren einer Welle oder beim Bremsen. Lenkgetriebe: dumpfes Klopfen im Lenkrad auf holpriger Strasse. Die drei haben gut unterscheidbare Spektralsignaturen, die die KI mit 138 Merkmalen trennt.",
     },
     {
       q: "Kann ich einige Tage mit einem klopfenden Traggelenk fahren?",
@@ -48,7 +48,7 @@ export function ArticleDELenkungsklopfen() {
 
         <h2>Die Antriebswelle</h2>
         <p>
-          Wenn Sie ein schnelles &laquo;Klick-Klick-Klick&raquo; hören,
+          Wenn Sie ein schnelles „Klick-Klick-Klick“ hören,
           wenn Sie in einem Parkhaus voll einschlagen, ist eine
           Achsmanschette gerissen. Das Fett ist ausgelaufen, Wasser und
           Staub sind eingedrungen, die Kugeln des Tripoden verschleissen
@@ -63,12 +63,12 @@ export function ArticleDELenkungsklopfen() {
         <p>
           Das Traggelenk verbindet das Lenkgetriebe mit dem Achsschenkel
           des Rades. Sein Spiel zeigt sich durch ein kurzes, trockenes
-          &laquo;Tock&raquo;, meist beim Überfahren einer Fahrbahnfuge
+          „Tock“, meist beim Überfahren einer Fahrbahnfuge
           oder nach einer Welle. Besonderheit: Das Geräusch ist auch im
           Lenkrad spürbar, wie ein kleines Klicken. Die Spektralsignatur
           ist ein sehr kurzer, breitbandiger Impuls mit einem Peak um
           600&ndash;1200&nbsp;Hz. Der Innenraum-SVM erkennt sie als
-          Klasse &laquo;Lenkung&raquo; mit typisch hoher Konfidenz, wenn
+          Klasse „Lenkung“ mit typisch hoher Konfidenz, wenn
           das Teil wirklich verschlissen ist.
         </p>
 
@@ -115,7 +115,7 @@ export function ArticleDELenkungsklopfen() {
         <p>
           Das SVM-Modell mit 7 Klassen, bei 16&nbsp;kHz abgetastet, kann
           die drei Quellen in 75&nbsp;% der Fälle trennen. Wenn die
-          Konfidenz &laquo;Lenkung&raquo; bei 70&nbsp;% oder mehr liegt,
+          Konfidenz „Lenkung“ bei 70&nbsp;% oder mehr liegt,
           muss gehandelt werden. Bei 30&ndash;50&nbsp;%: beim nächsten
           Scan überwachen. Am nützlichsten ist der Längsvergleich:
           Wenn die Konfidenz von einem Monat auf den anderen steigt, ist
@@ -123,7 +123,7 @@ export function ArticleDELenkungsklopfen() {
           Klang, Ihnen nie geben wird.
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Lesen Sie auch unseren Artikel zu{" "}
           <Link href="/de/blog/bruit-suspension-ia-identifie-amortisseur">

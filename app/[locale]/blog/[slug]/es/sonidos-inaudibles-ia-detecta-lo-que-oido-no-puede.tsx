@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESSonidosInaudibles() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Mi teléfono puede realmente captar los ultrasonidos?",
+      q: "¿Mi teléfono puede realmente captar los ultrasonidos?",
       a: "Sí, en parte. La mayoría de smartphones modernos usan micrófonos MEMS con respuesta lineal hasta 20-22&nbsp;kHz, y una respuesta reducida pero explotable hasta 24&nbsp;kHz. Más allá, la respuesta cae. Para el diagnóstico motor, este rango es ampliamente suficiente: la práctica totalidad de las firmas de avería están entre 50&nbsp;Hz y 16&nbsp;kHz.",
     },
     {
-      q: "&iquest;El oído humano oye realmente hasta 20&nbsp;kHz?",
+      q: "&iquest;El oído humano oye realmente hasta 20&nbsp;¿kHz?",
       a: "En teoría si, en la juventud. En la práctica, el límite cae unos 1&nbsp;kHz por década a partir de los 20 años. A los 50, muchas personas ya no superan los 13&nbsp;kHz. Peor aún, la sensibilidad cae mucho antes del umbral: una frecuencia a 10&nbsp;kHz ya es 20&nbsp;dB menos audible que una a 1&nbsp;kHz.",
     },
     {
-      q: "&iquest;Por qué hablar de infrasonidos para un motor?",
+      q: "¿Por qué hablar de infrasonidos para un motor?",
       a: "Las grandes masas en rotación &mdash; cigueenal, volante motor, embrague &mdash; producen vibraciones de muy baja frecuencia, a veces por debajo de 20&nbsp;Hz. Estos infrasonidos son imposibles de oír pero un micrófono los capta. Un desequilibrio de cigueenal puede aparecer a 12-15&nbsp;Hz, una zona totalmente sorda para el oído.",
     },
     {
-      q: "&iquest;Un micrófono externo es más preciso que el del teléfono?",
+      q: "¿Un micrófono externo es más preciso que el del teléfono?",
       a: "Un micrófono de medida calibrado es más fiel, sí, pero el micrófono del smartphone moderno basta para el diagnóstico. Lo que cuenta es que la respuesta sea repetible de una medida a otra. La IA no necesita precisión absoluta, necesita coherencia para comparar sus escaneos en el tiempo.",
     },
     {
-      q: "&iquest;Por qué algunas averías me suenan igual?",
+      q: "¿Por qué algunas averías me suenan igual?",
       a: "Porque su oído suaviza las diferencias. No descompone un ruido en frecuencias, percibe una textura global. Dos sonidos muy diferentes espectralmente pueden parecerle idénticos. El clasificador SVM, en cambio, trabaja en un espacio de 56 dimensiones donde cada frecuencia tiene su peso propio.",
     },
   ];
@@ -38,7 +38,7 @@ export function ArticleESSonidosInaudibles() {
         category="Tecnologia"
       >
         <p>
-          Pruebe una experiencia. Arranque su coche, déjelo al ralenti y
+          Pruebe una experiencia. Arranque su coche, déjelo al ralentí y
           escuche atentamente. Oye el motor, por supuesto, pero
           &iquest;qué percibe realmente? Un ronroneo regular. Un ligero
           soplo de escape. Quizás un ventilador que se activa. Nada
@@ -83,7 +83,7 @@ export function ArticleESSonidosInaudibles() {
           identifica al instante. Otro caso: un pistón que empieza a
           tener juego produce una firma armónica específica hacia
           3&nbsp;kHz con una periodicidad ligada al régimen motor.
-          Inaudible al ralenti para el oído, pero muy claro en los 40
+          Inaudible al ralentí para el oído, pero muy claro en los 40
           coeficientes MFCC del pipeline.
         </p>
 

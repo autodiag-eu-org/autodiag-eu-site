@@ -10,7 +10,7 @@ export function ArticleDE11PannenKlang() {
     },
     {
       q: "Kann der Scan zwei Pannen verwechseln?",
-      a: "Ja, das ist die natürliche Grenze jedes Klassifizierers. Ein tieffrequentes Lagergeräusch kann in 8&nbsp;% der Fälle mit einem Pleuelspiel verwechselt werden. Deshalb zeigt das System immer eine Konfidenz: Unter 60&nbsp;% wird das Ergebnis als &laquo;zu beobachten&raquo; markiert und ein zweiter Scan empfohlen.",
+      a: "Ja, das ist die natürliche Grenze jedes Klassifizierers. Ein tieffrequentes Lagergeräusch kann in 8&nbsp;% der Fälle mit einem Pleuelspiel verwechselt werden. Deshalb zeigt das System immer eine Konfidenz: Unter 60&nbsp;% wird das Ergebnis als „zu beobachten“ markiert und ein zweiter Scan empfohlen.",
     },
     {
       q: "Welche Panne ist am leichtesten zu erkennen?",
@@ -48,8 +48,8 @@ export function ArticleDE11PannenKlang() {
 
         <h2>1. Motorklopfen (knock)</h2>
         <p>
-          Ein metallischer Klang, oft beschrieben als &laquo;Kugeln in
-          einer Dose&raquo;, der unter Last oder beim Wiederbeschleunigen
+          Ein metallischer Klang, oft beschrieben als „Kugeln in
+          einer Dose“, der unter Last oder beim Wiederbeschleunigen
           auftritt. Häufige Ursache: Selbstzündung durch schlechten
           Kraftstoff oder defekten Klopfsensor, manchmal Lagerverschleiss.
           Kosten: von 40&nbsp;EUR (Kerzenwechsel) bis 3500&nbsp;EUR
@@ -127,7 +127,7 @@ export function ArticleDE11PannenKlang() {
 
         <h2>9. Zündaussetzer (misfire)</h2>
         <p>
-          Ein unregelmässiges Schlagen, der Motor &laquo;stolpert&raquo;.
+          Ein unregelmässiges Schlagen, der Motor „stolpert“.
           Signatur sehr nah am Code{" "}
           <Link href="/de/codes/p0300">P0300</Link>. Zündkerzen, Spulen,
           toter Injektor, Kompressionsleck. Kosten: 15&nbsp;EUR (eine
@@ -137,7 +137,7 @@ export function ArticleDE11PannenKlang() {
         <h2>10. Gesunder Motor (normal engine)</h2>
         <p>
           Keine Panne, aber eine essentielle Klasse: Sie verhindert falsch
-          Positive. Wenn der Scan &laquo;normal engine&raquo; mit über
+          Positive. Wenn der Scan „normal engine“ mit über
           80&nbsp;% Konfidenz ausgibt, wissen Sie, dass nichts sichtbar
           driftet. Ein Gesundheitsbulletin, keine Diagnose.
         </p>
@@ -165,7 +165,7 @@ export function ArticleDE11PannenKlang() {
           Sie eine Vorhersage über 80&nbsp;%, handeln Sie schnell.
           Zwischen 60 und 80&nbsp;% machen Sie einen zweiten Scan in der
           Woche zur Bestätigung. Unter 60&nbsp;% bleibt das System
-          vorsichtig und zeigt &laquo;indikativ&raquo;. Um die Erkennung
+          vorsichtig und zeigt „indikativ“. Um die Erkennung
           tief zu verstehen, lesen Sie{" "}
           <Link href="/de/blog/wie-svm-funktioniert-technologie-hinter-klangscan">
             die Technologie hinter dem Klang-Scan

@@ -14,7 +14,7 @@ export function ArticleVoyantHuileAllume() {
     },
     {
       q: "Que se passe-t-il si le niveau d&apos;huile est bon mais le voyant reste allumé ?",
-      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurise plus : pompe à huile défaillante, crépine bouchée, clapet régulateur grippe, ou pression réelle anormale. Le capteur peut aussi être défectueux (chance). Ne prenez pas le risque de rouler pour vérifier — faites remorquer et diagnostiquer. Réparer une pompe coûte 200 à 600 euros, réparer un moteur casse coûte 10 à 30 fois plus.",
+      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurise plus : pompe à huile défaillante, crépine bouchée, clapet régulateur grippé, ou pression réelle anormale. Le capteur peut aussi être défectueux (chance). Ne prenez pas le risque de rouler pour vérifier — faites remorquer et diagnostiquer. Réparer une pompe coûte 200 à 600 euros, réparer un moteur casse coûte 10 à 30 fois plus.",
     },
     {
       q: "À quelle fréquence faut-il vérifier le niveau d&apos;huile ?",
@@ -62,13 +62,13 @@ export function ArticleVoyantHuileAllume() {
 
         <h2>La procédure d&apos;urgence en 5 étapes</h2>
         <p>
-          Étape 1 : mettre le clignotant, se ranger sur le bas-cote en
+          Étape 1 : mettre le clignotant, se ranger sur le bas-côté en
           toute sécurité. Étape 2 : couper immédiatement le moteur. Étape
           3 : laisser refroidir 5 à 10 minutes. Étape 4 : vérifier le
           niveau d&apos;huile à la jauge. Étape 5 : si le niveau est sous
           le minimum, ajouter de l&apos;huile jusqu&apos;au maximum et
           redémarrer brièvement pour vérifier si le voyant s&apos;éteint.
-          Si oui, roulez prudemment jusqu&apos;au garage. Si non, ou si
+          Si oui, roulez prudemment jusqu&apos;au garage. Sinon, ou si
           le niveau était déjà correct, faites remorquer.
         </p>
 
@@ -91,10 +91,10 @@ export function ArticleVoyantHuileAllume() {
           bouchée par des dépôts ou de la calamine : souvent liée à une
           huile trop vieille ou un moteur en souffrance. Capteur de
           pression défectueux : 40 à 150 euros, le plus rassurant des
-          scénarios. Clapet régulateur grippe : 150 à 400 euros.
+          scénarios. Clapet régulateur grippé : 150 à 400 euros.
         </p>
 
-        <h2>Conséquences d&apos;un roulage prolonge sans pression</h2>
+        <h2>Conséquences d&apos;un roulage prolongé sans pression</h2>
         <p>
           Après 30 secondes : début de grippage des coussinets. Après 2
           minutes : rayage des cylindres. Après 5 minutes : casse de
@@ -108,7 +108,7 @@ export function ArticleVoyantHuileAllume() {
         <p>
           Une voiture qui consomme plus d&apos;un demi-litre aux 1000 km
           est en train de vous dire quelque chose. Les causes fréquentes :
-          segments de piston uses, joints de queue de soupape, turbo qui
+          segments de piston usés, joints de queue de soupape, turbo qui
           fuit vers l&apos;admission, joint de culasse naissant. Une
           vérification niveau mensuelle prévient les surprises. Le scan
           sonore peut détecter certaines de ces usures avant qu&apos;elles

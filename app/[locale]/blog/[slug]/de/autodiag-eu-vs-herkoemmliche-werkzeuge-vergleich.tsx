@@ -97,7 +97,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           eine einzige Antwort in OBD2, sie braucht drei Quellen: den
           eventuellen Code, das Geräusch, das Bild. Wir haben die drei
           Schichten parallel gebaut und fusionieren sie. Siehe{" "}
-          <Link href="/de/blog/dreifachdiagnose-klang-vision-obd2-ergaenzen-sich">
+          <Link href="/de/blog/dreifachdiagnose-klang-vision-obd2-ergänzen-sich">
             Dreifachdiagnose aus Klang, Vision und OBD2
           </Link>
           .
@@ -113,7 +113,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           und Launch X431. Preis: Torque Pro 4&nbsp;EUR, Car Scanner
           gratis mit Käufen, EOBD Facile 50&nbsp;EUR, Bosch KTS 3000 bis
           6000, Launch X431 2500, AutoDiag EU gratis mit optionalem
-          Premium zu 49&nbsp;CHF pro Jahr.
+          Premium zu 49&nbsp;EUR pro Jahr.
         </p>
 
         <h2>Welches Tool für welches Profil</h2>

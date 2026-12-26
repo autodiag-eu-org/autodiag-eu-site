@@ -4,18 +4,18 @@ export function ArticleDE5Motorgerausche() {
   return (
     <ArticleLayout
       locale="de"
-      title="Die 5 Motorgeräuschen, die Sie nicht ignorieren sollten"
+      title="Die 5 Motorgeräusche, die Sie nicht ignorieren sollten"
       date="2026-03-05"
       author="AutoDiag EU"
       readingTime={7}
       category="Diagnose"
     >
       <p>
-        Ihr Motor erzählt Ihnen mehr als Sie denken. Jedes ungewöhnliche
+        Ihr Motor erzählt Ihnen mehr, als Sie denken. Jedes ungewöhnliche
         Geräusch ist eine Botschaft &mdash; manchmal eine dringende. Das
         Problem: Die meisten Autofahrer hören ein Geräusch, machen das
         Radio lauter und hoffen, dass es von allein verschwindet. Spoiler:
-        Das tut es fast nie. Hier sind die fünf Motorgeräuschen, die Sie
+        Das tut es fast nie. Hier sind die fünf Motorgeräusche, die Sie
         ernst nehmen müssen &mdash; mit Ursachen, Risiken und geschätzten
         Reparaturkosten.
       </p>
@@ -45,7 +45,7 @@ export function ArticleDE5Motorgerausche() {
         <strong>Was tun:</strong> Nicht abwarten. Werkstatttermin innerhalb
         von 1&ndash;2 Wochen vereinbaren. Mit dem Klang-Scan von AutoDiag EU
         können Sie das Geräusch aufnehmen und die KI analysieren lassen
-        &mdash; sie erkennt Steuerkettengeräuschen mit hoher Treffsicherheit.
+        &mdash; sie erkennt Steuerkettengeräusche mit hoher Treffsicherheit.
       </p>
 
       <h2>2. Brummen bei höherer Geschwindigkeit &mdash; Radlager</h2>
@@ -71,7 +71,7 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Zeitnah prüfen lassen (innerhalb von
-        1&ndash;2 Wochen). AutoDiag EUs Drive-Test kann durch die
+        1&ndash;2 Wochen). Der Drive-Test von AutoDiag EU kann durch die
         Sensoren Ihres Smartphones (Beschleunigungsmesser und Gyroskop)
         Vibrationen erkennen, die auf Radlagerprobleme hindeuten.
       </p>
@@ -99,8 +99,8 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Der Klang-Scan von AutoDiag EU ist speziell
-        darauf trainiert, Riemengeräuschen zu erkennen. Aufnahme machen,
-        analysieren lassen, und bei bestaaetigtem Befund einen
+        darauf trainiert, Riemengeräusche zu erkennen. Aufnahme machen,
+        analysieren lassen, und bei bestätigtem Befund einen
         Werkstatttermin vereinbaren. Oft reicht eine Nachspannung oder
         ein neuer Riemen &mdash; beides günstig und schnell erledigt.
       </p>
@@ -114,7 +114,7 @@ export function ArticleDE5Motorgerausche() {
       <ul>
         <li>
           <strong>Klopfsensor/Klingeln (Detonation):</strong> Der Motor
-          klopft wegen minderwertigem Kraftstoff, falschem Zündzeitpunkt
+          klopft wegen minderwertigen Kraftstoffs, falschen Zündzeitpunkts
           oder Verkokung. Bei modernen Motoren regelt der Klopfsensor nach,
           aber wenn er selbst defekt ist, kann es zu Motorschäden kommen.
           Kosten: Klopfsensor 60&ndash;200&nbsp;EUR, Entkokung
@@ -131,7 +131,7 @@ export function ArticleDE5Motorgerausche() {
       </ul>
       <p>
         <strong>Betroffene Motoren:</strong> BMW N47/N57 Diesel sind
-        berühmt für Pleuellagerschaeden. Bei TSI/TFSI-Benzinern (Audi,
+        berühmt für Pleuellagerschäden. Bei TSI/TFSI-Benzinern (Audi,
         VW, Skoda) tritt häufiger Verkokung und Klingeln auf.
       </p>
       <p>
@@ -153,7 +153,7 @@ export function ArticleDE5Motorgerausche() {
       <p>
         <strong>Häufigkeit:</strong> Bremsbeläge müssen je nach
         Fahrweise alle 30.000&ndash;80.000&nbsp;km getauscht werden. Viele
-        Fahrzeuge haben Verschleissanzeiger (optisch oder elektronisch), die
+        Fahrzeuge haben Verschleißanzeiger (optisch oder elektronisch), die
         vorwarnen &mdash; aber nicht alle.
       </p>
       <p>
@@ -166,9 +166,9 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Sofort aufhören zu fahren oder nur noch
-        vorsichtig zur nächsten Werkstatt. AutoDiag EU erkennt Brems-
-        geräuschen per KI-Audio-Scan und kann über den OBD2-Anschluss
-        auch den Verschleissstand der Beläge (sofern elektronisch
+        vorsichtig zur nächsten Werkstatt. AutoDiag EU erkennt Bremsgeräusche
+        per KI-Audio-Scan und kann über den OBD2-Anschluss
+        auch den Verschleißstand der Beläge (sofern elektronisch
         überwacht) auslesen.
       </p>
 
@@ -179,8 +179,7 @@ export function ArticleDE5Motorgerausche() {
         erkennen: Lagerschaden, Auspuffleck, Riemenquietschen, Klopfen,
         Steuerkette, Luftleck und mehr. Sie müssen kein Mechaniker sein
         &mdash; halten Sie einfach Ihr Smartphone an den Motor, und die
-        App sagt Ihnen, was sie hört. Kombiniert mit dem OBD2-
-        Fehlerspeicher erhalten Sie ein vollständiges Bild der Gesundheit
+        App sagt Ihnen, was sie hört. Kombiniert mit dem OBD2-Fehlerspeicher erhalten Sie ein vollständiges Bild der Gesundheit
         Ihres Fahrzeugs.
       </p>
     </ArticleLayout>

@@ -9,7 +9,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
       a: "Jede Flüssigkeit hat eine spezifische Funktion und eine angepasste Chemie, was zu natürlichen oder zugesetzten Färbungen führt. Motoröl wird durch Oxidation braun, Kühlmittel wird absichtlich eingefärbt, um identifizierbar zu sein und Lecks zu erkennen, Bremsflüssigkeit ist nahezu transparent, um chemisch neutral zu bleiben. Diese Farben sind wertvolle Hinweise für die Diagnose.",
     },
     {
-      q: "Ist ein kirschrotes Leck immer Automatikgetriebeoel?",
+      q: "Ist ein kirschrotes Leck immer Automatikgetriebeöl?",
       a: "Fast immer. Automatikgetriebe nutzen ATF (Automatic Transmission Fluid), das neu kirschrot eingefärbt ist, um es von anderen zu unterscheiden. Die Servolenkung teilt manchmal diese Farbe, aber in einem bernsteinfarbenen Ton. Die Position unter dem Fahrzeug entscheidet: Getriebe&nbsp;= Mitte, Lenkung&nbsp;= nahe der Zahnstange.",
     },
     {

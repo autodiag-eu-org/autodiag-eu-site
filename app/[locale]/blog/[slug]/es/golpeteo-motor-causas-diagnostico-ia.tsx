@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESGolpeteoMotor() {
   const faq: FaqItem[] = [
     {
-      q: "Mi motor golpea al arrancar en frío y luego desaparece, &iquest;es grave?",
+      q: "Mi motor golpea al arrancar en frío y luego desaparece, ¿es grave?",
       a: "No necesariamente. Un golpeteo breve en frío que desaparece en 10-30 segundos suele indicar taqués hidráulicos que se represurizan. Si es diario y el nivel de aceite está bien, simplemente añade un aceite de buena calidad en el siguiente cambio. Si el golpeteo persiste en caliente o vuelve bajo carga, es otra cosa.",
     },
     {
-      q: "&iquest;Que diferencia hay entre picado y golpeteo?",
+      q: "¿Qué diferencia hay entre picado y golpeteo?",
       a: "El picado (knock) es un sonido metálico agudo que llega bajo carga, a menudo descrito como canicas en una caja. Se relaciona con una combustión anormal. El golpeteo mecánico (pistón slap, rod knock) es más sordo, ritmado con la rotación del motor, y revela una holgura mecánica real. La IA separa ambas firmas en menos de un segundo.",
     },
     {
-      q: "&iquest;El código P0325 significa que mi motor golpea?",
+      q: "¿El código P0325 significa que mi motor golpea?",
       a: "No, el código P0325 concierne al circuito eléctrico del sensor de golpeteo, no al golpeteo en sí. El sensor puede estar averiado sin que el motor pique, o el motor puede picar sin que el código se encienda si el sensor está muerto. Un escaneo sonoro verifica la realidad del ruido independientemente del sensor.",
     },
     {
-      q: "&iquest;Cuanto cuesta un motor que golpea ignorado?",
+      q: "¿Cuánto cuesta un motor que golpea ignorado?",
       a: "Un golpeteo de biela severo destruye el motor completo en unos cientos de kilómetros. Sustitución: 2500 a 6000&nbsp;EUR. Detección temprana por escaneo sonoro: cambias los cojinetes por 400 a 900&nbsp;EUR.",
     },
     {
-      q: "&iquest;Puedo rodar con un ligero golpeteo?",
+      q: "¿Puedo rodar con un ligero golpeteo?",
       a: "Hasta el taller si, despacio, sin regímenes altos. No más allá. Cada kilómetro con un golpeteo mecánico agrava el desgaste exponencialmente.",
     },
   ];

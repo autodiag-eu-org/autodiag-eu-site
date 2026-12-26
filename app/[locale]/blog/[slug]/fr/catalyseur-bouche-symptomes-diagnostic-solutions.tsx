@@ -77,13 +77,13 @@ export function ArticleCatalyseurBouche() {
         <h2>Les symptômes du catalyseur bouché</h2>
         <p>
           Symptôme 1 : perte de puissance en accélération. Le moteur
-          semble brider, surtout en cote ou en charge. Symptôme 2 :
+          semble bridé, surtout en cote ou en charge. Symptôme 2 :
           régime qui plafonne. Le moteur ne monte plus au-delà de 3000
           ou 4000 tr/min. Symptôme 3 : consommation en hausse sans
           raison apparente. Symptôme 4 : chaleur excessive sous le
           plancher, parfois jusqu&apos;à fondre les tapis. Symptôme 5 :
           odeur d&apos;œuf pourri ou de soufre caractéristique.
-          Symptôme 6 : bruit d&apos;échappement modifie, plus sourd.
+          Symptôme 6 : bruit d&apos;échappement modifié, plus sourd.
           Un scan sonore détecte d&apos;ailleurs cette altération
           acoustique.
         </p>
@@ -93,7 +93,7 @@ export function ArticleCatalyseurBouche() {
           Le test définitif est la mesure de contre-pression. On
           démonte la sonde lambda amont et on monte un manomètre à la
           place. Moteur au ralenti : la pression doit être inférieure
-          à 0.2 bar. À 2500 tr/min maintenus : inférieure à 0.5 bar.
+          à 0,2 bar. À 2500 tr/min maintenus : inférieure à 0,5 bar.
           Au-delà de ces valeurs, le catalyseur oppose une résistance
           anormale. C&apos;est une intervention d&apos;atelier qui
           coûte 30 à 80 euros mais qui tranche définitivement le

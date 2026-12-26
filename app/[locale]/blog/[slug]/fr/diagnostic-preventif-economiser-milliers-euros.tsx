@@ -58,7 +58,7 @@ export function ArticleDiagnosticPreventifEconomies() {
           signature bearing noise des 5% d&apos;usure anormale, bien avant
           que vous ne l&apos;entendiez. Voir{" "}
           
-          l&apos;article sur les roulements fatigues
+          l&apos;article sur les roulements fatigués
           
           .
         </p>

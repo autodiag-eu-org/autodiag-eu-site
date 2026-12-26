@@ -17,7 +17,7 @@ export function ArticlePTPrepararIPO() {
         em muitos casos, enfrentar uma reparação que poderia ter sido detetada
         a tempo. A boa notícia é que a maioria das reprovações são evitáveis
         com uma preparação adequada. Neste guia, damos-lhe a lista completa
-        para chegar a IPO com confiança.
+        para chegar à IPO com confiança.
       </p>
 
       <h2>A IPO por países</h2>
@@ -34,16 +34,16 @@ export function ArticlePTPrepararIPO() {
           inspeção é anual. Custo: cerca de <strong>30&euro;&ndash;35&euro;</strong>.
         </li>
         <li>
-          <strong>França &mdash; Controle Technique (CT)</strong>: Primeiro
+          <strong>França &mdash; Contrôle Technique (CT)</strong>: Primeiro
           aos 4 anos, depois de 2 em 2 anos. Custo: 70&euro;&ndash;90&euro;.
         </li>
         <li>
-          <strong>Alemanha &mdash; TUV/HU</strong>: De 2 em 2 anos desde
-          o primeiro registo. Custo: 90&euro;&ndash;120&euro;.
+          <strong>Alemanha &mdash; TÜV/HU</strong>: Primeira aos 3 anos, depois de
+          2 em 2 anos. Custo: 90&euro;&ndash;120&euro;.
         </li>
         <li>
-          <strong>Suíça &mdash; MFK</strong>: Primeira aos 4 anos, depois de
-          3 em 3 anos (certas condições de 2 em 2). Custo: 50&ndash;80 CHF.
+          <strong>Suíça &mdash; MFK</strong>: Primeira aos 5 anos, a segunda
+          3 anos depois e, em seguida, de 2 em 2 anos. Custo: 50&ndash;80 CHF.
         </li>
         <li>
           <strong>Espanha &mdash; ITV</strong>: Primeira aos 4 anos, depois
@@ -140,7 +140,7 @@ export function ArticlePTPrepararIPO() {
 
       <h2>Como o OBD2 ajuda a preparar a IPO</h2>
       <p>
-        Um dos maiores aliados na preparação da IPO e o leitor OBD2. Com o
+        Um dos maiores aliados na preparação da IPO é o leitor OBD2. Com o
         AutoDiag EU, pode verificar todos os códigos de erro ativos e
         pendentes antes de ir à inspeção. A luz de avaria do motor acesa é
         reprovação automática na maioria dos centros de inspeção. Mas mesmo

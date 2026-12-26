@@ -10,7 +10,7 @@ export function ArticleWheelBearingNoise() {
     },
     {
       q: "Is a wheel bearing an MOT fail item?",
-      a: "Yes, in most of Europe. Excess bearing play or an abnormal noise audible on the rolling-road test leads to a retest. Same rule at the French CT, German TUV, Spanish ITV and Portuguese IPO.",
+      a: "Yes, in most of Europe. Excess bearing play or an abnormal noise audible on the rolling-road test leads to a retest. Same rule at the French CT, German TÜV, Spanish ITV and Portuguese IPO.",
     },
     {
       q: "How much does a replaced bearing cost?",
@@ -76,7 +76,7 @@ export function ArticleWheelBearingNoise() {
           over the last decade. A bearing play measured on the play
           detector is a major defect with a retest. Count a 50-pound
           retest fee on top of the repair. Same logic at the French
-          CT, German TUV, Swiss MFK, Spanish ITV and Portuguese IPO.
+          CT, German TÜV, Swiss MFK, Spanish ITV and Portuguese IPO.
           Detecting the bearing two weeks before the test lets you
           repair without pressure and pass first time.
         </p>

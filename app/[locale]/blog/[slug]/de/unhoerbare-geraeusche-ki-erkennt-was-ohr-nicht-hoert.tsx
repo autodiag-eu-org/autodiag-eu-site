@@ -93,7 +93,7 @@ export function ArticleDESonsInaudibles() {
           Unter 20&nbsp;Hz nehmen Sie keine Klänge mehr wahr, sondern
           Vibrationen. Eine Unwucht des Schwungrads erzeugt eine
           Oszillation um 12-15&nbsp;Hz, die den Schalthebel zittern
-          lässt, die Sie aber nicht als &laquo;Geräusch&raquo;
+          lässt, die Sie aber nicht als „Geräusch“
           identifizieren. Das Mikrofon nimmt diese niederfrequente
           Komponente auf, und der Klassifizierer isoliert sie in den
           Spektralmerkmalen. Gleiche Logik für Antriebsstrang-Fehler
@@ -106,7 +106,7 @@ export function ArticleDESonsInaudibles() {
           40 MFCC-Koeffizienten, die die Klangfarbe auf der perzeptuellen
           Mel-Skala beschreiben, plus 5 klassische spektrale Merkmale
           (Zentroid, Bandbreite, Rolloff, Fluss, spektraler Kontrast),
-          plus einige zeitliche Metriken wie die Energiehuellkurve oder
+          plus einige zeitliche Metriken wie die Energiehüllkurve oder
           die Nulldurchgangsrate. Diese 56 Zahlen sind die mathematische
           Fotografie des Klangs, ausreichend, damit ein RBF-SVM 91,3&nbsp;%
           Präzision bei 11 Klassen erreicht.
@@ -120,7 +120,7 @@ export function ArticleDESonsInaudibles() {
           gegen Ihre Haut reibt), aber katastrophal für die Diagnose.
           Ihr Gehirn gewöhnt sich in Sekunden an den Klang Ihres
           Motors, und nach einem Monat langsamer Verschlechterung hat
-          es den neuen Klang bereits als &laquo;normal&raquo; integriert.
+          es den neuen Klang bereits als „normal“ integriert.
           Die KI hat 3963 Trainingsreferenzen im Kopf und gewöhnt sich
           an nichts.
         </p>

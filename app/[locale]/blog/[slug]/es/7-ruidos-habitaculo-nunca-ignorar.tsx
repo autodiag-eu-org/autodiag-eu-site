@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleES7RuidosHabitaculo() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuáles son los ruidos de habitáculo más peligrosos de ignorar?",
+      q: "¿Cuáles son los ruidos de habitáculo más peligrosos de ignorar?",
       a: "El golpe de dirección en una rotonda, el zumbido de un rodamiento que sube con la velocidad, y el golpe seco de la suspensión en los baches. Estos tres afectan directamente al comportamiento del coche y pueden acabar en pérdida de control.",
     },
     {
-      q: "Mi oído se ha acostumbrado al ruido, &iquest;es grave?",
+      q: "Mi oído se ha acostumbrado al ruido, ¿es grave?",
       a: "Sí, y por eso existe el Escaneo Sonoro. El cerebro humano filtra automáticamente los sonidos repetidos a diario, un fenómeno llamado adaptación auditiva. La IA nunca se adapta: compara tu habitáculo con el modelo SVM de 7 clases entrenado al 75,05&nbsp;% de precisión sobre 138 características.",
     },
     {
-      q: "&iquest;Con qué frecuencia escanear el habitáculo?",
+      q: "¿Con qué frecuencia escanear el habitáculo?",
       a: "Un escaneo al mes basta para detectar tendencias. Si la confianza de un chirrido empieza a subir de un mes al siguiente, es la señal para actuar antes de la visita al taller.",
     },
     {
-      q: "&iquest;El escaneo se hace en marcha o parado?",
+      q: "¿El escaneo se hace en marcha o parado?",
       a: "EN MARCHA, ahí está el interés. Muchos ruidos de habitáculo solo aparecen en carga: rodamiento que zumba a 70&nbsp;km/h, golpe de amortiguador en juntas de asfalto, silbido del climatizador a plena ventilación. La app graba varios segundos en condiciones reales.",
     },
     {
-      q: "&iquest;Que diferencia hay con el escaneo del motor?",
+      q: "¿Qué diferencia hay con el escaneo del motor?",
       a: "El escaneo del motor analiza el vano (11 clases, golpeteo, turbo, correa). El escaneo del habitáculo analiza lo que oyes en el puesto de conducción: suspensión, rodamientos, frenos, dirección, climatización. Ambos son complementarios.",
     },
   ];

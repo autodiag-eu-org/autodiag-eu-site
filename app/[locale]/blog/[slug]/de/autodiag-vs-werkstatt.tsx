@@ -4,7 +4,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
   return (
     <ArticleLayout
       locale="de"
-      title="AutoDiag EU vs Werkstatt: Wie viel sparen Sie wirklich?"
+      title="AutoDiag EU oder Werkstatt: Wie viel sparen Sie wirklich?"
       date="2026-02-20"
       author="AutoDiag EU"
       readingTime={8}
@@ -12,8 +12,8 @@ export function ArticleDEAutodiagVsWerkstatt() {
     >
       <p>
         Jeder Autobesitzer kennt das Gefühl: Die Motorkontrollleuchte geht
-        an, und der erste Gedanke ist &laquo;&nbsp;Was wird das jetzt wieder
-        kosten?&nbsp;&raquo;. In Deutschland zahlen Autofahrer im Schnitt{" "}
+        an, und der erste Gedanke ist „Was wird das jetzt wieder
+        kosten?“. In Deutschland zahlen Autofahrer im Schnitt{" "}
         <strong>300&nbsp;EUR pro Jahr</strong> allein für Werkstattbesuche
         zur Fehlerdiagnose &mdash; ohne die eigentliche Reparatur. Muss das
         sein? Wir rechnen ehrlich vor, was AutoDiag EU im Vergleich zur
@@ -61,7 +61,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
         &mdash; inklusive Fehlercodes lesen, 4 Live-Daten-PIDs, einem
         Audio-Scan pro Woche und 3 KI-Mechaniker-Fragen pro Tag. Für
         Vielnutzer gibt es den <strong>Premium-Plan für
-        49&nbsp;CHF/Jahr</strong> (ca. 51&nbsp;EUR): alles unbegrenzt,
+        49&nbsp;EUR/Jahr</strong>: alles unbegrenzt,
         plus Fehlercodes löschen, alle PIDs, Pre-TÜV-Check für 5 Länder,
         PDF-Exporte und unbegrenzten Verlauf.
       </p>
@@ -82,10 +82,10 @@ export function ArticleDEAutodiagVsWerkstatt() {
       </p>
       <p>
         Mit AutoDiag EU: App öffnen, Dongle anstecken, Code P0131
-        auslesen. Die App erklärt: &laquo;&nbsp;Lambdasonde Bank 1,
+        auslesen. Die App erklärt: „Lambdasonde Bank 1,
         Sensor 1 &mdash; Spannung zu niedrig. Häufige Ursache: defekte
         Sonde, seltener Kabelbruch oder Steuergerät. Reparaturkosten:
-        80&ndash;200&nbsp;EUR.&nbsp;&raquo; Sie haben sofort die
+        80&ndash;200&nbsp;EUR.“ Sie haben sofort die
         Information und können gezielt ein Angebot bei der Werkstatt
         einholen. <strong>Kosten Diagnose: 0&nbsp;EUR.</strong>
       </p>
@@ -96,14 +96,13 @@ export function ArticleDEAutodiagVsWerkstatt() {
       <h3>Szenario 2: TÜV-Vorbereitung</h3>
       <p>
         TÜV in zwei Wochen. Sie fahren vorab in die Werkstatt zum
-        &laquo;&nbsp;TÜV-Vorab-Check&nbsp;&raquo;: 60&ndash;120&nbsp;EUR.
+        „TÜV-Vorab-Check“: 60&ndash;120&nbsp;EUR.
         Der Mechaniker findet einen alten Fehlercode und eine defekte
         Birne. Kosten: 90&nbsp;EUR für den Check plus 15&nbsp;EUR für
         die Birne.
       </p>
       <p>
-        Mit AutoDiag EU: Fehlerspeicher auslesen (0&nbsp;EUR), Readiness-
-        Monitore prüfen (0&nbsp;EUR), KI-Audio-Scan (0&nbsp;EUR),
+        Mit AutoDiag EU: Fehlerspeicher auslesen (0&nbsp;EUR), Readiness-Monitore prüfen (0&nbsp;EUR), KI-Audio-Scan (0&nbsp;EUR),
         Beleuchtung selbst prüfen und Birne für 5&nbsp;EUR tauschen.{" "}
         <strong>Kosten: 5&nbsp;EUR.</strong>
       </p>
@@ -121,7 +120,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
       <p>
         Mit AutoDiag EU: Klang-Scan beim Kaltstart &mdash; die KI
         identifiziert mit 87&nbsp;% Konfidenz
-        &laquo;&nbsp;Steuerkettengeräusch&nbsp;&raquo;. Gleichzeitig liest
+        „Steuerkettengeräusch“. Gleichzeitig liest
         der OBD2-Scan den Code P0016 (Nockenwellen-/Kurbelwellen-Position
         Korrelation Bank 1). Sie wissen Bescheid und können direkt einen
         Kostenvoranschlag für den Steuerkettenwechsel einholen.{" "}
@@ -133,20 +132,20 @@ export function ArticleDEAutodiagVsWerkstatt() {
 
       <h2>Die Jahresrechnung</h2>
       <p>
-        Laut ADAC fährt der durchschnittliche deutsche Autofahrer{" "}
+        Rechnen wir mit einem Autofahrer, der{" "}
         <strong>2&ndash;3 Mal pro Jahr</strong> wegen Warnleuchten oder
-        seltsamen Geräusche in die Werkstatt. Bei durchschnittlich
+        seltsamer Geräusche in die Werkstatt fährt. Bei durchschnittlich
         100&ndash;150&nbsp;EUR pro Diagnosebesuch ergibt das{" "}
         <strong>200&ndash;450&nbsp;EUR pro Jahr</strong> nur für die
         Fehlersuche.
       </p>
       <p>
         Mit AutoDiag EU Premium zahlen Sie:{" "}
-        <strong>51&nbsp;EUR/Jahr</strong> (App) plus einmalig
-        25&nbsp;EUR (Dongle). Im ersten Jahr also 76&nbsp;EUR, danach nur
-        noch 51&nbsp;EUR pro Jahr. Das entspricht einer{" "}
+        <strong>49&nbsp;EUR/Jahr</strong> (App) plus einmalig
+        25&nbsp;EUR (Dongle). Im ersten Jahr also 74&nbsp;EUR, danach nur
+        noch 49&nbsp;EUR pro Jahr. Das entspricht einer{" "}
         <strong>Ersparnis von 150&ndash;400&nbsp;EUR jährlich</strong>.
-        Über fünf Jahre: 850&ndash;2.100&nbsp;EUR gespart.
+        Über fünf Jahre: 730&ndash;1.980&nbsp;EUR gespart.
       </p>
 
       <h2>Vergleich mit anderen Apps</h2>
@@ -157,8 +156,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
       <ul>
         <li>
           <strong>Carly:</strong> 54,99&nbsp;EUR/Jahr plus 59,90&nbsp;EUR
-          für den eigenen Dongle (zwingend erforderlich &mdash; Standard-
-          ELM327 werden nicht unterstützt). Starke Codierungs-Funktionen
+          für den eigenen Dongle (zwingend erforderlich &mdash; Standard-ELM327 werden nicht unterstützt). Starke Codierungs-Funktionen
           für BMW/VW, aber kein Audio-Scan, kein Drive-Test, kein
           KI-Mechaniker.
         </li>
@@ -187,7 +185,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
       <ul>
         <li>
           <strong>Vielfahrer:</strong> Je mehr Kilometer, desto häufiger
-          treten Warnleuchten und Geräuschen auf. Die App amortisiert sich
+          treten Warnleuchten und Geräusche auf. Die App amortisiert sich
           nach dem ersten vermiedenen Werkstattbesuch.
         </li>
         <li>

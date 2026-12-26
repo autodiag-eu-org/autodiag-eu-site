@@ -47,7 +47,7 @@ export function ArticlePannesPlusCheres2026() {
           constatées dans les réseaux indépendants européens.
         </p>
 
-        <h2>1 — Turbo casse et ses conséquences</h2>
+        <h2>1 — Turbo cassé et ses conséquences</h2>
         <p>
           Fourchette : 1500 à 3000 euros pour le turbo seul, jusqu&apos;à
           5000 euros avec les dégâts collatéraux. Quand un turbo casse
@@ -118,14 +118,14 @@ export function ArticlePannesPlusCheres2026() {
           refroidissement. Signes : fumée blanche, bulles dans le vase
           d&apos;expansion, température moteur instable, huile
           émulsionnée. À ne jamais prendre à la légère — un roulage
-          prolonge détruit le bloc.
+          prolongé détruit le bloc.
         </p>
 
         <h2>8 — Batterie haute tension hybride</h2>
         <p>
           Fourchette : 3500 à 12000 euros. C&apos;est la grosse inquiétude
           des acheteurs d&apos;occasion hybride. La bonne nouvelle :
-          dureee de vie moyenne excellente sur Toyota Prius, Lexus,
+          durée de vie moyenne excellente sur Toyota Prius, Lexus,
           Honda. La mauvaise : les modèles moins éprouvés peuvent lâcher
           plus tôt. Le reconditionnement de cellules (1500 à 3500 euros)
           est une alternative au remplacement complet.
@@ -158,7 +158,7 @@ export function ArticlePannesPlusCheres2026() {
         <h2>Anticipation : votre meilleur allié</h2>
         <p>
           Neuf de ces dix pannes donnent des signaux faibles détectables
-          bien avant la casse complete. Un scan combine son-OBD2-vision
+          bien avant la casse complète. Un scan combine son-OBD2-vision
           une fois par mois pendant 5 minutes attrape la majorité de ces
           signaux avant qu&apos;ils ne deviennent des factures à quatre
           chiffres. Voir{" "}

@@ -6,7 +6,7 @@ export function ArticlePreparerCTDiesel2026() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qui change au CT diesel en 2026 ?",
-      a: "Les seuils d&apos;opacimétrie restent exigeants : 1.5 m-1 pour les diesel post-2008 et 2.5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforcés sur les systèmes de dépollution prennent encore plus d&apos;importance.",
+      a: "Les seuils d&apos;opacimétrie restent exigeants : 1,5 m-1 pour les diesel post-2008 et 2,5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforcés sur les systèmes de dépollution prennent encore plus d&apos;importance.",
     },
     {
       q: "Comment éviter une contre-visite pour opacité ?",
@@ -60,12 +60,12 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>Opacimétrie : comprendre le test</h2>
         <p>
-          Le technicien monte un opacimetre sur la sortie d&apos;échappement
+          Le technicien monte un opacimètre sur la sortie d&apos;échappement
           et effectue trois accélérations libres moteur chaud. L&apos;appareil
-          mesure l&apos;absorption lumineuse des fumées. Seuils 2026 : 1.5
-          m-1 pour les diesel Euro 5 et Euro 6 (post-2011), 2.5 m-1 pour les
+          mesure l&apos;absorption lumineuse des fumées. Seuils 2026 : 1,5
+          m-1 pour les diesel Euro 5 et Euro 6 (post-2011), 2,5 m-1 pour les
           diesel anciens. Un FAP en bon état donne typiquement des valeurs
-          entre 0.2 et 0.8 m-1. Au-delà de 1.2, c&apos;est un warning sérieux.
+          entre 0,2 et 0,8 m-1. Au-delà de 1.2, c&apos;est un warning sérieux.
         </p>
 
         <h2>Préparer le FAP avant le CT</h2>
@@ -101,7 +101,7 @@ export function ArticlePreparerCTDiesel2026() {
         <p>
           Une fuite avant le catalyseur ou avant le FAP fausse les mesures
           et dégrade l&apos;efficacité de dépollution. Le technicien
-          inspecte visuellement et teste avec son opacimetre. Les fuites
+          inspecte visuellement et teste avec son opacimètre. Les fuites
           fréquentes se trouvent au collecteur (joint fatigué), au flexible
           inox après turbo (fissuration), ou sur le corps du silencieux
           arrière (corrosion). Une petite réparation par soudure coûte 80 à
@@ -143,7 +143,7 @@ export function ArticlePreparerCTDiesel2026() {
         <h2>ZFE et contrôle technique : deux choses distinctes</h2>
         <p>
           Beaucoup confondent : le CT vérifié la conformité technique
-          (émissions mesurées, systèmes présents), la ZFE vérifié la
+          (émissions mesurées, systèmes présents), la ZFE vérifie la
           vignette Crit&apos;Air (catégorie administrative liée à la date de
           première immatriculation). Vous pouvez passer votre CT avec une
           voiture Crit&apos;Air 4 ou 5, mais vous ne pouvez pas forcément

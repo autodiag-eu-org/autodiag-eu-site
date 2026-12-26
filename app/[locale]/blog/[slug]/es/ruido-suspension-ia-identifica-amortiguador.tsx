@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESRuidoSuspension() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como saber si es el amortiguador o el silemblock?",
+      q: "¿Cómo saber si es el amortiguador o el silemblock?",
       a: "El amortiguador da un ruido mate, grave, con rebote residual tras el bache. El silemblock da un chasquido seco y corto, sin rebote. El Escaneo Sonoro separa estas dos firmas gracias al análisis de la envolvente temporal sobre 138 características.",
     },
     {
-      q: "&iquest;Es fiable la prueba manual de rebote?",
+      q: "¿Es fiable la prueba manual de rebote?",
       a: "Parcialmente. Detecta los amortiguadores totalmente muertos pero falla en el 50-70&nbsp;% de desgaste, que es sin embargo la causa principal de pérdida de agarre en carretera mojada. El análisis sonoro rodando es notablemente más sensible.",
     },
     {
-      q: "&iquest;Pueden unos amortiguadores gastados provocar desgaste del neumático?",
+      q: "¿Pueden unos amortiguadores gastados provocar desgaste del neumático?",
       a: "Sí, y es incluso la primera etapa del efecto cascada. Un amortiguador fatigado deja rebotar la rueda, el neumático se desgasta en sierra (cupping), y la adherencia se desploma. El mismo neumático gastado acaba desalineando la geometría, que arruina la cremallera.",
     },
     {
-      q: "&iquest;Cuando hay que sustituir los amortiguadores por pares?",
+      q: "¿Cuándo hay que sustituir los amortiguadores por pares?",
       a: "Siempre por eje. Cambiar un solo lado crea un desequilibrio de amortiguación que inclina el vehículo al frenar. El presupuesto real de un amortiguador pasa así de 180 euros unitario a 350-450 euros por eje.",
     },
     {
-      q: "&iquest;Cuantos kilómetros dura un amortiguador moderno?",
+      q: "¿Cuántos kilómetros dura un amortiguador moderno?",
       a: "Entre 80&nbsp;000 y 150&nbsp;000 km según el tipo de carretera y el peso del vehículo. Un familiar cargado desgasta sus amortiguadores traseros mucho más rápido que una berlina en solitario. Un escaneo anual basta para detectar el inicio de fatiga.",
     },
   ];

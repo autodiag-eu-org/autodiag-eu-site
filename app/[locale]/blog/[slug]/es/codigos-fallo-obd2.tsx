@@ -4,23 +4,23 @@ export function ArticleESCodigosFalloOBD2() {
   return (
     <ArticleLayout
       locale="es"
-      title="Como leer un código de fallo OBD2 &mdash; guía completa"
+      title="Cómo leer un código de fallo OBD2 &mdash; guía completa"
       date="2026-03-15"
       author="AutoDiag EU"
       readingTime={8}
       category="Tutorial"
     >
       <p>
-        Se enciende el testigo del motor en tu salpicadero y no sabes que
+        Se enciende el testigo del motor en tu salpicadero y no sabes qué
         significa. Tranquilo, no eres el único. Cada día, miles de conductores
         en España y en toda Europa se enfrentan a este pequeño icono naranja
         que genera estrés innecesario. La buena noticia es que, con un mínimo
         de conocimiento y la herramienta adecuada, puedes entender tú mismo
-        que le pasa a tu coche &mdash; sin necesidad de ir al taller.
+        qué le pasa a tu coche &mdash; sin necesidad de ir al taller.
       </p>
       <p>
-        En esta guía completa te explicamos paso a paso como leer un código de
-        fallo OBD2, que significan esos códigos y como actuar en cada caso.
+        En esta guía completa te explicamos paso a paso cómo leer un código de
+        fallo OBD2, qué significan esos códigos y cómo actuar en cada caso.
         Tanto si tienes un SEAT, un Renault, un Volkswagen, un BMW o un
         Peugeot, el proceso es el mismo.
       </p>
@@ -100,7 +100,7 @@ export function ArticleESCodigosFalloOBD2() {
         La centralita detecta que entra demasiado aire o muy poco combustible.
         Los culpables habituales: filtro de aire sucio, caudalímetro averiado,
         inyectores obstruidos o una fuga de vacío en la admisión. Si tu coche
-        tironea al acelerar, consume más de lo normal o el ralenti es
+        tironea al acelerar, consume más de lo normal o el ralentí es
         inestable, probablemente verás este código. Coste:
         50&ndash;400&nbsp;&euro; según la causa.
       </p>
@@ -125,7 +125,7 @@ export function ArticleESCodigosFalloOBD2() {
         <li>Para cada código: causas probables, nivel de gravedad, coste estimado y si puedes seguir conduciendo o no</li>
       </ol>
       <p>
-        Además, el asistente IA mecanicien de AutoDiag EU te explica el
+        Además, el asistente mecánico con IA de AutoDiag EU te explica el
         problema con palabras sencillas, como lo haría un amigo mecánico de
         confianza. Sin jerga técnica innecesaria.
       </p>
@@ -168,7 +168,7 @@ export function ArticleESCodigosFalloOBD2() {
       <p>
         Leer un código de fallo OBD2 es mucho más sencillo de lo que parece.
         Con un dongle de 25&nbsp;&euro; y una app como AutoDiag EU, puedes
-        saber en segundos que le pasa a tu coche, evaluar la gravedad del
+        saber en segundos qué le pasa a tu coche, evaluar la gravedad del
         problema y decidir si puedes solucionarlo tú mismo o si necesitas un
         profesional. Es la forma más inteligente de cuidar tu coche &mdash; y
         tu bolsillo.

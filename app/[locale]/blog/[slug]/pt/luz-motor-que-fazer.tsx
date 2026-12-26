@@ -42,7 +42,7 @@ export function ArticlePTLuzMotorQueFazer() {
           de motor. Pergunta-se se deve parar imediatamente, chamar um
           reboque ou continuar a conduzir. Respire: em 90 por cento dos
           casos, essa luz não significa que o seu carro vai avariar em
-          cinco minutos. Mas convém ouvi-lá. Aqui esta exatamente o que
+          cinco minutos. Mas convém ouvi-la. Aqui está exatamente o que
           fazer, passo a passo.
         </p>
 
@@ -78,7 +78,7 @@ export function ArticlePTLuzMotorQueFazer() {
         <h2>2. Leia o código de erro</h2>
         <p>
           Uma luz do motor acesa é como uma notificação do telemóvel:
-          diz-lhe que há algo, mas não o que. Para saber realmente, é
+          diz-lhe que há algo, mas não o quê. Para saber realmente, é
           preciso ler os códigos guardados na centralina. São
           padronizados: começam por uma letra (P para motor, C para
           chassis, B para carroçaria, U para rede) seguida de quatro
@@ -88,7 +88,7 @@ export function ArticlePTLuzMotorQueFazer() {
         <p>
           Opção 1: oficina. 25 a 60 EUR só pela leitura. Opção 2:
           adaptador ELM327 Bluetooth (desde 20 EUR) com AutoDiag EU. Liga
-          o adaptador a porta OBD2 (por baixo do volante na maioria dos
+          o adaptador à porta OBD2 (por baixo do volante na maioria dos
           carros), abre a app e em dez segundos vê todos os códigos
           ativos, explicados em português, com causas prováveis e
           estimativa de custos.
@@ -102,7 +102,7 @@ export function ArticlePTLuzMotorQueFazer() {
         <ul>
           <li>
             <Link href="/pt/codes/p0420">P0420 &mdash; eficácia do catalisador</Link>
-            : muito frequente em carros com mais de 8 anos, ligado a sonda
+            : muito frequente em carros com mais de 8 anos, ligado à sonda
             lambda ou ao próprio catalisador.
           </li>
           <li>
@@ -141,10 +141,10 @@ export function ArticlePTLuzMotorQueFazer() {
         <h2>5. Quando ir à oficina?</h2>
         <p>
           Tudo o que afeta a segurança (travões, direção, airbags) ou
-          sistemas anti-poluição complexos (catalisador, FAP, válvula EGR
+          sistemas antipoluição complexos (catalisador, FAP, válvula EGR
           avariada) merece a intervenção de um profissional. Mas para
           intervenções simples &mdash; velas, caudalímetro sujo, tampão,
-          sensor de temperatura &mdash; um tutorial YouTube e um jogo de
+          sensor de temperatura &mdash; um tutorial do YouTube e um jogo de
           chaves chegam. O erro clássico é pagar 250 EUR na oficina por
           uma intervenção de 25 EUR em peças e 15 minutos de trabalho.
           AutoDiag EU ajuda-o a distinguir.
@@ -152,7 +152,7 @@ export function ArticlePTLuzMotorQueFazer() {
 
         <h2>6. Como evitar que volte a acontecer</h2>
         <p>
-          A melhor forma de não ver a luz do motor acesa e a manutenção
+          A melhor forma de não ver a luz do motor acesa é a manutenção
           preventiva. Respeite os intervalos de mudança de óleo, troque
           as velas a cada 60&thinsp;000 km, limpe o caudalímetro uma vez
           por ano, e sobretudo use combustível de qualidade. Um

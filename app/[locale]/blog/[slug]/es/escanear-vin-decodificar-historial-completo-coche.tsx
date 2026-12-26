@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESEscanearVIN() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Que es un VIN y donde encontrarlo?",
+      q: "¿Qué es un VIN y donde encontrarlo?",
       a: "El VIN (Vehicle Identification Number) es un número único de 17 caracteres grabado en cada vehículo desde 1981. Se encuentra grabado en la parte baja del parabrisas lado conductor, en el marco de la puerta del conductor, bajo el capó en una placa del fabricante y en el permiso de circulación. La Visión IA lee directamente los 17 caracteres fotografiando la placa o la gravura.",
     },
     {
-      q: "&iquest;Que contiene exactamente el VIN?",
+      q: "¿Qué contiene exactamente el VIN?",
       a: "El VIN se descompone en tres secciones: WMI (3 caracteres, identifica al fabricante y el país), VDS (6 caracteres, describe el modelo, carrocería y motorización), VIS (8 caracteres, incluye año modelo, fabrica de montaje y número de serie). Cada carácter tiene un significado preciso y no puede inventarse.",
     },
     {
-      q: "&iquest;Un escaneo VIN da el historial completo del vehículo?",
+      q: "¿Un escaneo VIN da el historial completo del vehículo?",
       a: "Da acceso al historial agregado por las bases europeas: declaraciones de accidentes, kilometrajes sucesivos en ITV, mantenimientos declarados en concesionarios, llamadas a revisión. La profundidad depende del país de origen y de la cooperación de los servicios oficiales. Es incomparable con un simple escaneo de matrícula.",
     },
     {
-      q: "&iquest;Por qué el VIN es más fiable que la matrícula para comprar?",
+      q: "¿Por qué el VIN es más fiable que la matrícula para comprar?",
       a: "Porque la matrícula puede reemplazarse, cambiarse, falsificarse. El VIN está grabado en el metal, acompaña al vehículo toda su vida. Un vehículo cuyo VIN no coincide con el permiso probablemente es robado o manipulado. Es el número de seguridad del coche.",
     },
     {
-      q: "&iquest;Hay riesgos de confidencialidad al escanear un VIN?",
+      q: "¿Hay riesgos de confidencialidad al escanear un VIN?",
       a: "Para tu propio vehículo, ninguno. Para un vehículo que quieres comprar, estás en tu derecho de consultar su historial &mdash; el vendedor está incluso obligado a comunicar ciertas informaciones en Europa. AutoDiag&nbsp;EU no almacena los VIN escaneados en un perfil vinculado a tu identidad.",
     },
   ];

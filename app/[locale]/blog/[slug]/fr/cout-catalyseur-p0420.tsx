@@ -18,11 +18,11 @@ export function ArticleCoutReparationCatalyseurP0420() {
     },
     {
       q: "Un additif pour catalyseur peut-il réellement résoudre un P0420 ?",
-      a: "Rarement, mais parfois oui. Les additifs type Cataclean ou Wynns contiennent des produits qui peuvent nettoyer un catalyseur encrassé par un carburant de mauvaise qualité. Ça marche uniquement sur les catalyseurs encore en bon état structurel. Si le nid d'abeille est fondu ou casse, aucun additif ne le réparera. Coût : 20 à 35 euros pour une tentative qui peut faire gagner 700 euros.",
+      a: "Rarement, mais parfois oui. Les additifs type Cataclean ou Wynns contiennent des produits qui peuvent nettoyer un catalyseur encrassé par un carburant de mauvaise qualité. Ça marche uniquement sur les catalyseurs encore en bon état structurel. Si le nid d'abeille est fondu ou cassé, aucun additif ne le réparera. Coût : 20 à 35 euros pour une tentative qui peut faire gagner 700 euros.",
     },
     {
       q: "Est-ce que le catalyseur peut être réparé au lieu d'être remplacé ?",
-      a: "Non, un catalyseur ne se répare pas. Son intérieur est un nid d'abeille en céramique recouvert de métaux précieux (platine, palladium, rhodium). Une fois fondu, casse ou encrassé en profondeur, le seul recours est le remplacement. Il existe des catalyseurs de remplacement homologues Euro 5 / 6 nettement moins chers que les pièces constructeur.",
+      a: "Non, un catalyseur ne se répare pas. Son intérieur est un nid d'abeille en céramique recouvert de métaux précieux (platine, palladium, rhodium). Une fois fondu, cassé ou encrassé en profondeur, le seul recours est le remplacement. Il existe des catalyseurs de remplacement homologués Euro 5 / 6 nettement moins chers que les pièces constructeur.",
     },
   ];
 
@@ -67,7 +67,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
           C&apos;est le cas le plus fréquent, surtout sur les voitures
           entre 120 000 et 180 000 km. La sonde arrière est un capteur qui
           s&apos;use avec la chaleur et les cycles thermiques. Quand elle
-          commence à renvoyer un signal fatigue, le calculateur interprété
+          commence à renvoyer un signal fatigué, le calculateur interprété
           ça comme une perte d&apos;efficacité du catalyseur et déclenché
           le P0420.
         </p>
@@ -100,7 +100,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
           <li>Total typique : 400 à 1 500 euros</li>
         </ul>
         <p>
-          Les catalyseurs adaptables homologues Euro 5 et Euro 6 fonctionnent
+          Les catalyseurs adaptables homologués Euro 5 et Euro 6 fonctionnent
           parfaitement et sont nettement moins chers que les pièces
           constructeur. Sur une Peugeot 308 2012 par exemple, un catalyseur
           adaptable coûte environ 280 euros contre 1 100 euros chez Peugeot.
@@ -129,7 +129,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
         <h2>Scénario 4 : Problème de mélange en amont</h2>
         <p>
           Si votre moteur consomme de l&apos;huile (joint de queue de
-          soupape use, segments fatigues) ou tourne avec un mélange trop
+          soupape usé, segments fatigués) ou tourne avec un mélange trop
           riche, le catalyseur va s&apos;encrasser prématurément. Remplacer
           juste le catalyseur sans traiter la cause, c&apos;est jeter
           l&apos;argent par les fenêtres : le nouveau catalyseur sera

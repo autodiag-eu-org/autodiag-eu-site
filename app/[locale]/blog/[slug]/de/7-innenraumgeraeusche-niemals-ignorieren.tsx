@@ -41,7 +41,7 @@ export function ArticleDE7Innenraumgeraeusche() {
           Sie kennen den Moment: nach zwei Wochen Fahrt bemerken Sie das
           leichte Klicken in der Linkskurve nicht mehr, und auch nicht das
           leise Brummen bei 90&nbsp;km/h. Ihr Gehirn hat die Geräusche als
-          &laquo;normal&raquo; abgelegt. Das Problem: Ihr Auto sieht das
+          „normal“ abgelegt. Das Problem: Ihr Auto sieht das
           nicht so. Es warnt Sie, aber Sie hören nicht mehr hin. Hier sind
           die sieben Innenraumgeräusche, die Sie niemals überhören
           sollten.
@@ -49,7 +49,7 @@ export function ArticleDE7Innenraumgeraeusche() {
 
         <h2>1. Das Bremsenquietschen</h2>
         <p>
-          Ein hohes Pfeifen beim Bremsen: der mechanische Verschleissanzeiger
+          Ein hohes Pfeifen beim Bremsen: der mechanische Verschleißanzeiger
           schleift auf der Scheibe. Wenn er kommt, bleiben meist noch 500 bis
           2000&nbsp;km bis Metall auf Metall. Ignorieren heißt die Scheibe
           zerstören (200 bis 400&nbsp;EUR mehr) und manchmal den Sattel. Der
@@ -60,11 +60,11 @@ export function ArticleDE7Innenraumgeraeusche() {
 
         <h2>2. Der trockene Schlag über Unebenheiten</h2>
         <p>
-          Ein sauberes &laquo;tack&raquo; über einer Bodenschwelle oder einem
+          Ein sauberes „tack“ über einer Bodenschwelle oder einem
           Kanaldeckel: Fahrwerk. Konkret ein ermüdetes Gummilager, eine tote
           Koppelstange oder ein Stossdämpferanschlag, der durchschlägt. In
           unserer Trainingsbasis fällt dieses Geräusch in die Klasse
-          &laquo;Fahrwerk&raquo; mit klarer Signatur im Tieffrequenzbereich.
+          „Fahrwerk“ mit klarer Signatur im Tieffrequenzbereich.
         </p>
 
         <h2>3. Das Brummen, das mit der Geschwindigkeit wächst</h2>
@@ -128,7 +128,7 @@ export function ArticleDE7Innenraumgeraeusche() {
           von Monat zu Monat zugenommen hat.
         </p>
 
-        <h2>Weiterfuehrendes</h2>
+        <h2>Weiterführendes</h2>
         <p>
           Vertiefen Sie jedes Geräusch in unseren Spezialartikeln: das{" "}
           <Link href="/de/blog/bremsenquietschen-normal-oder-gefahr">

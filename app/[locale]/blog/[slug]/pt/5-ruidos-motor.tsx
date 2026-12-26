@@ -24,14 +24,14 @@ export function ArticlePT5RuidosMotor() {
       <h2>1. Estalido rítmico ao ralenti &mdash; balanceiros ou taquets</h2>
       <p>
         Um estalido metálico repetitivo, que acompanha a rotação do motor,
-        e normalmente um sinal de balanceiros ou taquets hidráulicos
+        é normalmente um sinal de balanceiros ou taquets hidráulicos
         desgastados. Este som é mais audível quando o motor está frio e
-        tende a diminuir a medida que o óleo aquece e ganha fluidez. Em
+        tende a diminuir à medida que o óleo aquece e ganha fluidez. Em
         muitos Renault com motor 1.6 e Volkswagen com motor 1.4 TSI, este
-        ruído e relativamente comum após os 80 000 km.
+        ruído é relativamente comum após os 80 000 km.
       </p>
       <p>
-        <strong>Gravidade:</strong> Media. Não é uma emergência, mas não
+        <strong>Gravidade:</strong> Média. Não é uma emergência, mas não
         deve ser ignorado durante meses. Os taquets hidráulicos dependem
         da pressão do óleo para funcionar corretamente &mdash; se o ruído
         persistir após a troca de óleo, pode indicar desgaste mecânico.
@@ -48,7 +48,7 @@ export function ArticlePT5RuidosMotor() {
         Se ouve um ronco grave e constante que aumenta com a velocidade e
         muda de intensidade quando vira o volante (mais forte numa curva,
         mais fraco na outra), provavelmente tem um rolamento de roda
-        desgastado. Este som e muitas vezes confundido com o ruído dos pneus,
+        desgastado. Este som é muitas vezes confundido com o ruído dos pneus,
         mas distingue-se porque muda claramente com a direção da curva.
         Os rolamentos de roda são submetidos a enormes esforços, especialmente
         em estradas irregulares e com lombas de redução de velocidade.
@@ -56,13 +56,13 @@ export function ArticlePT5RuidosMotor() {
       <p>
         <strong>Gravidade:</strong> Alta. Um rolamento de roda que colapsa
         pode bloquear a roda em andamento. Se o ronco for muito pronunciado,
-        evite viagens longas e leve o carro a oficina o mais rapidamente
+        evite viagens longas e leve o carro à oficina o mais rapidamente
         possível.
       </p>
       <p>
         <strong>Custo estimado:</strong>{" "}
         <strong>120&euro;&ndash;300&euro;</strong> por roda, incluindo peça
-        e mão-de-obra. Nos BMW e veículos premium, o custo pode chegar aos
+        e mão de obra. Nos BMW e veículos premium, o custo pode chegar aos
         400&euro;&ndash;500&euro;.
       </p>
 
@@ -71,9 +71,9 @@ export function ArticlePT5RuidosMotor() {
         Um assobio agudo que aparece ao acelerar e desaparece ao largar o
         acelerador aponta normalmente para uma fuga no sistema de admissão
         ou para um problema no turbocompressor. Nos motores turbo diesel
-        (muito comuns em Portugal), as tubagens intercooler e as braceletes
+        (muito comuns em Portugal), as tubagens intercooler e as braçadeiras
         são pontos frequentes de fuga. Se o assobio for acompanhado de
-        perda de potência, o problema e quase certamente uma fuga de
+        perda de potência, o problema é quase certamente uma fuga de
         pressão no circuito do turbo.
       </p>
       <p>
@@ -83,11 +83,11 @@ export function ArticlePT5RuidosMotor() {
         e podem provocar códigos de erro como o P0171 (mistura pobre).
       </p>
       <p>
-        <strong>Gravidade:</strong> Media a alta. Uma fuga de pressão no
+        <strong>Gravidade:</strong> Média a alta. Uma fuga de pressão no
         turbo reduz o desempenho e pode danificar o turbo a longo prazo.
       </p>
       <p>
-        <strong>Custo estimado:</strong> Tubagem/bracelet:{" "}
+        <strong>Custo estimado:</strong> Tubagem/braçadeira:{" "}
         <strong>30&euro;&ndash;100&euro;</strong>. Reparação do turbo:{" "}
         <strong>800&euro;&ndash;2 000&euro;</strong>. Substituição completa
         do turbo: <strong>1 500&euro;&ndash;3 500&euro;</strong>.
@@ -96,7 +96,7 @@ export function ArticlePT5RuidosMotor() {
       <h2>4. Pancada forte e irregular &mdash; biela ou detonação</h2>
       <p>
         Uma pancada metálica forte e profunda, que piora com a aceleração,
-        e um dos sons mais preocupantes que pode ouvir do motor. Pode
+        é um dos sons mais preocupantes que pode ouvir do motor. Pode
         indicar um problema de biela (rod knock), desgaste dos casquilhos
         da cambota ou detonação. A detonação (knocking) acontece quando a
         mistura ar/combustível se inflama prematuramente &mdash; em vez de
@@ -122,7 +122,7 @@ export function ArticlePT5RuidosMotor() {
       <h2>5. Rangido ou guincho ao arrancar &mdash; correia de acessórios</h2>
       <p>
         Um rangido agudo ao ligar o motor, que normalmente desaparece
-        passados alguns segundos, e quase sempre causado pela correia de
+        passados alguns segundos, é quase sempre causado pela correia de
         acessórios (também chamada correia de alternador ou correia
         trapezoidal). Esta correia aciona o alternador, a direção
         assistida, o compressor do ar condicionado e, em alguns carros,
@@ -167,7 +167,7 @@ export function ArticlePT5RuidosMotor() {
         Um estalido pode custar 50&euro; se resolvido a tempo, ou 2 000&euro;
         se ignorado. Um ronco que parece inofensivo pode significar um
         rolamento de roda prestes a ceder. A regra é simples: se ouvir
-        algo diferente do habitual, investigue. O seu ouvido e o primeiro
+        algo diferente do habitual, investigue. O seu ouvido é o primeiro
         sensor de diagnóstico &mdash; e com o Scan Sonoro do AutoDiag EU,
         pode ter uma segunda opinião em segundos.
       </p>

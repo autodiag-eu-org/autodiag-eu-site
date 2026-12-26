@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESPrepararITV2026() {
   const faq: FaqItem[] = [
     {
-      q: "Cada cuanto hay que pasar la ITV en España?",
+      q: "¿Cada cuánto hay que pasar la ITV en España?",
       a: "Los coches nuevos pasan la primera ITV a los 4 años. Luego cada 2 años hasta los 10 años, y después cada año. Taxis y vehículos profesionales tienen intervalos más cortos. La pegatina de la ITV anterior indica la fecha límite.",
     },
     {
-      q: "Cuanto cuesta la ITV 2026 en España?",
-      a: "Entre 35 y 60 EUR según comunidad autónoma. Madrid y Barcelona son las más caras, Andalucia y Extremadura más baratas. Una segunda pasada tras un rechazo cuesta entre 5 y 15 EUR extra si se hace en los 2 meses siguientes.",
+      q: "¿Cuánto cuesta la ITV 2026 en España?",
+      a: "Entre 35 y 60 EUR según comunidad autónoma. Madrid y Barcelona son las más caras, Andalucía y Extremadura más baratas. Una segunda pasada tras un rechazo cuesta entre 5 y 15 EUR extra si se hace en los 2 meses siguientes.",
     },
     {
-      q: "Que pasa si el testigo del motor está encendido en la ITV?",
-      a: "Desde 2018, un testigo MIL (malfuncion del motor) encendido es causa de defecto grave y rechazo inmediato. El inspector lee también los códigos almacenados. Borrarlos justo antes no funciona: los monitores de preparación quedan incompletos y el inspector lo detecta.",
+      q: "¿Qué pasa si el testigo del motor está encendido en la ITV?",
+      a: "Desde 2018, un testigo MIL (malfunción del motor) encendido es causa de defecto grave y rechazo inmediato. El inspector lee también los códigos almacenados. Borrarlos justo antes no funciona: los monitores de preparación quedan incompletos y el inspector lo detecta.",
     },
     {
-      q: "Cuanto tiempo tengo para la segunda pasada?",
+      q: "¿Cuánto tiempo tengo para la segunda pasada?",
       a: "Tienes 2 meses desde la primera inspección para volver con los defectos corregidos. Si te pasas, debes hacer una ITV completa nueva con tarifa completa. Con defecto grave no puedes circular salvo para ir al taller o a la ITV.",
     },
     {
-      q: "Puede AutoDiag EU reemplazar la ITV oficial?",
+      q: "¿Puede AutoDiag EU reemplazar la ITV oficial?",
       a: "No, la ITV debe hacerla siempre una estación autorizada. AutoDiag EU es una herramienta de preparación: lectura de códigos, datos en tiempo real, escaneo de audio del motor. Así evitas sorpresas desagradables en la estación.",
     },
   ];
@@ -58,7 +58,7 @@ export function ArticleESPrepararITV2026() {
           suspensión.
         </p>
 
-        <h2>Paso 1: Prediagnostico OBD &mdash; el test más importante</h2>
+        <h2>Paso 1: Prediagnóstico OBD &mdash; el test más importante</h2>
         <p>
           Cuatro semanas antes de la cita: conecta un adaptador ELM327 al
           puerto OBD2 y lanza AutoDiag EU. Verifica tres cosas: códigos de

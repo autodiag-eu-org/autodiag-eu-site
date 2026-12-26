@@ -66,7 +66,7 @@ export function ArticleDEKIVisionLeckagen() {
           Gelb je nach Chemie (IAT, OAT, HOAT) — flüssig, leicht
           süsslich, nahe Kühler oder Schläuche. Bremsflüssigkeit ist
           durchsichtig bis strohgelb, sehr dünnflüssig, leckt nahe
-          Rädern oder Hauptzylinder. Automatikgetriebeoel ist
+          Rädern oder Hauptzylinder. Automatikgetriebeöl ist
           kirschrot (neu) oder braun (alt). Servolenköl ist
           bernsteinrot. Scheibenreiniger hellblau. Das ist die Palette.
         </p>

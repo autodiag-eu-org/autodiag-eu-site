@@ -48,8 +48,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
         </p>
 
         <h2>
-          1. <Link href="/de/codes/p0420">P0420</Link> &mdash; Katalysator-
-          Wirkungsgrad
+          1. <Link href="/de/codes/p0420">P0420</Link> &mdash; Katalysator-Wirkungsgrad
         </h2>
         <p>
           Der absolute Spitzenreiter. Die nachgelagerte Lambdasonde meldet,

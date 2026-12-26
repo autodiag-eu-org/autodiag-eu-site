@@ -33,7 +33,7 @@ export function ArticlePTCodigosErroOBD2() {
       </p>
       <p>
         O sistema OBD2 foi criado inicialmente nos Estados Unidos pela CARB
-        (Califórnia Air Resources Board) nos anos 90 para controlar as emissões.
+        (California Air Resources Board) nos anos 90 para controlar as emissões.
         Na Europa, a versão equivalente chama-se EOBD (European On-Board
         Diagnostics) e é obrigatória desde a diretiva 98/69/CE. Hoje em dia,
         todos os carros vendidos em Portugal, França, Alemanha, Espanha e
@@ -80,7 +80,7 @@ export function ArticlePTCodigosErroOBD2() {
         do catalisador). Se os valores forem demasiado semelhantes, significa
         que o catalisador já não está a converter os gases de escape de forma
         eficiente. Em Portugal, este problema é particularmente relevante
-        porque pode levar a reprovação na IPO (Inspeção Periódica Obrigatória).
+        porque pode levar à reprovação na IPO (Inspeção Periódica Obrigatória).
         Custo de reparação: entre <strong>300&euro; e 1 200&euro;</strong>,
         consoante o veículo e o tipo de catalisador.
       </p>
@@ -113,7 +113,7 @@ export function ArticlePTCodigosErroOBD2() {
         Com o AutoDiag EU, ler os códigos de erro do seu carro é tão simples
         como ligar o Bluetooth. Basta um dongle ELM327 BLE (como o Vgate iCar
         Pro, disponível por cerca de 25&euro;) e o seu telemóvel. Ligue o
-        dongle a ficha OBD2, abra a aplicação e em poucos segundos terá a
+        dongle à ficha OBD2, abra a aplicação e em poucos segundos terá a
         lista completa dos códigos de erro ativos. Mas o AutoDiag EU vai mais
         longe do que simplesmente mostrar os códigos &mdash; a nossa IA
         mecânico traduz cada código numa linguagem clara, explica as causas
@@ -124,7 +124,7 @@ export function ArticlePTCodigosErroOBD2() {
 
       <h2>Quando ir à oficina?</h2>
       <p>
-        Nem todos os códigos de erro exigem uma ida imediata a oficina. Alguns,
+        Nem todos os códigos de erro exigem uma ida imediata à oficina. Alguns,
         como o P0420, podem esperar algumas semanas se o carro funcionar
         normalmente. Outros, como códigos relacionados com o sistema de
         travagem ou com a temperatura do motor, requerem atenção imediata.

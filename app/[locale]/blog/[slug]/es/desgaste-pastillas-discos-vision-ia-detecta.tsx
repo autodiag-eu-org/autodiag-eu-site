@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESDesgastePastillasVision() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Como medir el grosor de una pastilla sin desmontar la rueda?",
+      q: "¿Cómo medir el grosor de una pastilla sin desmontar la rueda?",
       a: "La Visión IA fotografía la pastilla a través de los radios de la llanta, usando la linterna del móvil. Mide la parte visible con una precisión de unos 0.5&nbsp;mm calibrándose sobre el diámetro del disco detectado. Es preciso siempre que la toma sea nítida y bien iluminada.",
     },
     {
-      q: "&iquest;A partir de qué grosor hay que cambiar las pastillas?",
+      q: "¿A partir de qué grosor hay que cambiar las pastillas?",
       a: "Una pastilla nueva mide 10 a 12&nbsp;mm. A 4&nbsp;mm debes planificar el cambio en tres meses. A 3&nbsp;mm el testigo de desgaste va a rozar pronto el disco y provocar un chirrido. A 2&nbsp;mm ruedas sobre la placa soporté y dañas el disco: cambio inmediato y probable sustitución del disco.",
     },
     {
-      q: "&iquest;Que es un disco alabeado o rayado?",
+      q: "¿Qué es un disco alabeado o rayado?",
       a: "Un disco en buen estado es liso y brillante con algunas estrías finas. Un disco rayado presenta surcos profundos causados por pastillas gastadas hasta la placa metálica. Un disco alabeado está deformado, lo que provoca vibraciones en el pedal al frenar. La Visión IA detecta ambos defectos en una foto.",
     },
     {
-      q: "&iquest;Que significa un tinte azul en un disco?",
+      q: "¿Qué significa un tinte azul en un disco?",
       a: "El azulamiento aparece cuando el disco ha sufrido sobrecalentamiento severo. La oxidación del metal a alta temperatura da ese tinte azul-violeta. Es firma de pinza agarrotada, conducto obstruido o uso intensivo en montaña. El disco debe reemplazarse porque sus propiedades mecánicas están alteradas.",
     },
     {
-      q: "&iquest;Cuanto cuesta cambiar pastillas y discos?",
+      q: "¿Cuánto cuesta cambiar pastillas y discos?",
       a: "Un juego de pastillas delanteras de gama media cuesta entre 60 y 120&nbsp;EUR. Un juego de discos entre 90 y 200&nbsp;EUR. La mano de obra cuenta 80 a 150&nbsp;EUR por eje. Total realista: 250 a 450&nbsp;EUR delante, algo menos detrás. Anticipar permite elegir el momento y comparar presupuestos.",
     },
   ];

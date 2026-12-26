@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESOBD2NoBasta2026() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;El OBD2 sigue siendo útil en 2026?",
+      q: "¿El OBD2 sigue siendo útil en 2026?",
       a: "Sí, absolutamente. Es la puerta de entrada oficial del calculador motor y sigue siendo indispensable para leer los códigos de fallo, vigilar los valores en tiempo real y borrar un testigo una vez reparado. Lo que décimos es que ya no basta por sí solo para cubrir todas las averías mecánicas modernas.",
     },
     {
-      q: "&iquest;Qué porcentaje de averías es invisible al OBD2?",
+      q: "¿Qué porcentaje de averías es invisible al OBD2?",
       a: "Nuestra estimación interna, basada en 3963 grabaciones de audio y sus contextos OBD2, sitúa entre 35 y 45&nbsp;% la parte de averías mecánicas que no disparan nunca un código. Rodamientos, suspensión, transmisión mecánica, escape tras el catalizador, desgaste de embrague: todo escapa al calculador.",
     },
     {
-      q: "&iquest;Por qué un código no siempre es suficientemente preciso?",
+      q: "¿Por qué un código no siempre es suficientemente preciso?",
       a: "Un código apunta a un síntoma, rara vez a la causa. El código P0171 indica mezcla pobre, pero la causa puede ser una entrada de aire, un MAF sucio, un inyector que pierde, presión de combustible baja o una lambda gastada. Cinco causas, un código. Se necesita un diagnóstico complementario para discernir.",
     },
     {
-      q: "&iquest;Los coches recientes tienen más códigos disponibles?",
+      q: "¿Los coches recientes tienen más códigos disponibles?",
       a: "Sí, las normas Euro 6 y Euro 7 han aumentado enormemente el número de sensores y por tanto de códigos. Pero en paralelo, los sistemas se han vuelto más complejos, y la probabilidad de que un código apunte a un componente compartido entre varias funciones también ha crecido. Más códigos no significa más precisión.",
     },
     {
-      q: "&iquest;Debo abandonar mi escáner OBD2 actual?",
+      q: "¿Debo abandonar mi escáner OBD2 actual?",
       a: "En absoluto. Guárdelo y complementelo. Un lector OBD2 de 20 euros más una app que combine sonido y visión, es hoy el combo más eficaz para un coche europeo. Mantiene la lectura de códigos y añade las dos capas que el OBD2 no aporta.",
     },
   ];

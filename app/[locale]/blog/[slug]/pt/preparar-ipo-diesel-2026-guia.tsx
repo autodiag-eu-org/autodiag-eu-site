@@ -48,7 +48,7 @@ export function ArticlePTPrepararIPODiesel2026() {
 
         <h2>Os 5 pontos que fazem chumbar uma IPO diesel</h2>
         <p>
-          Estatisticamente, 60&nbsp;% das reinspecoes diesel dizem respeito a
+          Estatisticamente, 60&nbsp;% das reinspeções diesel dizem respeito a
           um destes cinco pontos: opacímetro demasiado alto, FAP cortado ou
           ausente, falha AdBlue (SCR), fuga de escape ou sensor de pressão
           diferencial entupido. Os quatro primeiros são penalizadores, o
