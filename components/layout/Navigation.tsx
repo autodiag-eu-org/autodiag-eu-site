@@ -2,10 +2,11 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import { Link } from '@/lib/i18n';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { motion, useMotionValueEvent, useScroll } from 'framer-motion';
+import LanguageSwitcher from './LanguageSwitcher';
 import MobileMenu from './MobileMenu';
-import { DOWNLOAD_URL } from '@/lib/links';
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 
 const NAV_LINKS = [
   { key: 'home', href: '/' },
@@ -17,6 +18,7 @@ const NAV_LINKS = [
 ] as const;
 
 export default function Navigation() {
+  const locale = useLocale();
   const t = useTranslations('nav');
   const [isVisible, setIsVisible] = useState(true);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -50,7 +52,7 @@ export default function Navigation() {
     };
   }, [isMobileMenuOpen]);
 
-  const playStoreUrl = DOWNLOAD_URL;
+  const playStoreUrl = downloadUrl(locale);
 
   return (
     <>
@@ -69,7 +71,7 @@ export default function Navigation() {
         </a>
 
         <nav
-          aria-label="Navigation principale"
+          aria-label={t('mainNavigation')}
           className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"
         >
           <div className="flex h-16 items-center justify-between">
@@ -77,7 +79,7 @@ export default function Navigation() {
             <Link
               href="/"
               className="flex items-center gap-2 text-xl font-bold"
-              aria-label="AutoDiag EU — Accueil"
+              aria-label={`AutoDiag EU — ${t('home')}`}
             >
               <span className="text-gradient">AutoDiag EU</span>
             </Link>
@@ -95,11 +97,12 @@ export default function Navigation() {
               ))}
             </div>
 
-            {/* Right side: download button + mobile hamburger */}
+            {/* Right side: language + download button + mobile hamburger */}
             <div className="flex items-center gap-3">
+              <LanguageSwitcher variant="menu" />
               <a
                 href={playStoreUrl}
-                target="_blank"
+                target={APP_PUBLISHED ? "_blank" : undefined}
                 rel="noopener noreferrer"
                 className="hidden sm:inline-flex items-center gap-2 rounded-full bg-green px-4 py-2 text-sm font-semibold text-white transition-all duration-200 hover:shadow-[0_0_20px_rgba(0,200,83,0.4)]"
                 aria-label={t('download')}

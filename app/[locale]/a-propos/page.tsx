@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getTranslations } from "next-intl/server";
+import { downloadUrl } from "@/lib/links";
+import { getLocale, getTranslations } from "next-intl/server";
 import { generatePageMetadata } from "@/lib/seo";
 
 interface AProposPageProps {
@@ -21,6 +22,7 @@ export async function generateMetadata({
 }
 
 export default async function AProposPage() {
+  const locale = await getLocale();
   const t = await getTranslations("about");
 
   return (
@@ -132,7 +134,7 @@ export default async function AProposPage() {
             {t("ctaDesc")}
           </p>
           <Link
-            href="/#beta"
+            href={downloadUrl(locale)}
             className="inline-block rounded-xl bg-gradient-to-r from-cyan to-green px-8 py-3 font-semibold text-black transition-transform hover:scale-105"
           >
             {t("ctaButton")}

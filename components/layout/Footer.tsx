@@ -1,14 +1,7 @@
 import Link from 'next/link';
 import { getTranslations, getLocale } from 'next-intl/server';
 import { lp } from '@/lib/links';
-
-const LANG_OPTIONS = [
-  { code: "fr", label: "Français", flag: "\uD83C\uDDEB\uD83C\uDDF7", hrefLang: "fr" },
-  { code: "en", label: "English", flag: "\uD83C\uDDEC\uD83C\uDDE7", hrefLang: "en" },
-  { code: "de", label: "Deutsch", flag: "\uD83C\uDDE9\uD83C\uDDEA", hrefLang: "de" },
-  { code: "es", label: "Español", flag: "\uD83C\uDDEA\uD83C\uDDF8", hrefLang: "es" },
-  { code: "pt", label: "Português", flag: "\uD83C\uDDF5\uD83C\uDDF9", hrefLang: "pt" },
-] as const;
+import LanguageSwitcher from './LanguageSwitcher';
 
 const TOP_DTC_CODES = [
   "p0420",
@@ -50,7 +43,7 @@ export default async function Footer() {
 
           {/* Column 2: Legal links */}
           <div>
-            <ul className="space-y-3" aria-label={locale === 'en' ? 'Legal links' : 'Liens juridiques'}>
+            <ul className="space-y-3" aria-label={t('legalLinks')}>
               <li>
                 <Link
                   href={lp(locale, `/mentions-legales`)}
@@ -80,7 +73,7 @@ export default async function Footer() {
 
           {/* Column 3: Site links */}
           <div>
-            <ul className="space-y-3" aria-label={locale === 'en' ? 'Site links' : 'Liens du site'}>
+            <ul className="space-y-3" aria-label={t('siteLinks')}>
               <li>
                 <Link
                   href={lp(locale, `/blog`)}
@@ -156,30 +149,7 @@ export default async function Footer() {
             <p className="mb-3 text-sm font-medium text-white">
               {tc('language')}
             </p>
-            <div className="flex flex-col gap-2">
-              {LANG_OPTIONS.map((lang) => {
-                const isCurrent = lang.code === locale;
-                return isCurrent ? (
-                  <span
-                    key={lang.code}
-                    className="inline-flex items-center gap-2 text-sm text-cyan"
-                  >
-                    <span className="h-2 w-2 rounded-full bg-cyan" />
-                    {lang.flag} {lang.label}
-                  </span>
-                ) : (
-                  <Link
-                    key={lang.code}
-                    href={`/${lang.code}`}
-                    className="inline-flex items-center gap-2 text-sm text-secondary transition-colors duration-200 hover:text-white"
-                    hrefLang={lang.hrefLang}
-                  >
-                    <span className="h-2 w-2 rounded-full bg-secondary/50" />
-                    {lang.flag} {lang.label}
-                  </Link>
-                );
-              })}
-            </div>
+            <LanguageSwitcher variant="list" />
           </div>
         </div>
 

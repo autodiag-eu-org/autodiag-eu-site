@@ -1,16 +1,17 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
-import { DOWNLOAD_URL } from '@/lib/links';
+import { useLocale, useTranslations } from 'next-intl';
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 
 export default function DownloadButton() {
+  const locale = useLocale();
   const t = useTranslations('download');
-  const playStoreUrl = DOWNLOAD_URL;
+  const playStoreUrl = downloadUrl(locale);
 
   return (
     <a
       href={playStoreUrl}
-      target="_blank"
+      target={APP_PUBLISHED ? "_blank" : undefined}
       rel="noopener noreferrer"
       className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-green px-6 py-3 text-base font-semibold text-white transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,200,83,0.5)]"
       aria-label={t('label')}

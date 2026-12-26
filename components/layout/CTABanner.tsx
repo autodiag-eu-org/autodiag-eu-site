@@ -1,16 +1,17 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { motion, AnimatePresence } from 'framer-motion';
-import { DOWNLOAD_URL } from '@/lib/links';
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 
 const STORAGE_KEY = 'cta-banner-dismissed';
 
 export default function CTABanner() {
+  const locale = useLocale();
   const t = useTranslations('cta');
   const [isVisible, setIsVisible] = useState(false);
-  const playStoreUrl = DOWNLOAD_URL;
+  const playStoreUrl = downloadUrl(locale);
 
   useEffect(() => {
     try {
@@ -56,7 +57,7 @@ export default function CTABanner() {
             <div className="flex items-center gap-3">
               <a
                 href={playStoreUrl}
-                target="_blank"
+                target={APP_PUBLISHED ? "_blank" : undefined}
                 rel="noopener noreferrer"
                 className="shrink-0 rounded-full bg-green px-4 py-2 text-sm font-semibold text-white transition-all duration-200 hover:shadow-[0_0_20px_rgba(0,200,83,0.4)]"
               >

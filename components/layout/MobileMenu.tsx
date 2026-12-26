@@ -2,9 +2,9 @@
 
 import { useEffect, useRef, useCallback } from 'react';
 import { Link } from '@/lib/i18n';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { motion, AnimatePresence } from 'framer-motion';
-import { DOWNLOAD_URL } from '@/lib/links';
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 
 interface MobileMenuProps {
   isOpen: boolean;
@@ -21,10 +21,11 @@ const NAV_LINKS = [
 ] as const;
 
 export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
+  const locale = useLocale();
   const t = useTranslations('nav');
   const menuRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
-  const playStoreUrl = DOWNLOAD_URL;
+  const playStoreUrl = downloadUrl(locale);
 
   // Focus trap
   const handleKeyDown = useCallback(
@@ -79,7 +80,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           ref={menuRef}
           role="dialog"
           aria-modal="true"
-          aria-label="Menu de navigation"
+          aria-label={t('mainNavigation')}
           initial={{ x: '100%' }}
           animate={{ x: 0 }}
           exit={{ x: '100%' }}
@@ -114,7 +115,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
           {/* Navigation links */}
           <nav
-            aria-label="Menu mobile"
+            aria-label={t('mainNavigation')}
             className="flex flex-1 flex-col items-center justify-center gap-6"
           >
             {NAV_LINKS.map((link, index) => (
@@ -139,7 +140,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           <div className="p-6 pb-10">
             <a
               href={playStoreUrl}
-              target="_blank"
+              target={APP_PUBLISHED ? "_blank" : undefined}
               rel="noopener noreferrer"
               onClick={onClose}
               className="flex w-full items-center justify-center gap-2 rounded-full bg-green px-6 py-4 text-lg font-semibold text-white transition-all duration-200 hover:shadow-[0_0_20px_rgba(0,200,83,0.4)]"

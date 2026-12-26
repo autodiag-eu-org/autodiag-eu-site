@@ -2,7 +2,7 @@
 
 import { useState, useMemo, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import ShareButton from "@/components/shared/ShareButton";
 
 import frData from "@/data/ct/fr.json";
@@ -10,7 +10,7 @@ import deData from "@/data/ct/de.json";
 import chData from "@/data/ct/ch.json";
 import esData from "@/data/ct/es.json";
 import ptData from "@/data/ct/pt.json";
-import { DOWNLOAD_URL } from '@/lib/links';
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 
 /* ──────────────── Types ──────────────── */
 
@@ -105,6 +105,7 @@ const STATUS_KEY_MAP: Record<CheckStatus, string> = {
 /* ──────────────── Component ──────────────── */
 
 export default function CTChecklist() {
+  const locale = useLocale();
   const t = useTranslations('technicalControl');
   const [selectedCountry, setSelectedCountry] = useState<string>("FR");
   const [statuses, setStatuses] = useState<Record<string, Record<string, CheckStatus>>>({});
@@ -340,8 +341,8 @@ export default function CTChecklist() {
           {/* ── CTA ── */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <a
-              href={DOWNLOAD_URL}
-              target="_blank"
+              href={downloadUrl(locale)}
+              target={APP_PUBLISHED ? "_blank" : undefined}
               rel="noopener noreferrer"
               className="group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-cyan to-green px-6 py-3 text-sm font-semibold text-black transition-shadow duration-300 hover:shadow-[0_0_30px_rgba(0,229,255,0.4)]"
             >

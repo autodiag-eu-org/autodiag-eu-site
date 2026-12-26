@@ -21,7 +21,8 @@
     "openMenu": "Abrir menu",
     "closeMenu": "Cerrar menu",
     "mobileMenuOpen": "Abrir menu",
-    "mobileMenuClose": "Cerrar menu"
+    "mobileMenuClose": "Cerrar menu",
+    "mainNavigation": "Navegación principal"
   },
   "hero": {
     "title": "La app OBD2 que también escucha tu motor",
@@ -217,7 +218,9 @@
     "contact": "Contacto",
     "address": "Route du Jura 10, 2926 Boncourt, Suiza",
     "manageChoices": "Gestionar mis preferencias",
-    "topCodesTitle": "Codigos de fallo populares"
+    "topCodesTitle": "Codigos de fallo populares",
+    "legalLinks": "Enlaces legales",
+    "siteLinks": "Enlaces del sitio"
   },
   "cta": {
     "scanFree": "Escanea tu coche gratis",
@@ -249,10 +252,9 @@
     "label": "Descargar AutoDiag EU en Google Play"
   },
   "notFound": {
-    "title": "Página no encontrada",
-    "description": "Lo sentimos, esta página no existe o ha sido movida.",
-    "cta": "Volver al inicio",
-    "code": "404"
+    "title": "Esta página se ha dado a la fuga",
+    "text": "Tranquilo: tu coche está bien, solo ha desaparecido esta página.",
+    "home": "Volver al inicio"
   },
   "error": {
     "title": "Ha ocurrido un error",

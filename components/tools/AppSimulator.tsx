@@ -2,8 +2,8 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from "next-intl";
-import { DOWNLOAD_URL } from '@/lib/links';
+import { useLocale, useTranslations } from "next-intl";
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 
 /* ──────────────── Types ──────────────── */
 
@@ -149,6 +149,7 @@ function AnimatedDots() {
 /* ──────────────── Main component ──────────────── */
 
 export default function AppSimulator() {
+  const locale = useLocale();
   const t = useTranslations('appSimulator');
   const [currentStep, setCurrentStep] = useState(1);
   const [stepProgress, setStepProgress] = useState(0);
@@ -561,8 +562,8 @@ export default function AppSimulator() {
       {/* ── CTA ── */}
       <div className="text-center">
         <a
-          href={DOWNLOAD_URL}
-          target="_blank"
+          href={downloadUrl(locale)}
+          target={APP_PUBLISHED ? "_blank" : undefined}
           rel="noopener noreferrer"
           className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-gradient-to-r from-cyan to-green px-8 py-4 text-base font-semibold text-black transition-shadow duration-300 hover:shadow-[0_0_40px_rgba(0,229,255,0.4)]"
         >

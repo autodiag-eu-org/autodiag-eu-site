@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { getTranslations } from 'next-intl/server';
+import { downloadUrl } from '@/lib/links';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { generatePageMetadata } from '@/lib/seo';
 
 interface ComparaisonPageProps {
@@ -121,6 +122,7 @@ function CardIcon({ type }: { type: typeof UNIQUE_ICON_KEYS[number] }) {
 }
 
 export default async function ComparaisonPage() {
+  const locale = await getLocale();
   const t = await getTranslations('comparison');
 
   return (
@@ -247,7 +249,7 @@ export default async function ComparaisonPage() {
           {t('ctaSubtitle')}
         </p>
         <Link
-          href="/#beta"
+          href={downloadUrl(locale)}
           className="inline-block rounded-xl bg-gradient-to-r from-cyan to-green px-8 py-3.5 font-semibold text-black transition-transform hover:scale-105"
         >
           {t('ctaButton')}

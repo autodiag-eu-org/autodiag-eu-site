@@ -21,7 +21,8 @@
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schliessen",
     "mobileMenuOpen": "Menü öffnen",
-    "mobileMenuClose": "Menü schliessen"
+    "mobileMenuClose": "Menü schliessen",
+    "mainNavigation": "Hauptnavigation"
   },
   "hero": {
     "title": "Die OBD2-App, die auch Ihrem Motor zuhört",
@@ -217,7 +218,9 @@
     "contact": "Kontakt",
     "address": "Route du Jura 10, 2926 Boncourt, Schweiz",
     "manageChoices": "Meine Einstellungen verwalten",
-    "topCodesTitle": "Häufige Fehlercodes"
+    "topCodesTitle": "Häufige Fehlercodes",
+    "legalLinks": "Rechtliche Links",
+    "siteLinks": "Links der Website"
   },
   "cta": {
     "scanFree": "Scannen Sie Ihr Auto kostenlos",
@@ -249,10 +252,9 @@
     "label": "AutoDiag EU bei Google Play herunterladen"
   },
   "notFound": {
-    "title": "Seite nicht gefunden",
-    "description": "Entschuldigung, diese Seite existiert nicht oder wurde verschoben.",
-    "cta": "Zurück zur Startseite",
-    "code": "404"
+    "title": "Diese Seite ist davongefahren",
+    "text": "Keine Panik: Ihrem Auto geht es gut, nur diese Seite ist verschwunden.",
+    "home": "Zur Startseite"
   },
   "error": {
     "title": "Ein Fehler ist aufgetreten",
