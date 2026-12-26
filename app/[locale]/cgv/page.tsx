@@ -334,7 +334,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
             &laquo; l&apos;Utilisateur &raquo;).
           </p>
           <p className="mt-3">
-            En souscrivant à l&apos;offre Premium, l&apos;Utilisateur déclaré
+            En souscrivant à l&apos;offre Premium, l&apos;Utilisateur déclare
             avoir pris connaissance des présentes CGV et les accepter sans
             réserve.
           </p>
@@ -376,7 +376,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
             </p>
             <p>
               Prix toutes taxes comprises. La TVA suisse de 8,1% est incluse
-              dans le prix affiche. Le prix peut varier légèrement selon votre
+              dans le prix affiché. Le prix peut varier légèrement selon votre
               pays de résidence en raison des politiques tarifaires de Google
               Play.
             </p>
@@ -394,10 +394,10 @@ export default async function CGVPage({ params }: CGVPageProps) {
             carte bancaire n&apos;est requise pour commencer l&apos;essai.
           </p>
           <p className="mt-3">
-            A l&apos;issue de la période d&apos;essai, l&apos;Utilisateur sera
+            À l&apos;issue de la période d&apos;essai, l&apos;Utilisateur sera
             invité à souscrire un abonnement Premium. Sans souscription,
             l&apos;accès revient automatiquement à la version gratuite, sans
-            perte des diagnostics précédemment effectues (dans la limite de
+            perte des diagnostics précédemment effectués (dans la limite de
             la durée de rétention du plan gratuit).
           </p>
         </section>
@@ -432,7 +432,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
             7. Annulation de l&apos;abonnement
           </h2>
           <p>
-            L&apos;Utilisateur peut annuler son abonnement a tout moment
+            L&apos;Utilisateur peut annuler son abonnement à tout moment
             directement depuis le{" "}
             <strong className="text-white">Google Play Store</strong> :
           </p>
@@ -469,7 +469,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
             <li>
               <strong className="text-white">Après 48 heures :</strong>{" "}
               remboursement sur demande motivée auprès de notre service client
-              a{" "}
+              à{" "}
               <a
                 href="mailto:info@autodiag-eu.com"
                 className="text-cyan hover:underline"
@@ -486,23 +486,23 @@ export default async function CGVPage({ params }: CGVPageProps) {
             9. Droit de rétractation (UE)
           </h2>
           <p>
-            Conformément a la directive européenne 2011/83/UE relative aux
+            Conformément à la directive européenne 2011/83/UE relative aux
             droits des consommateurs, les Utilisateurs résidents de l&apos;Union
             européenne disposent d&apos;un droit de rétractation de{" "}
             <strong className="text-white">14 jours</strong> à compter de la
             date de souscription de l&apos;abonnement.
           </p>
           <p className="mt-3">
-            Pour exercer ce droit, envoyez un email a{" "}
+            Pour exercer ce droit, envoyez un email à{" "}
             <a
               href="mailto:info@autodiag-eu.com"
               className="text-cyan hover:underline"
             >
               info@autodiag-eu.com
             </a>{" "}
-            en indiquant clairement votre volonté de vous rétracter, accompagne
-            de votre identifiant Google Play ou de l&apos;email associe a
-            votre compte. Le remboursement sera effectue dans les 14 jours
+            en indiquant clairement votre volonté de vous rétracter, accompagnée
+            de votre identifiant Google Play ou de l&apos;email associé à
+            votre compte. Le remboursement sera effectué dans les 14 jours
             suivant la réception de votre demande.
           </p>
         </section>
@@ -515,7 +515,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
             L&apos;utilisation de l&apos;application AutoDiag EU et la
             souscription à l&apos;offre Premium sont réservées aux personnes
             âgées de <strong className="text-white">18 ans et plus</strong>.
-            En souscrivant, l&apos;Utilisateur déclaré avoir atteint cet âge
+            En souscrivant, l&apos;Utilisateur déclare avoir atteint cet âge
             minimum.
           </p>
         </section>
@@ -527,9 +527,9 @@ export default async function CGVPage({ params }: CGVPageProps) {
           <p>
             L&apos;application AutoDiag EU fournit des informations de
             diagnostic à titre indicatif. Ces informations ne remplacent en
-            aucun cas l&apos;avis d&apos;un mécanicien professionnel qualifie.
+            aucun cas l&apos;avis d&apos;un mécanicien professionnel qualifié.
             L&apos;Éditeur ne saurait être tenu responsable des décisions
-            prisés par l&apos;Utilisateur sur la base des diagnostics fournis
+            prises par l&apos;Utilisateur sur la base des diagnostics fournis
             par l&apos;application, ni des dommages directs ou indirects qui
             pourraient en résulter.
           </p>
@@ -541,7 +541,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
           </h2>
           <p>
             L&apos;Éditeur se réserve le droit de modifier les présentes CGV
-            à tout moment. Les modifications prennent effet des leur
+            à tout moment. Les modifications prennent effet dès leur
             publication sur le site. L&apos;Utilisateur sera informé de toute
             modification substantielle par email ou notification dans
             l&apos;application au moins 30 jours avant l&apos;entrée en
@@ -555,8 +555,8 @@ export default async function CGVPage({ params }: CGVPageProps) {
           </h2>
           <p>
             Les présentes CGV sont soumises au droit suisse. Tout litige
-            relatif a l&apos;interprétation ou a l&apos;exécution des présentes
-            CGV sera soumis a la compétence exclusive des{" "}
+            relatif à l&apos;interprétation ou à l&apos;exécution des présentes
+            CGV sera soumis à la compétence exclusive des{" "}
             <strong className="text-white">
               tribunaux du Canton du Jura, Suisse
             </strong>
@@ -570,7 +570,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
           <h2 className="mb-4 text-xl font-semibold text-white">Contact</h2>
           <p>
             Pour toute question relative aux présentes conditions générales de
-            vente, contactez-nous a{" "}
+            vente, contactez-nous à{" "}
             <a
               href="mailto:info@autodiag-eu.com"
               className="text-cyan hover:underline"

@@ -131,12 +131,8 @@ export function ArticlePTFugaCorRevela() {
           muito fluido, cheiro cítrico ou alcoólico. Inofensivo
           exceto para o bolso se o reservatório bater em algo. O
           AdBlue, em diesel Euro 6, é transparente mas deixa
-          vestígios brancos ao secar (é ureia). Uma fuga de AdBlue
-          provoca o{" "}
-          <Link href="/pt/codes/p0300">
-            código P0300 e por vezes um P0420
-          </Link>{" "}
-          quando o catalisador SCR perde eficiência. O GPL foge em
+          vestígios brancos ao secar (é ureia). Uma fuga de AdBlue acende
+          a luz do AdBlue e, com o tempo, a centralina impede o arranque do motor. O GPL foge em
           fase gasosa e não é visível no chão &mdash; a Visão IA
           não o deteta, é preciso um detetor olfativo ou um controlo
           em oficina.

@@ -14,7 +14,7 @@ export function ArticleLireCodesOBD2Telephone() {
     },
     {
       q: "iPhone ou Android : lequel est meilleur pour l'OBD2 ?",
-      a: "Les deux fonctionnent très bien avec un dongle Bluetooth récent (BLE). Historiquement, Android était plus flexible car iOS imposait des dongles Wi-Fi ou MFi certifiés. Depuis 2019, les dongles BLE fonctionnent sans restriction sur iPhone. AutoDiag EU est disponible sur les deux plateformes en BETA à partir de mi-2026.",
+      a: "Les deux fonctionnent très bien avec un dongle Bluetooth récent (BLE). Historiquement, Android était plus flexible car iOS imposait des dongles Wi-Fi ou MFi certifiés. Depuis 2019, les dongles BLE fonctionnent sans restriction sur iPhone. AutoDiag EU est en bêta fermée sur Android ; la version iPhone viendra ensuite.",
     },
     {
       q: "Est-ce que lire les codes avec un téléphone peut endommager ma voiture ?",
@@ -55,10 +55,10 @@ export function ArticleLireCodesOBD2Telephone() {
           calculateur et votre téléphone via Bluetooth. Il en existe des
           centaines sur le marché, et le prix varie de 5 à 150 euros. Notre
           recommandation : visez le milieu de gamme, entre 25 et 40 euros.
-          Évitez les ELM327 à 5 euros vendus sur les marketplaces :
+          Évitez les ELM327 à 5 euros vendus sur les places de marché :
           électronique bas de gamme, firmware piraté, communications
           instables, et souvent incompatibles avec les protocoles CAN
-          récents utilisés sur les voitures post-2015.
+          récents utilisés sur les voitures d'après 2015.
         </p>
         <p>
           Notre choix : le Vgate iCar Pro BLE, autour de 30 euros. Il
@@ -85,23 +85,22 @@ export function ArticleLireCodesOBD2Telephone() {
 
         <h2>Étape 3 : Installer l&apos;app AutoDiag EU</h2>
         <p>
-          Téléchargez AutoDiag EU sur Google Play (ou l&apos;App Store à
-          partir de mi-2026). L&apos;installation prend moins d&apos;une
+          AutoDiag EU est en bêta fermée sur Android : demandez
+          votre accès sur le site. L&apos;installation prend moins d&apos;une
           minute. À l&apos;ouverture, l&apos;app vous demande
           l&apos;autorisation d&apos;accès au Bluetooth et à la
           localisation (obligatoire sur Android pour le BLE, même si on ne
-          vous traque pas). Pas besoin de créer un compte, pas de carte
-          bancaire, pas de pub. C&apos;est gratuit pour la lecture de codes.
+          vous traque pas). Pas de carte bancaire, pas de pub. C&apos;est gratuit pour la lecture de codes.
         </p>
 
-        <h2>Étape 4 : Brancher et apparier le dongle</h2>
+        <h2>Étape 4 : Brancher et appairer le dongle</h2>
         <p>
           Coupez le contact, branchez le dongle sur la prise OBD2, puis
           mettez le contact (position 2, moteur arrêté). Le dongle doit
           s&apos;allumer (LED rouge ou bleue). Dans AutoDiag EU, appuyez
           sur &laquo; Connecter un dongle &raquo;. L&apos;app scanne les
-          appareils Bluetooth à proximité et propose le ELM327. Tapez
-          dessus, attendez 3 à 5 secondes, et c&apos;est apparié. Sur
+          appareils Bluetooth à proximité et propose l'ELM327. Tapez
+          dessus, attendez 3 à 5 secondes, et c&apos;est appairé. Sur
           certains téléphones Android, il faut passer par les réglages
           Bluetooth système une première fois pour saisir le code
           d&apos;appairage (souvent 0000 ou 1234).
@@ -133,8 +132,8 @@ export function ArticleLireCodesOBD2Telephone() {
         <p>
           AutoDiag EU ne s&apos;arrête pas à la lecture des codes. Vous
           pouvez aussi voir les données en temps réel : régime moteur,
-          vitesse, température liquide de refroidissement, tension
-          batterie, charge moteur, et bien d&apos;autres paramètres. Pour
+          vitesse, température du liquide de refroidissement,
+          tension de la batterie, charge moteur, et bien d&apos;autres paramètres. Pour
           un diagnostic approfondi, regarder ces valeurs pendant que le
           moteur tourne donne souvent plus d&apos;informations que les
           codes eux-mêmes. Par exemple, une température qui ne monte pas
@@ -165,7 +164,7 @@ export function ArticleLireCodesOBD2Telephone() {
           qui change complètement le rapport de force sur les devis.
         </p>
 
-        <h2>En résume</h2>
+        <h2>En résumé</h2>
         <p>
           Lire les codes OBD2 avec son téléphone est aujourd&apos;hui à la
           portée de tout le monde. Un dongle à 25 euros, l&apos;app

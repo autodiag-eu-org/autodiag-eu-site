@@ -136,7 +136,7 @@ export function ArticleDEZahnriemenKlang() {
         <p>
           Auf den häufigsten Motoren mit Ventilüberschneidung in Europa
           &mdash; Renault 1.5 dCi, Peugeot 1.6 HDi, VW 1.6 TDI, Fiat 1.3
-          MultiJet, BMW N47 &mdash; kostet ein Distributionsbruch regelmässig
+          MultiJet, BMW N47 &mdash; kostet ein Distributionsbruch regelmäßig
           2500 bis 5000&nbsp;EUR. Auf Premium- oder V6-Motoren über
           8000&nbsp;EUR. Im Vergleich zu 450&ndash;900&nbsp;EUR eines
           vorbeugenden Wechsels. Auch wenn Ihr Klang-Scan Sie nur einmal

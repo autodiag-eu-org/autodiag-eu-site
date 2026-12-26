@@ -14,7 +14,7 @@ export function ArticleDEVerstopfterKatalysator() {
     },
     {
       q: "Kann man einen Kat ohne Tausch frei machen?",
-      a: "In bestimmten Fällen, ja. Additive für Kat (20 bis 40&nbsp;EUR pro Flasche) wirken bei mässiger chemischer Verschmutzung. Eine thermische Regeneration in der Werkstatt (100 bis 250&nbsp;EUR) kann ebenfalls gelingen. Aber ist der Monolith gebrochen oder geschmolzen, ist der Tausch unvermeidbar. Wir befürworten nicht den Ersatz durch ein leeres Rohr &mdash; das ist beim TÜV illegal.",
+      a: "In bestimmten Fällen, ja. Additive für Kat (20 bis 40&nbsp;EUR pro Flasche) wirken bei mäßiger chemischer Verschmutzung. Eine thermische Regeneration in der Werkstatt (100 bis 250&nbsp;EUR) kann ebenfalls gelingen. Aber ist der Monolith gebrochen oder geschmolzen, ist der Tausch unvermeidbar. Wir befürworten nicht den Ersatz durch ein leeres Rohr &mdash; das ist beim TÜV illegal.",
     },
     {
       q: "Was ist die häufigste Ursache eines verstopften Kats?",
@@ -75,7 +75,7 @@ export function ArticleDEVerstopfterKatalysator() {
           scheint abgeregelt, besonders bergauf oder unter Last. Symptom
           2: Drehzahlobergrenze. Der Motor dreht nicht über 3000 oder
           4000&nbsp;U/min. Symptom 3: steigender Verbrauch ohne Grund.
-          Symptom 4: übermässige Hitze unter dem Unterboden, manchmal
+          Symptom 4: übermäßige Hitze unter dem Unterboden, manchmal
           bis zum Schmelzen der Matten. Symptom 5: charakteristischer
           Geruch nach faulem Ei oder Schwefel. Symptom 6: verändertes
           Auspuffgeräusch, dumpfer. Ein Klang-Scan erkennt übrigens
@@ -109,7 +109,7 @@ export function ArticleDEVerstopfterKatalysator() {
         <p>
           Flüssigadditive (Wynn&apos;s, Bardahl, JLM), in den Tank
           eingefüllt, erhöhen die Abgastemperatur und können leichte
-          Ablagerungen verbrennen. Das wirkt bei mässiger Verschmutzung,
+          Ablagerungen verbrennen. Das wirkt bei mäßiger Verschmutzung,
           nicht bei gebrochenem Monolith. Kosten: 20 bis 40&nbsp;EUR pro
           Behandlung, über zwei oder drei Tankfuellungen. Die thermische
           Regeneration in der Werkstatt (der Kat wird bei kontrolliertem

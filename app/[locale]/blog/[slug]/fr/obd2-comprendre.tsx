@@ -38,11 +38,11 @@ export function ArticleOBD2Comprendre() {
         En 1996, les États-Unis imposent l&apos;OBD2 : un standard unique.
         Même connecteur 16 broches, mêmes codes de base, mêmes protocoles
         de communication. Tous les véhicules essence vendus aux USA doivent
-        être équipés. Pour les diesel, ça viendra un peu plus tard.
+        être équipés. Pour les diesels, ça viendra un peu plus tard.
       </p>
       <p>
         L&apos;Europe suit en 2001 pour les véhicules essence (norme
-        EOBD — European On-Board Diagnostics) et en 2004 pour les diesel.
+        EOBD — European On-Board Diagnostics) et en 2004 pour les diesels.
         Depuis, toutes les voitures vendues en Europe sont équipées d&apos;une
         prise OBD2. Votre voiture en a une, c&apos;est garanti.
       </p>
@@ -70,7 +70,7 @@ export function ArticleOBD2Comprendre() {
       <p>
         Quand un capteur envoie une valeur anormale, ou quand un système ne
         fonctionne pas comme prévu, le calculateur enregistre un code défaut
-        (DTC) et allumé le voyant moteur. C&apos;est ce code que vous lisez
+        (DTC) et allume le voyant moteur. C&apos;est ce code que vous lisez
         avec un outil OBD2.
       </p>
 
@@ -128,7 +128,7 @@ export function ArticleOBD2Comprendre() {
       </ul>
       <p>
         La bonne nouvelle ? Vous n&apos;avez pas à choisir le protocole.
-        Un bon outil OBD2 (et un bon dongle comme le ELM327) détecte
+        Un bon outil OBD2 (et un bon dongle comme l'ELM327) détecte
         automatiquement quel protocole votre voiture utilise. AutoDiag EU
         gère les 5 protocoles de façon transparente.
       </p>
@@ -147,16 +147,16 @@ export function ArticleOBD2Comprendre() {
         effacer sans réparer ne sert à rien, le code reviendra.
       </p>
 
-      <h3>2. Suivre les données en temps réel (live data)</h3>
+      <h3>2. Suivre les données en temps réel</h3>
       <p>
         C&apos;est la fonction la plus intéressante pour les passionnés. Vous
         pouvez voir en direct le régime moteur, la température, la pression
         du turbo, la consommation instantanée, la position du papillon, la
-        tension batterie, et bien d&apos;autres paramètres. C&apos;est comme
+        tension de la batterie, et bien d&apos;autres paramètres. C&apos;est comme
         avoir un tableau de bord de course sur votre téléphone.
       </p>
 
-      <h3>3. Vérifier les moniteurs de readiness</h3>
+      <h3>3. Vérifier les moniteurs de préparation</h3>
       <p>
         Avant le contrôle technique, vous pouvez vérifier que tous les
         auto-tests du calculateur sont terminés. Si un moniteur n&apos;est
@@ -177,7 +177,7 @@ export function ArticleOBD2Comprendre() {
         En surveillant régulièrement les données, vous pouvez détecter des
         tendances avant que le problème ne devienne visible. Une température
         moteur qui monte progressivement sur plusieurs semaines, une tension
-        batterie qui baisse lentement, un capteur qui commence à dériver —
+        de batterie qui baisse lentement, un capteur qui commence à dériver —
         c&apos;est de la maintenance prédictive à portée de tous.
       </p>
 
@@ -210,7 +210,7 @@ export function ArticleOBD2Comprendre() {
           ce qui déconnecte votre téléphone de votre Wi-Fi habituel.
         </li>
         <li>
-          <strong>USB</strong> : pour les ordinateurs portables. Utilise
+          <strong>USB</strong> : pour les ordinateurs portables. Utilisé
           surtout par les pros avec des logiciels PC.
         </li>
       </ul>
@@ -261,7 +261,7 @@ export function ArticleOBD2Comprendre() {
         diagnostic à distance, sans avoir besoin de brancher quoi que ce soit.
         En attendant, certains constructeurs proposent déjà des API
         (Smartcar, par exemple) qui permettent de lire des données à distance
-        via le cloud. AutoDiag EU intégré déjà Smartcar pour les véhicules
+        via le cloud. AutoDiag EU intègre déjà Smartcar pour les véhicules
         compatibles (plus de 40 constructeurs).
       </p>
       <p>
@@ -275,13 +275,13 @@ export function ArticleOBD2Comprendre() {
         analyse fréquentielle du freinage le révèle.
       </p>
 
-      <h2>En résume</h2>
+      <h2>En résumé</h2>
       <p>
         L&apos;OBD2, c&apos;est simplement un moyen de communiquer avec
         l&apos;ordinateur de bord de votre voiture. Avec un dongle à 25
         euros et AutoDiag EU sur votre téléphone, vous avez accès à des
         informations qui coûtaient des milliers d&apos;euros il y a 20 ans.
-        Vous pouvez comprendre pourquoi un voyant s&apos;allumé, suivre la
+        Vous pouvez comprendre pourquoi un voyant s&apos;allume, suivre la
         santé de votre moteur en temps réel, et préparer votre contrôle
         technique en toute sérénité. Le diagnostic automobile démocratisé,
         c&apos;est maintenant.

@@ -128,10 +128,8 @@ export function ArticleFluidColourReveals() {
           Screenwash is pale blue or pink depending on the season, very
           thin, lemon or alcohol smell. Harmless unless your reservoir
           takes a knock. AdBlue, on Euro 6 diesels, is clear but leaves
-          white crusts as it dries (it is urea). An AdBlue leak causes
-          a{" "}
-          <Link href="/en/codes/p0300">P0300 and sometimes P0420</Link>{" "}
-          as the SCR catalyst loses efficiency. LPG leaks in gas phase
+          white crusts as it dries (it is urea). An AdBlue leak turns on
+          the AdBlue light and, in time, the ECU stops the engine from starting. LPG leaks in gas phase
           and is not visible on the ground — Vision AI will not detect
           it, you need a nose or a workshop check.
         </p>

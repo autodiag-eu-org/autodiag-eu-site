@@ -42,8 +42,7 @@ export function ArticleMostExpensiveRepairs2026() {
           than the value of a used car itself, others look modest on
           the quote but explode once collateral damage is factored in.
           This ranking of the ten most expensive faults in 2026 is
-          based on real cases reported by our users and price bands
-          observed across independent European networks.
+          based on price bands observed across independent European networks.
         </p>
 
         <h2>1 — Turbo failure and its consequences</h2>

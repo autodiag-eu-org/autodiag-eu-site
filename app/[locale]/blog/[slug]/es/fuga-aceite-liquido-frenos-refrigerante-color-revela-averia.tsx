@@ -126,11 +126,8 @@ export function ArticleESFugaColorRevela() {
           fluido, olor cítrico o alcohólico. Inofensivo salvo para tu
           bolsillo si el depósito golpea algo. El AdBlue, en diésel
           Euro 6, es transparente pero deja rastros blancos al secar
-          (es urea). Una fuga de AdBlue provoca el{" "}
-          <Link href="/es/codes/p0300">
-            código P0300 y a veces un P0420
-          </Link>{" "}
-          cuando el catalizador SCR pierde eficiencia. El GLP fuga en
+          (es urea). Una fuga de AdBlue enciende el testigo
+          de AdBlue y, con el tiempo, la centralita impide arrancar el motor. El GLP fuga en
           fase gaseosa y no es visible en el suelo &mdash; la Visión IA
           no lo detecta, hace falta un detector olfativo o un control
           en taller.

@@ -55,7 +55,7 @@ export function ArticleScanVIN() {
           VF1 is Renault France, WVW is Volkswagen Germany. The next six
           form the VDS (Vehicle Descriptor Section): model, body style,
           engine family, sometimes the restraint system. The final
-          eight form the VIS (Vehicle Identifier Section): the tenth
+          eight form the VIS (Vehicle Indicator Section): the tenth
           character encodes model year (A is 2010, B is 2011 and so on,
           skipping I, O, Q, U, Z), the eleventh is the assembly plant,
           the last six are the serial number for that plant and year.
@@ -87,7 +87,7 @@ export function ArticleScanVIN() {
           the odometer has been wound back by 14 500 miles. You walk
           away. Odometer fraud is the most common used-car scam and
           Vision AI catches it in three seconds. On fifty used-car
-          purchases, field feedback suggests one or two will show this
+          purchases, it is not unusual for one or two to show this
           kind of inconsistency.
         </p>
 

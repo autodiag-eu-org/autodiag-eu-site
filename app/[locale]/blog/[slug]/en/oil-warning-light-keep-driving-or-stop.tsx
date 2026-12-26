@@ -6,7 +6,7 @@ export function ArticleOilWarningLight() {
   const faq: FaqItem[] = [
     {
       q: "Red or amber? How do I tell the two oil lights apart?",
-      a: "RED: red oil can icon or STOP text — this is an oil pressure alert. You must stop immediately, turn off the engine, and do not restart without a proper check. AMBER: yellow oil can or OIL CHANGE text — this is a service reminder, no emergency, you can drive normally to the garage.",
+      a: "RED: red oil can icon or STOP text — this is an oil pressure alert. You must stop immediately, turn off the engine, and do not restart without a proper check. AMBER: low oil level or service reminder, depending on the car. Check the level on the dipstick the same day and top up if needed; after that you can drive to the garage.",
     },
     {
       q: "How long can I drive with the red light on?",
@@ -68,13 +68,9 @@ export function ArticleOilWarningLight() {
           correct, get the car towed.
         </p>
 
-        <h2>Amber light: no emergency, just a reminder</h2>
+        <h2>Amber light: check the level the same day</h2>
         <p>
-          The amber light, often accompanied by OIL CHANGE or
-          SERVICE text, is simply a service reminder based on
-          mileage or duration. It indicates absolutely no mechanical
-          problem. You can continue driving normally and book an
-          appointment with your garage in the coming weeks. An oil
+          The amber light says one of two things, depending on the car: the oil level is low, or a service is due (often with the text OIL CHANGE or SERVICE). So start with the dipstick: if the level is low, top up before driving on. If it is fine, it is a service reminder and you can book an appointment in the coming weeks. An oil
           service typically costs between 50 and 130 GBP for a
           standard car.
         </p>
@@ -141,8 +137,7 @@ export function ArticleOilWarningLight() {
 
         <h2>The reflex that saves engines</h2>
         <p>
-          Red colour = immediate stop. Amber colour = appointment
-          within the week. If you remember one thing from this
+          Red colour = immediate stop. Amber colour = dipstick the same day, then an appointment. If you remember one thing from this
           article, let it be that. This rule has saved more engines
           than any diagnostic technology.
         </p>

@@ -48,7 +48,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
           Konfidenzwert.
         </p>
 
-        <h2>Die drei grossen Klopffamilien</h2>
+        <h2>Die drei großen Klopffamilien</h2>
         <p>
           Erste Familie: das Verbrennungsklingeln (Knock). Ein hoher
           metallischer Ton beim Gasgeben, oft bergauf oder beim
@@ -65,7 +65,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
 
         <h2>Was das Ohr nicht leisten kann</h2>
         <p>
-          Das menschliche Ohr hat drei grosse Schwächen für diese
+          Das menschliche Ohr hat drei große Schwächen für diese
           Diagnose. Es misst die Periode nicht präzise (zweimal pro
           Umdrehung oder einmal, für Sie ist es dasselbe tack tack). Es
           trennt die Frequenzen nicht. Schließlich gewöhnt es sich
@@ -106,7 +106,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
           In europäischer Kundschaft nach Häufigkeit: schlechter
           Kraftstoff (15-20&nbsp;% der leichten Klopfer), verschobene
           Zündverstellung (10&nbsp;%), toter Klopfsensor (15&nbsp;%),
-          verschlissene Hydrostössel oder niedriger Ölstand (25&nbsp;%),
+          verschlissene Hydrostößel oder niedriger Ölstand (25&nbsp;%),
           beginnendes Kolbenspiel (15&nbsp;%), Lagerverschleiss
           (10&nbsp;%), sonstige (10&nbsp;%). Die gute Nachricht: mehr als
           die Hälfte dieser Ursachen lassen sich unter 200&nbsp;EUR

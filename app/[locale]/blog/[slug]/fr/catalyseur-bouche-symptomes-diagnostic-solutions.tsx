@@ -6,7 +6,7 @@ export function ArticleCatalyseurBouche() {
   const faq: FaqItem[] = [
     {
       q: "Quelle différence entre catalyseur bouché et catalyseur inefficace ?",
-      a: "Un catalyseur inefficace ne fait plus son travail de dépollution : il laisse passer les polluants, ce qui déclenche un code P0420. Un catalyseur bouché est physiquement obstrué : la section de passage se réduit, la contre-pression d&apos;échappement monte, le moteur s&apos;étouffé. Les symptômes sont totalement différents : perte de puissance massive dans le second cas, rien dans le premier.",
+      a: "Un catalyseur inefficace ne fait plus son travail de dépollution : il laisse passer les polluants, ce qui déclenche un code P0420. Un catalyseur bouché est physiquement obstrué : la section de passage se réduit, la contre-pression d&apos;échappement monte, le moteur s&apos;étouffe. Les symptômes sont totalement différents : perte de puissance massive dans le second cas, rien dans le premier.",
     },
     {
       q: "Quels sont les symptômes typiques d&apos;un catalyseur bouché ?",
@@ -22,7 +22,7 @@ export function ArticleCatalyseurBouche() {
     },
     {
       q: "Combien coûte un remplacement de catalyseur ?",
-      a: "Fourchette large : 400 à 1500 euros pour un catalyseur après-marche de qualité correcte sur voiture courante, 1000 à 2500 euros pour une pièce constructeur, et plus de 3000 euros sur certaines premium allemandes ou hybrides. Le coût inclut la pièce, la pose (1 à 2 heures), et le reset des apprentissages du calculateur.",
+      a: "Fourchette large : 400 à 1500 euros pour un catalyseur adaptable de qualité correcte sur voiture courante, 1000 à 2500 euros pour une pièce constructeur, et plus de 3000 euros sur certaines premium allemandes ou hybrides. Le coût inclut la pièce, la pose (1 à 2 heures), et le reset des apprentissages du calculateur.",
     },
   ];
 
@@ -59,14 +59,14 @@ export function ArticleCatalyseurBouche() {
           fondre, boucher ses canaux, ou disloquer le monolithe.
         </p>
 
-        <h2>Catalyseur bouché vs catalyseur efficace en berne</h2>
+        <h2>Catalyseur bouché ou catalyseur inefficace</h2>
         <p>
           Il faut absolument distinguer les deux. Un code{" "}
           <Link href="/codes/p0420">P0420</Link> classique signale
           une efficacité en baisse : le catalyseur n&apos;épure plus
           assez mais le passage est libre. Voir{" "}
           
-            le coût réparation catalyseur P0420
+            le coût de réparation du catalyseur P0420
           
           . Un catalyseur physiquement bouché ne déclenche pas
           forcément ce code — il ralentit l&apos;échappement et crée
@@ -122,7 +122,7 @@ export function ArticleCatalyseurBouche() {
           encrassement modéré, pas sur un monolithe cassé. Coût : 20 à
           40 euros par traitement, à faire sur deux ou trois pleins.
           La régénération thermique en atelier (on chauffe le
-          catalyseur à blanc avec un cycle controlle) coûte 100 à 250
+          catalyseur à blanc avec un cycle contrôlé) coûte 100 à 250
           euros et peut récupérer un catalyseur légèrement bouché.
         </p>
 
@@ -133,7 +133,7 @@ export function ArticleCatalyseurBouche() {
           chaleur, consommation en hausse. Le FAP se régénère
           normalement en roulant à vitesse soutenue (plus de 60 km/h
           pendant 20 minutes). Un usage urbain exclusif finit par le
-          boucher. Le diagnostic et le traitement différent mais le
+          boucher. Le diagnostic et le traitement diffèrent, mais le
           principe d&apos;inspection est le même. Voir{" "}
           <Link href="/blog/preparer-controle-technique-diesel-2026-guide">
             préparer le CT diesel 2026
@@ -146,7 +146,7 @@ export function ArticleCatalyseurBouche() {
           Trois catégories. Pièce constructeur OEM : qualité maximale,
           prix élevé, garantie longue. Pièce équivalente OES : fabriquée
           par le même équipementier, sans logo constructeur, 30 à 50%
-          moins cher. Pièce après-marche : qualité variable, à choisir
+          moins cher. Pièce adaptable : qualité variable, à choisir
           chez un fabricant reconnu. Évitez impérativement les pièces
           très bas de gamme : elles sont souvent recyclées de
           catalyseurs volés et n&apos;ont pas la charge de métaux

@@ -14,7 +14,7 @@ export function ArticleVisualCheckup5Points() {
     },
     {
       q: "Do I need any special kit?",
-      a: "Just a phone and a torch for darker zones (the phone torch is fine). A plain A4 white cardboard helps with the leak check but is not mandatory. No mechanical tools, no dismantling.",
+      a: "Just a phone and a torch for darker zones (the phone torch is fine). A plain white A4 card helps with the leak check but is not mandatory. No mechanical tools, no dismantling.",
     },
     {
       q: "What happens to my photos?",
@@ -146,7 +146,7 @@ export function ArticleVisualCheckup5Points() {
           European cars in their early phase, where repairs are still
           affordable. Five minutes a month on visual, three minutes on
           sound, two minutes on electronic. Ten monthly minutes that
-          save about 700 GBP a year according to our field feedback.
+          save about 700 GBP a year by our estimates.
         </p>
       </ArticleLayoutV2>
     </>

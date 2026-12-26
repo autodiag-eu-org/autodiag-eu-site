@@ -142,8 +142,7 @@ export function ArticleOBD2FaultCodesExplainedUK() {
 
       <h2>The most common fault codes in the UK</h2>
       <p>
-        Based on data from UK garages and MOT testing stations, these are the
-        fault codes British drivers encounter most frequently:
+        These are the fault codes British drivers encounter most often:
       </p>
       <ul>
         <li>

@@ -6,7 +6,7 @@ export function ArticleUsurePrematureePneus() {
   const faq: FaqItem[] = [
     {
       q: "Comment savoir si mes pneus s&apos;usent de manière anormale ?",
-      a: "Regardez le profil de la bande de roulement : si le centre est plus usé que les bords, c&apos;est de la surgonflage. Si les épaules sont plus usées que le centre, c&apos;est un sous-gonflage chronique. Si l&apos;intérieur est lisse et l&apos;extérieur intact, c&apos;est un problème de parallélisme ou de carrossage. La Vision IA reconnaît ces cinq motifs en une photo.",
+      a: "Regardez le profil de la bande de roulement : si le centre est plus usé que les bords, c&apos;est du surgonflage. Si les épaules sont plus usées que le centre, c&apos;est un sous-gonflage chronique. Si l&apos;intérieur est lisse et l&apos;extérieur intact, c&apos;est un problème de parallélisme ou de carrossage. La Vision IA reconnaît ces cinq motifs en une photo.",
     },
     {
       q: "Un pneu qui s&apos;use d&apos;un seul côté est-il toujours un problème mécanique ?",
@@ -22,7 +22,7 @@ export function ArticleUsurePrematureePneus() {
     },
     {
       q: "Un pneu usé à 1,8 mm doit-il être changé immédiatement ?",
-      a: "La limite légale en Europe est 1,6 mm, mais les performances en freinage sur mouillé chutent dès 3 mm. À 1,8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. L&apos;IA mesure la profondeur résiduelle via la photo avec une tolérance de plus ou moins 0,3 mm.",
+      a: "La limite légale en Europe est 1,6 mm, mais les performances en freinage sur sol mouillé chutent dès 3 mm. À 1,8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. L&apos;IA mesure la profondeur résiduelle via la photo avec une tolérance de plus ou moins 0,3 mm.",
     },
   ];
 
@@ -52,13 +52,12 @@ export function ArticleUsurePrematureePneus() {
         <h2>Cinq motifs, cinq causes</h2>
         <p>
           Dans quatre-vingt-dix pour cent des cas d&apos;usure anormale, on
-          retombe sur cinq familles. Usure centrale : le pneu est surgonfle,
-          le contact se concentre au milieu et épargné les épaules. Usure des
+          retombe sur cinq familles. Usure centrale : le pneu est surgonflé,
+          le contact se concentre au milieu et épargne les épaules. Usure des
           épaules : le pneu est sous-gonflé en permanence, les flancs
           s&apos;écrasent et déforment le contact. Usure interne marquée :
-          carrossage négatif excessif ou parallélisme en pincement fermé, souvent
-          après un choc de trottoir. Usure externe : parallélisme en pince
-          ouverte ou rotule de triangle fatiguée. Cupping en creux : un
+          carrossage négatif excessif ou parallélisme en pincement, souvent
+          après un choc de trottoir. Usure externe : parallélisme en ouverture ou rotule de triangle fatiguée. Cupping en creux : un
           amortisseur fatigué qui laisse la roue rebondir à chaque
           imperfection de la chaussée.
         </p>
@@ -114,9 +113,8 @@ export function ArticleUsurePrematureePneus() {
           <Link href="/blog/preparer-controle-technique">
             contrôle technique
           </Link>
-          . Si vous passez le CT avec des pneus à 1,8 mm, vous avez une contre
-          visite quasi garantie dès qu&apos;une inégalité droite-gauche
-          dépassé quelques dixièmes. Avec la Vision IA, vous pouvez anticiper
+          . Si vous passez le CT avec des pneus à 1,8 mm, vous avez une contre-visite quasi garantie dès qu&apos;une inégalité droite-gauche
+          dépasse quelques dixièmes. Avec la Vision IA, vous pouvez anticiper
           deux mois à l&apos;avance, commander le train de pneus quand vous
           trouvez les meilleurs prix, et arriver au CT serein. Pour un train
           complet de pneus milieu de gamme en 205/55 R16, on parle de 380 à
@@ -139,7 +137,7 @@ export function ArticleUsurePrematureePneus() {
         <h2>La routine recommandée</h2>
         <p>
           Tous les deux mois, prenez quatre photos : une par pneu,
-          perpendiculaire a la bande, au même endroit a chaque fois (repéré
+          perpendiculaire à la bande, au même endroit a chaque fois (repère
           sur la valve par exemple). L&apos;historique s&apos;affiche en
           graphique dans l&apos;application et vous voyez la courbe de
           profondeur résiduelle descendre. Quand une roue prend du retard sur

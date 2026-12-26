@@ -66,7 +66,7 @@ export function Article5BruitsMoteur() {
         Un bruit grave, continu, qui augmente avec la vitesse (pas avec les
         tours moteur, avec la vitesse de la voiture). Comme un avion qui
         décolle au loin, ou un roulement de tambour sourd. Souvent plus
-        audible dans les virages, ou il devient plus fort d&apos;un côté.
+        audible dans les virages, où il devient plus fort d&apos;un côté.
       </p>
 
       <h3>Ce que ça peut signifier</h3>
@@ -110,7 +110,7 @@ export function Article5BruitsMoteur() {
         <li>
           <strong>Courroie d&apos;accessoires usée ou mal tendue</strong> :
           c&apos;est la cause la plus fréquente. La courroie trapézoïdale (ou
-          poly-V) entraîné l&apos;alternateur, la climatisation, la direction
+          poly-V) entraîne l&apos;alternateur, la climatisation, la direction
           assistée et la pompe à eau. Quand elle s&apos;use, elle patine sur
           les poulies et siffle. Le sifflement empire souvent quand il pleut
           (l&apos;eau fait patiner la courroie) ou quand vous allumez la
@@ -118,7 +118,7 @@ export function Article5BruitsMoteur() {
         </li>
         <li>
           <strong>Galet tendeur fatigué</strong> : le galet qui maintient la
-          tension de la courroie à un roulement qui s&apos;use aussi. Le bruit
+          tension de la courroie a un roulement qui s&apos;use aussi. Le bruit
           est alors plus un sifflement continu qu&apos;un crissement
           intermittent.
         </li>
@@ -126,7 +126,7 @@ export function Article5BruitsMoteur() {
           <strong>Turbo qui siffle anormalement</strong> : un turbo fait un
           léger sifflement à l&apos;accélération, c&apos;est normal. Mais si
           le sifflement devient strident ou métallique, ça peut indiquer un
-          palier use ou un problème d&apos;étanchéité.
+          palier usé ou un problème d&apos;étanchéité.
         </li>
       </ul>
 
@@ -153,18 +153,18 @@ export function Article5BruitsMoteur() {
         <li>
           <strong>Bielle endommagée</strong> : c&apos;est le pire scénario.
           Les bielles connectent les pistons au vilebrequin. Si un coussinet
-          de bielle s&apos;use, le jeu créé un claquement rythmique qui
+          de bielle s&apos;use, le jeu crée un claquement rythmé qui
           augmente avec les tours. C&apos;est souvent précédé d&apos;un
           voyant de pression d&apos;huile.
         </li>
         <li>
-          <strong>Injecteur bruyant (diesel)</strong> : les diesel sont
+          <strong>Injecteur bruyant (diesel)</strong> : les diesels sont
           naturellement plus bruyants, mais un injecteur défaillant fait un
-          claquement plus marque que les autres. Vous entendez une
+          claquement plus marqué que les autres. Vous entendez une
           &laquo; note &raquo; différente dans le bruit régulier du moteur.
         </li>
         <li>
-          <strong>Pre-allumage / cliquetis de détonation</strong> : le
+          <strong>Pré-allumage / cliquetis de détonation</strong> : le
           carburant s&apos;enflamme trop tôt dans le cylindre, créant une
           onde de choc. Ça se produit souvent sous charge (montée, forte
           accélération) et peut être causé par un mauvais carburant, un
@@ -252,7 +252,7 @@ export function Article5BruitsMoteur() {
         grondements de roulement, les sifflements de courroie, les
         claquements d&apos;injecteur, les grincements de frein, les fuites
         d&apos;air, et les bruits de turbo. Le taux de détection est de 91,3%
-        sur les 5 classes principales, vérifié sur notre dataset de test.
+        sur les 5 classes principales, vérifié sur notre jeu de test.
       </p>
       <p>
         Et quand le Scan Sonore est combiné avec la lecture des codes défaut
@@ -314,7 +314,7 @@ export function Article5BruitsMoteur() {
         mécanicien).
       </p>
 
-      <h2>En résume</h2>
+      <h2>En résumé</h2>
       <p>
         Votre voiture communique avec vous par les bruits. Un cliquetis,
         un grondement, un sifflement, un claquement ou un grincement — chacun

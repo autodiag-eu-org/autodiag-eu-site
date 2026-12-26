@@ -69,7 +69,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         une signification précise :
       </p>
 
-      <h3>La première lettre — le système concerne</h3>
+      <h3>La première lettre — le système concerné</h3>
       <ul>
         <li>
           <strong>P (Powertrain)</strong> — Moteur et transmission. C&apos;est
@@ -80,7 +80,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         <li>
           <strong>C (Châssis)</strong> — Châssis et partie roulante. ABS,
           direction assistée, suspension, freinage. Si votre voyant ABS
-          s&apos;allumé, c&apos;est probablement un code C.
+          s&apos;allume, c&apos;est probablement un code C.
         </li>
         <li>
           <strong>B (Body)</strong> — Carrosserie et habitacle. Airbags,
@@ -124,9 +124,9 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <h3>Les deux derniers chiffres — le défaut précis</h3>
       <p>
         C&apos;est le numéro du défaut spécifique dans le sous-système. Plus
-        le numéro est élevé, plus le défaut est précis. P0420 = catalyseur
-        efficacité en dessous du seuil (banc 1). P0421 serait le même
-        problème mais avec un seuil de warmup différent.
+        le numéro est élevé, plus le défaut est précis. P0420 = efficacité
+        du catalyseur en dessous du seuil (banc 1). P0421 serait le même
+        problème mais avec un seuil de mise en température différent.
       </p>
 
       <h2>3 codes défaut courants décryptés</h2>
@@ -137,7 +137,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         les voitures de plus de 8 ans. Votre sonde lambda arrière (celle qui
         se trouve après le catalyseur) détecte que le catalyseur ne filtre
         plus aussi bien les gaz d&apos;échappement. Les causes possibles : un
-        catalyseur use (c&apos;est une pièce d&apos;usure après 150 000 km
+        catalyseur usé (c&apos;est une pièce d&apos;usure après 150 000 km
         environ), une sonde lambda défaillante, ou parfois simplement un
         mauvais carburant. Le coût de réparation ? Entre 150 et 1 500 euros
         selon qu&apos;il faut changer la sonde ou le catalyseur complet.
@@ -163,7 +163,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
 
       <h3>P0300 — Ratés d&apos;allumage aléatoires détectés</h3>
       <p>
-        Celui-la, vous le sentez : le moteur vibre, il a des ratés, il
+        Celui-là, vous le sentez : le moteur vibre, il a des ratés, il
         &laquo; broute &raquo; comme on dit. Le calculateur détecte que la
         combustion ne se fait pas correctement, mais il n&apos;arrive pas à
         isoler un cylindre précis (contrairement à P0301 qui pointe le
@@ -180,8 +180,8 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <p>
         Avec les outils traditionnels, lire un code défaut, ça demande soit
         un passage au garage (entre 30 et 100 euros juste pour la lecture),
-        soit l&apos;achat d&apos;une valise de diagnostic (de 50 a plus de
-        2 000 euros pour les modèles pro). Et dans les deux cas, vous recevez
+        soit l&apos;achat d&apos;une valise de diagnostic (de 50 à plus de
+        2 000 euros pour les modèles professionnels). Et dans les deux cas, vous recevez
         un code brut — P0420 — sans forcément comprendre ce que ça veut dire
         pour votre voiture spécifique.
       </p>
@@ -200,7 +200,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         Mieux encore : si vous avez un doute sur un bruit, vous pouvez
         utiliser le <strong>Scan Sonore</strong> — notre IA audio écoute
         votre moteur pendant 10 secondes et détecte 11 types de pannes
-        différentes par le son. Combine avec les codes défaut OBD2, ça vous
+        différentes par le son. Combiné avec les codes défaut OBD2, ça vous
         donne un diagnostic beaucoup plus complet qu&apos;un simple lecteur
         de codes.
       </p>
@@ -233,7 +233,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         capteur MAF, remplacement d&apos;un capteur de température), un bon
         tutoriel YouTube et un jeu de clés suffisent. Pour tout ce qui touche
         à la sécurité (freins, direction, airbags) ou à la dépollution
-        (catalyseur, FAP), confiez ça a un pro.
+        (catalyseur, FAP), confiez ça à un pro.
       </p>
 
       <h2>Les erreurs à éviter</h2>
@@ -261,7 +261,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         important.
       </p>
 
-      <h2>En résume</h2>
+      <h2>En résumé</h2>
       <p>
         Les codes défaut OBD2 sont un outil formidable pour comprendre ce
         qui se passe sous le capot de votre voiture. Avec un simple dongle

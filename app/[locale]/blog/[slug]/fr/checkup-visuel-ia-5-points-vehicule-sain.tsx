@@ -5,11 +5,11 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleCheckup5Points() {
   const faq: FaqItem[] = [
     {
-      q: "Combien de temps prend le checkup visuel en cinq points ?",
+      q: "Combien de temps prend le contrôle visuel en cinq points ?",
       a: "Cinq minutes si vous suivez le protocole, dix si vous débutez. L&apos;application vous guide point par point, elle reconnaît chaque prise de vue et vous confirme quand le cliché est exploitable. C&apos;est moins de temps qu&apos;il n&apos;en faut pour faire un plein.",
     },
     {
-      q: "À quelle fréquence dois-je faire ce checkup ?",
+      q: "À quelle fréquence dois-je faire ce contrôle ?",
       a: "Une fois par mois pour un usage quotidien. Tous les quinze jours si vous roulez beaucoup ou si votre véhicule a plus de douze ans. Avant un grand trajet, c&apos;est la routine la plus rentable que vous puissiez faire — cinq minutes pour détecter un problème qui vous aurait coûté votre voyage.",
     },
     {
@@ -21,7 +21,7 @@ export function ArticleCheckup5Points() {
       a: "Elles sont analysées sur le serveur, le résultat est renvoyé sous forme de diagnostic, puis les images sont effacées sous 48 heures sauf si vous autorisez leur conservation pour améliorer le modèle. Vous gardez uniquement le rapport, pas les photos.",
     },
     {
-      q: "Le checkup détecte-t-il tout ?",
+      q: "Le contrôle détecte-t-il tout ?",
       a: "Il détecte ce qui est visible de l&apos;extérieur. Pour les pannes électroniques ou les problèmes internes au moteur, il faut coupler avec un scan OBD2 ou un scan sonore. Les trois technologies se complètent et couvrent ensemble plus de 90% des pannes courantes.",
     },
   ];
@@ -31,7 +31,7 @@ export function ArticleCheckup5Points() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Checkup visuel IA en cinq points : garder votre véhicule en bonne santé"
+        title="Contrôle visuel IA en cinq points : garder votre véhicule en bonne santé"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
@@ -43,7 +43,7 @@ export function ArticleCheckup5Points() {
           vérité économique : une réparation anticipée coûte en moyenne
           quatre fois moins qu&apos;une réparation d&apos;urgence. Le
           problème, c&apos;est que la plupart des gens ne savent pas quoi
-          regarder, ni quand. Le checkup visuel en cinq points est la
+          regarder, ni quand. Le contrôle visuel en cinq points est la
           routine que nous avons conçue pour répondre exactement à ça :
           cinq minutes, cinq zones, un téléphone, et la Vision IA qui fait
           le travail d&apos;expert.
@@ -69,11 +69,11 @@ export function ArticleCheckup5Points() {
 
         <h2>Point 2 : les pneus</h2>
         <p>
-          Une photo par pneu, perpendiculaire a la bande de roulement. Le
+          Une photo par pneu, perpendiculaire à la bande de roulement. Le
           modèle mesure la profondeur résiduelle dans les sillons, détecte
           les motifs d&apos;usure anormale (centre, épaules, bords,
           cupping), compare avec l&apos;historique et vous alerte si un
-          pneu dévié des autres. Cette étape est celle qui paie le plus
+          pneu dévie des autres. Cette étape est celle qui paie le plus
           vite : un pneu mal gonflé décelé en avance vous évite deux cents
           euros de changement prématuré. Pour la méthode détaillée, voyez
           l&apos;article dédié à l&apos;{" "}
@@ -109,7 +109,7 @@ export function ArticleCheckup5Points() {
           liquide de frein, et une vue générale des courroies visibles.
           L&apos;IA mesure les niveaux via la position du liquide dans les
           réservoirs translucides, détecte les craquelures naissantes sur
-          les courroies accessoires, repéré une trace de suintement sur
+          les courroies d'accessoires, repère une trace de suintement sur
           une durite. Si votre liquide de refroidissement est passé de vert
           franc à brun rouille, c&apos;est la signature d&apos;une
           contamination à surveiller. Si votre huile est opaque sur la
@@ -143,7 +143,7 @@ export function ArticleCheckup5Points() {
 
         <h2>La combinaison qui couvre 90% des cas</h2>
         <p>
-          Le checkup visuel n&apos;est pas un outil isolé. Il fait partie
+          Le contrôle visuel n&apos;est pas un outil isolé. Il fait partie
           d&apos;une triade : Vision IA pour l&apos;extérieur, scan sonore
           pour les bruits (voir{" "}
           
@@ -158,7 +158,7 @@ export function ArticleCheckup5Points() {
           réparation reste abordable. Cinq minutes par mois sur le visuel,
           trois minutes sur le sonore, deux minutes sur l&apos;électronique.
           Dix minutes mensuelles qui épargnent en moyenne 800 euros par an
-          selon nos retours terrain.
+          selon nos estimations.
         </p>
       </ArticleLayoutV2>
     </>

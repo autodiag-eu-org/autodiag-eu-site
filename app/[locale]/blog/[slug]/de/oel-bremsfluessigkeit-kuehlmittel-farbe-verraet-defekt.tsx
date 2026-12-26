@@ -76,7 +76,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
           Familien verursacht eine Gelbildung, die den Kreislauf zerstört.
           Die KI-Vision erkennt die Farbe, identifiziert die Gruppe und
           warnt Sie bei Inkohärenz mit Ihrem Modell. Die Flüssigkeit ist
-          dünnflüssig (fast wie Wasser), der Geruch leicht süsslich.
+          dünnflüssig (fast wie Wasser), der Geruch leicht süßlich.
           Typische Position: vor dem Motor oder unter dem Kühler.
         </p>
 
@@ -104,7 +104,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
           wenig appetitlichen braun-rot. Der Geruch wird dann verbrannt
           &mdash; klares Zeichen, dass Ihr Drehmomentwandler überhitzt
           ist. Ein ATF-Leck ist selten, aber schwerwiegend: Getriebe, das
-          ruckelt, langsame Schaltvorgänge, Stösse. Kosten:
+          ruckelt, langsame Schaltvorgänge, Stöße. Kosten:
           Getriebedichtung 300 bis 600&nbsp;EUR, Ölwechsel 150 bis
           250&nbsp;EUR, komplettes Getriebe 2500 bis 4500&nbsp;EUR. Siehe
           auch, wie sich die{" "}
@@ -131,14 +131,12 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
         <p>
           Scheibenwischwasser ist hellblau oder rosa je nach Saison, sehr
           flüssig, zitroniger oder alkoholischer Geruch. Harmlos &mdash;
-          ausser für Ihr Portemonnaie, wenn der Behälter etwas
+          außer für Ihr Portemonnaie, wenn der Behälter etwas
           touchiert. AdBlue, auf Euro&nbsp;6-Dieseln, ist transparent,
-          hinterlässt aber weisse Spuren beim Trocknen (es ist
-          Harnstoff). Ein AdBlue-Leck löst den{" "}
-          <Link href="/de/codes/p0300">
-            Code P0300 und manchmal einen P0420
-          </Link>{" "}
-          aus, wenn der SCR-Katalysator an Wirkung verliert. LPG tritt
+          hinterlässt aber weiße Spuren beim Trocknen (es ist
+          Harnstoff). Ein AdBlue-Leck lässt die
+          AdBlue-Leuchte aufleuchten; irgendwann verhindert das Steuergerät
+          den Motorstart. LPG tritt
           gasförmig aus und ist nicht am Boden sichtbar &mdash; die
           KI-Vision erkennt es nicht, hier braucht es einen Gassensor oder
           eine Werkstattkontrolle.

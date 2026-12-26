@@ -85,8 +85,8 @@ export function ArticleDEOBD2CodesHandy() {
 
         <h2>Schritt 2: AutoDiag EU installieren</h2>
         <p>
-          Laden Sie die App kostenlos aus dem Google Play Store. Keine
-          Kreditkarte, keine Registrierung für die Basisfunktionen. Starten
+          AutoDiag EU ist in geschlossener Beta auf Android: Fordern Sie Ihren
+          Zugang auf dieser Website an. Keine Kreditkarte nötig. Starten
           Sie die App. Sie erhalten eine kurze Einführung in drei Bildschirmen
           und stehen direkt vor dem Startbildschirm.
         </p>

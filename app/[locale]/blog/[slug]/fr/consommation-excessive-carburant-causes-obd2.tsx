@@ -10,7 +10,7 @@ export function ArticleConsommationExcessiveCarburant() {
     },
     {
       q: "Quelle est la cause la plus fréquente de surconsommation ?",
-      a: "Le capteur MAF (debimetre d&apos;air massique) encrassé. Il envoie une valeur biaisée au calculateur qui compense en enrichissant le mélange. Nettoyage au spray spécifique : 15 euros et 10 minutes. Si ça ne suffit pas, remplacement : 80 à 250 euros. Juste après le MAF, on trouve les sondes lambda fatiguées et les pressions de carburant hors plage.",
+      a: "Le capteur MAF (débitmètre d&apos;air massique) encrassé. Il envoie une valeur biaisée au calculateur qui compense en enrichissant le mélange. Nettoyage au spray spécifique : 15 euros et 10 minutes. Si ça ne suffit pas, remplacement : 80 à 250 euros. Juste après le MAF, on trouve les sondes lambda fatiguées et les pressions de carburant hors plage.",
     },
     {
       q: "Le style de conduite compte-t-il vraiment ?",
@@ -18,7 +18,7 @@ export function ArticleConsommationExcessiveCarburant() {
     },
     {
       q: "Comment diagnostiquer via OBD2 ?",
-      a: "Les valeurs clés à lire : short term fuel trim (STFT) et long term fuel trim (LTFT). Normalement entre -5% et +5%. Au-delà de +10% durablement, le calculateur enrichit pour compenser une prise d&apos;air ou un capteur sous-lisant. Au-delà de +20%, c&apos;est critique. Regardez aussi la valeur MAF en g/s à différents régimes et comparez aux valeurs attendues pour votre moteur.",
+      a: "Les valeurs clés à lire : short term fuel trim (STFT) et long term fuel trim (LTFT). Normalement entre -5% et +5%. Au-delà de +10% durablement, le calculateur enrichit pour compenser une prise d&apos;air ou un capteur qui sous-estime. Au-delà de +20%, c&apos;est critique. Regardez aussi la valeur MAF en g/s à différents régimes et comparez aux valeurs attendues pour votre moteur.",
     },
     {
       q: "Une vidange peut-elle réduire la consommation ?",
@@ -52,30 +52,30 @@ export function ArticleConsommationExcessiveCarburant() {
           Pression des pneus : un sous-gonflage de 0,5 bar augmente la
           consommation de 3 à 5%. Filtre à air : un filtre colmaté peut
           coûter 0,3 à 0,5 litre aux 100 km. Barres de toit ou coffre de
-          toit : jusqu&apos;à 1,5 litres de plus sur autoroute. Essence
+          toit : jusqu&apos;à 1,5 litre de plus sur autoroute. Essence
           de mauvaise qualité ou mélange avec de l&apos;E85 non prévu :
           ça existe plus souvent qu&apos;on ne le croit. Conditions
           météo : l&apos;hiver, le froid et les pneus neige ajoutent
-          naturellement 0.5 à 1 litre.
+          naturellement 0,5 à 1 litre.
         </p>
 
         <h2>Le scan OBD2 : fuel trims avant tout</h2>
         <p>
           Les fuel trims sont les indicateurs les plus parlants. STFT
-          (short term) est la correction instantanée, LTFT (long term)
+          (court terme) est la correction instantanée, LTFT (long terme)
           est la moyenne apprise. Normalement les deux sont entre -5% et
-          +5%. Si LTFT dépassé +10% durablement, le calculateur enrichit
+          +5%. Si le LTFT dépasse +10% durablement, le calculateur enrichit
           pour compenser quelque chose. Cherchez : prise d&apos;air non
           mesurée (durite, collecteur, joint d&apos;admission), capteur
-          MAF sous-lisant, sonde lambda amont fatiguée, pression de
+          MAF qui sous-estime, sonde lambda amont fatiguée, pression de
           carburant basse. Voir le code{" "}
           <Link href="/codes/p0171">P0171</Link> qui accompagne
-          typiquement ces dérivés.
+          typiquement ces dérives.
         </p>
 
         <h2>MAF et MAP : les capteurs de mesure d&apos;air</h2>
         <p>
-          Le capteur MAF (debimetre massique) ou MAP (pression
+          Le capteur MAF (débitmètre massique) ou MAP (pression
           d&apos;admission) indique au calculateur la quantité
           d&apos;air qui entre dans le moteur. S&apos;il ment, le
           mélange est faussé. Un MAF encrassé sous-estime le débit, le
@@ -90,13 +90,13 @@ export function ArticleConsommationExcessiveCarburant() {
         <p>
           La sonde amont pilote la régulation du mélange à chaque
           seconde. Une sonde fatiguée (plus de 150000 km) réagit
-          lentement, le calculateur régulé moins bien, la consommation
+          lentement, le calculateur régule moins bien, la consommation
           dérive. Le remplacement coûte 80 à 200 euros la pièce, plus
           la pose. Les sondes universelles (NTK, Bosch) sont aussi
           performantes que les pièces constructeur à prix divisé par
           deux. Voir{" "}
           
-            le coût réparation catalyseur P0420
+            le coût de réparation du catalyseur P0420
           {" "}
           qui discute aussi des lambdas.
         </p>
@@ -119,7 +119,7 @@ export function ArticleConsommationExcessiveCarburant() {
           mais ne touche pas la consommation. Un FAP colmaté augmente
           la contre-pression d&apos;échappement et donc le travail
           moteur : consommation en hausse notable. Un diagnostic OBD2
-          lit les positions EGR et les dérivés, mais seul un test route
+          lit les positions EGR et les dérives, mais seul un test route
           confirme.
         </p>
 
@@ -129,7 +129,7 @@ export function ArticleConsommationExcessiveCarburant() {
           crée une résistance permanente — chauffe excessive d&apos;un
           côté, usure inégale, consommation en hausse. Un roulement très
           fatigué produit aussi de la résistance au roulement. Des
-          pneus-neige laissés en été font monter la conso de 0,5 litre.
+          pneus neige laissés en été font monter la conso de 0,5 litre.
           Voir{" "}
           
           détecter un bruit de roulement
@@ -141,10 +141,10 @@ export function ArticleConsommationExcessiveCarburant() {
         <p>
           Avant de chercher une panne, interrogez-vous sur vos
           habitudes. Avez-vous changé de trajet ? De conditions ?
-          Faites-vous plus de courts trajets ? L&apos;eco-conduite
+          Faites-vous plus de courts trajets ? L&apos;écoconduite
           économise facilement 15% sur un même véhicule. Anticiper,
           lever le pied à temps, rouler à 110 plutôt que 130, couper le
-          moteur à l&apos;arrêt prolongé, tout ça cumule fait une vraie
+          moteur à l&apos;arrêt prolongé, tout ça cumulé fait une vraie
           différence. Voir aussi{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             le diagnostic préventif et ses économies concrètes
@@ -155,11 +155,11 @@ export function ArticleConsommationExcessiveCarburant() {
         <h2>Quand faire appel à un pro</h2>
         <p>
           Si après vérification des points ci-dessus la consommation
-          reste anormale, un passage chez un mécanicien avec outil
-          diagnostic avancé permet de lire les modes constructeur et
+          reste anormale, un passage chez un mécanicien avec un
+          outil de diagnostic avancé permet de lire les modes constructeur et
           d&apos;accéder à des paramètres que l&apos;OBD2 standard
           n&apos;expose pas. Comptez 50 à 100 euros pour un diagnostic
-          motorisé sérieux, largement rentable sur la facture de
+          moteur sérieux, largement rentable sur la facture de
           carburant économisée dans les mois suivants.
         </p>
       </ArticleLayoutV2>

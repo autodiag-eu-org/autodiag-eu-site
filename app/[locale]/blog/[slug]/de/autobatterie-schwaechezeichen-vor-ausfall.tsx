@@ -53,7 +53,7 @@ export function ArticleDEAutobatterieSchwaeche() {
           geben und gibt um 4 bis 7 Jahre je nach Nutzung komplett auf.
           Ab 3 Jahren machen Sie jeden Herbst einen Lasttest &mdash;
           vor dem Winter, der anspruchsvollsten Zeit. Eine Batterie, die
-          einen heissen Sommer mit vielen Halten überstanden hat, kann
+          einen heißen Sommer mit vielen Halten überstanden hat, kann
           müdermer sein als sie scheint.
         </p>
 

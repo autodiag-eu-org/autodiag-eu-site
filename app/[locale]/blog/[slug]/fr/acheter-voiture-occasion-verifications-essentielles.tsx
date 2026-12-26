@@ -10,7 +10,7 @@ export function ArticleAcheterOccasionVerifs() {
     },
     {
       q: "Peut-on effacer un voyant juste avant la vente ?",
-      a: "Oui, et beaucoup de vendeurs peu scrupuleux le font. Mais certains codes reviennent après quelques kilomètres, et surtout les valeurs de readiness (monitors OBD2) sont alors toutes à zéro. Un vendeur honnête n&apos;efface pas les codes juste avant la visite : les monitors sont prêts, ce qui signifie que le calculateur a eu le temps de se réinitialiser après les réparations.",
+      a: "Oui, et beaucoup de vendeurs peu scrupuleux le font. Mais certains codes reviennent après quelques kilomètres, et surtout les valeurs de readiness (moniteurs OBD2) sont alors toutes à zéro. Un vendeur honnête n&apos;efface pas les codes juste avant la visite : les moniteurs sont prêts, ce qui signifie que le calculateur a eu le temps de se réinitialiser après les réparations.",
     },
     {
       q: "Comment repérer un compteur trafiqué ?",
@@ -68,7 +68,7 @@ export function ArticleAcheterOccasionVerifs() {
           Cherchez les différences de teinte entre panneaux (signe de
           repeinture), les traces de mastic sous les plastiques
           d&apos;aile, les écarts d&apos;alignement de capot ou de portes.
-          Mesurez l&apos;épaisseur de peinture avec un epaisseurmetre (15
+          Mesurez l&apos;épaisseur de peinture avec un épaisseurmètre (15
           à 30 euros) — une épaisseur supérieure à 250 microns trahit une
           réparation importante. Vérifiez les écrous de suspension au
           passage de roue : s&apos;ils sont marqués, la voiture a pris
@@ -77,7 +77,7 @@ export function ArticleAcheterOccasionVerifs() {
 
         <h2>Sous la voiture : les fuites qui parlent</h2>
         <p>
-          Regardez le sol ou la voiture est stationnée. Une tache fraîche
+          Regardez le sol où la voiture est stationnée. Une tache fraîche
           brune signale une fuite d&apos;huile. Verte, rose ou orange :
           c&apos;est du liquide de refroidissement. Rouge : ATF de boîte
           automatique. Transparente : liquide de frein ou condensat
@@ -92,7 +92,7 @@ export function ArticleAcheterOccasionVerifs() {
         <p>
           Les pneus racontent la géométrie et l&apos;usure. Usure centrale
           : surgonflage chronique. Usure sur les épaules : sous-gonflage
-          ou amortisseur mort. Usure en biais (cupping) : suspension ou
+          ou amortisseur mort. Usure en creux (cupping) : suspension ou
           parallélisme. Usure uniforme avec profondeur inférieure à 3 mm : pneus à
           changer, facteur à négocier. Vérifiez aussi les dates de
           fabrication (DOT) : des pneus de plus de 6 ans durcissent et
@@ -103,8 +103,8 @@ export function ArticleAcheterOccasionVerifs() {
         <p>
           Branchez votre dongle ELM327 et lancez un scan complet. Trois
           choses à vérifier absolument. Un : les codes actifs et en
-          attente. Deux : les monitors OBD2 (readiness tests) — ils
-          doivent être majoritairement à ready, signe que la voiture
+          attente. Deux : les moniteurs OBD2 (tests de préparation) — ils
+          doivent être majoritairement prêts, signe que la voiture
           roule normalement depuis assez longtemps pour que le
           calculateur ait testé tous ses systèmes. Trois : les
           kilométrages remontés par certains calculateurs (ABS, boîte)
@@ -123,7 +123,7 @@ export function ArticleAcheterOccasionVerifs() {
           Minimum 20 minutes en conditions variées : urbain, départ
           arrêté, autoroute, freinage appuyé, virage serré. Écoutez les
           bruits suspects, vérifiez que les rapports passent sans
-          ressauts, que le freinage est franc et droit, que la direction
+          à-coups, que le freinage est franc et droit, que la direction
           ne tire pas, que le climatiseur refroidit rapidement. Arrêtez
           le moteur chaud, redémarrez : un démarreur qui force ou une
           fumée au démarrage sont des alertes majeures.

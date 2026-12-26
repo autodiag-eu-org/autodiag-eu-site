@@ -135,7 +135,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           Gardez votre dongle ELM327, il ne coûte presque rien et reste
           essentiel. Mais quand il vous donne un code ou ne vous donne rien
           et que vous sentez que quelque chose ne va pas, lancez aussi un
-          scan sonore et un checkup visuel. Les trois ensemble mettent fin
+          scan sonore et un contrôle visuel. Les trois ensemble mettent fin
           aux réponses ambiguës et aux réparations au hasard. Pour aller plus
           loin, voir{" "}
           <Link href="/blog/autodiag-eu-vs-outils-traditionnels-comparaison">

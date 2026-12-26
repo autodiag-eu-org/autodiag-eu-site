@@ -64,7 +64,7 @@ export function ArticleDE11PannenKlang() {
           Kurbelwellen- oder Nockenwellenlager. Kosten: früh erkannt 300
           bis 800&nbsp;EUR Lagerschalen. Ignoriert: kompletter
           Motorschaden, 3500 bis 6000&nbsp;EUR. Das ist die Panne, wo
-          Früherkennung den grössten ROI bringt.
+          Früherkennung den größten ROI bringt.
         </p>
 
         <h2>3. Ansaugluftleck (air leak)</h2>
@@ -110,7 +110,7 @@ export function ArticleDE11PannenKlang() {
         <h2>7. Ticken (tick)</h2>
         <p>
           Ein schnelles, regelmäßiges Tippen, mit der Drehzahl
-          ausgerichtet. Oft die Hydrostössel (niedriger Ölstand, zu
+          ausgerichtet. Oft die Hydrostößel (niedriger Ölstand, zu
           altes Öl) oder ein verkrusteter Injektor. Kosten: Ein Ölwechsel
           mit Qualitätsöl reicht in 60&nbsp;% der Fälle. Sonst
           Injektorreinigung oder Stösselwechsel.
@@ -127,7 +127,7 @@ export function ArticleDE11PannenKlang() {
 
         <h2>9. Zündaussetzer (misfire)</h2>
         <p>
-          Ein unregelmässiges Schlagen, der Motor „stolpert“.
+          Ein unregelmäßiges Schlagen, der Motor „stolpert“.
           Signatur sehr nah am Code{" "}
           <Link href="/de/codes/p0300">P0300</Link>. Zündkerzen, Spulen,
           toter Injektor, Kompressionsleck. Kosten: 15&nbsp;EUR (eine

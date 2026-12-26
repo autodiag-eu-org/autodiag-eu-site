@@ -17,7 +17,7 @@ export function ArticleDEWieSVMFunktioniert() {
       a: "Weil die Pannenklassen im 56-dimensionalen Raum nicht durch Geraden trennbar sind. Der RBF-Kernel (Radial Basis Function) projiziert die Daten implizit in einen unendlich-dimensionalen Raum, wo die Grenzen linear werden. Mathematisch elegant und konkret effektiv: Die Präzision steigt von 78&nbsp;% mit linearem Kernel auf 91.3&nbsp;% mit RBF.",
     },
     {
-      q: "Wie gross ist das finale Modell?",
+      q: "Wie groß ist das finale Modell?",
       a: "Etwa 12&nbsp;MB für die serialisierte .pkl-Datei. Das ist klein im Vergleich zu einem tiefen neuronalen Netz (oft mehrere hundert MB). Diese Leichtigkeit ist ein konkreter Vorteil: Das Modell lädt in weniger als einer Sekunde, eine Vorhersage dauert etwa 30&nbsp;ms auf einem Standardserver.",
     },
     {
@@ -120,7 +120,7 @@ export function ArticleDEWieSVMFunktioniert() {
           aber schwer lesbar für einen Fahrer. Schicht 6 nutzt die
           Claude API, um die Vorhersage in eine klare Nachricht zu
           verwandeln: Pannenerklärung, wahrscheinliche Ursachen, Schwere,
-          ungefähre Kosten, sofortige Massnahmen. Wichtig: Claude
+          ungefähre Kosten, sofortige Maßnahmen. Wichtig: Claude
           erhält nie das Rohaudio. Es erhält nur die vorhergesagte
           Klasse, die Konfidenz und den OBD2-Kontext. Der
           Konfidenzprozentsatz kommt immer vom SVM, nie von Claude. Das
@@ -142,7 +142,7 @@ export function ArticleDEWieSVMFunktioniert() {
         <h2>Warum diese Architekturwahl</h2>
         <p>
           Wir hätten auf ein tiefes CNN setzen können, seit zehn Jahren
-          Mode. Haben wir nicht gemacht aus drei Gründen: Grösse unseres
+          Mode. Haben wir nicht gemacht aus drei Gründen: Größe unseres
           Datensatzes (3963 ist komfortabel für SVM, knapp für CNN),
           Latenzbeschränkung (30&nbsp;ms für SVM, mehrere hundert ms
           für klassisches CNN), und Interpretierbarkeit (man kann mit

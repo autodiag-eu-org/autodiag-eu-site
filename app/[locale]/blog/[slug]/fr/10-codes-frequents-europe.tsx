@@ -6,7 +6,7 @@ export function Article10CodesDefautFrequentsEurope() {
   const faq: FaqItem[] = [
     {
       q: "Quel est le code défaut OBD2 le plus fréquent en Europe ?",
-      a: "Le code le plus fréquent est P0420 — efficacité du catalyseur sous le seuil (banc 1). Il apparaît sur près d'une voiture essence sur trois au-delà de 150 000 km. Cause principale : sonde lambda arrière fatiguée ou catalyseur use.",
+      a: "Le code le plus fréquent est P0420 — efficacité du catalyseur sous le seuil (banc 1). Il apparaît sur près d'une voiture essence sur trois au-delà de 150 000 km. Cause principale : sonde lambda arrière fatiguée ou catalyseur usé.",
     },
     {
       q: "Ces codes défaut peuvent-ils endommager le moteur ?",
@@ -56,7 +56,7 @@ export function Article10CodesDefautFrequentsEurope() {
           de la sonde lambda avant et celui de la sonde lambda arrière : si
           les deux signaux se ressemblent trop, c&apos;est que le
           catalyseur ne &laquo; travaille &raquo; plus. Cause principale :
-          sonde lambda arrière fatiguée, catalyseur use, ou plus rarement
+          sonde lambda arrière fatiguée, catalyseur usé, ou plus rarement
           un défaut d&apos;étanchéité de l&apos;échappement en amont. Coût :
           de 150 euros (sonde) à 1 500 euros (catalyseur complet).
         </p>
@@ -64,7 +64,7 @@ export function Article10CodesDefautFrequentsEurope() {
         <h2>2. <Link href="/codes/p0171">P0171</Link> — Mélange trop pauvre (banc 1)</h2>
         <p>
           Le deuxième plus fréquent, surtout sur les moteurs essence
-          atmosphériques et turbo downsizes. Le moteur reçoit trop
+          atmosphériques et turbo « downsizés ». Le moteur reçoit trop
           d&apos;air par rapport au carburant. Causes fréquentes : prise
           d&apos;air au collecteur d&apos;admission, capteur MAF encrassé,
           injecteur qui dose mal, ou pompe à essence fatiguée. Premier
@@ -84,8 +84,8 @@ export function Article10CodesDefautFrequentsEurope() {
 
         <h2>4. <Link href="/codes/p0442">P0442</Link> — Petite fuite EVAP</h2>
         <p>
-          Le plus bénin de la liste. Le système EVAP récupéré les vapeurs
-          d&apos;essence du réservoir pour les brider dans le moteur. Une
+          Le plus bénin de la liste. Le système EVAP récupère les vapeurs
+          d&apos;essence du réservoir pour les brûler dans le moteur. Une
           petite fuite, c&apos;est presque toujours un bouchon de
           réservoir mal vissé ou un joint de bouchon usé. Revisser
           correctement et rouler 50 km suffit dans 60% des cas. Sinon,
@@ -104,7 +104,7 @@ export function Article10CodesDefautFrequentsEurope() {
 
         <h2>6. <Link href="/codes/p0401">P0401</Link> — Débit EGR insuffisant</h2>
         <p>
-          Classique sur les diesels européens. La vanne EGR recirculé une
+          Classique sur les diesels européens. La vanne EGR recircule une
           partie des gaz d&apos;échappement dans l&apos;admission pour
           réduire les NOx. Avec le temps, elle s&apos;encrasse et ne
           s&apos;ouvre plus correctement. Symptômes : perte de puissance,
@@ -135,7 +135,7 @@ export function Article10CodesDefautFrequentsEurope() {
         <p>
           C&apos;est le jumeau du P0420, mais côté banc 2 (sur les moteurs
           V6 ou V8 qui ont deux rangées de cylindres et deux catalyseurs).
-          Même logique, même causes, même solutions. Les moteurs Audi,
+          Même logique, mêmes causes, mêmes solutions. Les moteurs Audi,
           Mercedes et Jaguar en sont friands après 180 000 km.
         </p>
 
@@ -151,7 +151,7 @@ export function Article10CodesDefautFrequentsEurope() {
 
         <h2>Comment utiliser cette liste ?</h2>
         <p>
-          Quand votre voyant moteur s&apos;allumé, branchez un dongle ELM327
+          Quand votre voyant moteur s&apos;allume, branchez un dongle ELM327
           avec AutoDiag EU et comparez le code affiché à cette liste. Dans
           80% des cas, vous tomberez sur l&apos;un de ces dix. L&apos;app
           vous donnera aussi les causes probables spécifiques à votre
@@ -161,7 +161,7 @@ export function Article10CodesDefautFrequentsEurope() {
           qui limite énormément le risque de devis gonflé.
         </p>
 
-        <h2>En résume</h2>
+        <h2>En résumé</h2>
         <p>
           Ces dix codes défaut couvrent la grande majorité des voyants
           moteur que vous verrez sur une voiture européenne. Avec un

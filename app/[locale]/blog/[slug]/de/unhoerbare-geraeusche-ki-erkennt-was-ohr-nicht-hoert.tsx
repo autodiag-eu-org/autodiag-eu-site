@@ -14,7 +14,7 @@ export function ArticleDESonsInaudibles() {
     },
     {
       q: "Warum von Infraschall bei einem Motor sprechen?",
-      a: "Grosse rotierende Massen &mdash; Kurbelwelle, Schwungrad, Kupplung &mdash; erzeugen sehr niederfrequente Schwingungen, manchmal unter 20&nbsp;Hz. Dieser Infraschall ist unhörbar, ein Mikrofon nimmt ihn aber auf. Eine Unwucht der Kurbelwelle kann bei 12-15&nbsp;Hz auftreten, ein für das Ohr völlig tauber Bereich.",
+      a: "Große rotierende Massen &mdash; Kurbelwelle, Schwungrad, Kupplung &mdash; erzeugen sehr niederfrequente Schwingungen, manchmal unter 20&nbsp;Hz. Dieser Infraschall ist unhörbar, ein Mikrofon nimmt ihn aber auf. Eine Unwucht der Kurbelwelle kann bei 12-15&nbsp;Hz auftreten, ein für das Ohr völlig tauber Bereich.",
     },
     {
       q: "Ist ein externes Mikrofon präziser als das Telefon?",
@@ -79,7 +79,7 @@ export function ArticleDESonsInaudibles() {
         <p>
           Ein Turbolader, dessen Lager anfängt zu markieren, gibt einen
           Spektralpeak bei 14-16&nbsp;kHz ab, sehr fein und sehr kurz.
-          Ihr Ohr, im Innenraum mit Lüfter, sprechendem GPS und Strasse,
+          Ihr Ohr, im Innenraum mit Lüfter, sprechendem GPS und Straße,
           wird ihn nie wahrnehmen. Der SVM identifiziert ihn sofort.
           Anderer Fall: ein Kolben, der anfängt Spiel zu bekommen,
           erzeugt eine spezifische harmonische Signatur um 3&nbsp;kHz mit
@@ -88,7 +88,7 @@ export function ArticleDESonsInaudibles() {
           der Pipeline.
         </p>
 
-        <h2>Infraschall: das versteckte Gebiet der grossen Defekte</h2>
+        <h2>Infraschall: das versteckte Gebiet der großen Defekte</h2>
         <p>
           Unter 20&nbsp;Hz nehmen Sie keine Klänge mehr wahr, sondern
           Vibrationen. Eine Unwucht des Schwungrads erzeugt eine

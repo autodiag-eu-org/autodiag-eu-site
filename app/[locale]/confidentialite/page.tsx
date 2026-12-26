@@ -460,7 +460,7 @@ export default async function ConfidentialitePage({
               <p className="mb-2">
                 <strong className="text-white">Données :</strong> données
                 techniques du véhicule (codes défaut, paramètres moteur),
-                enregistrements audio moteur (si scan sonore utilise)
+                enregistrements audio moteur (si scan sonore utilisé)
               </p>
               <p className="mb-2">
                 <strong className="text-white">Base légale :</strong>{" "}
@@ -481,13 +481,13 @@ export default async function ConfidentialitePage({
           <ul className="list-inside list-disc space-y-2">
             <li>
               <strong className="text-white">Emails et données bêta :</strong>{" "}
-              conserves jusqu&apos;a votre désinscription ou demande de
+              conservés jusqu&apos;à votre désinscription ou demande de
               suppression
             </li>
             <li>
               <strong className="text-white">Diagnostics application :</strong>{" "}
               purge automatique après 30 jours (plan gratuit) ou 90 jours
-              (plan Premium), sauf historique conserve a la demande de
+              (plan Premium), sauf historique conservé à la demande de
               l&apos;utilisateur
             </li>
           </ul>
@@ -499,7 +499,7 @@ export default async function ConfidentialitePage({
           </h2>
           <p>
             Nous ne vendons jamais vos données. Les seuls sous-traitants ayant
-            accès a certaines données sont :
+            accès à certaines données sont :
           </p>
           <ul className="mt-3 list-inside list-disc space-y-2">
             <li>
@@ -508,7 +508,7 @@ export default async function ConfidentialitePage({
             </li>
             <li>
               <strong className="text-white">Vercel (USA) :</strong>{" "}
-              hébergement du site web, DPA signe
+              hébergement du site web, DPA signé
             </li>
             <li>
               <strong className="text-white">Infomaniak (Suisse) :</strong>{" "}
@@ -545,24 +545,24 @@ export default async function ConfidentialitePage({
             </li>
             <li>
               <strong className="text-white">Droit à la portabilité :</strong>{" "}
-              recevoir vos données dans un format structure et lisible par
+              recevoir vos données dans un format structuré et lisible par
               machine
             </li>
             <li>
               <strong className="text-white">Droit d&apos;opposition :</strong>{" "}
-              vous opposer au traitement de vos données a des fins de
+              vous opposer au traitement de vos données à des fins de
               marketing
             </li>
             <li>
               <strong className="text-white">
                 Droit de retirer votre consentement :
               </strong>{" "}
-              a tout moment, sans affecter la licéite du traitement effectue
+              à tout moment, sans affecter la licéité du traitement effectué
               avant le retrait
             </li>
           </ul>
           <p className="mt-3">
-            Pour exercer vos droits, envoyez un email a{" "}
+            Pour exercer vos droits, envoyez un email à{" "}
             <a
               href="mailto:info@autodiag-eu.com"
               className="text-cyan hover:underline"
@@ -596,10 +596,10 @@ export default async function ConfidentialitePage({
             7. Sécurité des données
           </h2>
           <p>
-            Nous mettons en oeuvre des mesures techniques et
+            Nous mettons en œuvre des mesures techniques et
             organisationnelles appropriées pour protéger vos données :
             chiffrement en transit (TLS 1.3), chiffrement au repos (AES-256),
-            authentification a deux facteurs pour les accès administrateur,
+            authentification à deux facteurs pour les accès administrateur,
             et journalisation des accès.
           </p>
         </section>
@@ -637,7 +637,7 @@ export default async function ConfidentialitePage({
           <p>
             Nous nous réservons le droit de modifier cette politique de
             confidentialité à tout moment. Toute modification sera publiée
-            sur cette page avec la date de mise a jour. En cas de modification
+            sur cette page avec la date de mise à jour. En cas de modification
             substantielle, nous vous en informerons par email ou par une
             notification sur le site.
           </p>
@@ -646,8 +646,8 @@ export default async function ConfidentialitePage({
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">Contact</h2>
           <p>
-            Pour toute question relative a la protection de vos données,
-            contactez-nous a{" "}
+            Pour toute question relative à la protection de vos données,
+            contactez-nous à{" "}
             <a
               href="mailto:info@autodiag-eu.com"
               className="text-cyan hover:underline"

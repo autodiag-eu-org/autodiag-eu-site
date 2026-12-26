@@ -65,7 +65,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
         </p>
         <p>
           Erster Scan: dreißig Sekunden bei 80&nbsp;km/h auf flacher
-          Strasse. Ziel: Radlager, Sägezahnreifen, aerodynamisches Pfeifen.
+          Straße. Ziel: Radlager, Sägezahnreifen, aerodynamisches Pfeifen.
           Zweiter Scan: dreißig Sekunden auf holpriger Strecke zwischen 40
           und 60&nbsp;km/h. Ziel: Fahrwerk, Gummilager, Koppelstangen.
           Dritter Scan: zehn Sekunden Rangiermanöver im Parkplatz mit

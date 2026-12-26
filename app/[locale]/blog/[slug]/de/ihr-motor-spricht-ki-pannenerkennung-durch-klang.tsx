@@ -41,7 +41,7 @@ export function ArticleDEMotorSpricht() {
           Ihr Motor ist gesprächig. Bei jeder Explosion in einem Zylinder,
           bei jeder Kurbelwellenumdrehung, bei jedem Riemendurchlauf
           sendet er Klänge aus. Einige sind normal &mdash; das
-          regelmässige Schnurren im Leerlauf, das leise Pfeifen des
+          regelmäßige Schnurren im Leerlauf, das leise Pfeifen des
           Turboladers. Andere sind Warnsignale, die Ihr Ohr schlicht nicht
           dekodieren kann. Ein Klopfen bei 3&nbsp;kHz zweimal pro
           Umdrehung, eine Resonanz bei 80&nbsp;Hz im Leerlauf, ein Hauch

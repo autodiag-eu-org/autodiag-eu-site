@@ -6,7 +6,7 @@ export function ArticleDEVorbeugendeDiagnose() {
   const faq: FaqItem[] = [
     {
       q: "Wie viel lässt sich mit vorbeugender Diagnose wirklich sparen?",
-      a: "Bei einem normalen Auto älter als fünf Jahre sind 800 bis 2500&nbsp;EUR Ersparnis pro Jahr leicht zu beobachten. Das kommt von Pannen, die vor dem Bruch erkannt werden (Lager, Zahnriemen, Lambda), und von rechtzeitig ausgetauschten Teilen. Die Ersparnis kommt nicht aus einem einzigen grossen Teil, sondern aus vielen kleinen richtig getimten Entscheidungen.",
+      a: "Bei einem normalen Auto älter als fünf Jahre sind 800 bis 2500&nbsp;EUR Ersparnis pro Jahr leicht zu beobachten. Das kommt von Pannen, die vor dem Bruch erkannt werden (Lager, Zahnriemen, Lambda), und von rechtzeitig ausgetauschten Teilen. Die Ersparnis kommt nicht aus einem einzigen großen Teil, sondern aus vielen kleinen richtig getimten Entscheidungen.",
     },
     {
       q: "Ist ein monatlicher Klang-Scan wirklich sinnvoll?",
@@ -41,7 +41,7 @@ export function ArticleDEVorbeugendeDiagnose() {
           Niemand zahlt gern eine unvorhergesehene Reparatur. Ein
           Kostenvoranschlag von 1800&nbsp;EUR an einem Freitagnachmittag
           ist der Moment, in dem man sich fragt, warum man nichts hat
-          kommen sehen. Meistens sind solche grossen Rechnungen kein
+          kommen sehen. Meistens sind solche großen Rechnungen kein
           Schicksal. Sie sind kleine Pannen, die unbehandelt geblieben
           sind, bis sie etwas anderes mitgerissen haben. Vorbeugende
           Diagnose hat nur ein Ziel: diese Kaskade zu brechen.
@@ -99,7 +99,7 @@ export function ArticleDEVorbeugendeDiagnose() {
         <h2>Fall 4: Stoßdämpfer und Folgeschäden</h2>
         <p>
           Ein undichter Stoßdämpfer dämpft immer schlechter. Der
-          Reifen springt statt der Strasse zu folgen, Abnutzung wird
+          Reifen springt statt der Straße zu folgen, Abnutzung wird
           ungleich, Bremsscheiben heizen mehr, das Fahrwerk altert
           schneller. Ein Paar Stoßdämpfer: 300 bis 500&nbsp;EUR. Nicht
           wechseln: 400&nbsp;EUR Reifen pro Jahr plus beschleunigter

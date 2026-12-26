@@ -18,7 +18,7 @@ export function ArticleUsurePlaquettesVision() {
     },
     {
       q: "Que signifie une teinte bleue sur un disque ?",
-      a: "Le bleuissement apparaît quand le disque a subi une surchauffe sévère. L&apos;oxydation du métal à haute température donne cette teinte bleue-violette. C&apos;est la signature d&apos;un étrier grippé, d&apos;un conduit obstrué ou d&apos;un usage intensif en montagne. Le disque doit être remplacé car ses propriétés mécaniques sont altérées.",
+      a: "Le bleuissement apparaît quand le disque a subi une surchauffe sévère. L&apos;oxydation du métal à haute température donne cette teinte bleu-violet. C&apos;est la signature d&apos;un étrier grippé, d&apos;un conduit obstrué ou d&apos;un usage intensif en montagne. Le disque doit être remplacé car ses propriétés mécaniques sont altérées.",
     },
     {
       q: "Combien coûte un changement de plaquettes et disques ?",
@@ -109,7 +109,7 @@ export function ArticleUsurePlaquettesVision() {
           partiellement. Une différence marquée d&apos;usure entre
           plaquette intérieure et extérieure est la signature d&apos;un
           piston d&apos;étrier qui ne rentre plus correctement. Une
-          usure assymetrique entre gauche et droite du même essieu
+          usure asymétrique entre gauche et droite du même essieu
           signale un problème hydraulique ou un flexible de frein qui
           gonfle sous pression. Toutes ces anomalies remontent dans le
           rapport avec leur interprétation mécanique.
@@ -163,7 +163,7 @@ export function ArticleUsurePlaquettesVision() {
           et un scan OBD2 régulier (surveillez le{" "}
           <Link href="/codes/p0325">code P0325 cliquetis</Link> qui
           peut signer une chauffe anormale du système), vous avez
-          l&apos;équation complete : Vision IA + scan sonore + OBD2 = un
+          l&apos;équation complète : Vision IA + scan sonore + OBD2 = un
           véhicule sans mauvaise surprise.
         </p>
       </ArticleLayoutV2>

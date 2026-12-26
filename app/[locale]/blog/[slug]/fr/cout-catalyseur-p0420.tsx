@@ -14,11 +14,11 @@ export function ArticleCoutReparationCatalyseurP0420() {
     },
     {
       q: "Faut-il toujours remplacer le catalyseur complet ?",
-      a: "Non, dans environ 40% des cas un simple remplacement de la sonde lambda arrière suffit. C'est pourquoi un diagnostic précis est essentiel avant de se lancer dans une grosse dépensé. Si la sonde a plus de 100 000 km et que le catalyseur à moins de 150 000 km, commencez par la sonde (coût 80 à 200 euros).",
+      a: "Non, dans environ 40% des cas un simple remplacement de la sonde lambda arrière suffit. C'est pourquoi un diagnostic précis est essentiel avant de se lancer dans une grosse dépense. Si la sonde a plus de 100 000 km et que le catalyseur a moins de 150 000 km, commencez par la sonde (coût 80 à 200 euros).",
     },
     {
       q: "Un additif pour catalyseur peut-il réellement résoudre un P0420 ?",
-      a: "Rarement, mais parfois oui. Les additifs type Cataclean ou Wynns contiennent des produits qui peuvent nettoyer un catalyseur encrassé par un carburant de mauvaise qualité. Ça marche uniquement sur les catalyseurs encore en bon état structurel. Si le nid d'abeille est fondu ou cassé, aucun additif ne le réparera. Coût : 20 à 35 euros pour une tentative qui peut faire gagner 700 euros.",
+      a: "Rarement, mais parfois oui. Les additifs de type Cataclean ou Wynn's contiennent des produits qui peuvent nettoyer un catalyseur encrassé par un carburant de mauvaise qualité. Ça marche uniquement sur les catalyseurs encore en bon état structurel. Si le nid d'abeille est fondu ou cassé, aucun additif ne le réparera. Coût : 20 à 35 euros pour une tentative qui peut faire gagner 700 euros.",
     },
     {
       q: "Est-ce que le catalyseur peut être réparé au lieu d'être remplacé ?",
@@ -31,7 +31,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
       locale="fr"
-        title="Combien coûte une réparation catalyseur P0420 ?"
+        title="Combien coûte une réparation de catalyseur P0420 ?"
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={9}
@@ -67,8 +67,8 @@ export function ArticleCoutReparationCatalyseurP0420() {
           C&apos;est le cas le plus fréquent, surtout sur les voitures
           entre 120 000 et 180 000 km. La sonde arrière est un capteur qui
           s&apos;use avec la chaleur et les cycles thermiques. Quand elle
-          commence à renvoyer un signal fatigué, le calculateur interprété
-          ça comme une perte d&apos;efficacité du catalyseur et déclenché
+          commence à renvoyer un signal fatigué, le calculateur interprète
+          ça comme une perte d&apos;efficacité du catalyseur et déclenche
           le P0420.
         </p>
         <ul>
@@ -84,7 +84,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
           revient pas.
         </p>
 
-        <h2>Scénario 2 : Catalyseur use</h2>
+        <h2>Scénario 2 : Catalyseur usé</h2>
         <p>
           Si la sonde est encore bonne et que le catalyseur a plus de
           180 000 km, c&apos;est souvent le catalyseur lui-même qui est en
@@ -177,7 +177,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
           <li>Joint d&apos;échappement amont : 50 à 150 euros</li>
         </ul>
 
-        <h2>En résume</h2>
+        <h2>En résumé</h2>
         <p>
           Un code <Link href="/codes/p0420">P0420</Link> ne veut pas
           forcément dire &laquo; catalyseur à 1 500 euros &raquo;. Dans

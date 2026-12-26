@@ -302,7 +302,7 @@ export function ArticleBestOBD2AppUK2026() {
         service, you&apos;re putting yourself in control of your car&apos;s
         health &mdash; and that&apos;s always a good thing. We genuinely believe
         AutoDiag EU offers something no other app can match, but don&apos;t just
-        take our word for it &mdash; download the free version and see for
+        take our word for it &mdash; try the free version and see for
         yourself.
       </p>
     </ArticleLayout>

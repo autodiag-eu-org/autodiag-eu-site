@@ -144,7 +144,7 @@ export function ArticleCorrosionVisionIA() {
           cliché n&apos;est pas assez net. Dix minutes, deux fois par an.
           En combinant ça avec le{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
-            checkup visuel en cinq points
+            contrôle visuel en cinq points
           </Link>{" "}
           et un scan OBD2 mensuel, vous tenez votre véhicule à distance
           totale de la casse imprévue.

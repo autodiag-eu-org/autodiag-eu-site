@@ -51,7 +51,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         <p>
           Ein konkreter Fall. Ein Motorhalter aus Gummi und Metall hat eine
           Lebensdauer von 120&nbsp;000 bis 180&nbsp;000&nbsp;km. Wenn er
-          beginnt zu reissen, lässt er den Motorblock um einige
+          beginnt zu reißen, lässt er den Motorblock um einige
           Millimeter mehr bewegen als ursprünglich. Zu diesem Zeitpunkt
           kein Symptom für den Fahrer, nur eine sehr leichte Vibration im
           Leerlauf. Diese Vibration überträgt sich aber auf den
@@ -123,7 +123,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
           Leuchtet die Motorkontrollleuchte, gibt Ihnen OBD2 einen
           Symptomcode. Ein P0420 sagt „Kat ineffizient“, aber
           nicht WARUM. Der Klang-Scan dagegen sucht die Wurzel: Motorhalter,
-          Luftleck, rutschender Riemen, verrussete Düse. Die Kombination
+          Luftleck, rutschender Riemen, verrußte Düse. Die Kombination
           OBD2 + Audio ergibt das vollständige Bild. Die einzige Weise,
           ein für alle Mal zu reparieren.
         </p>

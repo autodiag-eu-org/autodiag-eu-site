@@ -18,7 +18,7 @@ export function ArticleDEMotorlagerMuede() {
     },
     {
       q: "Ab welchem Kilometerstand ermüden Lagerschalen?",
-      a: "Bei korrekt gewartetem Motor mit regelmässigen Ölwechseln halten Lagerschalen 250&nbsp;000 bis 400&nbsp;000&nbsp;km problemlos. Mit vernachlässigten Ölwechseln kann es auf 120&nbsp;000&nbsp;km fallen. Manche Motoren haben bekannte Konstruktionsmängel, die die Lebensdauer weiter reduzieren.",
+      a: "Bei korrekt gewartetem Motor mit regelmäßigen Ölwechseln halten Lagerschalen 250&nbsp;000 bis 400&nbsp;000&nbsp;km problemlos. Mit vernachlässigten Ölwechseln kann es auf 120&nbsp;000&nbsp;km fallen. Manche Motoren haben bekannte Konstruktionsmängel, die die Lebensdauer weiter reduzieren.",
     },
     {
       q: "Warum erkennt der Scan ein Lager, bevor ich es höre?",

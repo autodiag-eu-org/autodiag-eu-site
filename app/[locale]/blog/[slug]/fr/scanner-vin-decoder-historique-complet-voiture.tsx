@@ -6,11 +6,11 @@ export function ArticleScannerVIN() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qu&apos;un VIN et où le trouver ?",
-      a: "Le VIN (Vehicle Identification Number) est un numéro unique de 17 caractères gravé sur chaque véhicule depuis 1981. On le trouve gravé au bas du pare-brise côté conducteur, sur l&apos;encadrement de portière conducteur, sous le capot sur une plaque constructeur, et sur la carte grise en case E. La Vision IA lit directement les 17 caractères en photographiant la plaque ou la grave.",
+      a: "Le VIN (Vehicle Identification Number) est un numéro unique de 17 caractères gravé sur chaque véhicule depuis 1981. On le trouve gravé au bas du pare-brise côté conducteur, sur l&apos;encadrement de portière conducteur, sous le capot sur une plaque constructeur, et sur la carte grise en case E. La Vision IA lit directement les 17 caractères en photographiant la plaque ou la gravure.",
     },
     {
       q: "Que contient exactement le VIN ?",
-      a: "Le VIN se décompose en trois sections : WMI (3 caractères, identifie le constructeur et le pays), VDS (6 caractères, décrit le modèle, type de carrosserie et motorisation), VIS (8 caractères, inclut année modèle, usine d&apos;assemblage et numéro de série). Chaque caractère à une signification précise et ne peut pas être inventé au hasard.",
+      a: "Le VIN se décompose en trois sections : WMI (3 caractères, identifie le constructeur et le pays), VDS (6 caractères, décrit le modèle, type de carrosserie et motorisation), VIS (8 caractères, inclut année modèle, usine d&apos;assemblage et numéro de série). Chaque caractère a une signification précise et ne peut pas être inventé au hasard.",
     },
     {
       q: "Un scan VIN donne-t-il l&apos;historique complet du véhicule ?",
@@ -59,7 +59,7 @@ export function ArticleScannerVIN() {
           forment le VDS (Vehicle Descriptor Section) : ils encodent le
           modèle, le type de carrosserie, la motorisation et parfois le
           système de retenue. Les huit derniers caractères forment le VIS
-          (Vehicle Identifier Section) : le dixième caractère est l&apos;année
+          (Vehicle Indicator Section) : le dixième caractère est l&apos;année
           modèle (A = 2010, B = 2011, etc., en sautant I, O, Q, U, Z), le
           onzième est l&apos;usine d&apos;assemblage, les six derniers
           sont le numéro de série unique dans cette usine pour cette
@@ -71,14 +71,14 @@ export function ArticleScannerVIN() {
           Le VIN est gravé ou apposé à plusieurs endroits sur une voiture.
           Le plus accessible est la partie basse du pare-brise côté
           conducteur, visible de l&apos;extérieur à travers la vitre. La
-          gravure est petite, réfléchissante, parfois masquée par une
-          touche de saletés. La Vision IA gère ces conditions : elle
-          égalise l&apos;exposition, éliminé les reflets, et lit les 17
+          gravure est petite, réfléchissante, parfois masquée par un
+          peu de saleté. La Vision IA gère ces conditions : elle
+          égalise l&apos;exposition, élimine les reflets, et lit les 17
           caractères avec une tolérance sur les confusions classiques (zéro
           contre lettre O, un contre lettre I). Elle peut aussi lire le
           VIN sur la plaque constructeur sous le capot, ou même sur une
           photo de la carte grise — utile pour scanner à distance avant
-          de déplacer.
+          de se déplacer.
         </p>
 
         <h2>L&apos;achat d&apos;occasion qui change de nature</h2>
@@ -92,8 +92,8 @@ export function ArticleScannerVIN() {
           était de 168 000 km. Conclusion : le compteur a été rembobiné
           de 23 000 km. Vous partez. Cette fraude est la plus courante du
           marché de l&apos;occasion et la Vision IA la détecte en trois
-          secondes. Sur cinquante achats, la moyenne des retours terrains
-          indique qu&apos;un à deux véhicules présentent ce type
+          secondes. Sur cinquante achats, il n&apos;est pas rare qu&apos;un
+          ou deux véhicules présentent ce type
           d&apos;incohérence.
         </p>
 
@@ -101,7 +101,7 @@ export function ArticleScannerVIN() {
         <p>
           Chaque constructeur émet régulièrement des campagnes de rappel
           pour des défauts identifiés après la commercialisation. Airbag
-          Takata, vanne EGR, pompe haute pression, module antiblocage,
+          Takata, vanne EGR, pompe haute pression, module d'antiblocage,
           injecteurs, la liste est longue. Le propriétaire est censé
           recevoir un courrier, mais avec les changements d&apos;adresse,
           les ventes successives et les courriers perdus, beaucoup de

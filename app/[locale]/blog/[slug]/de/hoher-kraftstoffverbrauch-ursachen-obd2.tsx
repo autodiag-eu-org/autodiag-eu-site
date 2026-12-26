@@ -10,11 +10,11 @@ export function ArticleDEHoherKraftstoffverbrauch() {
     },
     {
       q: "Was ist die häufigste Ursache für Mehrverbrauch?",
-      a: "Der verschmutzte MAF-Sensor (Luftmassenmesser). Er sendet einen verfälschten Wert an das Steuergerät, das durch Anfettung kompensiert. Reinigung mit Spezialspray: 15&nbsp;EUR und 10 Minuten. Genügt das nicht, Tausch: 80 bis 250&nbsp;EUR. Direkt danach folgen ermüdete Lambdasonden und Kraftstoffdrücke ausser Bereich.",
+      a: "Der verschmutzte MAF-Sensor (Luftmassenmesser). Er sendet einen verfälschten Wert an das Steuergerät, das durch Anfettung kompensiert. Reinigung mit Spezialspray: 15&nbsp;EUR und 10 Minuten. Genügt das nicht, Tausch: 80 bis 250&nbsp;EUR. Direkt danach folgen ermüdete Lambdasonden und Kraftstoffdrücke außer Bereich.",
     },
     {
       q: "Zählt der Fahrstil wirklich?",
-      a: "Enorm. Ein schwerer Fuss kann den Stadtverbrauch verdoppeln. Heftige Beschleunigungen, hartes Bremsen und hohe Autobahngeschwindigkeiten sind die drei Hauptfaktoren. Bei 130&nbsp;km/h verbraucht man typisch 30&nbsp;% mehr als bei 110. Ein aufmerksamer Fahrer spart leicht 1 bis 2 Liter auf 100&nbsp;km ohne Fahrzeugänderung.",
+      a: "Enorm. Ein schwerer Fuß kann den Stadtverbrauch verdoppeln. Heftige Beschleunigungen, hartes Bremsen und hohe Autobahngeschwindigkeiten sind die drei Hauptfaktoren. Bei 130&nbsp;km/h verbraucht man typisch 30&nbsp;% mehr als bei 110. Ein aufmerksamer Fahrer spart leicht 1 bis 2 Liter auf 100&nbsp;km ohne Fahrzeugänderung.",
     },
     {
       q: "Wie diagnostizieren per OBD2?",
@@ -22,7 +22,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
     },
     {
       q: "Kann ein Ölwechsel den Verbrauch senken?",
-      a: "Mässig, 1 bis 3&nbsp;%. Zu altes Öl erhöht die internen Reibungen und treibt den Verbrauch hoch. Wenn Sie den Ölwechselintervall weit überschritten haben, machen Sie ihn, Sie gewinnen ein paar Zehntel. Rechnen Sie nicht damit, eine grössere Drift zu kompensieren &mdash; wenn der Verbrauch gesprungen ist, suchen Sie anderswo.",
+      a: "Mässig, 1 bis 3&nbsp;%. Zu altes Öl erhöht die internen Reibungen und treibt den Verbrauch hoch. Wenn Sie den Ölwechselintervall weit überschritten haben, machen Sie ihn, Sie gewinnen ein paar Zehntel. Rechnen Sie nicht damit, eine größere Drift zu kompensieren &mdash; wenn der Verbrauch gesprungen ist, suchen Sie anderswo.",
     },
   ];
 
@@ -43,7 +43,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
           OBD2-Diagnose die Ursache in weniger als einer Stunde. Dieser
           Leitfaden gibt Ihnen die exakte Checkliste, den Übeltäter zu
           identifizieren &mdash; von harmlosen Ursachen bis zu ernsteren
-          Störungen, mit Preisspannen jeder Massnahme.
+          Störungen, mit Preisspannen jeder Maßnahme.
         </p>
 
         <h2>Zuerst prüfen, was nichts kostet</h2>
@@ -119,7 +119,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
         <p>
           Ein festsitzender Bremssattel, der den Belag an der Scheibe
           schleifen lässt, erzeugt dauerhaften Widerstand &mdash;
-          übermässige Wärme einseitig, ungleicher Verschleiß, höherer
+          übermäßige Wärme einseitig, ungleicher Verschleiß, höherer
           Verbrauch. Ein stark ermüdetes Radlager erzeugt ebenfalls
           Rollwiderstand. Im Sommer belassene Winterreifen heben den
           Verbrauch um 0,5&nbsp;L.

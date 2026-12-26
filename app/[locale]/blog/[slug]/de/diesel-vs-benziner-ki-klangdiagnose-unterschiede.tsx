@@ -39,7 +39,7 @@ export function ArticleDEDieselVsBenziner() {
       >
         <p>
           Ein Diesel- und ein Benzinmotor klingen nicht gleich, und das
-          ist keine blosse Frage der Atmosphäre. Sie arbeiten nach
+          ist keine bloße Frage der Atmosphäre. Sie arbeiten nach
           grundlegend verschiedenen Verbrennungsprinzipien, was zu
           akustischen Signaturen am anderen Ende des Spektrums führt.
           Für eine zuverlässige Klangdiagnose ist es entscheidend, dass

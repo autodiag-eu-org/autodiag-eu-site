@@ -6,11 +6,11 @@ export function ArticleDERadlagergeraeusch() {
   const faq: FaqItem[] = [
     {
       q: "Wie erkenne ich, welches Radlager defekt ist?",
-      a: "Lenken Sie leicht nach rechts auf freier Strasse: Wird das Geräusch leiser, ist das LINKE Radlager betroffen (die Last verschiebt sich nach rechts, das gesund ist). Wird es lauter, ist es das RECHTE. Der Klang-Scan liefert die Objektivität, dieser manuelle Test hilft bei der Bestätigung.",
+      a: "Lenken Sie leicht nach rechts auf freier Straße: Wird das Geräusch leiser, ist das LINKE Radlager betroffen (die Last verschiebt sich nach rechts, das gesund ist). Wird es lauter, ist es das RECHTE. Der Klang-Scan liefert die Objektivität, dieser manuelle Test hilft bei der Bestätigung.",
     },
     {
       q: "Ist das Radlager ein TÜV-Ausschlusskriterium?",
-      a: "Ja, seit 2019 in Frankreich und ebenso beim TÜV in Deutschland. Übermässiges Lagerspiel oder ein anormales Geräusch auf dem Rollenprüfstand führt zur Nachprüfung. Gleiches gilt für MOT in Großbritannien.",
+      a: "Ja, seit 2019 in Frankreich und ebenso beim TÜV in Deutschland. Übermäßiges Lagerspiel oder ein anormales Geräusch auf dem Rollenprüfstand führt zur Nachprüfung. Gleiches gilt für MOT in Großbritannien.",
     },
     {
       q: "Was kostet ein Radlagerwechsel?",
@@ -99,7 +99,7 @@ export function ArticleDERadlagergeraeusch() {
         <p>
           Für eine verlässliche Erkennung muss man fahren. Ein Scan im
           Stand erfasst fast nichts von der Signatur. Das richtige Protokoll:
-          dreißig Sekunden auf ebener Strasse bei konstanten 70&ndash;90&nbsp;km/h,
+          dreißig Sekunden auf ebener Straße bei konstanten 70&ndash;90&nbsp;km/h,
           mit zwei leichten Spurwechseln, um die Modulation durch Seitenlast
           zu testen. Vermeiden Sie stark holprige Straßen, die die Signatur
           in Fahrwerksgeräuschen untergehen lassen. Der SVM liefert eine

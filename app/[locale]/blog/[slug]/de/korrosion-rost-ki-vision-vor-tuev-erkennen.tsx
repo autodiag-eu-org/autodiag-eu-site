@@ -41,7 +41,7 @@ export function ArticleDEKorrosionKIVision() {
           Rost ist der stille Killer europäischer Fahrzeuge. In
           Frankreich, Deutschland, Belgien oder der Schweiz arbeiten
           Winter und Streusalz an Ihrem Unterboden, während Sie fahren.
-          Ein Rostpunkt in der Grösse einer 2-Euro-Münze kann in
+          Ein Rostpunkt in der Größe einer 2-Euro-Münze kann in
           achtzehn Monaten Untätigkeit zu einem Durchbruch werden, der
           zum TÜV-Durchfall führt. Die KI-Vision von AutoDiag EU
           identifiziert diese Anfänge, lange bevor sie irreversibel
@@ -55,7 +55,7 @@ export function ArticleDEKorrosionKIVision() {
           ausweitet, die die Poren vergrössert. In sechs Monaten
           verdoppelt sich die betroffene Fläche. In achtzehn Monaten
           gehen Sie von Oberflächenrost (behandelbar für 80&nbsp;EUR
-          Material) zu Strukturrost (Schweissen und Schneiden, 400 bis
+          Material) zu Strukturrost (Schweißen und Schneiden, 400 bis
           1500&nbsp;EUR). Wenn Sie ihn beim Kofferraumschliessen mit
           blossem Auge sehen, ist es spät. Die KI-Vision sieht die
           allerersten Punkte, wenn sie noch Millimeter messen.
@@ -132,7 +132,7 @@ export function ArticleDEKorrosionKIVision() {
           Plakette raus.
         </p>
 
-        <h2>Die Hygiene der regelmässigen Kontrolle</h2>
+        <h2>Die Hygiene der regelmäßigen Kontrolle</h2>
         <p>
           Eine KI-Vision-Kontrolle der empfindlichen Zonen dauert alle
           sechs Monate zehn Minuten. Acht Aufnahmen: Schweller rechts,

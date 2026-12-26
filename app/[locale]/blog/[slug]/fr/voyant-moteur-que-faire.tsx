@@ -113,7 +113,7 @@ export function ArticleVoyantMoteurQueFaire() {
         <ul>
           <li>
             <Link href="/codes/p0420">P0420 — efficacité catalyseur</Link>{" "}
-            : très fréquent sur les voitures de plus de 8 ans, lie à la
+            : très fréquent sur les voitures de plus de 8 ans, lié à la
             sonde lambda ou au catalyseur lui-même.
           </li>
           <li>
@@ -186,7 +186,7 @@ export function ArticleVoyantMoteurQueFaire() {
           qu&apos;ils deviennent de gros problèmes.
         </p>
 
-        <h2>En résume</h2>
+        <h2>En résumé</h2>
         <p>
           Un voyant moteur allumé n&apos;est pas une condamnation. Regardez
           sa couleur, lisez le code, identifiez la cause, et agissez en

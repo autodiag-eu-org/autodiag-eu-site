@@ -14,7 +14,7 @@ export function ArticleReadOBD2CodesPhone() {
     },
     {
       q: "iPhone or Android — which is better for OBD2?",
-      a: "Both work well with a modern BLE Bluetooth adapter. Historically Android was more flexible because iOS required Wi-Fi or MFi-certified adapters. Since 2019, BLE adapters work without restriction on iPhone. AutoDiag EU is available on both platforms in beta from mid-2026.",
+      a: "Both work well with a modern BLE Bluetooth adapter. Historically Android was more flexible because iOS required Wi-Fi or MFi-certified adapters. Since 2019, BLE adapters work without restriction on iPhone. AutoDiag EU is in closed beta on Android; the iPhone version will follow.",
     },
     {
       q: "Can reading codes with a phone damage my car?",
@@ -79,11 +79,11 @@ export function ArticleReadOBD2CodesPhone() {
 
         <h2>Step 3: Install the AutoDiag EU app</h2>
         <p>
-          Download AutoDiag EU from Google Play (or the App Store from
-          mid-2026). Installation takes under a minute. On first launch
+          AutoDiag EU is in closed beta on Android: request your access
+          on this site. Installation takes under a minute. On first launch
           the app asks for Bluetooth and location permissions (mandatory
           on Android for BLE scanning, even though we don&apos;t track
-          you). No account, no credit card, no ads. Free for code reading.
+          you). No credit card, no ads. Free for code reading.
         </p>
 
         <h2>Step 4: Plug in and pair the adapter</h2>

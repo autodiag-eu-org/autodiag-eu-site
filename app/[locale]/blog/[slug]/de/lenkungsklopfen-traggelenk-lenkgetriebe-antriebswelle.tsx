@@ -10,7 +10,7 @@ export function ArticleDELenkungsklopfen() {
     },
     {
       q: "Wie unterscheide ich Antriebswelle, Traggelenk und Lenkgetriebe nach Gehör?",
-      a: "Antriebswelle: schnelles Klick-Klick-Klick bei engem Einschlag im Parkhaus. Traggelenk: trockenes „Tock“ beim Überfahren einer Welle oder beim Bremsen. Lenkgetriebe: dumpfes Klopfen im Lenkrad auf holpriger Strasse. Die drei haben gut unterscheidbare Spektralsignaturen, die die KI mit 138 Merkmalen trennt.",
+      a: "Antriebswelle: schnelles Klick-Klick-Klick bei engem Einschlag im Parkhaus. Traggelenk: trockenes „Tock“ beim Überfahren einer Welle oder beim Bremsen. Lenkgetriebe: dumpfes Klopfen im Lenkrad auf holpriger Straße. Die drei haben gut unterscheidbare Spektralsignaturen, die die KI mit 138 Merkmalen trennt.",
     },
     {
       q: "Kann ich einige Tage mit einem klopfenden Traggelenk fahren?",
@@ -22,7 +22,7 @@ export function ArticleDELenkungsklopfen() {
     },
     {
       q: "Funktioniert der Klang-Scan, wenn man das Lenkrad im Stand dreht?",
-      a: "Ja, um verschlissene Antriebswellen zu erkennen, weniger gut für Traggelenke, die dynamische Belastung brauchen. Das beste Protokoll ist gemischt: zehn Sekunden im Stand bei voll eingeschlagenem Lenkrad, dann dreißig Sekunden Fahrt auf abwechslungsreicher Strasse.",
+      a: "Ja, um verschlissene Antriebswellen zu erkennen, weniger gut für Traggelenke, die dynamische Belastung brauchen. Das beste Protokoll ist gemischt: zehn Sekunden im Stand bei voll eingeschlagenem Lenkrad, dann dreißig Sekunden Fahrt auf abwechslungsreicher Straße.",
     },
   ];
 
@@ -76,7 +76,7 @@ export function ArticleDELenkungsklopfen() {
         <p>
           Subtiler: Das Lenkgetriebe nutzt sein Innenzahnrad ab.
           Symptome: leichte Vibration im Lenkrad bei 80&ndash;90&nbsp;km/h
-          auf holpriger Strasse, dumpfes Klopfen beim schnellen Einlenken,
+          auf holpriger Straße, dumpfes Klopfen beim schnellen Einlenken,
           manchmal spürbares Spiel beim Hin- und Herbewegen des Lenkrads
           bei ausgeschaltetem Motor. Das Lenkgetriebe nimmt sein Spiel
           progressiv über zehntausende Kilometer auf, und genau hier
@@ -104,9 +104,9 @@ export function ArticleDELenkungsklopfen() {
           Sequenz. Zuerst drei volle Lenkradumdrehungen im Stand bei
           laufendem Motor: erkennt Antriebswellen und Federbeinlager.
           Dann dreißig Sekunden Fahrt bei niedriger Geschwindigkeit auf
-          leicht holpriger Strasse mit zwei oder drei Einparkmanövern:
+          leicht holpriger Straße mit zwei oder drei Einparkmanövern:
           erkennt die Traggelenke. Schließlich dreißig Sekunden
-          Geradeaus bei 90&nbsp;km/h auf abwechslungsreicher Strasse:
+          Geradeaus bei 90&nbsp;km/h auf abwechslungsreicher Straße:
           erkennt Lenkgetriebe und Lenksäulenlager. Eine einzige
           zusammenhängende Aufnahme reicht.
         </p>

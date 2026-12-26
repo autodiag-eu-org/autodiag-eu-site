@@ -6,7 +6,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
   const faq: FaqItem[] = [
     {
       q: "How much can you really save with preventive diagnostics?",
-      a: "For a normal use case with a car over five years old, we easily see 700 to 2200 GBP in savings per year. It comes from faults caught before they destroy other parts (bearings, timing, lambdas) and from parts replaced on time rather than in emergency. Savings come from an accumulation of small decisions taken at the right moment, not from one big component.",
+      a: "For a normal use case with a car over five years old, you can easily reach 700 to 2200 GBP in savings per year. It comes from faults caught before they destroy other parts (bearings, timing, lambdas) and from parts replaced on time rather than in emergency. Savings come from an accumulation of small decisions taken at the right moment, not from one big component.",
     },
     {
       q: "Is a monthly sound scan actually useful?",

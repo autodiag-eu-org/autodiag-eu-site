@@ -68,7 +68,7 @@ export function ArticleDEVINScannen() {
         <p>
           Die VIN ist an mehreren Stellen des Autos eingeprägt oder
           angebracht. Die zugänglichste ist der untere Teil der
-          Windschutzscheibe auf der Fahrerseite, von aussen durch das
+          Windschutzscheibe auf der Fahrerseite, von außen durch das
           Glas sichtbar. Die Gravur ist klein, reflektierend, manchmal von
           Schmutz verdeckt. Die KI-Vision bewältigt diese Bedingungen:
           Sie gleicht die Belichtung aus, eliminiert Reflexe und liest die
@@ -96,7 +96,7 @@ export function ArticleDEVINScannen() {
 
         <h2>Die vergessenen Herstellerrückrufe</h2>
         <p>
-          Jeder Hersteller veröffentlicht regelmässig Rückrufkampagnen
+          Jeder Hersteller veröffentlicht regelmäßig Rückrufkampagnen
           für nach der Vermarktung identifizierte Mängel. Takata-Airbag,
           EGR-Ventil, Hochdruckpumpe, ABS-Modul, Injektoren &mdash; die
           Liste ist lang. Der Besitzer sollte ein Schreiben erhalten, aber
@@ -118,7 +118,7 @@ export function ArticleDEVINScannen() {
           Ausstattung, exaktem Produktionsjahr. Die VIN übermittelt diese
           Info präzise an den Verkäufer, der die richtige Referenz im
           ersten Anlauf findet. Schluss mit Hin-und-her-Fahrten,
-          Schluss mit 30-Euro-Rückversandgebühren. Zur regelmässigen
+          Schluss mit 30-Euro-Rückversandgebühren. Zur regelmäßigen
           Wartung siehe auch den Artikel zur{" "}
           
           vorbeugenden Diagnose

@@ -6,7 +6,7 @@ export function ArticleDEOellampeLeuchtet() {
   const faq: FaqItem[] = [
     {
       q: "Rot oder orange? Wie unterscheide ich die beiden Öllampen?",
-      a: "ROT: rote Ölkanne oder Symbol mit Text STOP &mdash; das ist eine Öldruckwarnung. Sie müssen sofort anhalten, den Motor abschalten und nicht vor der Prüfung neu starten. ORANGE: gelbe Ölkanne oder Text OIL CHANGE &mdash; das ist eine Ölwechselerinnerung, nicht dringend, Sie können normal bis zur Werkstatt fahren.",
+      a: "ROT: rote Ölkanne oder Symbol mit Text STOP &mdash; das ist eine Öldruckwarnung. Sie müssen sofort anhalten, den Motor abschalten und nicht vor der Prüfung neu starten. ORANGE: je nach Fahrzeug zu niedriger Ölstand oder Ölwechselerinnerung. Prüfen Sie den Ölstand noch am selben Tag am Peilstab und füllen Sie bei Bedarf nach; danach können Sie zur Werkstatt fahren.",
     },
     {
       q: "Wie lange darf ich mit roter Öllampe fahren?",
@@ -68,13 +68,9 @@ export function ArticleDEOellampeLeuchtet() {
           Nein oder Stand war schon korrekt: abschleppen lassen.
         </p>
 
-        <h2>Orange Lampe: keine Eile, nur Erinnerung</h2>
+        <h2>Orange Lampe: Ölstand noch am selben Tag prüfen</h2>
         <p>
-          Die orange Lampe, oft mit Text OIL CHANGE oder SERVICE, ist eine
-          reine Ölwechsel-Erinnerung nach Kilometerstand oder Zeit. Sie
-          zeigt kein mechanisches Problem an. Sie können normal
-          weiterfahren und in den nächsten Wochen einen Werkstatttermin
-          ausmachen. Der Ölwechsel kostet allgemein 60 bis
+          Die orange Lampe sagt je nach Fahrzeug eines von beidem: Der Ölstand ist niedrig, oder der Ölwechsel steht an (oft mit dem Text OIL CHANGE oder SERVICE). Beginnen Sie also mit dem Peilstab: Ist der Stand niedrig, füllen Sie vor der Weiterfahrt nach. Ist er in Ordnung, handelt es sich um eine Ölwechselerinnerung, und Sie können in den nächsten Wochen einen Werkstatttermin ausmachen. Der Ölwechsel kostet allgemein 60 bis
           150&nbsp;EUR.
         </p>
 
@@ -136,7 +132,7 @@ export function ArticleDEOellampeLeuchtet() {
 
         <h2>Der Reflex, der rettet</h2>
         <p>
-          Rot = sofort anhalten. Orange = Termin in der Woche. Wenn Sie
+          Rot = sofort anhalten. Orange = noch am selben Tag Ölstand prüfen, dann Termin. Wenn Sie
           nur eines merken: das. Diese Regel hat mehr Motoren gerettet als
           jede Diagnosetechnologie.
         </p>

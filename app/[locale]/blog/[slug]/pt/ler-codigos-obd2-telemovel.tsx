@@ -84,8 +84,8 @@ export function ArticlePTLerCodigosOBD2Telemovel() {
 
         <h2>Passo 2: Instale o AutoDiag EU</h2>
         <p>
-          Descarregue a app grátis da Google Play Store. Sem cartão, sem
-          registo para as funções básicas. Abra a app. Tem um breve tour
+          O AutoDiag EU está em beta fechada no Android: peça o seu acesso
+          neste site. Sem cartão. Abra a app. Tem uma breve apresentação
           em três ecrãs e chega ao ecrã principal.
         </p>
 

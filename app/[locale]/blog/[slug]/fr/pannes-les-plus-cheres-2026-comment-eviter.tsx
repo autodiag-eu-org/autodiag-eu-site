@@ -9,8 +9,8 @@ export function ArticlePannesPlusCheres2026() {
       a: "Sur une voiture thermique, c&apos;est la casse moteur suite à rupture de distribution sur un moteur à interférence : entre 4500 et 9000 euros pour un remplacement complet. Sur une hybride ou électrique, c&apos;est la batterie haute tension : de 3500 à 12000 euros hors main d&apos;œuvre selon le modèle.",
     },
     {
-      q: "Quel âge est le plus risque pour les grosses pannes ?",
-      a: "Entre 8 et 14 ans pour la majorité des pannes mécaniques lourdes. C&apos;est la période où la distribution arrive en fin de vie sur beaucoup de modèles, ou le turbo commence à fatiguer, et où les pièces d&apos;usure intermédiaire (embrayage, amortisseurs) cumulent leurs dégâts. Avant 6 ans c&apos;est rare, après 15 ans vous êtes déjà en logique casse-remplacement.",
+      q: "Quel âge est le plus risqué pour les grosses pannes ?",
+      a: "Entre 8 et 14 ans pour la majorité des pannes mécaniques lourdes. C&apos;est la période où la distribution arrive en fin de vie sur beaucoup de modèles, où le turbo commence à fatiguer, et où les pièces d&apos;usure intermédiaire (embrayage, amortisseurs) cumulent leurs dégâts. Avant 6 ans c&apos;est rare, après 15 ans vous êtes déjà en logique casse-remplacement.",
     },
     {
       q: "Peut-on anticiper toutes ces pannes ?",
@@ -18,7 +18,7 @@ export function ArticlePannesPlusCheres2026() {
     },
     {
       q: "Les pannes hybrides sont-elles toutes chères ?",
-      a: "Non. Une hybride non rechargeable se comporte souvent mieux qu&apos;un thermique classique sur le plan des pannes courantes : moins d&apos;usure démarreur, freins regeneratifs qui ménagent les plaquettes. La batterie HV reste le point cher, mais sa durée de vie atteint souvent 15 ans ou 300000 km sur les modèles éprouvés.",
+      a: "Non. Une hybride non rechargeable se comporte souvent mieux qu&apos;un thermique classique sur le plan des pannes courantes : moins d&apos;usure démarreur, freins régénératifs qui ménagent les plaquettes. La batterie HV reste le point cher, mais sa durée de vie atteint souvent 15 ans ou 300000 km sur les modèles éprouvés.",
     },
     {
       q: "Garantie panne mécanique : ça vaut le coup ?",
@@ -42,9 +42,8 @@ export function ArticlePannesPlusCheres2026() {
           pannes coûtent plus cher qu&apos;une voiture d&apos;occasion
           entière, d&apos;autres semblent modestes au devis mais explosent
           une fois les dégâts collatéraux pris en compte. Ce classement
-          des dix pannes les plus chères en 2026 est basé sur les cas
-          réels remontés par nos utilisateurs et les fourchettes
-          constatées dans les réseaux indépendants européens.
+          des dix pannes les plus chères en 2026 est basé sur les fourchettes
+          de prix constatées dans les réseaux indépendants européens.
         </p>
 
         <h2>1 — Turbo cassé et ses conséquences</h2>
@@ -54,8 +53,8 @@ export function ArticlePannesPlusCheres2026() {
           et que l&apos;huile part dans l&apos;admission, le moteur peut
           s&apos;emballer et se détruire en quelques secondes. Signes
           avant-coureurs : sifflement anormal, fumée bleue, perte de
-          puissance progressive. Détection précoce par scan sonore (classe
-          turbo whistle).
+          puissance progressive. Détection précoce par scan sonore (sifflement
+          de turbo).
         </p>
 
         <h2>2 — FAP bouché et ligne d&apos;échappement</h2>
@@ -73,15 +72,15 @@ export function ArticlePannesPlusCheres2026() {
           Fourchette : 1500 à 4500 euros selon modèle. Les DSG 7 à sec ont
           mauvaise réputation, les DSG 6 à bain d&apos;huile vieillissent
           mieux mais coûtent cher en entretien. Les signes : à-coups au
-          passage des rapports, vibrations au démarrage, voyant PRNDS. Un
-          entretien vidange à 60000 km prolonge significativement leur
+          passage des rapports, vibrations au démarrage, voyant PRNDS. Une
+          vidange à 60000 km prolonge significativement leur
           durée de vie.
         </p>
 
         <h2>4 — Vanne EGR et système de dépollution</h2>
         <p>
-          Fourchette : 400 à 1200 euros. La vanne EGR se bloqué par
-          encrassement sur les diesel faisant principalement de la ville.
+          Fourchette : 400 à 1200 euros. La vanne EGR se bloque par
+          encrassement sur les diesels qui font surtout de la ville.
           Les symptômes : à-coups, fumée noire, perte de puissance, code{" "}
           <Link href="/codes/p0420">P0420</Link> associe. Un nettoyage
           professionnel coûte 150 à 300 euros, un remplacement complet
@@ -106,7 +105,7 @@ export function ArticlePannesPlusCheres2026() {
           consommation d&apos;huile qui empoisonne les métaux précieux.
           Voir{" "}
           
-            le coût détaillé de la réparation catalyseur P0420
+            le coût détaillé de la réparation du catalyseur P0420
           
           .
         </p>
@@ -148,7 +147,7 @@ export function ArticlePannesPlusCheres2026() {
         <h2>10 — Compresseur de climatisation</h2>
         <p>
           Fourchette : 700 à 1800 euros. Un compresseur qui grippe
-          endommagé tout le circuit (détendeur, évaporateur, condenseur),
+          endommage tout le circuit (détendeur, évaporateur, condenseur),
           imposant un rinçage complet et parfois le remplacement de
           plusieurs composants. Le signe avant-coureur : un bruit
           métallique à l&apos;enclenchement de la clim, détectable dès
@@ -158,7 +157,7 @@ export function ArticlePannesPlusCheres2026() {
         <h2>Anticipation : votre meilleur allié</h2>
         <p>
           Neuf de ces dix pannes donnent des signaux faibles détectables
-          bien avant la casse complète. Un scan combine son-OBD2-vision
+          bien avant la casse complète. Un scan combiné son, OBD2 et vision
           une fois par mois pendant 5 minutes attrape la majorité de ces
           signaux avant qu&apos;ils ne deviennent des factures à quatre
           chiffres. Voir{" "}

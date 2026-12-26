@@ -10,7 +10,7 @@ export function ArticleDEFahrwerksgeraeusch() {
     },
     {
       q: "Ist der manuelle Drucktest zuverlässig?",
-      a: "Teilweise. Er erkennt komplett tote Stoßdämpfer, verfehlt aber 50&ndash;70&nbsp;% Verschleiß, der dennoch die Hauptursache für Gripverlust auf nasser Strasse ist. Die Klanganalyse beim Fahren ist deutlich empfindlicher.",
+      a: "Teilweise. Er erkennt komplett tote Stoßdämpfer, verfehlt aber 50&ndash;70&nbsp;% Verschleiß, der dennoch die Hauptursache für Gripverlust auf nasser Straße ist. Die Klanganalyse beim Fahren ist deutlich empfindlicher.",
     },
     {
       q: "Können verschlissene Stoßdämpfer einen Reifenverschleiß verursachen?",
@@ -53,7 +53,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           einzigen Bewegung. Ein Stoßdämpfer mit 60&nbsp;% Verschleiß
           lässt ein Nachschwingen von wenigen Millimetern Amplitude
           zu &mdash; für das Ohr nicht wahrnehmbar, aber mit messbarem
-          Gripverlust auf nasser Strasse. Die Spektralanalyse des
+          Gripverlust auf nasser Straße. Die Spektralanalyse des
           Innenraumaudios erfasst dieses Nachschwingen als
           charakteristische Signatur um 8&ndash;15&nbsp;Hz kombiniert
           mit einem Einschwingverhalten bei 200&ndash;400&nbsp;Hz (der
@@ -83,7 +83,7 @@ export function ArticleDEFahrwerksgeraeusch() {
 
         <h2>Scan-Protokoll im Fahren</h2>
         <p>
-          Für eine zuverlässige Diagnose suchen Sie eine Strasse mit
+          Für eine zuverlässige Diagnose suchen Sie eine Straße mit
           Fahrbahnfugen oder Schwellen, fahren zwischen 30 und
           60&nbsp;km/h und nehmen dreißig Sekunden auf. Die KI
           analysiert jedes Audiofenster unabhängig, was ihr erlaubt,
@@ -96,7 +96,7 @@ export function ArticleDEFahrwerksgeraeusch() {
         <p>
           Hier die Abfolge, die ich am häufigsten in der Werkstatt
           sehe. Ein Stoßdämpfer seit achtzehn Monaten ermüdet. Der
-          Fahrer merkt nichts. Die Reifen beginnen unregelmässiges
+          Fahrer merkt nichts. Die Reifen beginnen unregelmäßiges
           Cupping zu zeigen. Ein weiteres Jahr, und einer der
           Vorderreifen muss 20.000&nbsp;km früher als geplant getauscht
           werden &mdash; erster Zusatzkosten: 180&nbsp;EUR. Die Geometrie

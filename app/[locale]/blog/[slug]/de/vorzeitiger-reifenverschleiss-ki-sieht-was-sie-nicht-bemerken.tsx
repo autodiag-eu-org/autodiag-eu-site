@@ -78,7 +78,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
           Ein konkreter Fall: ein Peugeot 308, der vor vier Monaten einen
           Bordstein getroffen hat. Der Fahrer dachte nicht an eine
           Achsvermessung, weil das Auto gerade fuhr. Vier Monate später
-          ist der linke Vorderreifen innen glatt und aussen fast neu. Das
+          ist der linke Vorderreifen innen glatt und außen fast neu. Das
           Vision-KI-Foto erkennt einen Unterschied von 2,4&nbsp;mm
           zwischen den Rändern, schätzt den Sturz auf unter zwei Grad und
           alarmiert sofort. Kosten: 80&nbsp;EUR Achsvermessung und ein
@@ -96,7 +96,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
           sondern der Stoßdämpfer. Den Reifen ohne das Fahrwerk zu
           tauschen, garantiert, dass der neue Reifen dasselbe Muster in
           sechs Monaten reproduziert. Die Vision-KI macht die Verbindung
-          automatisch und leitet Sie zur richtigen Massnahme. Sie können
+          automatisch und leitet Sie zur richtigen Maßnahme. Sie können
           auch mit einem{" "}
           
           Fahrwerks-Klang-Scan

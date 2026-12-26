@@ -6,7 +6,7 @@ export function ArticleBatterieFaiblesse() {
   const faq: FaqItem[] = [
     {
       q: "Combien de temps dure une batterie de voiture en moyenne ?",
-      a: "Entre 4 et 7 ans pour une batterie plomb classique en usage normal, 6 à 10 ans pour une AGM de qualité. Les batteries font de moins en moins la distance sur les voitures modernes à cause du Start/Stop et des équipements électroniques nombreux. En zone froide (montagne, nord) la durée de vie baisse de 1 à 2 ans. En ville avec courts trajets, elle peut se réduire à 3 ans.",
+      a: "Entre 4 et 7 ans pour une batterie au plomb classique en usage normal, 6 à 10 ans pour une AGM de qualité. Les batteries font de moins en moins d'années sur les voitures modernes à cause du Start/Stop et des équipements électroniques nombreux. En zone froide (montagne, nord) la durée de vie baisse de 1 à 2 ans. En ville avec courts trajets, elle peut se réduire à 3 ans.",
     },
     {
       q: "Quels sont les signes d&apos;une batterie fatiguée ?",
@@ -17,8 +17,8 @@ export function ArticleBatterieFaiblesse() {
       a: "Un simple multimètre donne une première indication. Tension au repos après 2h d&apos;arrêt : doit être supérieure à 12,6V (100% charge). En dessous de 12,4V la batterie est à 75%. Sous 12,2V elle est à 50% et déjà dégradée. Pendant le démarrage, la tension ne doit jamais descendre sous 10V. Pour un test de capacité réel, il faut un testeur de charge ou un outil qui mesure la CCA (20 à 60 euros).",
     },
     {
-      q: "Dois-je choisir une batterie plomb ou AGM ?",
-      a: "Dépend de votre voiture. Une voiture sans Start/Stop et avec peu d&apos;électronique accepte une batterie au plomb classique à 80 à 150 euros. Une voiture avec Start/Stop exige une AGM ou EFB (130 à 300 euros) — une batterie au plomb classique ne tiendra pas 18 mois. Ne mettez jamais une plomb classique sur une voiture conçue pour AGM, vous abîmeriez aussi l&apos;alternateur.",
+      q: "Dois-je choisir une batterie au plomb ou AGM ?",
+      a: "Dépend de votre voiture. Une voiture sans Start/Stop et avec peu d&apos;électronique accepte une batterie au plomb classique, de 80 à 150 euros. Une voiture avec Start/Stop exige une AGM ou EFB (130 à 300 euros) — une batterie au plomb classique ne tiendra pas 18 mois. Ne mettez jamais une batterie au plomb classique sur une voiture conçue pour AGM, vous abîmeriez aussi l&apos;alternateur.",
     },
     {
       q: "Peut-on récupérer une batterie déjà à plat ?",
@@ -44,7 +44,7 @@ export function ArticleBatterieFaiblesse() {
           brutalement. Elle donne des signaux avant-coureurs, parfois
           pendant plusieurs mois. Savoir les reconnaître permet
           d&apos;anticiper le remplacement au lieu de le subir. Ce
-          guide détaillé chaque signe, chaque test que vous pouvez
+          guide détaille chaque signe, chaque test que vous pouvez
           faire, et le bon moment pour changer.
         </p>
 
@@ -56,7 +56,7 @@ export function ArticleBatterieFaiblesse() {
           charge chaque automne — avant l&apos;hiver qui est la
           période la plus exigeante. Une batterie qui a passé un été
           brûlant avec beaucoup d&apos;arrêts peut être plus fatiguée
-          qu&apos;elle n&apos;y parait.
+          qu&apos;il n&apos;y paraît.
         </p>
 
         <h2>Signe 1 : démarrage lent au froid</h2>
@@ -67,7 +67,7 @@ export function ArticleBatterieFaiblesse() {
           qu&apos;en été, c&apos;est le premier signal. Un démarrage
           plus long au matin que l&apos;après-midi est aussi typique.
           Le bruit caractéristique : le démarreur force au lieu de
-          chanter franc.
+          tourner franchement.
         </p>
 
         <h2>Signe 2 : Start/Stop qui refuse de fonctionner</h2>
@@ -76,7 +76,7 @@ export function ArticleBatterieFaiblesse() {
           s&apos;active que si la batterie est en bonne forme. Quand
           votre Start/Stop arrête de fonctionner aux feux rouges sans
           raison, le calculateur a compris que la batterie n&apos;a
-          plus les reserves nécessaires pour un redémarrage propre.
+          plus les réserves nécessaires pour un redémarrage propre.
           C&apos;est souvent le premier signal visible, et
           malheureusement beaucoup de conducteurs pensent à un bug et
           ignorent l&apos;alerte.
@@ -85,7 +85,7 @@ export function ArticleBatterieFaiblesse() {
         <h2>Signe 3 : horloge et réglages qui sautent</h2>
         <p>
           Quand la batterie passe sous un certain seuil, même les
-          reserves destinées aux mémoires électroniques s&apos;épuisent.
+          réserves destinées aux mémoires électroniques s&apos;épuisent.
           Résultat : horloge qui se remet à zéro, stations radio
           perdues, compteurs d&apos;entretien à zéro, parfois même
           voyants transitoires au démarrage. Si vous devez reprogrammer
@@ -94,7 +94,7 @@ export function ArticleBatterieFaiblesse() {
 
         <h2>Signe 4 : phares qui faiblissent</h2>
         <p>
-          Moteur coupe, phares allumés, ils doivent rester stables
+          Moteur coupé, phares allumés, ils doivent rester stables
           pendant plusieurs minutes. Si l&apos;intensité baisse
           visiblement en une minute, la batterie ne retient plus la
           charge. Même test avec feux de détresse : ils doivent tenir
@@ -104,17 +104,17 @@ export function ArticleBatterieFaiblesse() {
 
         <h2>Signe 5 : la tension chute au démarrage</h2>
         <p>
-          Avec un multimètre branché aux bornes batterie pendant le
+          Avec un multimètre branché aux bornes de la batterie pendant le
           démarrage, vous verrez la tension chuter. Sur une batterie
-          saine, elle tombe de 12.6 à 10-11V le temps du démarrage puis
+          saine, elle tombe de 12,6 à 10-11 V le temps du démarrage puis
           remonte. Sur une batterie fatiguée, elle tombe sous 10V et
           reste basse. Sous 9V pendant un démarrage, changez sans
           attendre.
         </p>
 
-        <h2>Voltage au repos : le test de base</h2>
+        <h2>Tension au repos : le test de base</h2>
         <p>
-          Moteur coupe depuis au moins 2 heures, mesurez aux bornes.
+          Moteur coupé depuis au moins 2 heures, mesurez aux bornes.
           12,7V ou plus : batterie à 100%. 12,5V : 80%. 12,3V : 60%.
           12,0V : 30%. Sous 11,8V : batterie déchargée ou en panne.
           Ces valeurs supposent une batterie 12V classique. Pour une

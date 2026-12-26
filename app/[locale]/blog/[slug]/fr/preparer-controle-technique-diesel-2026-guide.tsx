@@ -6,11 +6,11 @@ export function ArticlePreparerCTDiesel2026() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qui change au CT diesel en 2026 ?",
-      a: "Les seuils d&apos;opacimétrie restent exigeants : 1,5 m-1 pour les diesel post-2008 et 2,5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforcés sur les systèmes de dépollution prennent encore plus d&apos;importance.",
+      a: "Les seuils d&apos;opacimétrie restent exigeants : 1,5 m-1 pour les diesels d'après 2008 et 2,5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforcés sur les systèmes de dépollution prennent encore plus d&apos;importance.",
     },
     {
       q: "Comment éviter une contre-visite pour opacité ?",
-      a: "Effectuez une série de régénérations forcées du FAP deux semaines avant : roulez 30 minutes sur voie rapide à 3000 tr/min minimum, deux fois. Utilisez un additif catalyseur si vous faites principalement de la ville. Vérifiez que votre vanne EGR n&apos;est pas bloquée. Contrôlez les fuites d&apos;admission qui faussent le mélange.",
+      a: "Effectuez une série de régénérations forcées du FAP deux semaines avant : roulez 30 minutes sur voie rapide à 3000 tr/min minimum, deux fois. Utilisez un additif pour catalyseur si vous faites principalement de la ville. Vérifiez que votre vanne EGR n&apos;est pas bloquée. Contrôlez les fuites d&apos;admission qui faussent le mélange.",
     },
     {
       q: "Combien coûte une réparation de FAP bouché ?",
@@ -18,11 +18,11 @@ export function ArticlePreparerCTDiesel2026() {
     },
     {
       q: "Que faire si la voiture est refusée pour AdBlue ?",
-      a: "Ne jamais rouler prolongée en mode dégradé : le calculateur finit par bloquer le démarrage. Vérifiez d&apos;abord le capteur NOx (remplacement 200 à 450 euros), puis l&apos;injecteur AdBlue (180 à 350 euros). Un code P229F ou P2BAD sur l&apos;OBD2 pointe directement la panne. Ensuite refaites un cycle de dépollution complet avant de repasser le CT.",
+      a: "Ne roulez jamais longtemps en mode dégradé : le calculateur finit par bloquer le démarrage. Vérifiez d&apos;abord le capteur NOx (remplacement 200 à 450 euros), puis l&apos;injecteur AdBlue (180 à 350 euros). Un code P229F ou P2BAD sur l&apos;OBD2 pointe directement la panne. Ensuite refaites un cycle de dépollution complet avant de repasser le CT.",
     },
     {
       q: "Les voitures diesel anciennes passent-elles encore le CT en 2026 ?",
-      a: "Oui, mais avec une tolérance plus faible. Les diesel Euro 3 et Euro 4 font l&apos;objet d&apos;un contrôle visuel FAP plus strict. Les Euro 2 et antérieurs sont gérés avec des seuils spécifiques. Dans les ZFE, l&apos;accès est restreint, mais le CT en lui-même reste accessible tant que le véhicule respecte les seuils d&apos;opacité et de bruit.",
+      a: "Oui, mais avec une tolérance plus faible. Les diesels Euro 3 et Euro 4 font l&apos;objet d&apos;un contrôle visuel FAP plus strict. Les Euro 2 et antérieurs sont gérés avec des seuils spécifiques. Dans les ZFE, l&apos;accès est restreint, mais le CT en lui-même reste accessible tant que le véhicule respecte les seuils d&apos;opacité et de bruit.",
     },
   ];
 
@@ -63,9 +63,9 @@ export function ArticlePreparerCTDiesel2026() {
           Le technicien monte un opacimètre sur la sortie d&apos;échappement
           et effectue trois accélérations libres moteur chaud. L&apos;appareil
           mesure l&apos;absorption lumineuse des fumées. Seuils 2026 : 1,5
-          m-1 pour les diesel Euro 5 et Euro 6 (post-2011), 2,5 m-1 pour les
-          diesel anciens. Un FAP en bon état donne typiquement des valeurs
-          entre 0,2 et 0,8 m-1. Au-delà de 1.2, c&apos;est un warning sérieux.
+          m-1 pour les diesels Euro 5 et Euro 6 (post-2011), 2,5 m-1 pour les
+          diesels anciens. Un FAP en bon état donne typiquement des valeurs
+          entre 0,2 et 0,8 m-1. Au-delà de 1,2, c&apos;est un avertissement sérieux.
         </p>
 
         <h2>Préparer le FAP avant le CT</h2>
@@ -74,7 +74,7 @@ export function ArticlePreparerCTDiesel2026() {
           en phase forcée (post-injection, température 600 degrés). Si vous
           roulez majoritairement en ville, le FAP ne se régénère pas
           complètement et finit par se boucher. Deux semaines avant le CT,
-          prenez l&apos;autoroute pour deux trajets de 30 minutes minimum a
+          prenez l&apos;autoroute pour deux trajets de 30 minutes minimum à
           un régime supérieur à 2500 tr/min. Cela force plusieurs cycles de
           régénération et nettoie les suies accumulées. Pour aller plus
           loin, voir{" "}
@@ -86,7 +86,7 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>AdBlue et SCR : le piège des Euro 6</h2>
         <p>
-          Les diesel Euro 6 utilisent l&apos;AdBlue pour réduire les NOx via
+          Les diesels Euro 6 utilisent l&apos;AdBlue pour réduire les NOx via
           un catalyseur SCR. Si le système défaille, le calculateur passe en
           mode dégradé et finit par bloquer le démarrage après un certain
           nombre de redémarrages. Les causes fréquentes : capteur NOx aval
@@ -97,7 +97,7 @@ export function ArticlePreparerCTDiesel2026() {
           P229F, P20EE ou P2BAD est typique. Scannez avant de passer le CT.
         </p>
 
-        <h2>Fuites d&apos;échappement : le silencieux pointe du doigt</h2>
+        <h2>Fuites d&apos;échappement : le silencieux montré du doigt</h2>
         <p>
           Une fuite avant le catalyseur ou avant le FAP fausse les mesures
           et dégrade l&apos;efficacité de dépollution. Le technicien
@@ -105,7 +105,7 @@ export function ArticlePreparerCTDiesel2026() {
           fréquentes se trouvent au collecteur (joint fatigué), au flexible
           inox après turbo (fissuration), ou sur le corps du silencieux
           arrière (corrosion). Une petite réparation par soudure coûte 80 à
-          150 euros. Un remplacement de ligne arrière complete entre 400 et
+          150 euros. Un remplacement de ligne arrière complète coûte entre 400 et
           900 euros. Le scan sonore détecte les fuites par leur signature
           typique — voir{" "}
           
@@ -116,7 +116,7 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>Contrôles visuels supplémentaires</h2>
         <p>
-          Au-delà de la mécanique pure, le technicien vérifié aussi :
+          Au-delà de la mécanique pure, le technicien vérifie aussi :
           coulures d&apos;huile sous le moteur, état des durites de
           turbo, absence de voyants allumés (moteur, ABS, airbag,
           AdBlue), fonctionnement des feux, état des pneus, jeux dans
@@ -142,7 +142,7 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>ZFE et contrôle technique : deux choses distinctes</h2>
         <p>
-          Beaucoup confondent : le CT vérifié la conformité technique
+          Beaucoup confondent : le CT vérifie la conformité technique
           (émissions mesurées, systèmes présents), la ZFE vérifie la
           vignette Crit&apos;Air (catégorie administrative liée à la date de
           première immatriculation). Vous pouvez passer votre CT avec une

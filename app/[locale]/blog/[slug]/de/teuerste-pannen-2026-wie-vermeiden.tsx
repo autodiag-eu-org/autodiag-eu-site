@@ -9,12 +9,12 @@ export function ArticleDETeuerstePannen2026() {
       a: "Bei einem Verbrenner der Motorschaden durch Zahnriemenriss auf einem Interferenzmotor: zwischen 4500 und 9000&nbsp;EUR für einen Komplettersatz. Bei Hybrid oder Elektro die Hochvoltbatterie: 3500 bis 12&nbsp;000&nbsp;EUR ohne Arbeitskosten je nach Modell.",
     },
     {
-      q: "Welches Alter ist am riskantesten für grosse Pannen?",
+      q: "Welches Alter ist am riskantesten für große Pannen?",
       a: "Zwischen 8 und 14 Jahren für die Mehrheit der schweren mechanischen Pannen. Das ist die Periode, in der der Zahnriemen das Ende erreicht, der Turbo zu ermüden beginnt, und Zwischenverschleissteile (Kupplung, Stoßdämpfer) ihre Schäden kumulieren.",
     },
     {
       q: "Kann man all diese Pannen vorhersehen?",
-      a: "Die meisten, ja. Ein monatlicher Vorbeugescan, der OBD2, Klang und Vision kombiniert, erwischt die schwachen Signale in 80&nbsp;% der Fälle. Die restlichen 20&nbsp;% sind plötzliche Defekte (neues defektes Teil, Stoss, versteckte Korrosion), nicht vorhersagbar.",
+      a: "Die meisten, ja. Ein monatlicher Vorbeugescan, der OBD2, Klang und Vision kombiniert, erwischt die schwachen Signale in 80&nbsp;% der Fälle. Die restlichen 20&nbsp;% sind plötzliche Defekte (neues defektes Teil, Stoß, versteckte Korrosion), nicht vorhersagbar.",
     },
     {
       q: "Sind Hybridpannen alle teuer?",
@@ -22,7 +22,7 @@ export function ArticleDETeuerstePannen2026() {
     },
     {
       q: "Mechanische Garantie: lohnt sich das?",
-      a: "Bei einem Gebrauchtwagen 6 bis 10 Jahre alt, ja, bei gutem Lesen der Ausschlüsse. Gute Verträge decken Turbo, Getriebe, Motor, ausser Verschleissteilen. 30 bis 60&nbsp;EUR pro Monat für eine ordentliche Deckung. Bei Neuwagen oder Herstellergarantie doppelt.",
+      a: "Bei einem Gebrauchtwagen 6 bis 10 Jahre alt, ja, bei gutem Lesen der Ausschlüsse. Gute Verträge decken Turbo, Getriebe, Motor, außer Verschleissteilen. 30 bis 60&nbsp;EUR pro Monat für eine ordentliche Deckung. Bei Neuwagen oder Herstellergarantie doppelt.",
     },
   ];
 
@@ -109,7 +109,7 @@ export function ArticleDETeuerstePannen2026() {
         <h2>7 &mdash; Zylinderkopfdichtung</h2>
         <p>
           Spanne: 1200 bis 3500&nbsp;EUR. Oft Folge einer Überhitzung,
-          selbst wegen eines Kühlkreisproblems. Zeichen: weisser Rauch,
+          selbst wegen eines Kühlkreisproblems. Zeichen: weißer Rauch,
           Blasen im Ausgleichsbehälter, instabile Motortemperatur,
           emulgiertes Öl. Nie auf die leichte Schulter nehmen &mdash;
           längeres Fahren zerstört den Block.
@@ -117,7 +117,7 @@ export function ArticleDETeuerstePannen2026() {
 
         <h2>8 &mdash; Hybrid-Hochvoltbatterie</h2>
         <p>
-          Spanne: 3500 bis 12&nbsp;000&nbsp;EUR. Die grosse Sorge von
+          Spanne: 3500 bis 12&nbsp;000&nbsp;EUR. Die große Sorge von
           Gebrauchthybridkäufern. Gute Nachricht: ausgezeichnete
           Lebensdauer auf Toyota Prius, Lexus, Honda. Schlecht: weniger
           erprobte Modelle können früher versagen.

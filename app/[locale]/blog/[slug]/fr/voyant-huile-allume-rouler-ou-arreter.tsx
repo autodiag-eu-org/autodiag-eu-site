@@ -6,7 +6,7 @@ export function ArticleVoyantHuileAllume() {
   const faq: FaqItem[] = [
     {
       q: "Rouge ou orange ? Comment distinguer les deux voyants huile ?",
-      a: "ROUGE : burette d&apos;huile rouge ou icône avec texte STOP — c&apos;est une alerte de pression d&apos;huile. Vous devez vous arrêter immédiatement, couper le moteur, et ne pas redémarrer avant vérification. ORANGE : burette d&apos;huile jaune ou texte OIL CHANGE — c&apos;est un rappel de vidange, aucune urgence, vous pouvez rouler normalement jusqu&apos;au garage.",
+      a: "ROUGE : burette d&apos;huile rouge ou icône avec texte STOP — c&apos;est une alerte de pression d&apos;huile. Vous devez vous arrêter immédiatement, couper le moteur, et ne pas redémarrer avant vérification. ORANGE : niveau d&apos;huile trop bas ou rappel de vidange, selon la voiture. Vérifiez le niveau à la jauge le jour même et complétez si besoin ; ensuite, vous pouvez rouler jusqu&apos;au garage.",
     },
     {
       q: "Combien de temps puis-je rouler avec le voyant rouge allumé ?",
@@ -14,7 +14,7 @@ export function ArticleVoyantHuileAllume() {
     },
     {
       q: "Que se passe-t-il si le niveau d&apos;huile est bon mais le voyant reste allumé ?",
-      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurise plus : pompe à huile défaillante, crépine bouchée, clapet régulateur grippé, ou pression réelle anormale. Le capteur peut aussi être défectueux (chance). Ne prenez pas le risque de rouler pour vérifier — faites remorquer et diagnostiquer. Réparer une pompe coûte 200 à 600 euros, réparer un moteur casse coûte 10 à 30 fois plus.",
+      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurise plus : pompe à huile défaillante, crépine bouchée, clapet régulateur grippé, ou pression réelle anormale. Le capteur peut aussi être défectueux (chance). Ne prenez pas le risque de rouler pour vérifier — faites remorquer et diagnostiquer. Réparer une pompe coûte 200 à 600 euros, réparer un moteur cassé coûte 10 à 30 fois plus.",
     },
     {
       q: "À quelle fréquence faut-il vérifier le niveau d&apos;huile ?",
@@ -22,7 +22,7 @@ export function ArticleVoyantHuileAllume() {
     },
     {
       q: "Peut-on mettre de l&apos;huile différente en cas d&apos;urgence ?",
-      a: "Oui, mieux vaut une huile un peu différente que pas d&apos;huile du tout. Respectez si possible le grade (exemple 5W30 reste préférable) mais ne bloquez pas la situation pour une question de marque. Après cet appoint d&apos;urgence, faites une vidange complete à la prochaine intervention pour rétablir les spécifications exactes.",
+      a: "Oui, mieux vaut une huile un peu différente que pas d&apos;huile du tout. Respectez si possible le grade (exemple 5W30 reste préférable) mais ne bloquez pas la situation pour une question de marque. Après cet appoint d&apos;urgence, faites une vidange complète à la prochaine intervention pour rétablir les spécifications exactes.",
     },
   ];
 
@@ -72,14 +72,14 @@ export function ArticleVoyantHuileAllume() {
           le niveau était déjà correct, faites remorquer.
         </p>
 
-        <h2>Voyant orange : pas d&apos;urgence, juste un rappel</h2>
+        <h2>Voyant orange : vérifiez le niveau le jour même</h2>
         <p>
-          Le voyant orange, souvent accompagné du texte OIL CHANGE ou
-          SERVICE, est un simple rappel de vidange basé sur le
-          kilométrage ou la durée. Il n&apos;indique absolument aucun
-          problème mécanique. Vous pouvez continuer à rouler normalement
-          et prendre rendez-vous chez votre garage ou centre-auto dans
-          les semaines qui suivent. La vidange coûte généralement entre
+          Le voyant orange dit l&apos;une de ces deux choses, selon
+          la voiture : le niveau d&apos;huile est bas, ou la
+          vidange approche (souvent avec le texte OIL CHANGE
+          ou SERVICE). Commencez donc par la jauge :
+          si le niveau est bas, complétez avant de repartir.
+          S&apos;il est bon, c&apos;est un rappel de vidange et vous pouvez prendre rendez-vous dans les semaines qui suivent. La vidange coûte généralement entre
           60 et 150 euros pour une voiture courante.
         </p>
 
@@ -110,7 +110,7 @@ export function ArticleVoyantHuileAllume() {
           est en train de vous dire quelque chose. Les causes fréquentes :
           segments de piston usés, joints de queue de soupape, turbo qui
           fuit vers l&apos;admission, joint de culasse naissant. Une
-          vérification niveau mensuelle prévient les surprises. Le scan
+          vérification mensuelle du niveau prévient les surprises. Le scan
           sonore peut détecter certaines de ces usures avant qu&apos;elles
           ne deviennent visibles. Voir{" "}
           
@@ -148,9 +148,9 @@ export function ArticleVoyantHuileAllume() {
 
         <h2>Le réflexe qui sauve</h2>
         <p>
-          Couleur rouge = stop immédiat. Couleur orange = rendez-vous
-          dans la semaine. Si vous devez retenir une seule chose de cet
-          article, c&apos;est celle-la. Cette règle a sauvé plus de
+          Couleur rouge = stop immédiat. Couleur orange = jauge
+          le jour même, puis rendez-vous. Si vous devez retenir une seule chose de cet
+          article, c&apos;est celle-là. Cette règle a sauvé plus de
           moteurs que n&apos;importe quelle technologie de diagnostic.
         </p>
       </ArticleLayoutV2>

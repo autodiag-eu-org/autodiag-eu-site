@@ -57,7 +57,7 @@ export function ArticleDEDreifachdiagnose() {
           der Katalysator am Ende ist.
         </p>
         <p>
-          Aber OBD2 hat einen grossen Mangel: Es sieht nur, was das
+          Aber OBD2 hat einen großen Mangel: Es sieht nur, was das
           Steuergerät sieht. Ein verschlissenes Radlager, ein rutschender
           Riemen, ein undichter Stoßdämpfer lösen keinen Code aus. Die
           Sensoren konzentrieren sich auf Verbrennung und Abgasreinigung.
@@ -89,7 +89,7 @@ export function ArticleDEDreifachdiagnose() {
         <p>
           Ein Foto des Bodens unter dem Auto kann mehr Informationen
           enthalten als ein kompletter Scan. Die Farbe der Flüssigkeit
-          verrät die Art des Lecks, die Grösse des Flecks die
+          verrät die Art des Lecks, die Größe des Flecks die
           Verlustgeschwindigkeit, die Position unter dem Fahrzeug das
           schuldige Bauteil. Die Vision-KI macht das in zwei Sekunden und
           geht dann zu den Reifen, den Belägen durch die Speichen der

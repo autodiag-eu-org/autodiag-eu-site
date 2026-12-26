@@ -279,7 +279,7 @@ export default async function MentionsLegalesPage({
           <p className="mt-3">
             Toute reproduction, représentation, modification, publication ou
             adaptation de tout ou partie des éléments du site, quel que soit
-            le moyen ou le procède utilise, est interdite sans l&apos;autorisation
+            le moyen ou le procédé utilisé, est interdite sans l&apos;autorisation
             écrite préalable d&apos;AutoDiag EU.
           </p>
         </section>
@@ -294,11 +294,11 @@ export default async function MentionsLegalesPage({
             complétude ou l&apos;actualité des informations diffusées. Les
             diagnostics fournis par l&apos;application AutoDiag EU sont des
             indications et ne remplacent en aucun cas l&apos;avis d&apos;un
-            mécanicien professionnel qualifie.
+            mécanicien professionnel qualifié.
           </p>
           <p className="mt-3">
             AutoDiag EU ne pourra être tenue responsable des dommages
-            directs ou indirects causes au matériel de l&apos;utilisateur lors
+            directs ou indirects causés au matériel de l&apos;utilisateur lors
             de l&apos;accès au site ou à l&apos;application, ni des dommages
             résultant de l&apos;utilisation des informations de diagnostic
             fournies.
@@ -333,7 +333,7 @@ export default async function MentionsLegalesPage({
           <h2 className="mb-4 text-xl font-semibold text-white">Contact</h2>
           <p>
             Pour toute question relative aux présentes mentions légales,
-            contactez-nous a{" "}
+            contactez-nous à{" "}
             <a
               href="mailto:info@autodiag-eu.com"
               className="text-cyan hover:underline"

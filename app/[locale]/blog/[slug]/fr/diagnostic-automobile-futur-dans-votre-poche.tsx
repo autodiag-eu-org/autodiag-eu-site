@@ -18,7 +18,7 @@ export function ArticleDiagnosticFuturPoche() {
     },
     {
       q: "Est-ce que ça fonctionne hors ligne ?",
-      a: "Partiellement. Le checkup visuel local et la lecture de codes OBD2 basique fonctionnent sans réseau. Le scan sonore complet et l&apos;analyse Claude nécessitent une connexion pour envoyer les données au backend. Une version hors ligne complète fait partie des améliorations prévues une fois le modèle SVM optimisé pour CoreML et TensorFlow Lite.",
+      a: "Partiellement. Le contrôle visuel local et la lecture de codes OBD2 basique fonctionnent sans réseau. Le scan sonore complet et l&apos;analyse Claude nécessitent une connexion pour envoyer les données au backend. Une version hors ligne complète fait partie des améliorations prévues une fois le modèle SVM optimisé pour CoreML et TensorFlow Lite.",
     },
     {
       q: "Quelle est la différence avec une dashcam ou une OBD2 sur tableau de bord ?",
@@ -97,7 +97,7 @@ export function ArticleDiagnosticFuturPoche() {
           sous la jante, à travers les rayons, mesure l&apos;épaisseur de la
           plaquette de frein à quelques millimètres près. Une photo du bas
           de caisse détecte la corrosion avant qu&apos;elle ne devienne
-          structurelle. Chaque checkup visuel prend moins de deux minutes et
+          structurelle. Chaque contrôle visuel prend moins de deux minutes et
           génère un rapport consolidé.
         </p>
 
@@ -122,7 +122,7 @@ export function ArticleDiagnosticFuturPoche() {
           à partir de l&apos;accélération, du poids et de la résistance
           aérodynamique, en prenant comme référence les capteurs GPS et
           accéléromètre. L&apos;analyse des amortisseurs se fait en roulant
-          sur un dos d&apos;ane à vitesse constante : le rebond mesuré par
+          sur un dos d&apos;âne à vitesse constante : le rebond mesuré par
           l&apos;accéléromètre donne le coefficient d&apos;amortissement
           zeta. Le patinage d&apos;embrayage se détecté par corrélation entre
           la vitesse GPS réelle et le régime moteur OBD2. Tout ça tient dans
@@ -134,13 +134,13 @@ export function ArticleDiagnosticFuturPoche() {
           Un propriétaire qui entend un bruit suspect n&apos;a plus besoin
           d&apos;aller au garage pour un diagnostic payant. Il lance un scan,
           il lit le verdict, il décide. Un acheteur d&apos;occasion vérifié
-          une voiture en trente minutes : scan sonore, checkup visuel,
+          une voiture en trente minutes : scan sonore, contrôle visuel,
           lecture OBD2, Drive Test court. Le vendeur peut difficilement
           mentir face à quatre sources de données indépendantes. Voir{" "}
           <Link href="/codes/p0011">le code P0011</Link> pour un exemple
           de ce que l&apos;OBD2 peut dire sur la distribution variable, et{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
-            le checkup visuel en 5 points
+            le contrôle visuel en 5 points
           </Link>{" "}
           pour la méthode complète.
         </p>

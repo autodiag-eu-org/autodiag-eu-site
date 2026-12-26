@@ -123,8 +123,8 @@ const ORG_DESCRIPTIONS: Record<string, string> = {
   fr: 'Diagnostic automobile intelligent. Scan audio IA, lecture de codes de défaut OBD2, compatibilité 677 véhicules européens.',
   en: 'Intelligent car diagnostics. AI audio scan, OBD2 fault code reader, 677 European vehicles supported.',
   de: 'Intelligente Fahrzeugdiagnose. KI-Audioscan, OBD2-Fehlercodeleser, 677 europäische Fahrzeuge unterstützt.',
-  es: 'Diagnóstico automovilístico inteligente. Escaneo de audio IA, lector de códigos de avería OBD2, 677 vehículos europeos compatibles.',
-  pt: 'Diagnóstico automóvel inteligente. Análise áudio IA, leitor de códigos de erro OBD2, 677 veículos europeus compatíveis.',
+  es: 'Diagnóstico automovilístico inteligente. Escaneo sonoro con IA, lector de códigos de avería OBD2, 677 vehículos europeos compatibles.',
+  pt: 'Diagnóstico automóvel inteligente. Análise sonora por IA, leitor de códigos de erro OBD2, 677 veículos europeus compatíveis.',
 };
 
 /**
@@ -154,8 +154,8 @@ const APP_NAMES: Record<string, string> = {
   fr: 'AutoDiag EU — Diagnostic auto',
   en: 'AutoDiag EU — Car Diagnostics',
   de: 'AutoDiag EU — Fahrzeugdiagnose',
-  es: 'AutoDiag EU — Diagnostico auto',
-  pt: 'AutoDiag EU — Diagnostico auto',
+  es: 'AutoDiag EU — Diagnóstico auto',
+  pt: 'AutoDiag EU — Diagnóstico auto',
 };
 
 /**

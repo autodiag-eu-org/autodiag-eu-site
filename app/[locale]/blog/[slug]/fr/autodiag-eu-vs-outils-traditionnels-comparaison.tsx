@@ -10,7 +10,7 @@ export function ArticleAutoDiagVsTraditionnels() {
     },
     {
       q: "Torque Pro est moins cher, pourquoi choisir AutoDiag EU ?",
-      a: "Torque Pro est excellent pour lire les codes et afficher des PIDs, et nous ne le dénigrons pas. La différence c&apos;est que Torque Pro ne fait QUE de l&apos;OBD2. Pas de scan sonore, pas de Vision IA, pas de checkup visuel. Pour un utilisateur qui cherche juste à lire un code, Torque Pro fait très bien le travail. Pour un diagnostic complet, il manque les deux autres couches.",
+      a: "Torque Pro est excellent pour lire les codes et afficher des PIDs, et nous ne le dénigrons pas. La différence c&apos;est que Torque Pro ne fait QUE de l&apos;OBD2. Pas de scan sonore, pas de Vision IA, pas de contrôle visuel. Pour un utilisateur qui cherche juste à lire un code, Torque Pro fait très bien le travail. Pour un diagnostic complet, il manque les deux autres couches.",
     },
     {
       q: "Qu&apos;est-ce qu&apos;un Bosch KTS ou Launch X431 fait mieux ?",
@@ -54,7 +54,7 @@ export function ArticleAutoDiagVsTraditionnels() {
           découvert qu&apos;ils pouvaient lire les codes défauts eux-mêmes.
           Son interface configurable, ses PIDs custom et ses plugins en ont
           fait un standard de fait. Ce qu&apos;il ne fait pas : aucune
-          analyse sonore, aucune Vision IA, aucun checkup visuel, aucune
+          analyse sonore, aucune Vision IA, aucun contrôle visuel, aucune
           interprétation intelligente des données. C&apos;est un lecteur,
           pas un diagnostiqueur. Pour lire{" "}
           <Link href="/codes/p0420">un code P0420</Link>, Torque Pro

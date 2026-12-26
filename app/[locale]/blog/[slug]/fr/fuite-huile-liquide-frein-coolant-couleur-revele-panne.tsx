@@ -10,11 +10,11 @@ export function ArticleFuiteCouleurRevele() {
     },
     {
       q: "Une fuite rouge cerise est-elle toujours de la transmission automatique ?",
-      a: "Presque toujours, oui. La transmission automatique utilise un ATF (Automatic Transmission Fluid) teinte rouge cerise quand il est neuf pour être distingué des autres. La direction assistée partage parfois cette couleur mais avec une tonalité plus ambrée. La position sous le véhicule tranche : boîte = centre, direction = près de la crémaillère.",
+      a: "Presque toujours, oui. La transmission automatique utilise un ATF (Automatic Transmission Fluid) teinté rouge cerise quand il est neuf pour être distingué des autres. La direction assistée partage parfois cette couleur mais avec une tonalité plus ambrée. La position sous le véhicule tranche : boîte = centre, direction = près de la crémaillère.",
     },
     {
       q: "Mon liquide de refroidissement devient brun, est-ce grave ?",
-      a: "Oui. Un liquide de refroidissement qui vire au brun est contaminé par des dépôts de rouille interne (radiateur, bloc moteur) ou mélange à de l&apos;huile si un joint de culasse commence à céder. Dans tous les cas, c&apos;est une alerte : vidange rapide et inspection approfondie.",
+      a: "Oui. Un liquide de refroidissement qui vire au brun est contaminé par des dépôts de rouille interne (radiateur, bloc moteur) ou mélangé à de l&apos;huile si un joint de culasse commence à céder. Dans tous les cas, c&apos;est une alerte : vidange rapide et inspection approfondie.",
     },
     {
       q: "Le liquide de frein transparent peut-il quand même être mauvais ?",
@@ -22,7 +22,7 @@ export function ArticleFuiteCouleurRevele() {
     },
     {
       q: "Le lave-glace bleu peut-il être confondu avec un autre liquide ?",
-      a: "Rarement. Le bleu franc du lave-glace est très distinctif. Certains antigels coolants sont bleus aussi mais plus foncés, plus denses. En cas de doute, la position de la tache tranche : une fuite de lave-glace se trouve près du réservoir avant ou sous le coffre (pour les modèles avec gicleurs arrière).",
+      a: "Rarement. Le bleu franc du lave-glace est très distinctif. Certains antigels sont bleus aussi mais plus foncés, plus denses. En cas de doute, la position de la tache tranche : une fuite de lave-glace se trouve près du réservoir avant ou sous le coffre (pour les modèles avec gicleurs arrière).",
     },
   ];
 
@@ -44,7 +44,7 @@ export function ArticleFuiteCouleurRevele() {
           trois secondes juste en regardant la tache. La Vision IA
           d&apos;AutoDiag EU a appris le même langage, en étudiant des
           milliers de clichés annotés. Dans cet article, je vais vous
-          montrer le catalogue complet, pourquoi chaque liquide à cette
+          montrer le catalogue complet, pourquoi chaque liquide a cette
           couleur, et ce qu&apos;une fuite vous dit vraiment sur la santé
           de votre véhicule.
         </p>
@@ -69,7 +69,7 @@ export function ArticleFuiteCouleurRevele() {
         <p>
           Les formulations varient selon les constructeurs et l&apos;âge du
           véhicule. Les anciens IAT (Inorganic Additive Technology) sont
-          verts fluo, encore utilisés sur de vieilles Peugeot ou Citroën.
+          vert fluo, encore utilisés sur de vieilles Peugeot ou Citroën.
           Les OAT (Organic Acid Technology) sont orange ou rose : G12+
           rose de Volkswagen, Dex-Cool orange de General Motors. Les HOAT
           (Hybrid Organic Acid Technology) mélangent les deux : jaune ou
@@ -86,7 +86,7 @@ export function ArticleFuiteCouleurRevele() {
         <p>
           Une fuite de liquide de frein est la seule qui commande un arrêt
           immédiat du véhicule. Neuf, il est transparent à jaune paille,
-          très fluide, avec une odeur un peu chimique. Use, il fonce vers
+          très fluide, avec une odeur un peu chimique. Usé, il fonce vers
           le marron parce qu&apos;il absorbe l&apos;humidité (il est
           hygroscopique, c&apos;est son rôle). Une fuite se trouve près
           d&apos;une roue (cylindre de roue ou étrier), sous le maître
@@ -137,11 +137,8 @@ export function ArticleFuiteCouleurRevele() {
           votre porte-monnaie si le réservoir percute quelque chose.
           L&apos;AdBlue, sur les diesels Euro 6, est transparent mais
           laisse des traces blanches en séchant (c&apos;est de
-          l&apos;urée). Une fuite d&apos;AdBlue provoque le{" "}
-          <Link href="/codes/p0300">
-            code P0300 et parfois un P0420
-          </Link>{" "}
-          quand le catalyseur SCR perd en efficacité. Le GPL fuit en
+          l&apos;urée). Une fuite d&apos;AdBlue allume le voyant
+          AdBlue et, à terme, le calculateur empêche le moteur de démarrer. Le GPL fuit en
           phase gazeuse et n&apos;est pas visible au sol — la Vision IA
           ne le détectera pas, il faut un détecteur olfactif ou un
           contrôle en atelier.

@@ -10,7 +10,7 @@ export function ArticleVoyantESPAllume() {
     },
     {
       q: "Quelle est la différence entre ESP et ABS ?",
-      a: "L&apos;ABS empêche le blocage des roues au freinage. L&apos;ESP (contrôle de trajectoire) corrige une perte de trajectoire en freinant sélectivement une ou plusieurs roues et en réduisant le couple moteur. ESP et ABS partagent certains capteurs (vitesse de roue), donc une panne commune peut allumer les deux voyants. L&apos;ESP utilise en plus un capteur de lacet et un capteur d&apos;angle volant.",
+      a: "L&apos;ABS empêche le blocage des roues au freinage. L&apos;ESP (contrôle de trajectoire) corrige une perte de trajectoire en freinant sélectivement une ou plusieurs roues et en réduisant le couple moteur. ESP et ABS partagent certains capteurs (vitesse de roue), donc une panne commune peut allumer les deux voyants. L&apos;ESP utilise en plus un capteur de lacet et un capteur d&apos;angle du volant.",
     },
     {
       q: "Combien coûte une réparation ESP ?",
@@ -18,11 +18,11 @@ export function ArticleVoyantESPAllume() {
     },
     {
       q: "Le voyant ESP peut-il s&apos;allumer sans panne réelle ?",
-      a: "Oui, dans quelques cas bénins. Une batterie faible peut déclencher un défaut transitoire. Un démontage récent de pneu peut désadapter temporairement un capteur de vitesse. Une désactivation manuelle via le bouton ESP OFF allumé un voyant différant. Un réapprentissage du capteur d&apos;angle volant après remplacement de rotule peut être nécessaire.",
+      a: "Oui, dans quelques cas bénins. Une batterie faible peut déclencher un défaut transitoire. Un démontage récent de pneu peut désadapter temporairement un capteur de vitesse. Une désactivation manuelle via le bouton ESP OFF allume un voyant différent. Un réapprentissage du capteur d&apos;angle du volant après remplacement de rotule peut être nécessaire.",
     },
     {
       q: "Quels codes OBD2 accompagnent généralement un voyant ESP ?",
-      a: "Les codes C0035 à C0050 pour les capteurs de vitesse de roue, C0196 pour le capteur d&apos;angle volant, C0265 pour le bloc hydraulique ESP, C0710 pour le capteur de lacet. Un scan OBD2 avec accès aux modules châssis (pas seulement moteur) est nécessaire pour les lire — tous les scanners grand public ne le permettent pas.",
+      a: "Les codes C0035 à C0050 pour les capteurs de vitesse de roue, C0196 pour le capteur d&apos;angle du volant, C0265 pour le bloc hydraulique ESP, C0710 pour le capteur de lacet. Un scan OBD2 avec accès aux modules châssis (pas seulement moteur) est nécessaire pour les lire — tous les scanners grand public ne le permettent pas.",
     },
   ];
 
@@ -51,7 +51,7 @@ export function ArticleVoyantESPAllume() {
         <p>
           ESP signifie Electronic Stability Program. C&apos;est un système
           qui compare en permanence la trajectoire voulue par le
-          conducteur (angle volant, accélération pédale) avec la
+          conducteur (angle du volant, pédale d'accélérateur) avec la
           trajectoire réelle (capteur de lacet, vitesses de roue). En cas
           d&apos;écart, il freine sélectivement une ou plusieurs roues et
           réduit le couple moteur pour ramener le véhicule en
@@ -69,19 +69,19 @@ export function ArticleVoyantESPAllume() {
           (avant droite) identifie la roue concernée.
         </p>
 
-        <h2>Cause 2 : capteur d&apos;angle volant désadapté</h2>
+        <h2>Cause 2 : capteur d&apos;angle du volant désadapté</h2>
         <p>
           Après un changement de rotule, un alignement géométrique mal
-          fait, ou un choc, le capteur d&apos;angle volant peut perdre
-          son zéro. L&apos;ESP détecte l&apos;incohérence et se désactivé
+          fait, ou un choc, le capteur d&apos;angle du volant peut perdre
+          son zéro. L&apos;ESP détecte l&apos;incohérence et se désactive
           par sécurité. La solution : un réapprentissage en atelier avec
-          un outil diagnostic, généralement 30 à 60 euros. Si le capteur
+          un outil de diagnostic, généralement 30 à 60 euros. Si le capteur
           lui-même est défaillant, remplacement entre 150 et 400 euros.
         </p>
 
         <h2>Cause 3 : capteur de lacet et accéléromètre</h2>
         <p>
-          Situe sous le siège ou dans la console centrale, ce capteur
+          Situé sous le siège ou dans la console centrale, ce capteur
           mesure les rotations autour de l&apos;axe vertical et les
           accélérations transverses. Quand il tombe en panne, l&apos;ESP
           n&apos;a plus de référence de trajectoire et se désactive.
@@ -111,8 +111,7 @@ export function ArticleVoyantESPAllume() {
         <p>
           Contrairement aux codes moteur, les codes châssis commencent
           par C. Ils ne sont pas accessibles à tous les scanners grand
-          public. Il faut un outil qui dialogue avec le module ABS ESP
-          sur le CAN bus châssis. Une fois le code identifie, la cause
+          public. Il faut un outil qui dialogue avec le module ABS/ESP sur le CAN bus châssis. Une fois le code identifié, la cause
           est presque toujours claire. Voir{" "}
           <Link href="/blog/lire-codes-obd2-telephone">
             comment lire les codes OBD2 avec un téléphone
@@ -122,15 +121,15 @@ export function ArticleVoyantESPAllume() {
 
         <h2>Comment éviter le problème</h2>
         <p>
-          Première règle : jamais laver au karcher en tir direct les
-          capteurs de roue, vous pouvez les arracher ou faire remonter
+          Première règle : ne lavez jamais les capteurs de roue au
+          nettoyeur haute pression en jet direct, vous pouvez les arracher ou faire remonter
           l&apos;eau dans le connecteur. Deuxième règle : un entretien
           sérieux des plaquettes et disques évite l&apos;encrassement des
-          capteurs par limaille. Troisième règle : un contrôle visuel
+          capteurs par la limaille. Troisième règle : un contrôle visuel
           régulier des faisceaux sous le véhicule détecte les rongeurs et
           les frottements prématurés. Voir{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
-            le checkup visuel en 5 points
+            le contrôle visuel en 5 points
           </Link>
           .
         </p>
@@ -142,7 +141,7 @@ export function ArticleVoyantESPAllume() {
           faisceau, connecteur oxydé) ou un module ABS défaillant qui
           continue à émettre des erreurs malgré le nouveau capteur. Le
           diagnostic doit alors être poussé chez un spécialiste,
-          notamment sur voitures allemandes ou les codes secondaires sont
+          notamment sur voitures allemandes, où les codes secondaires sont
           plus difficiles à interpréter. Voir aussi{" "}
           <Link href="/blog/voyant-huile-allume-rouler-ou-arreter">
             voyant huile allumé : rouler ou s&apos;arrêter

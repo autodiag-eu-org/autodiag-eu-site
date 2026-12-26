@@ -29,7 +29,7 @@ export function ArticlePreparerControleTechnique() {
       <p>
         Obligatoire tous les 2 ans après les 4 premières années du véhicule.
         Le contrôle dure environ 45 minutes et couvre 133 points de contrôle
-        repartis en 10 catégories. Depuis mai 2018, c&apos;est devenu plus
+        répartis en 10 catégories. Depuis mai 2018, c&apos;est devenu plus
         strict avec l&apos;ajout de nombreux points sur les émissions et la
         pollution. Un véhicule peut recevoir une
         &laquo; défaillance critique &raquo; qui interdit de rouler
@@ -46,8 +46,8 @@ export function ArticlePreparerControleTechnique() {
         souvent plus stricts qu&apos;en France, surtout sur l&apos;usure des
         composants. Le contrôle inclut systématiquement une mesure des
         émissions (AU — Abgasuntersuchung). Le coût est d&apos;environ 100 à
-        150 euros selon le véhicule et l&apos;organisme (TÜV, DEKRA, GTU ou
-        KUS). Un point important : en Allemagne, si votre TÜV est expiré de
+        150 euros selon le véhicule et l&apos;organisme (TÜV, DEKRA, GTÜ ou
+        KÜS). Un point important : en Allemagne, si votre TÜV est expiré de
         plus de 2 mois, vous risquez une amende. Et si un policier vous
         contrôle avec un TÜV expiré, ça peut aller jusqu&apos;à 60 euros
         d&apos;amende et un point au registre de Flensburg.
@@ -56,7 +56,7 @@ export function ArticlePreparerControleTechnique() {
       <h3>Suisse — MFK (Motorfahrzeugkontrolle)</h3>
       <p>
         Le contrôle suisse a ses particularités. Le premier contrôle a lieu
-        après 4 ans, puis le deuxième après 3 ans, et ensuite tous les 2
+        après 5 ans, le deuxième 3 ans plus tard, et ensuite tous les 2
         ans. Il est effectué par les services cantonaux des automobiles, pas
         par des centres privés. Le coût varie de 40 à 80 CHF selon les
         cantons. La Suisse est particulièrement attentive aux émissions, aux
@@ -95,11 +95,11 @@ export function ArticlePreparerControleTechnique() {
       <h3>2. Le freinage — la sécurité avant tout</h3>
       <p>
         Le système de freinage est contrôlé en profondeur. Voici ce que le
-        contrôleur va vérifier et ce que vous pouvez checker vous-même :
+        contrôleur va vérifier et ce que vous pouvez vérifier vous-même :
       </p>
       <ul>
         <li>
-          Épaisseur des plaquettes (minimum légal 2 mm, mais remplacez des
+          Épaisseur des plaquettes (minimum légal 2 mm, mais remplacez dès
           4 mm pour être tranquille)
         </li>
         <li>
@@ -125,7 +125,7 @@ export function ArticlePreparerControleTechnique() {
       <h3>3. Les émissions — le point qui fait échouer</h3>
       <p>
         Depuis le durcissement des normes, c&apos;est LE point critique,
-        surtout pour les diesel. Le contrôleur va mesurer les émissions de
+        surtout pour les diesels. Le contrôleur va mesurer les émissions de
         votre pot d&apos;échappement :
       </p>
       <ul>
@@ -219,7 +219,7 @@ export function ArticlePreparerControleTechnique() {
           refus.
         </li>
         <li>
-          <strong>Les moniteurs de readiness</strong> : le calculateur doit
+          <strong>Les moniteurs de préparation</strong> : le calculateur doit
           avoir terminé ses auto-tests. Si vous venez d&apos;effacer les
           codes, les moniteurs ne sont &laquo; pas prêts &raquo; et le
           contrôleur le voit. Il faut rouler environ 50 à 100 km en conditions
@@ -230,7 +230,7 @@ export function ArticlePreparerControleTechnique() {
       <p>
         Avec AutoDiag EU, vous pouvez vérifier tout ça avant d&apos;aller au
         centre de contrôle. L&apos;app vous montre les codes actifs, les
-        moniteurs de readiness, et vous dit clairement si votre voiture est
+        moniteurs de préparation, et vous dit clairement si votre voiture est
         prête ou pas. Pas de mauvaise surprise le jour J.
       </p>
 
@@ -243,7 +243,7 @@ export function ArticlePreparerControleTechnique() {
         <li>Semaine 1 : faire un scan OBD2 complet avec AutoDiag EU, identifier les problèmes</li>
         <li>Semaine 2 : commander les pièces si nécessaire, faire les petites réparations (ampoules, essuie-glaces, lave-glace)</li>
         <li>Semaine 3 : faire les réparations plus importantes (plaquettes, pneus, etc.)</li>
-        <li>Semaine 4 : re-scanner pour vérifier que tout est OK, rouler 100 km pour les moniteurs de readiness</li>
+        <li>Semaine 4 : refaire un scan pour vérifier que tout est OK, rouler 100 km pour les moniteurs de préparation</li>
       </ul>
 
       <h2>Les coûts à prévoir</h2>
@@ -269,18 +269,18 @@ export function ArticlePreparerControleTechnique() {
       <p>Voici ce qui fait échouer le plus de voitures :</p>
       <ul>
         <li><strong>Éclairage défaillant</strong> — 22% des refus. C&apos;est bête, c&apos;est facile à réparer, et pourtant c&apos;est la première cause.</li>
-        <li><strong>Émissions polluantes excessives</strong> — 18% des refus. Surtout les diesel anciens.</li>
+        <li><strong>Émissions polluantes excessives</strong> — 18% des refus. Surtout les diesels anciens.</li>
         <li><strong>Freinage insuffisant</strong> — 15% des refus. Plaquettes usées ou déséquilibre.</li>
         <li><strong>Visibilité</strong> — 12% des refus. Pare-brise fissuré, essuie-glaces morts.</li>
         <li><strong>Suspension / direction</strong> — 10% des refus. Jeu dans la direction, amortisseurs fatigués.</li>
       </ul>
 
-      <h2>En résume</h2>
+      <h2>En résumé</h2>
       <p>
         Le contrôle technique n&apos;est pas un piège — c&apos;est une
         vérification de sécurité. En vous préparant correctement, vous
         maximisez vos chances de passer du premier coup et vous évitez les
-        mauvaises surprises (et les dépensés inutiles). Un scan OBD2 avant le
+        mauvaises surprises (et les dépenses inutiles). Un scan OBD2 avant le
         CT, c&apos;est comme réviser avant un examen : ça ne garantit pas le
         résultat, mais ça met toutes les chances de votre côté.
       </p>

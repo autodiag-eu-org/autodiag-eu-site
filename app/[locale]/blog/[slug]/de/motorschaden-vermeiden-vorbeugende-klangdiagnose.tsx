@@ -14,7 +14,7 @@ export function ArticleDEMotorschadenVermeiden() {
     },
     {
       q: "Wie viel Geld spart ein vorbeugender Scan im Schnitt?",
-      a: "Sehr variabel. Bei 100 Fahrern über ein Jahr betrug die mediane Ersparnis rund 340&nbsp;EUR dank früher Reparaturen. Wer einen grossen Schaden (Lager, Turbo, Zahnriemen) vor dem Bruch erwischt hat, spart über 2000&nbsp;EUR.",
+      a: "Sehr variabel. Bei 100 Fahrern über ein Jahr betrug die mediane Ersparnis rund 340&nbsp;EUR dank früher Reparaturen. Wer einen großen Schaden (Lager, Turbo, Zahnriemen) vor dem Bruch erwischt hat, spart über 2000&nbsp;EUR.",
     },
     {
       q: "Kann die KI mir sagen, wie lange es noch dauert?",
@@ -115,7 +115,7 @@ export function ArticleDEMotorschadenVermeiden() {
           null sind. Steigt sie, liegt eine Abweichung vor. Diese
           Entwicklungslogik ist verlässlicher als ein Einzelwert, und
           deshalb ergibt die vorbeugende Prüfung erst ihren vollen Sinn,
-          wenn man sie regelmässig macht.
+          wenn man sie regelmäßig macht.
         </p>
 
         <h2>Die Grenzen der Prävention</h2>

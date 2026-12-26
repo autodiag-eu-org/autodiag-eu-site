@@ -79,7 +79,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           verdient dazu einen eigenen Artikel.
         </p>
 
-        <h2>Die Scheibe: der grosse Vergessene</h2>
+        <h2>Die Scheibe: der große Vergessene</h2>
         <p>
           Häufiges Problem: Fahrer tauschen ihre Beläge, behalten aber
           die alten Scheiben. Manchmal ist das ein Fehler. Die KI-Vision
@@ -103,7 +103,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           eine glatte, glänzende Oberfläche, manchmal mit lackartigen
           Reflexen: Das ist ein überhitzter Belag, oft wegen eines teils
           festen Bremssattels. Ein markanter Unterschied zwischen innerem
-          und äusserem Belag ist die Signatur eines Sattelkolbens, der
+          und äußerem Belag ist die Signatur eines Sattelkolbens, der
           nicht mehr korrekt zurückkehrt. Asymmetrischer Verschleiß
           zwischen links und rechts derselben Achse deutet auf ein
           hydraulisches Problem oder einen unter Druck sich aufblähenden
@@ -153,7 +153,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           
             TÜV-Vorbereitung
           {" "}
-          und einem regelmässigen OBD2-Scan (achten Sie auf den{" "}
+          und einem regelmäßigen OBD2-Scan (achten Sie auf den{" "}
           <Link href="/de/codes/p0325">Code P0325 Klopfen</Link>, der auf
           anormale Systemerwärmung hindeuten kann), haben Sie die
           vollständige Gleichung: KI-Vision&nbsp;+ Klang-Scan&nbsp;+

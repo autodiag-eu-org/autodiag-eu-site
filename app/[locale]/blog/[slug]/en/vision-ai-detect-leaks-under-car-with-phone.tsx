@@ -18,7 +18,7 @@ export function ArticleVisionLeaksUnderCar() {
     },
     {
       q: "Should I put anything under the car for the scan?",
-      a: "A plain A4 white cardboard on the ground before you park overnight is perfect. In the morning you photograph the cardboard: the AI handles contrast far better on a light background and measures the stain precisely.",
+      a: "A plain white A4 card on the ground before you park overnight is perfect. In the morning you photograph the cardboard: the AI handles contrast far better on a light background and measures the stain precisely.",
     },
     {
       q: "Does Vision AI replace a trip to the garage?",
@@ -126,7 +126,7 @@ export function ArticleVisionLeaksUnderCar() {
         <p>
           Here is the method that gives the best results: park the car on
           a light, smooth, dry surface. If the floor is dark, slip a plain
-          A4 white cardboard underneath before you switch off. Leave it at
+          white A4 card underneath before you switch off. Leave it at
           least two hours, ideally overnight. In the morning, crouch a
           metre from the stain, frame it with a ground reference (a coin,
           a key) for scale. Run the scan. Three seconds later you know

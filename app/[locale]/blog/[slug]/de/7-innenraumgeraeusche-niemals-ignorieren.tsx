@@ -101,7 +101,7 @@ export function ArticleDE7Innenraumgeraeusche() {
           Ein sägezahnförmig abgenutzter Reifen erzeugt ein besonderes
           Brummen, das sich beim Spurwechsel verändert. Meist ein ermüdeter
           Stoßdämpfer, der das Rad abfedern lässt, statt es auf die
-          Strasse zu drücken. Das ist auch der Beginn der Kaskade: toter
+          Straße zu drücken. Das ist auch der Beginn der Kaskade: toter
           Dämpfer zerstört den Reifen, verschlissener Reifen kippt die
           Geometrie, die Geometrie ruiniert die Lenkung. Ein Dämpfer für
           180&nbsp;EUR erspart 1400&nbsp;EUR Gesamtrechnung.

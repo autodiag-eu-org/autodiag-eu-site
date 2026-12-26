@@ -148,7 +148,7 @@ export function ArticleScoreSanteVehicule() {
           </Link>{" "}
           et{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
-            le checkup visuel IA en 5 points
+            le contrôle visuel IA en 5 points
           </Link>
           .
         </p>

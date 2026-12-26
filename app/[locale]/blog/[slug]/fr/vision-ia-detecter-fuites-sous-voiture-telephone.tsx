@@ -14,7 +14,7 @@ export function ArticleVisionFuitesSousVoiture() {
     },
     {
       q: "Puis-je rouler si je vois une goutte par jour sous ma voiture ?",
-      a: "Oui, mais vérifiez le niveau concerne tous les trois jours. Une goutte d&apos;huile par jour fait environ 30 ml par mois : vous devez compenser. Si c&apos;est du liquide de frein, arrêtez immédiatement de rouler, le circuit ne tolère aucune perte.",
+      a: "Oui, mais vérifiez le niveau concerné tous les trois jours. Une goutte d&apos;huile par jour fait environ 30 ml par mois : vous devez compenser. Si c&apos;est du liquide de frein, arrêtez immédiatement de rouler, le circuit ne tolère aucune perte.",
     },
     {
       q: "Faut-il placer quelque chose sous la voiture pour la détection ?",
@@ -22,7 +22,7 @@ export function ArticleVisionFuitesSousVoiture() {
     },
     {
       q: "La Vision IA remplace-t-elle une visite chez le garagiste ?",
-      a: "Non, elle vous prévient. Elle vous dit ce qui fuit, ou, et avec quelle gravité, puis vous oriente vers la bonne réparation. Le garagiste reste indispensable pour intervenir, mais vous arrivez chez lui avec un dossier clair au lieu d&apos;une facture ouverte.",
+      a: "Non, elle vous prévient. Elle vous dit ce qui fuit, où, et avec quelle gravité, puis vous oriente vers la bonne réparation. Le garagiste reste indispensable pour intervenir, mais vous arrivez chez lui avec un dossier clair au lieu d&apos;une facture ouverte.",
     },
   ];
 
@@ -42,7 +42,7 @@ export function ArticleVisionFuitesSousVoiture() {
           le béton. Votre premier réflexe est de plisser les yeux et de vous
           demander si elle était là hier. Votre deuxième réflexe, à partir de
           maintenant, devrait être de sortir votre téléphone. La Vision IA
-          d&apos;AutoDiag EU identifie en quelques secondes ce qui fuit, ou,
+          d&apos;AutoDiag EU identifie en quelques secondes ce qui fuit, où,
           et avec quelle sévérité. Pas besoin d&apos;être mécanicien, pas
           besoin de sentir le liquide ou de tremper un doigt dedans.
         </p>
@@ -61,7 +61,7 @@ export function ArticleVisionFuitesSousVoiture() {
 
         <h2>Le catalogue chromatique des liquides</h2>
         <p>
-          Chaque liquide d&apos;une voiture à sa signature. L&apos;huile
+          Chaque liquide d&apos;une voiture a sa signature. L&apos;huile
           moteur commence ambrée quand elle est neuve et vire au brun-noir
           après quelques milliers de kilomètres : sa tache est grasse, dense,
           et tombe toujours sous le bloc. Le liquide de refroidissement existe
@@ -136,7 +136,7 @@ export function ArticleVisionFuitesSousVoiture() {
           un carton blanc A4 sous le véhicule avant de couper le moteur.
           Laissez reposer au moins deux heures, idéalement toute la nuit. Le
           matin, accroupissez-vous à un mètre de distance, cadrez la tache
-          avec un repérage au sol visible (une pièce de monnaie, une clé) pour
+          avec un repère visible au sol (une pièce de monnaie, une clé) pour
           l&apos;échelle. Lancez le scan. En trois secondes, vous savez ce
           qui fuit. Faites la photo de la même façon la semaine suivante
           pour suivre l&apos;évolution — c&apos;est la seule façon de
@@ -147,7 +147,7 @@ export function ArticleVisionFuitesSousVoiture() {
         <p>
           La détection de fuites est la première étape d&apos;un{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
-            checkup visuel en cinq points
+            contrôle visuel en cinq points
           </Link>{" "}
           que vous pouvez faire en cinq minutes chaque mois. Les autres
           points : usure des pneus, plaquettes à travers les rayons de jante,

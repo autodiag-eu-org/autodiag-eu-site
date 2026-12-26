@@ -122,8 +122,7 @@ export function ArticleCloggedCatalyticConverter() {
         <p>
           Replacing a cat without fixing the upstream cause is
           burning money. A new 1500 GBP cat destroyed within three
-          months by a chronic rich mixture is a real-world scenario
-          we see regularly. Before ordering, do a full OBD2 check:
+          months by a chronic rich mixture is a classic scenario. Before ordering, do a full OBD2 check:
           lambda values, fuel trims, injector leak test on diesels,
           oil consumption log over 600 miles. See{" "}
           <Link href="/en/blog/excessive-fuel-consumption-causes-obd2">

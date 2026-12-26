@@ -6,7 +6,7 @@ export function ArticleESTestigoAceite() {
   const faq: FaqItem[] = [
     {
       q: "¿Rojo o naranja? ¿Cómo distinguir los dos testigos de aceite?",
-      a: "ROJO: aceitera roja o icono con texto STOP &mdash; es una alerta de presión de aceite. Debes parar inmediatamente, apagar el motor y no volver a arrancar antes de comprobar. NARANJA: aceitera amarilla o texto OIL CHANGE &mdash; es un aviso de cambio de aceite, sin urgencia, puedes seguir con normalidad hasta el taller.",
+      a: "ROJO: aceitera roja o icono con texto STOP &mdash; es una alerta de presión de aceite. Debes parar inmediatamente, apagar el motor y no volver a arrancar antes de comprobar. NARANJA: nivel de aceite bajo o aviso de cambio de aceite, según el coche. Comprueba el nivel con la varilla el mismo día y rellena si hace falta; después puedes ir al taller.",
     },
     {
       q: "¿Cuánto tiempo puedo rodar con el testigo rojo encendido?",
@@ -70,13 +70,9 @@ export function ArticleESTestigoAceite() {
           estaba bien, llama a la grúa.
         </p>
 
-        <h2>Testigo naranja: sin urgencia, solo recordatorio</h2>
+        <h2>Testigo naranja: comprueba el nivel el mismo día</h2>
         <p>
-          El testigo naranja, a menudo con texto OIL CHANGE o SERVICE, es
-          un simple aviso de cambio de aceite basado en kilometraje o
-          tiempo. No indica ningún problema mecánico. Puedes seguir
-          rodando con normalidad y reservar cita en las semanas
-          siguientes. El cambio de aceite cuesta en general entre 60 y
+          El testigo naranja dice una de estas dos cosas, según el coche: el nivel de aceite está bajo o se acerca el cambio de aceite (a menudo con el texto OIL CHANGE o SERVICE). Empieza, pues, por la varilla: si el nivel está bajo, rellena antes de seguir. Si está bien, es un aviso de cambio de aceite y puedes pedir cita en las semanas siguientes. El cambio de aceite cuesta en general entre 60 y
           150&nbsp;EUR para un coche corriente.
         </p>
 
@@ -129,8 +125,7 @@ export function ArticleESTestigoAceite() {
 
         <h2>El reflejo que salva</h2>
         <p>
-          Color rojo = parada inmediata. Color naranja = cita en la
-          semana. Si solo has de recordar una cosa de este artículo, esta
+          Color rojo = parada inmediata. Color naranja = varilla el mismo día y luego cita. Si solo has de recordar una cosa de este artículo, esta
           es. Esta regla ha salvado más motores que cualquier tecnología
           de diagnóstico.
         </p>

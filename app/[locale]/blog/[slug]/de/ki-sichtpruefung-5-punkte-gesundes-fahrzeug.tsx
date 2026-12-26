@@ -14,7 +14,7 @@ export function ArticleDECheckup5Punkte() {
     },
     {
       q: "Brauche ich spezielles Material?",
-      a: "Nur ein Handy und eine Lampe für dunkle Bereiche (die Handylampe reicht). Ein weisses A4-Blatt hilft beim Punkt Leckagen, ist aber nicht Pflicht. Kein Werkzeug, keine Demontage.",
+      a: "Nur ein Handy und eine Lampe für dunkle Bereiche (die Handylampe reicht). Ein weißes A4-Blatt hilft beim Punkt Leckagen, ist aber nicht Pflicht. Kein Werkzeug, keine Demontage.",
     },
     {
       q: "Was macht die App mit meinen Fotos?",
@@ -22,7 +22,7 @@ export function ArticleDECheckup5Punkte() {
     },
     {
       q: "Erkennt die Prüfung alles?",
-      a: "Sie erkennt, was von aussen sichtbar ist. Für elektronische Pannen oder interne Motorprobleme braucht es zusätzlich einen OBD2-Scan oder einen Klang-Scan. Die drei Technologien ergänzen sich und decken zusammen über 90&nbsp;% der häufigen Pannen ab.",
+      a: "Sie erkennt, was von außen sichtbar ist. Für elektronische Pannen oder interne Motorprobleme braucht es zusätzlich einen OBD2-Scan oder einen Klang-Scan. Die drei Technologien ergänzen sich und decken zusammen über 90&nbsp;% der häufigen Pannen ab.",
     },
   ];
 
@@ -58,7 +58,7 @@ export function ArticleDECheckup5Punkte() {
           vorherigen Aufnahmen, eine ungewöhnliche Farbe. Wenn nichts
           auftaucht, geht es in zehn Sekunden zu Punkt 2. Taucht etwas auf,
           erhalten Sie sofort das volle Detail: wahrscheinliche
-          Flüssigkeit, Schweregrad, empfohlene Massnahme. Dieser Schritt
+          Flüssigkeit, Schweregrad, empfohlene Maßnahme. Dieser Schritt
           ist ausführlich im Artikel{" "}
           <Link href="/de/blog/ki-vision-leckagen-unter-auto-mit-handy-erkennen">
             Leckage-Erkennung mit KI-Vision
@@ -113,11 +113,11 @@ export function ArticleDECheckup5Punkte() {
           Fotos, vier Kontrollen.
         </p>
 
-        <h2>Punkt 5: Die Aussenbeleuchtung</h2>
+        <h2>Punkt 5: Die Außenbeleuchtung</h2>
         <p>
           Lassen Sie jemanden nacheinander Abblendlicht, Fernlicht, Blinker
           und Bremslichter einschalten. Für die Bremslichter reicht ein
-          Fuss auf dem Pedal, wenn Sie alleine sind. Ein Foto von vorne,
+          Fuß auf dem Pedal, wenn Sie alleine sind. Ein Foto von vorne,
           eines im Dreiviertelprofil, eines von hinten. Die KI zählt die
           aktiven Lichtquellen, erkennt eine durchgebrannte Glühbirne,
           signalisiert eine Leistungsasymmetrie (ein Scheinwerfer gelber als
@@ -141,7 +141,7 @@ export function ArticleDECheckup5Punkte() {
         <h2>Die Kombination, die 90&nbsp;% abdeckt</h2>
         <p>
           Die Sichtprüfung ist kein Einzelwerkzeug. Sie ist Teil einer
-          Dreifaltigkeit: KI-Vision für aussen, Klang-Scan für die
+          Dreifaltigkeit: KI-Vision für außen, Klang-Scan für die
           Geräusche (siehe{" "}
           
           11 Pannen, die am Klang erkennbar sind

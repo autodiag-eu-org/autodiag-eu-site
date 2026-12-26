@@ -31,7 +31,7 @@ export function ArticleDieselVsEssenceSon() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Diesel vs essence : pourquoi leur diagnostic sonore est différent"
+        title="Diesel ou essence : pourquoi leur diagnostic sonore est différent"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}

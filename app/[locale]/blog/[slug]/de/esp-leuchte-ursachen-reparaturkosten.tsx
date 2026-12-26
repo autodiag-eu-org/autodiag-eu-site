@@ -62,7 +62,7 @@ export function ArticleDEESPLeuchte() {
         <p>
           Die häufigste Ursache, etwa 40&nbsp;% der Fälle. Der Sensor
           liest ein Impulsrad an der Nabe. Er verschmutzt durch
-          Bremsstaub, bricht durch Stösse oder altert einfach. Der
+          Bremsstaub, bricht durch Stöße oder altert einfach. Der
           Austausch kostet 80 bis 200&nbsp;EUR Teil, plus 60 bis
           120&nbsp;EUR Arbeitszeit. Ein Code C0035 (vorne links) oder
           C0040 (vorne rechts) identifiziert das betroffene Rad.
@@ -71,7 +71,7 @@ export function ArticleDEESPLeuchte() {
         <h2>Ursache 2: Lenkwinkelsensor nicht adaptiert</h2>
         <p>
           Nach einem Traggelenkwechsel, einer schlecht durchgeführten
-          Achsvermessung oder einem Stoss kann der Lenkwinkelsensor seine
+          Achsvermessung oder einem Stoß kann der Lenkwinkelsensor seine
           Nullstellung verlieren. ESP erkennt die Inkoherenz und
           deaktiviert sich zur Sicherheit. Lösung: Neulernen in der
           Werkstatt mit einem Diagnosegerät, meist 30 bis 60&nbsp;EUR.

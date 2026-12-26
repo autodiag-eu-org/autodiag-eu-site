@@ -114,7 +114,7 @@ export function ArticleDEBremsenquietschen() {
         <h2>Effektives Scan-Protokoll</h2>
         <p>
           Für eine zuverlässige Bremsendiagnose nicht im Leerlauf
-          scannen. App starten, auf eine wenig befahrene Strasse fahren,
+          scannen. App starten, auf eine wenig befahrene Straße fahren,
           drei sanfte Bremsungen zwischen 60 und 30&nbsp;km/h im Abstand
           von fünf Sekunden machen, dann eine stärkere Bremsung. Die
           Aufnahme erfasst die Signatur unter realen Bedingungen, mit

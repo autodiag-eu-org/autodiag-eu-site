@@ -6,7 +6,7 @@ export function ArticleDETurboPfeift() {
   const faq: FaqItem[] = [
     {
       q: "Ist ein leichtes Turbopfeifen normal?",
-      a: "Ja, alle Turbos erzeugen beim Beschleunigen ein leichtes hohes Pfeifen. Es ist der Kompressor, der mit sehr hoher Drehzahl dreht (bis zu 200&nbsp;000&nbsp;U/min). Solange dieses Pfeifen dezent, gleichmässig und proportional zur Drehzahl ansteigt, ist es gesund. Es wird verdächtig, wenn es sich verstärkt, verändert oder in ungewöhnlichen Drehzahlbereichen auftritt.",
+      a: "Ja, alle Turbos erzeugen beim Beschleunigen ein leichtes hohes Pfeifen. Es ist der Kompressor, der mit sehr hoher Drehzahl dreht (bis zu 200&nbsp;000&nbsp;U/min). Solange dieses Pfeifen dezent, gleichmäßig und proportional zur Drehzahl ansteigt, ist es gesund. Es wird verdächtig, wenn es sich verstärkt, verändert oder in ungewöhnlichen Drehzahlbereichen auftritt.",
     },
     {
       q: "Mein Turbo pfeift, aber keine Leuchte geht an, sollte ich mir Sorgen machen?",

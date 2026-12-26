@@ -6,7 +6,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
   const faq: FaqItem[] = [
     {
       q: "Kann ein Handy wirklich ein professionelles Diagnosewerkzeug ersetzen?",
-      a: "Für die grosse Mehrheit alltäglicher Störungen, ja. Ein modernes Handy hat ein Qualitätsmikrofon, einen leistungsfähigen Fotosensor, einen Beschleunigungssensor und GPS. Mit den richtigen Serveralgorithmen wird es zu einem Diagnosewerkzeug, das Profi-Scannern bei den häufigsten Störungen Konkurrenz macht. Für Reprogrammierungen und Steuergerät-Codierungen bleibt ein Werkstatttool nötig.",
+      a: "Für die große Mehrheit alltäglicher Störungen, ja. Ein modernes Handy hat ein Qualitätsmikrofon, einen leistungsfähigen Fotosensor, einen Beschleunigungssensor und GPS. Mit den richtigen Serveralgorithmen wird es zu einem Diagnosewerkzeug, das Profi-Scannern bei den häufigsten Störungen Konkurrenz macht. Für Reprogrammierungen und Steuergerät-Codierungen bleibt ein Werkstatttool nötig.",
     },
     {
       q: "Welche Handy-Sensoren werden wirklich genutzt?",
@@ -86,7 +86,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
           Ein Foto des Bodens unter dem Auto enthält mehr Informationen
           als es scheint. Die Fluidfarbe (grün, rosa, orange, rot,
           braun, transparent) identifiziert die Art der Leckage. Die
-          Fleckgrösse gibt die Verlustrate. Ein Foto unter der Felge,
+          Fleckgröße gibt die Verlustrate. Ein Foto unter der Felge,
           durch die Speichen, misst die Belagdicke auf wenige Millimeter
           genau. Ein Foto der Bodenplatte erkennt Korrosion, bevor sie
           strukturell wird. Jeder visuelle Checkup dauert weniger als

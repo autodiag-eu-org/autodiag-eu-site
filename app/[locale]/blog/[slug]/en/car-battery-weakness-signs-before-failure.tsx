@@ -63,8 +63,8 @@ export function ArticleCarBatteryWeaknessSigns() {
           you rev? It means the alternator is carrying the whole load
           because the battery can no longer hold its own. The battery
           has become a pure consumer rather than a buffer. Test it
-          before the next cold snap, because in that state a tenner
-          change in temperature will finish it off.
+          before the next cold snap, because in that state a ten-degree
+          drop in temperature will finish it off.
         </p>
 
         <h2>Sign 3: electronic modules misbehaving</h2>

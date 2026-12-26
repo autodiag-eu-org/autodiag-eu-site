@@ -14,7 +14,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
     },
     {
       q: "Wie erkennt man einen manipulierten Tacho?",
-      a: "Kreuzen Sie drei Quellen ab: Scheckheft mit Daten und Kilometerständen, TÜV-Report oder ähnliches, und der reale Kilometerstand, den der OBD2-Scanner aus bestimmten Steuergeräten (ABS, Getriebe) auslesen kann. Eine Abweichung von mehr als 5000&nbsp;km ist ein klares Signal. Die grössten Manipulationen überschreiten die 50000&nbsp;km.",
+      a: "Kreuzen Sie drei Quellen ab: Scheckheft mit Daten und Kilometerständen, TÜV-Report oder ähnliches, und der reale Kilometerstand, den der OBD2-Scanner aus bestimmten Steuergeräten (ABS, Getriebe) auslesen kann. Eine Abweichung von mehr als 5000&nbsp;km ist ein klares Signal. Die größten Manipulationen überschreiten die 50000&nbsp;km.",
     },
     {
       q: "Soll ich einen Ankauftest beim Mechaniker bezahlen?",
@@ -70,7 +70,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
           Neulackierung), Spachtelspuren unter den Kotflügel-Kunststoffen,
           Ausrichtungsabweichungen an Motorhaube oder Türen. Messen Sie
           die Lackdicke mit einem Lackschichtmessgerät (15 bis 30&nbsp;EUR)
-          &mdash; eine Dicke über 250&nbsp;Mikron verrät eine grössere
+          &mdash; eine Dicke über 250&nbsp;Mikron verrät eine größere
           Reparatur. Prüfen Sie die Fahrwerksschrauben am Radkasten: sind
           sie markiert, hatte das Auto einen Aufprall.
         </p>
@@ -120,10 +120,10 @@ export function ArticleDEGebrauchtwagenKaufen() {
           Minimum 20 Minuten unter vielfältigen Bedingungen: Stadt,
           Anfahrt aus dem Stand, Autobahn, kräftige Bremsung, enger
           Kurvenradius. Horchen Sie auf verdächtige Geräusche, prüfen
-          Sie, dass Gänge ohne Stoss schalten, dass die Bremse klar und
+          Sie, dass Gänge ohne Stoß schalten, dass die Bremse klar und
           gerade greift, dass die Lenkung nicht zieht, dass die Klimaanlage
           schnell kühlt. Motor warm abstellen, neu starten: ein Anlasser,
-          der kämpft, oder Rauch beim Start sind grosse Warnungen.
+          der kämpft, oder Rauch beim Start sind große Warnungen.
         </p>
 
         <h2>Dokumente prüfen</h2>

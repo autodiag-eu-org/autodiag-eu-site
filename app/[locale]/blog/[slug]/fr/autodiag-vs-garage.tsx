@@ -3,7 +3,7 @@ import { ArticleLayout } from "../_shared/ArticleLayout";
 export function ArticleAutodiagVsGarage() {
   return (
     <ArticleLayout
-      title="AutoDiag EU vs garage : combien vous économisez vraiment"
+      title="AutoDiag EU ou garage : combien vous économisez vraiment"
       date="2026-02-20"
       author="AutoDiag EU"
       readingTime={8}
@@ -23,8 +23,8 @@ export function ArticleAutodiagVsGarage() {
       <p>
         Le prix d&apos;un diagnostic automobile varie énormément selon le
         pays, le type de garage (indépendant ou concession), et la
-        complexité du problème. Voici les moyennes qu&apos;on a collectées
-        auprès de plus de 200 garages en Europe :
+        complexité du problème. Voici des ordres de grandeur, à
+        vérifier auprès du garage :
       </p>
 
       <h3>France</h3>
@@ -35,7 +35,7 @@ export function ArticleAutodiagVsGarage() {
         <li>Diagnostic spécialisé (électronique, boîte auto) : 100 à 200 euros</li>
       </ul>
       <p>
-        En moyenne, un propriétaire français dépensé environ 85 euros pour un
+        En moyenne, un propriétaire français dépense environ 85 euros pour un
         diagnostic complet en garage indépendant, et 120 euros en concession.
       </p>
 
@@ -43,7 +43,7 @@ export function ArticleAutodiagVsGarage() {
       <ul>
         <li>Fehlerspeicher auslesen (lecture codes) : 25 à 50 euros</li>
         <li>Diagnostic complet : 80 à 180 euros</li>
-        <li>Diagnose en concession (Vertragswerkstatt) : 120 à 250 euros</li>
+        <li>Diagnostic en concession (Vertragswerkstatt) : 120 à 250 euros</li>
         <li>Les concessions premium (BMW, Mercedes, Audi) : 150 à 300 euros</li>
       </ul>
       <p>
@@ -106,7 +106,7 @@ export function ArticleAutodiagVsGarage() {
         <li>Tous les PIDs disponibles en temps réel</li>
         <li>Effacement des codes défaut</li>
         <li>Devis et estimation des coûts de réparation</li>
-        <li>Pre-contrôle technique pour 5 pays</li>
+        <li>Pré-contrôle technique pour 5 pays</li>
         <li>Export PDF des rapports de diagnostic</li>
         <li>Drive Test sans dongle (accéléromètre + gyroscope)</li>
         <li>Questions illimitées à l&apos;IA mécanicien</li>
@@ -120,7 +120,7 @@ export function ArticleAutodiagVsGarage() {
       <h2>Les vrais calculs — combien vous économisez</h2>
       <p>
         Arrêtons les généralités et faisons des calculs concrets. Prenons
-        3 scénarios réels que nos bêta-testeurs ont vécu :
+        3 scénarios types :
       </p>
 
       <h3>Scénario 1 — Le voyant moteur classique</h3>
@@ -140,7 +140,7 @@ export function ArticleAutodiagVsGarage() {
       </p>
       <p>
         <strong>Économie : 1 080 euros</strong> (le garage aurait changé le
-        catalyseur inutilement). Plus les 60 euros de diagnostic non payé.
+        catalyseur inutilement). Plus les 60 euros de diagnostic non payés.
         Total économisé : 1 140 euros.
       </p>
 
@@ -153,7 +153,7 @@ export function ArticleAutodiagVsGarage() {
       <p>
         Avec AutoDiag EU Premium, Thomas fait un scan complet 3 semaines
         avant le MFK. L&apos;app détecte un code P0401 (débit EGR insuffisant)
-        et des moniteurs de readiness pas encore validés. Thomas fait nettoyer
+        et des moniteurs de préparation pas encore validés. Thomas fait nettoyer
         la vanne EGR (80 CHF chez un petit garage), roule 100 km pour valider
         les moniteurs, et passe le MFK du premier coup.
       </p>
@@ -220,7 +220,7 @@ export function ArticleAutodiagVsGarage() {
       <h2>Quand faut-il quand même aller au garage ?</h2>
       <p>
         On ne va pas prétendre qu&apos;AutoDiag EU remplace un mécanicien.
-        Ce serait malhonnête. Voici les situations ou le garage reste
+        Ce serait malhonnête. Voici les situations où le garage reste
         indispensable :
       </p>
       <ul>
@@ -228,7 +228,7 @@ export function ArticleAutodiagVsGarage() {
           <strong>Réparations mécaniques</strong> : diagnostiquer un
           problème, c&apos;est une chose. Le réparer, c&apos;en est une autre.
           Si ça nécessite des outils spécifiques, de la force physique ou
-          un pont élévateur, confiez ça a un pro.
+          un pont élévateur, confiez ça à un pro.
         </li>
         <li>
           <strong>Problèmes de sécurité</strong> : freins, direction, airbags,
@@ -303,7 +303,7 @@ export function ArticleAutodiagVsGarage() {
         contre les grosses factures.
       </p>
 
-      <h2>En résume</h2>
+      <h2>En résumé</h2>
       <p>
         Le diagnostic automobile ne devrait pas être un luxe. Avec AutoDiag EU
         et un dongle à 25 euros, vous avez un outil de diagnostic

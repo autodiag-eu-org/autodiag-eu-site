@@ -107,11 +107,11 @@ export function ArticleDEKennzeichenScannen() {
           Wenn Sie das Kennzeichen Ihres eigenen Autos scannen, kann die
           App automatisch ein Fahrzeugprofil anlegen: Marke, Modell,
           Baujahr, Kraftstoff vorausgefüllt. Sie sparen fünf Minuten
-          manuelle Eingabe. Dieses Profil dient anschliessend zur
+          manuelle Eingabe. Dieses Profil dient anschließend zur
           Personalisierung der OBD2-Diagnosen, zur Ausrichtung der{" "}
           <Link href="/de/blog/preparer-ct-2026">TÜV-Vorbereitung</Link>{" "}
           und zur Anpassung der Wartungsempfehlungen. Der Scan ist eine
-          Eingangstür, keine blosse Neugier.
+          Eingangstür, keine bloße Neugier.
         </p>
 
         <h2>Wenn der Scan scheitert</h2>

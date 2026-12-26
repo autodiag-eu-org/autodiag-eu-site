@@ -6,11 +6,11 @@ export function ArticleDEFahrzeugGesundheitsscore() {
   const faq: FaqItem[] = [
     {
       q: "Wie wird der Score berechnet?",
-      a: "Man startet mit 100 Punkten. Jede erkannte Auffälligkeit zieht eine Punktzahl ab, die von Schwere, Quelle und zugehöriger Konfidenz abhängt. Ein kritischer OBD2-Code zieht zwischen 15 und 25 Punkte ab. Eine anormale Klangsignatur mit über 80&nbsp;% Konfidenz zieht 8 bis 15 Punkte ab. Ein visuelles Element wie eine grosse Leckage zieht 10 bis 20 Punkte ab. Der Endscore ist auf 100 gedeckelt und nie negativ.",
+      a: "Man startet mit 100 Punkten. Jede erkannte Auffälligkeit zieht eine Punktzahl ab, die von Schwere, Quelle und zugehöriger Konfidenz abhängt. Ein kritischer OBD2-Code zieht zwischen 15 und 25 Punkte ab. Eine anormale Klangsignatur mit über 80&nbsp;% Konfidenz zieht 8 bis 15 Punkte ab. Ein visuelles Element wie eine große Leckage zieht 10 bis 20 Punkte ab. Der Endscore ist auf 100 gedeckelt und nie negativ.",
     },
     {
       q: "Welche Note entspricht welchem Zustand?",
-      a: "90 bis 100: exzellenter Zustand, keine Massnahme nötig. 75 bis 89: guter Zustand, einige Punkte zu beobachten. 60 bis 74: korrekter Zustand, mehrere Elemente verlangen Aufmerksamkeit. 40 bis 59: bedenklich, bald reparieren. 0 bis 39: verschlechterter Zustand, dringender Eingriff empfohlen. Die Schwellen sind so kalibriert, dass sie nicht unnötig bei einem normal fahrenden Auto alarmieren.",
+      a: "90 bis 100: exzellenter Zustand, keine Maßnahme nötig. 75 bis 89: guter Zustand, einige Punkte zu beobachten. 60 bis 74: korrekter Zustand, mehrere Elemente verlangen Aufmerksamkeit. 40 bis 59: bedenklich, bald reparieren. 0 bis 39: verschlechterter Zustand, dringender Eingriff empfohlen. Die Schwellen sind so kalibriert, dass sie nicht unnötig bei einem normal fahrenden Auto alarmieren.",
     },
     {
       q: "Warum beeinflusst die SVM-Konfidenz den Score?",
@@ -98,7 +98,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
           Oberflächenkorrosion, Reifen mit ausreichender Tiefe aber
           sichtbarem Verschleiß. Mittel (8 bis 12): aktive Leckage,
           aktive Korrosion, Belag unter 4&nbsp;mm, Reifen nahe
-          gesetzlicher Grenze. Stark (15 bis 20): grosse Leckage,
+          gesetzlicher Grenze. Stark (15 bis 20): große Leckage,
           durchdringender Rost, Belag am Lebensende, Reifen an der
           Verschleissmarke. Die Gewichte sind von europäischen
           TÜV-Kriterien inspiriert.

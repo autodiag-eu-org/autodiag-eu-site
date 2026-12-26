@@ -9,7 +9,7 @@ export function ArticleDEKIVisionLeckagen() {
       a: "Das Modell analysiert drei Signale: die Farbe des Flecks (braun-schwarz für Motoröl, grün/orange/rosa für Coolant), die aus der Randform geschätzte Viskosität, und die Position unter dem Fahrzeug. Ein fluoreszierend grüner Fleck vor dem Motor = Coolant zu 95&nbsp;%. Ein braun-schwarzer Fleck in der Mitte = Motoröl.",
     },
     {
-      q: "Ab welcher Fleckgrösse soll ich mir Sorgen machen?",
+      q: "Ab welcher Fleckgröße soll ich mir Sorgen machen?",
       a: "Unter 2&nbsp;cm spricht man von Schwitzen: beobachten, nicht dringend. Zwischen 2 und 10&nbsp;cm ermüdet die Dichtung oder der Schlauch wirklich, Intervention innerhalb 15 Tagen. Über 10&nbsp;cm oder wenn der Fleck in Stunden zurückkommt: nicht fahren, Abschleppen empfohlen.",
     },
     {
@@ -18,7 +18,7 @@ export function ArticleDEKIVisionLeckagen() {
     },
     {
       q: "Muss man etwas unters Auto legen?",
-      a: "Ein einfacher weisser A4-Karton, den Sie vor dem Parken über Nacht unters Auto legen, reicht. Am Morgen fotografieren Sie den Karton: die KI bewältigt Kontraste auf hellem Hintergrund besser und misst den Fleck präzise.",
+      a: "Ein einfacher weißer A4-Karton, den Sie vor dem Parken über Nacht unters Auto legen, reicht. Am Morgen fotografieren Sie den Karton: die KI bewältigt Kontraste auf hellem Hintergrund besser und misst den Fleck präzise.",
     },
     {
       q: "Ersetzt die KI-Vision einen Werkstattbesuch?",
@@ -64,7 +64,7 @@ export function ArticleDEKIVisionLeckagen() {
           braun-schwarz: fettig, dicht, immer unter dem Block.
           Kühlflüssigkeit gibt es in Neon-Grün, Orange, Rosa oder
           Gelb je nach Chemie (IAT, OAT, HOAT) — flüssig, leicht
-          süsslich, nahe Kühler oder Schläuche. Bremsflüssigkeit ist
+          süßlich, nahe Kühler oder Schläuche. Bremsflüssigkeit ist
           durchsichtig bis strohgelb, sehr dünnflüssig, leckt nahe
           Rädern oder Hauptzylinder. Automatikgetriebeöl ist
           kirschrot (neu) oder braun (alt). Servolenköl ist
@@ -127,7 +127,7 @@ export function ArticleDEKIVisionLeckagen() {
         <p>
           Die Methode, die am besten funktioniert: Auto auf hellem,
           glattem, trockenem Boden parken. Ist der Boden dunkel,
-          schieben Sie einen weissen A4-Karton vor dem Abstellen unter
+          schieben Sie einen weißen A4-Karton vor dem Abstellen unter
           das Fahrzeug. Mindestens zwei Stunden ruhen lassen, ideal
           über Nacht. Morgens auf einen Meter Abstand hocken, den
           Fleck mit einer Referenz am Boden (Münze, Schlüssel) für
@@ -144,7 +144,7 @@ export function ArticleDEKIVisionLeckagen() {
           
           , den Sie monatlich in fünf Minuten machen können. Weitere
           Punkte: Reifenabnutzung, Beläge durch die Felge, Stand unter
-          der Haube, Aussenbeleuchtung. Wenn Sie zusätzlich einen
+          der Haube, Außenbeleuchtung. Wenn Sie zusätzlich einen
           OBD2-Dongle haben, denken Sie an den{" "}
           <Link href="/de/codes/p0420">Code P0420</Link>, der oft eine
           Ölleckage begleitet, die den Kat erreicht hat. Beide

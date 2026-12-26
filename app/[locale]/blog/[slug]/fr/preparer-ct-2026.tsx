@@ -6,11 +6,11 @@ export function ArticlePreparerCT2026() {
   const faq: FaqItem[] = [
     {
       q: "Qu'est-ce qui change au contrôle technique en 2026 ?",
-      a: "En 2026, le CT français reste centre sur 133 points de contrôle repartis en 9 fonctions, mais les mesures d'émissions sont durcies pour les diesels Euro 5 et Euro 6. La vérification du niveau de NOx devient plus stricte, et les véhicules avec FAP endommagé ont moins de marge. Le contrôle visuel de l'éclairage LED et matriciel est également renforcé.",
+      a: "En 2026, le CT français reste centré sur 133 points de contrôle répartis en 9 fonctions, mais les mesures d'émissions sont durcies pour les diesels Euro 5 et Euro 6. La vérification du niveau de NOx devient plus stricte, et les véhicules avec FAP endommagé ont moins de marge. Le contrôle visuel de l'éclairage LED et matriciel est également renforcé.",
     },
     {
       q: "Combien coûte un contrôle technique en France en 2026 ?",
-      a: "Le prix moyen d'un CT en France en 2026 se situé entre 75 et 95 euros selon la région et le centre. Une contre-visite coûte entre 20 et 35 euros. Les centres bon marché pratiquent autour de 65 euros, tandis que les agglomérations parisiennes peuvent monter à 110 euros.",
+      a: "Le prix moyen d'un CT en France en 2026 se situe entre 75 et 95 euros selon la région et le centre. Une contre-visite coûte entre 20 et 35 euros. Les centres bon marché pratiquent autour de 65 euros, tandis que les agglomérations parisiennes peuvent monter à 110 euros.",
     },
     {
       q: "Puis-je passer le CT avec un voyant moteur allumé ?",
@@ -22,7 +22,7 @@ export function ArticlePreparerCT2026() {
     },
     {
       q: "Quels sont les motifs de contre-visite les plus fréquents ?",
-      a: "Les quatre motifs qui reviennent le plus sont : l'éclairage (ampoules grillées, feux mal règles), le freinage (disques usés, plaquettes, écarts de freinage gauche/droite), les émissions (codes défaut moteur actifs, fumée diesel) et les pneus (usure inégale, profondeur insuffisante). À eux quatre, ils représentent près de 70% des contre-visites en France.",
+      a: "Les quatre motifs qui reviennent le plus sont : l'éclairage (ampoules grillées, feux mal réglés), le freinage (disques usés, plaquettes, écarts de freinage gauche/droite), les émissions (codes défaut moteur actifs, fumée diesel) et les pneus (usure inégale, profondeur insuffisante). À eux quatre, ils représentent près de 70% des contre-visites en France.",
     },
   ];
 
@@ -51,7 +51,7 @@ export function ArticlePreparerCT2026() {
         <h2>Ce qui change en 2026</h2>
         <p>
           Le CT français s&apos;appuie toujours sur les mêmes 133 points de
-          contrôle repartis en 9 fonctions principales : identification,
+          contrôle répartis en 9 fonctions principales : identification,
           freinage, direction, visibilité, éclairage, liaisons au sol,
           structure/carrosserie, équipements, nuisances. Ce qui évolue,
           c&apos;est la sévérité des mesures, notamment sur la dépollution.
@@ -131,7 +131,7 @@ export function ArticlePreparerCT2026() {
           roulez sur autoroute pendant 30 à 45 minutes pour brûler les
           suies accumulées dans le FAP. C&apos;est particulièrement
           important si vous faites surtout des petits trajets urbains. Cela
-          régénère le filtre et amélioré vos chances sur la mesure
+          régénère le filtre et améliore vos chances sur la mesure
           d&apos;opacité.
         </p>
 
@@ -170,18 +170,17 @@ export function ArticlePreparerCT2026() {
             P2002), opacité diesel hors norme, sonde lambda défaillante.
           </li>
           <li>
-            <strong>Liaisons au sol</strong> : rotules fatiguées, silent
-            blocs usés, amortisseurs qui fuient.
+            <strong>Liaisons au sol</strong> : rotules fatiguées, silentblocs usés, amortisseurs qui fuient.
           </li>
           <li>
             <strong>Visibilité</strong> : essuie-glaces inefficaces, impact
-            pare-brise dans la zone critique, rétroviseur casse.
+            pare-brise dans la zone critique, rétroviseur cassé.
           </li>
         </ul>
 
         <h2>Le pré-CT AutoDiag EU</h2>
         <p>
-          L&apos;app AutoDiag EU propose un mode Pre-contrôle technique qui
+          L&apos;app AutoDiag EU propose un mode Pré-contrôle technique qui
           simule les vérifications OBD du centre CT. Il vous indique si vos
           moniteurs sont prêts, liste les codes défaut actifs et en attente,
           et vous donne un verdict en vert, orange ou rouge. Vous savez en
@@ -190,7 +189,7 @@ export function ArticlePreparerCT2026() {
           Suisse, Espagne et Portugal, avec les spécificités de chaque pays.
         </p>
 
-        <h2>En résume</h2>
+        <h2>En résumé</h2>
         <p>
           Un CT réussi, ça se prépare. Trois semaines avant pour les
           défauts visibles et le pré-diagnostic OBD. Une semaine avant pour

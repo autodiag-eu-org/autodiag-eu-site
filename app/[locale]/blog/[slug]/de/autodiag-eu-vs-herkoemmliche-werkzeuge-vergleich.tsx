@@ -6,7 +6,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
   const faq: FaqItem[] = [
     {
       q: "Ersetzt AutoDiag EU einen echten Profi-Scanner?",
-      a: "Für die übliche Diagnose ja. Für Steuergerät-Reprogrammierung, Codierung eines neuen Bauteils auf BMW oder Mercedes oder DSG-Adaption braucht es weiter ein Werkstatttool. Wir decken die grosse Grauzone zwischen dem ahnungslosen Besitzer und dem Mechaniker, der eine Stunde Diagnose berechnet.",
+      a: "Für die übliche Diagnose ja. Für Steuergerät-Reprogrammierung, Codierung eines neuen Bauteils auf BMW oder Mercedes oder DSG-Adaption braucht es weiter ein Werkstatttool. Wir decken die große Grauzone zwischen dem ahnungslosen Besitzer und dem Mechaniker, der eine Stunde Diagnose berechnet.",
     },
     {
       q: "Torque Pro ist günstiger, warum AutoDiag EU wählen?",
@@ -39,11 +39,11 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
       >
         <p>
           Wenn man ein neues Diagnosetool herausbringt, ist die Versuchung
-          gross, auf alles Bestehende einzuschlagen. Das ist nicht unser
+          groß, auf alles Bestehende einzuschlagen. Das ist nicht unser
           Ansatz. Wir respektieren die herkömmlichen Werkzeuge, wir nutzen
           einige täglich, und wir denken, dass jedes seine Stärke hat.
           Dieser Vergleich ist also faktisch: wo jedes Tool glänzt, wo
-          jedes an seine Grenzen stösst, und welchen Platz AutoDiag EU in
+          jedes an seine Grenzen stößt, und welchen Platz AutoDiag EU in
           diesem Ökosystem einnimmt.
         </p>
 
@@ -85,7 +85,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           Injektor-Reprogrammierung, Schlüsselcodierung, Drosselklappen-
           Adaption, DSG-Adaption, Aktuatortest auf dem ABS. Für eine
           markenüberschreitende freie Werkstatt unverzichtbar. Für einen
-          einzelnen Halter ausser Reichweite und überdimensioniert. Und
+          einzelnen Halter außer Reichweite und überdimensioniert. Und
           vor allem: auch sie machen weder Klang-Scan noch Vision-KI.
         </p>
 

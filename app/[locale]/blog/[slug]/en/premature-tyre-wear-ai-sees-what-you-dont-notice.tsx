@@ -76,7 +76,7 @@ export function ArticleTyreWearAI() {
 
         <h2>The story of the badly aligned camber</h2>
         <p>
-          A real case: a Vauxhall Astra that kerbed the front-right tyre
+          A typical case: a Vauxhall Astra that kerbed the front-right tyre
           four months ago. The driver did not think about a geometry
           check because the car tracked straight. Four months later, the
           right front is smooth on the inner edge and virtually new on
