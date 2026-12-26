@@ -137,7 +137,8 @@ export function generatePageMetadata({
 }: PageMetadataParams): Metadata {
   const pathWithoutLocale = path ? `/${path}` : "";
   const url = localeUrl(locale, pathWithoutLocale);
-  const fullTitle = `${title} | ${SITE_NAME}`;
+  // Pas de nom en double quand le titre le contient déjà
+  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
   const ogImage = buildOgImage({ title, description });
 
   return {
@@ -183,7 +184,8 @@ export function generateArticleMetadata({
   alternateSlugs,
 }: ArticleMetadataParams): Metadata {
   const url = localeUrl(locale, `/blog/${slug}`);
-  const fullTitle = `${title} | ${SITE_NAME}`;
+  // Pas de nom en double quand le titre le contient déjà
+  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
   const ogImage = buildOgImage({ title, description });
 
   const languages: Record<string, string> = {};

@@ -26,8 +26,8 @@ export const UI: Record<
   breadcrumbs: { fr: "Fil d'Ariane", en: "Breadcrumb", de: "Navigationspfad", es: "Ruta de navegación", pt: "Caminho de navegação" },
   cookies: { fr: "Consentement aux cookies", en: "Cookie consent", de: "Cookie-Einwilligung", es: "Consentimiento de cookies", pt: "Consentimento de cookies" },
   articleNotFound: { fr: "Article introuvable", en: "Article not found", de: "Artikel nicht gefunden", es: "Artículo no encontrado", pt: "Artigo não encontrado" },
-  safeToDrive: { fr: "Peut rouler", en: "Safe to drive", de: "Fahrbereit", es: "Se puede circular", pt: "Pode circular" },
-  stopVehicle: { fr: "Arrêter le véhicule", en: "Stop the vehicle", de: "Fahrzeug anhalten", es: "Detener el vehículo", pt: "Parar o veículo" },
+  safeToDrive: { fr: "Vous pouvez rouler", en: "Safe to drive", de: "Weiterfahrt möglich", es: "Se puede seguir conduciendo", pt: "Pode continuar a conduzir" },
+  stopVehicle: { fr: "Arrêtez le véhicule", en: "Stop the vehicle", de: "Fahrzeug anhalten", es: "Detener el vehículo", pt: "Pare o veículo" },
   mainCause: { fr: "Cause principale :", en: "Main cause:", de: "Hauptursache:", es: "Causa principal:", pt: "Causa principal:" },
   noCode: {
     fr: "Aucun code ne correspond à votre recherche.", en: "No codes match your search.",
