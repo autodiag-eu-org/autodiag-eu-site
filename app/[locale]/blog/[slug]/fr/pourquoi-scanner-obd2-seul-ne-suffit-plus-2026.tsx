@@ -79,7 +79,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
         <h2>L&apos;illusion du code unique</h2>
         <p>
           Même quand un code apparaît, il est rarement suffisant. Prenez le{" "}
-          <Link href="/codes/p0171">P0171</Link>, mélange pauvre banque 1.
+          <Link href="/codes/p0171">P0171</Link>, mélange pauvre banc 1.
           Il vous dit qu&apos;il y a trop d&apos;air ou pas assez
           d&apos;essence. D&apos;accord, mais pourquoi ? La réponse peut être
           une prise d&apos;air sur le tuyau du papillon, un capteur MAF
