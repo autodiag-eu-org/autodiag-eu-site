@@ -21,7 +21,7 @@ export default async function LandingPage({ params }: LandingPageProps) {
   const webSiteSchema = buildWebSiteSchema(locale);
 
   return (
-    <main className="min-h-screen bg-bg">
+    <div className="-mt-16 min-h-screen bg-bg">
       <SchemaMarkup type="SoftwareApplication" data={softwareAppSchema} />
       <SchemaMarkup type="WebSite" data={webSiteSchema} />
       <section id="hero">
@@ -57,6 +57,6 @@ export default async function LandingPage({ params }: LandingPageProps) {
       </section>
 
       {/* Section avis masquee jusqu'aux premiers avis reels (apres la beta). */}
-    </main>
+    </div>
   );
 }

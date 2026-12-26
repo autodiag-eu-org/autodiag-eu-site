@@ -42,6 +42,11 @@ body {
   }
 }
 
+/* Lien vers une partie de page (/#beta) : la partie s'arrête sous le menu fixe, pas derrière */
+html {
+  scroll-padding-top: 5rem;
+}
+
 /* ============================================
    Reduced Motion
    ============================================ */

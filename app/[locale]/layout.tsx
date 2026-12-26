@@ -91,7 +91,8 @@ export default async function LocaleLayout({
         <SchemaMarkup type="Organization" data={organizationSchema} />
         <NextIntlClientProvider messages={messages}>
           <Navigation />
-          <main className="flex-1">{children}</main>
+          {/* pt-16 : hauteur du menu, fixé en haut ; sans cela il cache le titre des pages */}
+          <main className="flex-1 pt-16">{children}</main>
           <Footer />
           <ScrollToTop />
         </NextIntlClientProvider>
