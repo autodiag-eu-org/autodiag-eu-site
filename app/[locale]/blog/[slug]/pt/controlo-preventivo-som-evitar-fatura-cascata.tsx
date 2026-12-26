@@ -5,20 +5,20 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTControloPreventivoSom() {
   const faq: FaqItem[] = [
     {
-      q: "O que e um controlo preventivo por som?",
-      a: "E uma inspeção acústica regular do carro, tipicamente uma vez por mês, durante a qual o Scan Sonoro analisa motor e habitáculo para detetar assinaturas sonoras anormais antes de se transformarem em avaria. E o equivalente a uma consulta médica preventiva: pesca os sinais fracos antes do sintoma brutal.",
+      q: "O que é um controlo preventivo por som?",
+      a: "É uma inspeção acústica regular do carro, tipicamente uma vez por mês, durante a qual o Scan Sonoro analisa motor e habitáculo para detetar assinaturas sonoras anormais antes de se transformarem em avaria. E o equivalente a uma consulta médica preventiva: pesca os sinais fracos antes do sintoma brutal.",
     },
     {
-      q: "Qual a economia media comparada a reparação curativa?",
-      a: "Nos nossos casos reais, um controlo preventivo mensal poupa em media entre 60 e 75&nbsp;% sobre a fatura cumulada num ano, porque apanha as avarias no estádio em que ainda são baratas. Um rolamento de roda detetado a 70&nbsp;% de confiança custa 120&nbsp;EUR. Ignorado seis meses, torna-se um cubo completo a 450&nbsp;EUR, com risco de dano colateral.",
+      q: "Qual a economia média comparada a reparação curativa?",
+      a: "Nos nossos casos reais, um controlo preventivo mensal poupa em média entre 60 e 75&nbsp;% sobre a fatura cumulada num ano, porque apanha as avarias no estádio em que ainda são baratas. Um rolamento de roda detetado a 70&nbsp;% de confiança custa 120&nbsp;EUR. Ignorado seis meses, torna-se um cubo completo a 450&nbsp;EUR, com risco de dano colateral.",
     },
     {
       q: "A quem serve particularmente o controlo preventivo?",
-      a: "A todos os proprietários de viaturas com mais de cinco anos ou mais de 80&nbsp;000&nbsp;km. Também aos compradores de usado (diagnóstico a entrega do veiculo), aos vendedores que querem valorizar o carro, aos titulares de garantia mecânica para detetar precocemente o que ainda esta coberto.",
+      a: "A todos os proprietários de viaturas com mais de cinco anos ou mais de 80&nbsp;000&nbsp;km. Também aos compradores de usado (diagnóstico a entrega do veículo), aos vendedores que querem valorizar o carro, aos titulares de garantia mecânica para detetar precocemente o que ainda está coberto.",
     },
     {
       q: "O controlo preventivo substitui a revisão do mecânico?",
-      a: "Não. E complementar. O Scan Sonoro e uma ferramenta de orientação que identifica as zonas a inspecionar. O mecânico confirma com inspeção visual, mecânica, e instrumentos de oficina. O preventivo poupa consultas desnecessárias, mas não substitui a perícia humana.",
+      a: "Não. E complementar. O Scan Sonoro é uma ferramenta de orientação que identifica as zonas a inspecionar. O mecânico confirma com inspeção visual, mecânica, e instrumentos de oficina. O preventivo poupa consultas desnecessárias, mas não substitui a perícia humana.",
     },
     {
       q: "Qual a duração de um controlo preventivo completo?",
@@ -39,7 +39,7 @@ export function ArticlePTControloPreventivoSom() {
       >
         <p>
           Uma fatura em cascata e essa sequência catastrófica em que uma
-          peça pequena e barata destrói lentamente varias outras peças
+          peça pequena e barata destrói lentamente várias outras peças
           maiores e caras. Começa num amortecedor cansado a 180&nbsp;EUR
           e acaba em 1400&nbsp;EUR entre pneus, geometria, cremalheira e
           rolamento. O controlo preventivo por som existe precisamente
@@ -90,15 +90,15 @@ export function ArticlePTControloPreventivoSom() {
           Regra D3 da app. Igual ou superior a 80&nbsp;% e deteccao
           fiável, atua sem hesitar. Entre 60 e 79&nbsp;% e para vigiar,
           refaz o scan em condições diferentes (frio, quente, em estrada)
-          e confirma antes de ir a oficina. Entre 30 e 59&nbsp;% e
+          e confirma antes de ir à oficina. Entre 30 e 59&nbsp;% e
           indicativo, olha outros sintomas e repete na semana. Abaixo de
-          30&nbsp;% não e concludente, não entres em pânico.
+          30&nbsp;% não é concludente, não entres em pânico.
         </p>
 
         <h2>A filosofia por trás</h2>
         <p>
           Não se trata de transformar cada condutor num mecânico obsessivo,
-          mas de lhe dar uma objetividade simples. Um numero, uma
+          mas de lhe dar uma objetividade simples. Um número, uma
           confiança, uma ação. Assim a viatura deixa de ser uma caixa
           preta que explode em factura surpresa. Para continuar, veja o{" "}
           <Link href="/pt/blog/triplo-diagnostico-som-visao-obd2-completam-se">

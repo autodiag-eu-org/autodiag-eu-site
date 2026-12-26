@@ -8,20 +8,20 @@ export function ArticlePTAutodiagVsOficina() {
       date="2026-02-20"
       author="AutoDiag EU"
       readingTime={8}
-      category="Poupancas"
+      category="Poupanças"
     >
       <p>
-        Ir a oficina para saber o que o carro tem e uma realidade que todos
-        os condutores conhecem. O que muitos não sabem e quanto pagam
+        Ir à oficina para saber o que o carro tem é uma realidade que todos
+        os condutores conhecem. O que muitos não sabem é quanto pagam
         exatamente por esse serviço &mdash; e quanto poderiam poupar fazendo
         uma primeira triagem em casa com as ferramentas certas. Neste artigo,
         comparamos o custo real de um diagnóstico na oficina com o custo
-        do AutoDiag EU, pais a pais, cenário a cenário.
+        do AutoDiag EU, país a país, cenário a cenário.
       </p>
 
       <h2>Quanto custa um diagnóstico na oficina?</h2>
       <p>
-        Os preços variam consideravelmente consoante o pais, o tipo de
+        Os preços variam consideravelmente consoante o país, o tipo de
         oficina (independente vs concessionário) e a complexidade do
         diagnóstico. Aqui estão os valores médios que levantamos:
       </p>
@@ -34,7 +34,7 @@ export function ArticlePTAutodiagVsOficina() {
           <strong>60&euro;&ndash;120&euro;</strong>.
         </li>
         <li>
-          <strong>Franca</strong> &mdash; Leitura de códigos:{" "}
+          <strong>França</strong> &mdash; Leitura de códigos:{" "}
           <strong>20&euro;&ndash;50&euro;</strong>. Diagnóstico completo:{" "}
           <strong>50&euro;&ndash;100&euro;</strong>. Concessionário:{" "}
           <strong>80&euro;&ndash;150&euro;</strong>.
@@ -46,7 +46,7 @@ export function ArticlePTAutodiagVsOficina() {
           <strong>100&euro;&ndash;180&euro;</strong>.
         </li>
         <li>
-          <strong>Suica</strong> &mdash; Leitura de códigos:{" "}
+          <strong>Suíça</strong> &mdash; Leitura de códigos:{" "}
           <strong>40&ndash;80 CHF</strong>. Diagnóstico completo:{" "}
           <strong>80&ndash;150 CHF</strong>. Concessionário:{" "}
           <strong>120&ndash;250 CHF</strong>.
@@ -59,26 +59,26 @@ export function ArticlePTAutodiagVsOficina() {
         </li>
       </ul>
       <p>
-        E importante notar que estes preços são <em>apenas para o
-        diagnóstico</em> &mdash; a reparação e cobrada a parte.
+        É importante notar que estes preços são <em>apenas para o
+        diagnóstico</em> &mdash; a reparação é cobrada à parte.
       </p>
 
       <h2>Cenário 1: A luz de avaria acende-se</h2>
       <p>
-        A situação mais clássica. A luz do motor acende-se, e preciso
-        saber o que e. Na oficina, paga entre 15&euro; e 40&euro; em
+        A situação mais clássica. A luz do motor acende-se, é preciso
+        saber o que é. Na oficina, paga entre 15&euro; e 40&euro; em
         Portugal só para saber o código de erro. Com o AutoDiag EU e um
         dongle de 25&euro; (investimento único), faz a mesma leitura em
         casa, em dois minutos. A aplicação traduz o código, explica a
         causa provável e estima o custo da reparação. Se o problema for
         menor (como um sensor de oxigénio envelhecido), poupa a deslocação
-        a oficina. Se for grave, vai a oficina já sabendo o que esperar
-        &mdash; o que lhe da poder de negociação.
+        a oficina. Se for grave, vai à oficina já sabendo o que esperar
+        &mdash; o que lhe dá poder de negociação.
       </p>
       <p>
         <strong>Poupança neste cenário:</strong>{" "}
         <strong>15&euro;&ndash;40&euro;</strong> por ocorrência. Se lhe
-        acontecer duas vezes por ano (media europeia), são{" "}
+        acontecer duas vezes por ano (média europeia), são{" "}
         <strong>30&euro;&ndash;80&euro;</strong> poupados.
       </p>
 
@@ -89,7 +89,7 @@ export function ArticlePTAutodiagVsOficina() {
         verificação pré-inspeção completa &mdash; códigos de erro, emissões,
         dados em tempo real &mdash; e corrigir problemas antes de ir ao
         centro de inspeção. Muitas oficinas cobram entre 25&euro; e 50&euro;
-        por uma &ldquo;pré-inspeção&rdquo; que, na pratica, e pouco mais
+        por uma &ldquo;pré-inspeção&rdquo; que, na prática, é pouco mais
         do que uma leitura OBD2 e uma inspeção visual rápida.
       </p>
       <p>
@@ -101,13 +101,13 @@ export function ArticlePTAutodiagVsOficina() {
 
       <h2>Cenário 3: Ruído estranho no motor</h2>
       <p>
-        Ouve um ruído e quer saber se e grave antes de ir a oficina. O
+        Ouve um ruído e quer saber se é grave antes de ir à oficina. O
         Scan Sonoro do AutoDiag EU analisa o som do motor com inteligência
-        artificial e diz-lhe em segundos se e algo preocupante ou normal.
+        artificial e diz-lhe em segundos se é algo preocupante ou normal.
         Na oficina, só para ouvir e dar uma opinião, muitos mecânicos
         cobram uma hora de mão-de-obra: entre{" "}
         <strong>30&euro; e 60&euro;</strong> em Portugal. Se a IA indicar
-        que o som e normal (funcionamento típico do motor), poupou uma
+        que o som é normal (funcionamento típico do motor), poupou uma
         deslocação e o custo do diagnóstico.
       </p>
       <p>
@@ -115,9 +115,9 @@ export function ArticlePTAutodiagVsOficina() {
         <strong>30&euro;&ndash;60&euro;</strong> por ocorrência.
       </p>
 
-      <h2>O calculo anual</h2>
+      <h2>O cálculo anual</h2>
       <p>
-        Consideremos o condutor médio em Portugal. Ao longo de um ano, e
+        Consideremos o condutor médio em Portugal. Ao longo de um ano, é
         provável que enfrente pelo menos duas situações em que a luz de
         avaria se acende ou um ruído preocupante aparece, além da
         preparação anual para a IPO (em veículos com mais de 8 anos). O
@@ -130,10 +130,10 @@ export function ArticlePTAutodiagVsOficina() {
         inclui leituras OBD2 ilimitadas, Scan Sonoro ilimitado, IA
         mecânico, dados em tempo real completos, pré-IPO para 5 países,
         histórico ilimitado e exportação de relatórios em PDF. E o dongle
-        ELM327 e um custo único de cerca de 25&euro;.
+        ELM327 é um custo único de cerca de 25&euro;.
       </p>
       <p>
-        <strong>Poupança liquida anual:</strong> entre{" "}
+        <strong>Poupança líquida anual:</strong> entre{" "}
         <strong>25&euro; e 105&euro;</strong>, dependendo da frequência
         com que precisa de diagnosticar o carro. E isto sem contar com o
         valor da tranquilidade de poder verificar o carro a qualquer hora,
@@ -142,14 +142,14 @@ export function ArticlePTAutodiagVsOficina() {
 
       <h2>E as outras aplicações?</h2>
       <p>
-        O AutoDiag EU não e a única aplicação de diagnóstico OBD2 no
+        O AutoDiag EU não é a única aplicação de diagnóstico OBD2 no
         mercado. Eis como se compara com as principais alternativas:
       </p>
       <ul>
         <li>
           <strong>Carly</strong> &mdash; Preço: 21&euro;&ndash;80&euro;/ano
           + dongle proprietário (59&euro;). Funcionalidades avançadas para
-          BMW e VAG, mas sem analise de áudio por IA e sem pré-IPO para
+          BMW e VAG, mas sem análise de áudio por IA e sem pré-IPO para
           Portugal. Excelente para utilizadores que querem codificação
           avançada de funções.
         </li>
@@ -157,7 +157,7 @@ export function ArticlePTAutodiagVsOficina() {
           <strong>Car Scanner</strong> &mdash; Preço: gratuito com compras
           na aplicação (6&euro;&ndash;25&euro;). Compatível com qualquer
           dongle ELM327. Interface técnica orientada para entusiastas.
-          Sem analise de áudio, sem IA mecânico, sem contexto europeu
+          Sem análise de áudio, sem IA mecânico, sem contexto europeu
           adaptado.
         </li>
         <li>
@@ -168,7 +168,7 @@ export function ArticlePTAutodiagVsOficina() {
         </li>
       </ul>
       <p>
-        O que distingue o AutoDiag EU e a combinação única de{" "}
+        O que distingue o AutoDiag EU é a combinação única de{" "}
         <strong>scan áudio por IA</strong>,{" "}
         <strong>leitura OBD2 multi-marca</strong>,{" "}
         <strong>IA mecânico personalizada</strong> e{" "}
@@ -183,9 +183,9 @@ export function ArticlePTAutodiagVsOficina() {
         aperta parafusos, não troca peças, não faz alinhamentos. E há
         diagnósticos complexos &mdash; problemas elétricos intermitentes,
         avarias em sistemas proprietários, danos mecânicos internos &mdash;
-        que exigem equipamento profissional e experiência pratica. O
-        AutoDiag EU e a <strong>primeira linha de triagem</strong>: diz-lhe
-        se precisa de ir a oficina, quando, e com que urgência. E quando
+        que exigem equipamento profissional e experiência prática. O
+        AutoDiag EU é a <strong>primeira linha de triagem</strong>: diz-lhe
+        se precisa de ir à oficina, quando, e com que urgência. E quando
         lá chega, chega informado &mdash; sabe o que o carro tem, sabe
         quanto deve custar, e sabe se o mecânico está a ser justo consigo.
       </p>
@@ -197,17 +197,17 @@ export function ArticlePTAutodiagVsOficina() {
         custa entre <strong>15&euro; e 80&euro;</strong>. Ao longo de um
         ano, o condutor médio português poupa entre{" "}
         <strong>25&euro; e 105&euro;</strong>, com acesso 24 horas por dia
-        a ferramentas de diagnóstico, analise de áudio por IA, dados em
+        a ferramentas de diagnóstico, análise de áudio por IA, dados em
         tempo real e orientação clara em português.
       </p>
       <p>
         Substitui a oficina por completo? Não, e não deve tentar
-        substituir. Os mecânicos trazem experiência pratica insubstituível.
-        Mas uma aplicação de diagnóstico e a defesa perfeita na primeira
+        substituir. Os mecânicos trazem experiência prática insubstituível.
+        Mas uma aplicação de diagnóstico é a defesa perfeita na primeira
         linha &mdash; detetando problemas cedo, evitando deslocações
         desnecessárias a oficina e garantindo que, quando lá vai, vai como
         cliente informado e não como cliente preocupado. A{" "}
-        <strong>55&euro; por ano</strong>, e um dos melhores investimentos
+        <strong>55&euro; por ano</strong>, é um dos melhores investimentos
         que pode fazer como proprietário de um carro em Portugal.
       </p>
     </ArticleLayout>

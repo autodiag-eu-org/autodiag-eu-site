@@ -35,31 +35,31 @@ export function ArticleUsureInvisibleCascade() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevention"
+        category="Prévention"
       >
         <p>
           Je vais vous parler d&apos;une vérité que peu de gens
           comprennent en-dehors des mécaniciens expérimentés : votre
           voiture ne casse presque jamais d&apos;une seule panne
           isolée. Elle casse par cascades. Une pièce qui fatigue
-          commence à affecter ses voisines, qui a leur tour en affectent
+          commence à affecter ses voisines, qui à leur tour en affectent
           d&apos;autres, et le problème initial — qui valait 80 euros à
           réparer — devient une intervention lourde à 1500 euros parce
-          qu&apos;on l&apos;a laisse courir six mois de trop.
+          qu&apos;on l&apos;a laissé courir six mois de trop.
         </p>
 
         <h2>L&apos;exemple du support moteur</h2>
         <p>
           Prenons un cas concret. Un support moteur en caoutchouc et
-          métal a une durée de vie moyenne de 120 000 a 180 000 km.
-          Quand il commence a se fendre, il laisse le bloc moteur
-          bouger de quelques millimetres de plus qu&apos;a
-          l&apos;origine. A ce stade, aucun symptôme pour le
+          métal a une durée de vie moyenne de 120 000 à 180 000 km.
+          Quand il commence à se fendre, il laisse le bloc moteur
+          bouger de quelques millimètres de plus qu&apos;à
+          l&apos;origine. À ce stade, aucun symptôme pour le
           conducteur, juste une vibration très légère au ralenti.
           Cependant, cette vibration se transmet au collecteur
           d&apos;échappement qui, étant fixe rigidement au moteur d&apos;un
-          côté et flexible au catalyseur de l&apos;autre, commence a
-          fatiguer a son point de soudure. Six mois plus tard, une
+          côté et flexible au catalyseur de l&apos;autre, commence à
+          fatiguer à son point de soudure. Six mois plus tard, une
           microfissure apparaît. L&apos;air froid entre dans
           l&apos;échappement, perturbe le capteur lambda, et le moteur
           passe en mélange riche permanent. Vous voyez un voyant moteur
@@ -68,7 +68,7 @@ export function ArticleUsureInvisibleCascade() {
           (mélange pauvre) ou P0420 (catalyseur inefficace). Le
           garagiste change le catalyseur — 900 euros — et le voyant
           revient deux semaines plus tard. Pourquoi ? Parce que la
-          cause racine, le support moteur, est toujours la.
+          cause racine, le support moteur, est toujours là.
         </p>
 
         <h2>Pourquoi le scan sonore coupe la cascade</h2>
@@ -80,7 +80,7 @@ export function ArticleUsureInvisibleCascade() {
           collecteur ne fissure, bien avant que le lambda ne s&apos;en
           ressente, bien avant le voyant moteur. Le Scan Sonore les
           capte parmi ses 138 caractéristiques spectrales et temporelles,
-          échantillonnées à 16 kHz. Un scan a confiance &quot;support
+          échantillonnées à 16 kHz. Un scan avec une confiance &quot;support
           moteur&quot; de 65% est le signal qu&apos;il faut intervenir
           maintenant, pendant que ça coûte 150 euros.
         </p>
@@ -88,11 +88,11 @@ export function ArticleUsureInvisibleCascade() {
         <h2>Les cascades les plus courantes</h2>
         <p>
           Je vois très souvent les mêmes schémas. Premier : amortisseur
-          fatigue qui détruit le pneu, puis le pneu use fait travailler
+          fatigue qui détruit le pneu, puis le pneu usé fait travailler
           la géométrie, qui ruine la crémaillère. Budget initial 180
           euros, budget cascade 1 400 euros. Deuxième : plaquette de
           frein qui use le disque, disque voile qui chauffe
-          l&apos;étrier, étrier grippe qui fait chauffer le liquide de
+          l&apos;étrier, étrier grippé qui fait chauffer le liquide de
           frein, liquide dégrade qui attaque le maître-cylindre. Budget
           initial 60 euros, budget cascade 900 euros. Troisième :
           soufflet de cardan déchiré qui laisse entrer eau et
@@ -105,7 +105,7 @@ export function ArticleUsureInvisibleCascade() {
         <p>
           Le drame de l&apos;adaptation auditive, je ne le répète
           jamais assez, c&apos;est qu&apos;elle vous fait manquer
-          exactement le moment ou la cascade commence. Un bruit faible
+          exactement le moment où la cascade commence. Un bruit faible
           apparaît, vous le percevez une fois, votre cerveau le classe
           en &quot;normal&quot;, et vous ne l&apos;entendez plus. Le
           SVM habitacle, avec ses 75.05% de précision sur 7 classes, ne
@@ -121,7 +121,7 @@ export function ArticleUsureInvisibleCascade() {
           ralenti, puis trente secondes en roulant à 50 km/h. Une fois
           par trimestre, un scan plus long : cinq minutes en varying de
           régime et de vitesse, avec des freinages et des virages. Une
-          fois par an, un scan complet pre-CT avec tous les scénarios
+          fois par an, un scan complet pré-CT avec tous les scénarios
           (parking, bosse, vitesse constante, freinage, virage). Cette
           stratégie permet de capter les tendances sur trois échelles
           de temps différentes et d&apos;identifier les cascades avant
@@ -155,10 +155,10 @@ export function ArticleUsureInvisibleCascade() {
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             prévenir la casse moteur
           </Link>{" "}
-          applique la même philosophie a la mécanique du bloc. Pour un
+          applique la même philosophie à la mécanique du bloc. Pour un
           code{" "}
           <Link href="/codes/p0420">P0420</Link>{" "}
-          récurrent, pensez toujours a remonter a la cause racine.
+          récurrent, pensez toujours à remonter à la cause racine.
         </p>
       </ArticleLayoutV2>
     </>

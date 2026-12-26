@@ -6,23 +6,23 @@ export function ArticleESTestigoESP() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Se puede conducir con el testigo ESP encendido?",
-      a: "Si, pero sin las asistencias electrónicas de estabilidad. La frenada clásica y las asistencias básicas siguen funcionando. Reduzca la velocidad, evite maniobras bruscas y repare rápido. En condiciones húmedas, con hielo o en curva cerrada, la ausencia de ESP aumenta significativamente el riesgo de perdida de control.",
+      a: "Sí, pero sin las asistencias electrónicas de estabilidad. La frenada clásica y las asistencias básicas siguen funcionando. Reduzca la velocidad, evite maniobras bruscas y repare rápido. En condiciones húmedas, con hielo o en curva cerrada, la ausencia de ESP aumenta significativamente el riesgo de pérdida de control.",
     },
     {
-      q: "&iquest;Cual es la diferencia entre ESP y ABS?",
-      a: "El ABS impide el bloqueo de las ruedas al frenar. El ESP (control de trayectoria) corrige una perdida de trayectoria frenando selectivamente una o varias ruedas y reduciendo el par motor. ESP y ABS comparten algunos sensores (velocidad de rueda), por lo que un fallo común puede encender ambos testigos. El ESP usa además un sensor de guiñada y un sensor de ángulo de volante.",
+      q: "&iquest;Cuál es la diferencia entre ESP y ABS?",
+      a: "El ABS impide el bloqueo de las ruedas al frenar. El ESP (control de trayectoria) corrige una pérdida de trayectoria frenando selectivamente una o varias ruedas y reduciendo el par motor. ESP y ABS comparten algunos sensores (velocidad de rueda), por lo que un fallo común puede encender ambos testigos. El ESP usa además un sensor de guiñada y un sensor de ángulo de volante.",
     },
     {
       q: "&iquest;Cuanto cuesta una reparación del ESP?",
-      a: "Sensor de velocidad de rueda: 80 a 200 euros la pieza mas mano de obra. Sensor de guiñada: 250 a 450 euros. Sensor de ángulo de volante: 150 a 400 euros. Bloque hidráulico ESP completo: 600 a 1800 euros. Interruptor de luces de freno (causa frecuente descuidada): 30 a 100 euros. Identifique con precisión la causa antes de pedir la pieza.",
+      a: "Sensor de velocidad de rueda: 80 a 200 euros la pieza más mano de obra. Sensor de guiñada: 250 a 450 euros. Sensor de ángulo de volante: 150 a 400 euros. Bloque hidráulico ESP completo: 600 a 1800 euros. Interruptor de luces de freno (causa frecuente descuidada): 30 a 100 euros. Identifique con precisión la causa antes de pedir la pieza.",
     },
     {
       q: "&iquest;Puede encenderse el testigo ESP sin fallo real?",
-      a: "Si, en algunos casos benignos. Una batería débil puede desencadenar un fallo transitorio. Un desmontaje reciente de neumático puede desadaptar temporalmente un sensor de velocidad. Una desactivacion manual vía el botón ESP OFF enciende un testigo diferente. Puede ser necesario un reaprendizaje del sensor de ángulo de volante tras sustituir una rótula.",
+      a: "Sí, en algunos casos benignos. Una batería débil puede desencadenar un fallo transitorio. Un desmontaje reciente de neumático puede desadaptar temporalmente un sensor de velocidad. Una desactivación manual vía el botón ESP OFF enciende un testigo diferente. Puede ser necesario un reaprendizaje del sensor de ángulo de volante tras sustituir una rótula.",
     },
     {
-      q: "&iquest;Que códigos OBD2 suelen acompañar a un testigo ESP?",
-      a: "Los códigos C0035 a C0050 para los sensores de velocidad de rueda, C0196 para el sensor de ángulo de volante, C0265 para el bloque hidráulico ESP, C0710 para el sensor de guiñada. Un escaneo OBD2 con acceso a los módulos de chasis (no solo motor) es necesario para leerlos &mdash; no todos los escaneres de consumo lo permiten.",
+      q: "&iquest;Qué códigos OBD2 suelen acompañar a un testigo ESP?",
+      a: "Los códigos C0035 a C0050 para los sensores de velocidad de rueda, C0196 para el sensor de ángulo de volante, C0265 para el bloque hidráulico ESP, C0710 para el sensor de guiñada. Un escaneo OBD2 con acceso a los módulos de chasis (no solo motor) es necesario para leerlos &mdash; no todos los escáneres de consumo lo permiten.",
     },
   ];
 
@@ -39,8 +39,8 @@ export function ArticleESTestigoESP() {
       >
         <p>
           El testigo ESP, ese pequeño triángulo o ese coche derrapando
-          en su cuadro de mandos, preocupa con razón. Senala que la
-          estabilidad electrónica esta desactivada, parcial o
+          en su cuadro de mandos, preocupa con razón. Señala que la
+          estabilidad electrónica está desactivada, parcial o
           totalmente. A diferencia del testigo motor que puede quedarse
           encendido meses sin drama, el testigo ESP debe tratarse
           rápidamente: afecta directamente a la seguridad activa del
@@ -63,8 +63,8 @@ export function ArticleESTestigoESP() {
         <p>
           Es la causa más frecuente, alrededor del 40&nbsp;% de los
           casos. El sensor lee un blanco dentado en el buje. Se ensucia
-          con depositos de freno, se rompe por golpe, o simplemente
-          envejece. La sustitución cuesta 80 a 200 euros la pieza, mas
+          con depósitos de freno, se rompe por golpe, o simplemente
+          envejece. La sustitución cuesta 80 a 200 euros la pieza, más
           60 a 120 euros de mano de obra. Un código C0035 (rueda
           delantera izquierda) o C0040 (delantera derecha) identifica la
           rueda afectada.
@@ -76,11 +76,11 @@ export function ArticleESTestigoESP() {
           impacto, el sensor de ángulo de volante puede perder su cero.
           El ESP detecta la incoherencia y se desactiva por seguridad.
           La solución: un reaprendizaje en taller con una herramienta
-          de diagnóstico, generalmente 30 a 60 euros. Si el sensor esta
+          de diagnóstico, generalmente 30 a 60 euros. Si el sensor está
           averiado, sustitución entre 150 y 400 euros.
         </p>
 
-        <h2>Causa 3: sensor de guiñada y acelerometro</h2>
+        <h2>Causa 3: sensor de guiñada y acelerómetro</h2>
         <p>
           Ubicado bajo el asiento o en la consola central, este sensor
           mide las rotaciones alrededor del eje vertical y las
@@ -92,7 +92,7 @@ export function ArticleESTestigoESP() {
         <h2>Causa 4: interruptor de luces de freno defectuoso</h2>
         <p>
           Causa a menudo ignorada. El interruptor de luces de freno bajo
-          el pedal informa al ESP de que esta frenando. Cuando envia una
+          el pedal informa al ESP de que está frenando. Cuando envía una
           señal incoherente (por ejemplo encendido permanentemente), el
           ESP entra en fallo. Sustitución rápida 30 a 100 euros, una
           ganga comparado con las otras causas.
@@ -102,7 +102,7 @@ export function ArticleESTestigoESP() {
         <p>
           El bloque hidráulico ESP contiene las electrovalvulas que
           frenan selectivamente cada rueda. Cuando falla, es la
-          reparación más cara: 600 a 1800 euros la pieza mas 150 a 300
+          reparación más cara: 600 a 1800 euros la pieza más 150 a 300
           euros de mano de obra y codificación. Las reparaciones
           electrónicas especializadas (unos 400 euros) son una
           alternativa viable en algunos modelos.
@@ -111,10 +111,10 @@ export function ArticleESTestigoESP() {
         <h2>Escaneo OBD2 y códigos de chasis</h2>
         <p>
           A diferencia de los códigos motor, los códigos de chasis
-          empiezan por C. No son accesibles a todos los escaneres de
+          empiezan por C. No son accesibles a todos los escáneres de
           consumo. Se necesita una herramienta que dialogue con el
           módulo ABS ESP en el bus CAN de chasis. Una vez identificado
-          el código, la causa casi siempre esta clara. Ver{" "}
+          el código, la causa casi siempre está clara. Ver{" "}
           
             como leer códigos OBD2 con un teléfono
           
@@ -143,8 +143,8 @@ export function ArticleESTestigoESP() {
           conector oxidado) o un módulo ABS defectuoso que sigue
           emitiendo errores pese al nuevo sensor. El diagnóstico debe
           entonces profundizarse en un especialista, sobre todo en
-          coches alemanés donde los códigos secundarios son mas
-          dificiles de interpretar. Ver también{" "}
+          coches alemanés donde los códigos secundarios son más
+          difíciles de interpretar. Ver también{" "}
           
             testigo de aceite encendido: rodar o parar
           

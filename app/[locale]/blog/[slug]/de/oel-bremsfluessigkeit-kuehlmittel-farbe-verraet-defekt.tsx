@@ -68,7 +68,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
         <p>
           Die Formulierungen variieren je nach Hersteller und Alter des
           Fahrzeugs. Die alten IAT (Inorganic Additive Technology) sind
-          neongrün, noch auf alten Peugeot oder Citroen verwendet. OAT
+          neongrün, noch auf alten Peugeot oder Citroën verwendet. OAT
           (Organic Acid Technology) sind orange oder rosa: G12+ rosa von
           Volkswagen, Dex-Cool orange von General Motors. HOAT (Hybrid
           Organic Acid Technology) mischen beide: gelb oder türkis. Jede

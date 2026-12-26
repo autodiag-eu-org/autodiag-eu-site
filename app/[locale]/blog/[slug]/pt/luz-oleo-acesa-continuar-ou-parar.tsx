@@ -6,7 +6,7 @@ export function ArticlePTLuzOleoAcesa() {
   const faq: FaqItem[] = [
     {
       q: "Vermelho ou laranja? Como distinguir as duas luzes de óleo?",
-      a: "VERMELHO: oleador vermelho ou ícone com texto STOP - e um alerta de pressão de óleo. Deve parar imediatamente, desligar o motor e não voltar a arrancar antes de verificar. LARANJA: oleador amarelo ou texto OIL CHANGE - e um aviso de mudança de óleo, sem urgência, pode continuar normalmente até a oficina.",
+      a: "VERMELHO: oleador vermelho ou ícone com texto STOP - é um alerta de pressão de óleo. Deve parar imediatamente, desligar o motor e não voltar a arrancar antes de verificar. LARANJA: oleador amarelo ou texto OIL CHANGE - é um aviso de mudança de óleo, sem urgência, pode continuar normalmente até a oficina.",
     },
     {
       q: "Quanto tempo posso rodar com a luz vermelha acesa?",
@@ -14,15 +14,15 @@ export function ArticlePTLuzOleoAcesa() {
     },
     {
       q: "O que acontece se o nível estiver bom mas a luz continuar acesa?",
-      a: "E uma situação grave. Significa que o circuito não pressuriza: bomba de óleo a falhar, filtro de aspiração entupido, válvula reguladora gripada ou pressão real anormal. Também pode ser o sensor defeituoso. Não corra o risco de circular para verificar - chame o reboque e diagnostique. Reparar uma bomba custa 200 a 600&nbsp;EUR, reparar um motor partido custa 10 a 30 vezes mais.",
+      a: "É uma situação grave. Significa que o circuito não pressuriza: bomba de óleo a falhar, filtro de aspiração entupido, válvula reguladora gripada ou pressão real anormal. Também pode ser o sensor defeituoso. Não corra o risco de circular para verificar - chame o reboque e diagnostique. Reparar uma bomba custa 200 a 600&nbsp;EUR, reparar um motor partido custa 10 a 30 vezes mais.",
     },
     {
       q: "Com que frequência verificar o nível de óleo?",
-      a: "Uma vez por mês no mínimo, uma vez por semana se o carro consome. Motor frio, em piso plano, esperar 5 minutos após desligar para que o óleo escorra. O nível deve estar entre min e max. Uma diferença maior que 1 litro entre dois controlos mensais e anormal.",
+      a: "Uma vez por mês no mínimo, uma vez por semana se o carro consome. Motor frio, em piso plano, esperar 5 minutos após desligar para que o óleo escorra. O nível deve estar entre min e max. Uma diferença maior que 1 litro entre dois controlos mensais é anormal.",
     },
     {
       q: "Pode-se por um óleo diferente em emergência?",
-      a: "Sim, melhor um óleo um pouco diferente do que nada. Respeite se puder a viscosidade (por exemplo 5W30 preferível) mas não bloqueie a situação por uma marca. Após essa reposição de emergência, faca uma mudança completa na intervenção seguinte.",
+      a: "Sim, melhor um óleo um pouco diferente do que nada. Respeite se puder a viscosidade (por exemplo 5W30 preferível) mas não bloqueie a situação por uma marca. Após essa reposição de emergência, faça uma mudança completa na intervenção seguinte.",
     },
   ];
 
@@ -38,7 +38,7 @@ export function ArticlePTLuzOleoAcesa() {
         category="Diagnostico"
       >
         <p>
-          A luz de óleo e a única luz onde a reação correta depende
+          A luz de óleo é a única luz onde a reação correta depende
           inteiramente da sua cor. Confundir o vermelho e o laranja pode
           custar entre 5000 e 15&nbsp;000&nbsp;EUR de reparação, ou até
           mesmo a perda total do motor. Este guia ensina a distingui-los
@@ -48,13 +48,13 @@ export function ArticlePTLuzOleoAcesa() {
         <h2>Luz vermelha: paragem imediata obrigatória</h2>
         <p>
           A luz vermelha mostra um oleador vermelho ou um ícone com a
-          palavra STOP. Significa que a pressão de óleo e insuficiente
+          palavra STOP. Significa que a pressão de óleo é insuficiente
           para lubrificar corretamente o motor. Pode vir de nível muito
           baixo, bomba a falhar, filtro de aspiração entupido ou sensor
           defeituoso. Nos três primeiros casos, cada segundo conta. Os
           casquilhos da cambota e da árvore de cames funcionam sobre um
           filme de óleo de cerca de dez micrómetros. Sem esse filme, o
-          metal roca o metal e as peças destroem-se em poucas dezenas
+          metal roça o metal e as peças destroem-se em poucas dezenas
           de segundos.
         </p>
 
@@ -72,7 +72,7 @@ export function ArticlePTLuzOleoAcesa() {
         <h2>Luz laranja: sem urgência, apenas lembrete</h2>
         <p>
           A luz laranja, frequentemente com texto OIL CHANGE ou SERVICE,
-          e um simples aviso de mudança de óleo com base na quilometragem
+          é um simples aviso de mudança de óleo com base na quilometragem
           ou no tempo. Não indica nenhum problema mecânico. Pode
           continuar a rodar normalmente e marcar uma consulta nas
           semanas seguintes. A mudança de óleo custa em geral entre 60
@@ -91,7 +91,7 @@ export function ArticlePTLuzOleoAcesa() {
 
         <h2>Consequências de rodar prolongado sem pressão</h2>
         <p>
-          Após 30 segundos: inicio de gripagem dos casquilhos. Após 2
+          Após 30 segundos: início de gripagem dos casquilhos. Após 2
           minutos: ranhuras nos cilindros. Após 5 minutos: rotura de
           biela provável. Os danos são irreversíveis. O que era uma
           bomba de 400&nbsp;EUR torna-se um motor de 5000&nbsp;EUR no
@@ -128,9 +128,9 @@ export function ArticlePTLuzOleoAcesa() {
 
         <h2>O reflexo que salva</h2>
         <p>
-          Cor vermelha igual a paragem imediata. Cor laranja igual a
+          Cor vermelha igual à paragem imediata. Cor laranja igual à
           marcação na semana. Se só tiver que recordar uma coisa deste
-          artigo, e esta. Esta regra salvou mais motores que qualquer
+          artigo, é esta. Esta regra salvou mais motores que qualquer
           tecnologia de diagnóstico.
         </p>
       </ArticleLayoutV2>

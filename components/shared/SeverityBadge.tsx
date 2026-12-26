@@ -1,4 +1,8 @@
+"use client";
+
 import type { ReactNode } from "react";
+import { useLocale } from "next-intl";
+import { SEVERITY_TEXT, uiLang } from "@/lib/ui-text";
 
 type Severity = "low" | "medium" | "high" | "critical";
 
@@ -8,10 +12,9 @@ interface SeverityBadgeProps {
 
 const severityConfig: Record<
   Severity,
-  { label: string; bgClass: string; textClass: string; icon: ReactNode }
+  { bgClass: string; textClass: string; icon: ReactNode }
 > = {
   low: {
-    label: "Faible",
     bgClass: "bg-emerald-500/15",
     textClass: "text-emerald-400",
     icon: (
@@ -30,7 +33,6 @@ const severityConfig: Record<
     ),
   },
   medium: {
-    label: "Moyen",
     bgClass: "bg-yellow-500/15",
     textClass: "text-yellow-400",
     icon: (
@@ -49,7 +51,6 @@ const severityConfig: Record<
     ),
   },
   high: {
-    label: "Eleve",
     bgClass: "bg-orange-500/15",
     textClass: "text-orange-400",
     icon: (
@@ -68,7 +69,6 @@ const severityConfig: Record<
     ),
   },
   critical: {
-    label: "Critique",
     bgClass: "bg-red-500/15",
     textClass: "text-red-400",
     icon: (
@@ -89,6 +89,7 @@ const severityConfig: Record<
 };
 
 export default function SeverityBadge({ severity }: SeverityBadgeProps) {
+  const locale = useLocale();
   const config = severityConfig[severity];
 
   return (
@@ -96,7 +97,7 @@ export default function SeverityBadge({ severity }: SeverityBadgeProps) {
       className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${config.bgClass} ${config.textClass}`}
     >
       {config.icon}
-      {config.label}
+      {SEVERITY_TEXT[severity][uiLang(locale)]}
     </span>
   );
 }

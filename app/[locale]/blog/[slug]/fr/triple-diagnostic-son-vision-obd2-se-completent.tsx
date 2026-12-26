@@ -6,11 +6,11 @@ export function ArticleTripleDiagnostic() {
   const faq: FaqItem[] = [
     {
       q: "Pourquoi combiner trois technologies au lieu d&apos;une seule ?",
-      a: "Parce qu&apos;aucune technologie prise isolement ne couvre l&apos;ensemble des pannes. L&apos;OBD2 lit les codes défaut stockes par le calculateur, le scan sonore entend les usures mécaniques que l&apos;ECU ignore, et la vision IA détecte les anomalies visibles (fuites, rouille, pneus). Ensemble, les trois couches se recoupent et produisent un diagnostic dont la confiance atteint souvent plus de 90%.",
+      a: "Parce qu&apos;aucune technologie prise isolement ne couvre l&apos;ensemble des pannes. L&apos;OBD2 lit les codes défaut stockés par le calculateur, le scan sonore entend les usures mécaniques que l&apos;ECU ignore, et la vision IA détecte les anomalies visibles (fuites, rouille, pneus). Ensemble, les trois couches se recoupent et produisent un diagnostic dont la confiance atteint souvent plus de 90%.",
     },
     {
       q: "Quelle est la panne typique qu&apos;une seule technologie rate ?",
-      a: "Un roulement de vilebrequin qui commence à fatiguer : l&apos;OBD2 ne voit rien car aucun code n&apos;est déclenché, la vision IA ne peut pas y accéder car c&apos;est dans le carter, mais le scan sonore détecte la signature acoustique des 5% d&apos;usure anormale. A l&apos;inverse, une fuite de liquide de frein sur le maître cylindre ne s&apos;entend pas mais se voit immédiatement.",
+      a: "Un roulement de vilebrequin qui commence à fatiguer : l&apos;OBD2 ne voit rien car aucun code n&apos;est déclenché, la vision IA ne peut pas y accéder car c&apos;est dans le carter, mais le scan sonore détecte la signature acoustique des 5% d&apos;usure anormale. À l&apos;inverse, une fuite de liquide de frein sur le maître cylindre ne s&apos;entend pas mais se voit immédiatement.",
     },
     {
       q: "Ai-je besoin d&apos;un dongle OBD2 obligatoirement ?",
@@ -18,11 +18,11 @@ export function ArticleTripleDiagnostic() {
     },
     {
       q: "Comment l&apos;application fusionne les trois sources ?",
-      a: "La couche 5 du pipeline, appelée fusion capteurs, applique des regles expertes : si un code P0300 arrive en même temps qu&apos;une signature sonore de misfire a plus de 75% de confiance, le verdict passe de surveiller a certain. Si une fuite visuelle verte est détectée et que la température moteur OBD2 monte, l&apos;alerte coolant devient prioritaire.",
+      a: "La couche 5 du pipeline, appelée fusion capteurs, applique des règles expertes : si un code P0300 arrive en même temps qu&apos;une signature sonore de misfire a plus de 75% de confiance, le verdict passe de surveiller à certain. Si une fuite visuelle verte est détectée et que la température moteur OBD2 monte, l&apos;alerte liquide de refroidissement devient prioritaire.",
     },
     {
       q: "Ce triple diagnostic fonctionne-t-il sur toutes les marques ?",
-      a: "Oui pour la partie sonore et vision, qui ne dépendent que du téléphone. Pour l&apos;OBD2, la compatibilité dépend du protocole : plus de 677 vehicules européens sont supportés, avec des couches de fallback pour les protocoles anciens KWP2000 et ISO 9141-2.",
+      a: "Oui pour la partie sonore et vision, qui ne dépendent que du téléphone. Pour l&apos;OBD2, la compatibilité dépend du protocole : plus de 677 véhicules européens sont supportés, avec des couches de fallback pour les protocoles anciens KWP2000 et ISO 9141-2.",
     },
   ];
 
@@ -51,8 +51,8 @@ export function ArticleTripleDiagnostic() {
         <p>
           Le calculateur moteur parle une langue normalisée depuis 2001 en
           Europe. Via un petit dongle ELM327 BLE branche sous le volant,
-          n&apos;importe quel téléphone peut lire les codes défauts stockes,
-          les valeurs PID en temps réel (régime, température, lambda, avance a
+          n&apos;importe quel téléphone peut lire les codes défauts stockés,
+          les valeurs PID en temps réel (régime, température, lambda, avance à
           l&apos;allumage) et déclencher des tests spécifiques. C&apos;est
           rapide, c&apos;est chirurgical, et un code comme{" "}
           <Link href="/codes/p0420">P0420</Link> vous dit tout de suite que
@@ -69,7 +69,7 @@ export function ArticleTripleDiagnostic() {
 
         <h2>Couche 2 : le scan sonore, l&apos;oreille qui ne fatigue pas</h2>
         <p>
-          Notre SVM a kernel RBF, entraîné sur 3963 enregistrements, reconnaît
+          Notre SVM à noyau RBF, entraîné sur 3963 enregistrements, reconnaît
           onze classes de pannes uniquement à partir d&apos;un échantillon
           audio de quelques secondes. Il distingue un claquement de bielle
           d&apos;un jeu de culbuteur, un sifflement turbo sain d&apos;un
@@ -89,7 +89,7 @@ export function ArticleTripleDiagnostic() {
           .
         </p>
 
-        <h2>Couche 3 : la vision IA, l&apos;oeil qui ne se lasse pas</h2>
+        <h2>Couche 3 : la vision IA, l&apos;œil qui ne se lasse pas</h2>
         <p>
           Une photo du sol sous la voiture peut contenir plus
           d&apos;informations qu&apos;un scan complet. La couleur du liquide
@@ -105,12 +105,12 @@ export function ArticleTripleDiagnostic() {
         <h2>Quand les trois couches convergent</h2>
         <p>
           Prenons un cas réel. Un Peugeot 308 1.6 HDi monte en code P0299 —
-          survitesse turbo basse. A lui seul, ce code a cinq causes possibles,
+          survitesse turbo basse. À lui seul, ce code a cinq causes possibles,
           du durite d&apos;admission percée à la pompe haute pression fatiguée.
-          Le scan sonore, lance dans la foulée, affiche 82% de confiance sur
+          Le scan sonore, lancé dans la foulée, affiche 82% de confiance sur
           un sifflement turbo anormal. La Vision IA, sur une photo du moteur,
-          détecte une trace d&apos;huile sur la durite d&apos;admission cote
-          turbo. Verdict consolide : durite percée en aval du turbo. Temps de
+          détecte une trace d&apos;huile sur la durite d&apos;admission côté
+          turbo. Verdict consolidé : durite percée en aval du turbo. Temps de
           diagnostic total : moins de cinq minutes. Temps d&apos;atelier
           traditionnel pour le même verdict : entre une heure et deux heures,
           facturées.
@@ -118,7 +118,7 @@ export function ArticleTripleDiagnostic() {
 
         <h2>La triangulation, clé de la confiance</h2>
         <p>
-          Un diagnostic isole peut toujours se tromper. Un diagnostic qui
+          Un diagnostic isolé peut toujours se tromper. Un diagnostic qui
           recoupe trois sources indépendantes est presque impossible à
           contester. C&apos;est le principe des systèmes critiques en
           aéronautique — trois capteurs, majorité gagnante. Nous appliquons la
@@ -130,7 +130,7 @@ export function ArticleTripleDiagnostic() {
         <h2>Une philosophie plutôt qu&apos;un gadget</h2>
         <p>
           Cette triple approche n&apos;est pas un argument marketing, c&apos;est
-          une nécessite technique. Trop d&apos;applications se contentent de
+          une nécessité technique. Trop d&apos;applications se contentent de
           lire des codes OBD2 et de les traduire — c&apos;est utile mais
           incomplet. Trop d&apos;autres proposent des quiz audio sans vraie
           intelligence derrière. Nous avons construit les trois couches en

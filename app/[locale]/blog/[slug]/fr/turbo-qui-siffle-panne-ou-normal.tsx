@@ -6,15 +6,15 @@ export function ArticleTurboQuiSiffle() {
   const faq: FaqItem[] = [
     {
       q: "Un léger sifflement de turbo est-il normal ?",
-      a: "Oui, tous les turbos font un léger sifflement aigu en accélération. C&apos;est le compresseur qui tourne a très haute vitesse (jusqu&apos;à 200 000 tr/min). Tant que ce sifflement est discret, régulier et monte proportionnellement au régime moteur, c&apos;est sain. Il devient suspect quand il s&apos;amplifie, se modifie ou apparaît a des régimes inhabituels.",
+      a: "Oui, tous les turbos font un léger sifflement aigu en accélération. C&apos;est le compresseur qui tourne à très haute vitesse (jusqu&apos;à 200 000 tr/min). Tant que ce sifflement est discret, régulier et monte proportionnellement au régime moteur, c&apos;est sain. Il devient suspect quand il s&apos;amplifie, se modifie ou apparaît à des régimes inhabituels.",
     },
     {
       q: "Mon turbo siffle mais aucun voyant ne s&apos;allumé, dois-je m&apos;inquiéter ?",
-      a: "Oui, le voyant moteur ne s&apos;allumé que quand le calculateur détecte un défaut via ses capteurs de pression ou de position wastegate. Un jeu d&apos;axe mécanique ne produit pas forcement de code OBD2, pourtant il peut conduire à une destruction du turbo et à l&apos;envoi d&apos;huile dans l&apos;admission. Le scan sonore détecte ce genre de panne avant l&apos;OBD2.",
+      a: "Oui, le voyant moteur ne s&apos;allumé que quand le calculateur détecte un défaut via ses capteurs de pression ou de position wastegate. Un jeu d&apos;axe mécanique ne produit pas forcément de code OBD2, pourtant il peut conduire à une destruction du turbo et à l&apos;envoi d&apos;huile dans l&apos;admission. Le scan sonore détecte ce genre de panne avant l&apos;OBD2.",
     },
     {
       q: "Quel est le coût d&apos;un remplacement turbo ?",
-      a: "Très variable. Un turbo d&apos;échange standard coûte entre 400 et 1200 euros pour la pièce seule. La main-d&apos;oeuvre ajoute 300 à 800 euros selon l&apos;accessibilité. Sur certains moteurs premium, la facture totale dépassé 2500 euros. Détecte à temps, un turbo peut parfois être remis en état pour 400-700 euros, division par 3 ou 4.",
+      a: "Très variable. Un turbo d&apos;échange standard coûte entre 400 et 1200 euros pour la pièce seule. La main-d&apos;œuvre ajoute 300 à 800 euros selon l&apos;accessibilité. Sur certains moteurs premium, la facture totale dépassé 2500 euros. Détecte à temps, un turbo peut parfois être remis en état pour 400-700 euros, division par 3 ou 4.",
     },
     {
       q: "Pourquoi le turbo fait-il plus de bruit à froid ?",
@@ -22,7 +22,7 @@ export function ArticleTurboQuiSiffle() {
     },
     {
       q: "Le scan sonore fait-il la différence entre un wastegate qui claque et un jeu d&apos;axe ?",
-      a: "Oui, ce sont deux signatures spectrales différentes. Le wastegate produit un claquement métallique bref, répétitif, synchronise sur la charge moteur. Le jeu d&apos;axe produit un sifflement modifié par une oscillation basse fréquence qui vient du balancement de l&apos;axe dans ses bagues. Les 56 caractéristiques extraites suffisent au SVM pour séparer les deux.",
+      a: "Oui, ce sont deux signatures spectrales différentes. Le wastegate produit un claquement métallique bref, répétitif, synchronisé sur la charge moteur. Le jeu d&apos;axe produit un sifflement modifié par une oscillation basse fréquence qui vient du balancement de l&apos;axe dans ses bagues. Les 56 caractéristiques extraites suffisent au SVM pour séparer les deux.",
     },
   ];
 
@@ -45,7 +45,7 @@ export function ArticleTurboQuiSiffle() {
           l&apos;huile moteur. Cette complexité explique pourquoi le turbo
           est l&apos;un des composants qui parlent le plus, acoustiquement.
           Il siffle, il souffle, il claque, il grince. Certains de ces
-          bruits sont normaux. D&apos;autres annoncent une réparation a
+          bruits sont normaux. D&apos;autres annoncent une réparation à
           deux mille euros. La différence se joue dans la signature
           spectrale, et c&apos;est exactement ce que le scan sonore sait
           faire.
@@ -68,12 +68,12 @@ export function ArticleTurboQuiSiffle() {
           Cause 1 : une fuite sur la canalisation d&apos;air entre le
           turbo et l&apos;admission. Durite fendue, collier relâché,
           intercooler fissure. Le sifflement devient continu et présent
-          même a charge partielle. Cause 2 : un jeu d&apos;axe dans le
+          même à charge partielle. Cause 2 : un jeu d&apos;axe dans le
           turbo. L&apos;arbre qui porte turbine et compresseur prend du
           jeu dans ses bagues, ce qui modifie la signature et ajoute une
           composante basse fréquence. Cause 3 : un wastegate qui fuit ou
           qui vibre. La soupape qui régule la pression de suralimentation
-          claque ou siffle de façon intermittente. Cause 4 : le filtre a
+          claque ou siffle de façon intermittente. Cause 4 : le filtre à
           air saturé ou une prise d&apos;air en amont du turbo, ce qui
           fait travailler le compresseur dans des conditions anormales.
         </p>
@@ -94,14 +94,14 @@ export function ArticleTurboQuiSiffle() {
 
         <h2>Le danger du turbo ignore : l&apos;effet boule de neige</h2>
         <p>
-          Un turbo qui commence a avoir du jeu d&apos;axe finit par
+          Un turbo qui commence à avoir du jeu d&apos;axe finit par
           envoyer de l&apos;huile dans l&apos;admission. Cette huile
           encrassé l&apos;intercooler, réduit les performances, pollue
           les sondes lambda, et finit dans les cylindres ou elle brûle
           avec le carburant. Un code{" "}
           <Link href="/codes/p0420">P0420</Link>{" "}
           sur le catalyseur peut apparaître en conséquence directe. Vous
-          avez alors deux pannes a payer au lieu d&apos;une. Détection
+          avez alors deux pannes à payer au lieu d&apos;une. Détection
           précoce : 400-700 euros de remise en état. Détection tardive :
           1500-2500 euros de turbo plus potentiellement le catalyseur et
           les sondes.
@@ -112,7 +112,7 @@ export function ArticleTurboQuiSiffle() {
           Certains turbos présentent un bruit caractéristique quand vous
           levez le pied brutalement après une accélération : un ttttttt
           métallique rapide. C&apos;est le wastegate qui vibre dans les
-          gaz brusquement inverses. Sur les turbos d&apos;origine, ce
+          gaz brusquement inversés. Sur les turbos d&apos;origine, ce
           phénomène est presque toujours le signe d&apos;un problème
           mécanique. Sur les voitures modifiées avec valve blow-off
           bruyante, c&apos;est voulu. Le SVM, entraîné sur du turbo
@@ -125,7 +125,7 @@ export function ArticleTurboQuiSiffle() {
           Si vous entendez un changement dans le son de votre turbo,
           lancez un scan sonore avec le moteur chaud, d&apos;abord au
           ralenti puis en maintenant 2500 tr/min pendant quelques secondes
-          (en toute sécurité, véhicule a l&apos;arrêt, frein a main
+          (en toute sécurité, véhicule à l&apos;arrêt, frein à main
           serre, point mort). Si la prédiction turbo whistle dépassé 60%,
           vérifiez l&apos;huile et le niveau. Si elle dépasse 80%, passez
           en garage rapidement. Ne poussez pas le moteur en attendant :
@@ -140,7 +140,7 @@ export function ArticleTurboQuiSiffle() {
           </Link>
           . Si un code{" "}
           <Link href="/codes/p0171">P0171</Link>{" "}
-          apparaît en parallèle, la fuite est probablement confirmée cote
+          apparaît en parallèle, la fuite est probablement confirmée côté
           admission.
         </p>
       </ArticleLayoutV2>

@@ -10,7 +10,7 @@ export function ArticlePTBatidaMotor() {
     },
     {
       q: "Qual a diferença entre knock e batida mecânica?",
-      a: "O knock e um som metálico agudo que chega sob carga, frequentemente descrito como berlindes numa caixa. Ligado a uma combustão anormal. A batida mecânica (piston slap, rod knock) e mais surda, ritmada com a rotação do motor, e revela uma folga mecânica real. A IA separa as duas assinaturas em menos de um segundo.",
+      a: "O knock é um som metálico agudo que chega sob carga, frequentemente descrito como berlindes numa caixa. Ligado a uma combustão anormal. A batida mecânica (piston slap, rod knock) e mais surda, ritmada com a rotação do motor, e revela uma folga mecânica real. A IA separa as duas assinaturas em menos de um segundo.",
     },
     {
       q: "O código P0325 significa que o meu motor bate?",
@@ -51,7 +51,7 @@ export function ArticlePTBatidaMotor() {
         <p>
           Primeira família: o knock de combustão. Um som metálico agudo
           ao carregar no acelerador, frequentemente em subida ou em
-          retoma. A causa e uma auto-inflamação do combustível antes da
+          retoma. A causa é uma auto-inflamação do combustível antes da
           faísca da vela, tipicamente por índice de octano demasiado
           baixo, ignição demasiado avançada ou sensor de batida
           defeituoso (código{" "}
@@ -77,9 +77,9 @@ export function ArticlePTBatidaMotor() {
           característica: ataque rápido, decaimento exponencial,
           fundamental em torno de 200-400&nbsp;Hz com harmónicas até
           3&nbsp;kHz, e periodicidade rigorosamente sincronizada com a
-          rotação do motor dividida por dois. O piston slap e mais
+          rotação do motor dividida por dois. O piston slap é mais
           largo em frequência, mais amortecido, e diminui claramente
-          quando o motor aquece. O knock de combustão e muito mais
+          quando o motor aquece. O knock de combustão é muito mais
           agudo, 5-8&nbsp;kHz, e só aparece sob carga.
         </p>
 
@@ -103,7 +103,7 @@ export function ArticlePTBatidaMotor() {
           ignição deslocada (10&nbsp;%), sensor de batida morto
           (15&nbsp;%), tuchos hidráulicos gastos ou nível de óleo baixo
           (25&nbsp;%), folga de pistão nascente (15&nbsp;%), desgaste de
-          casquilhos (10&nbsp;%), e outros (10&nbsp;%). A boa noticia e
+          casquilhos (10&nbsp;%), e outros (10&nbsp;%). A boa notícia e
           que mais de metade destas causas se repara com menos de
           200&nbsp;EUR &mdash; desde que se apanhe cedo.
         </p>

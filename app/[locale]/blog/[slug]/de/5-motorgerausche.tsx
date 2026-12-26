@@ -35,7 +35,7 @@ export function ArticleDE5Motorgerausche() {
         Steuerkettenprobleme.
       </p>
       <p>
-        <strong>Risiko:</strong> Hoch. Wenn die Steuerkette reisst oder
+        <strong>Risiko:</strong> Hoch. Wenn die Steuerkette reißt oder
         überspringt, können Kolben und Ventile kollidieren &mdash;
         Motorschaden. Kosten für den Steuerkettentausch:{" "}
         <strong>800&ndash;2.500&nbsp;EUR</strong> (arbeitsintensiv). Ein
@@ -50,7 +50,7 @@ export function ArticleDE5Motorgerausche() {
 
       <h2>2. Brummen bei höherer Geschwindigkeit &mdash; Radlager</h2>
       <p>
-        Ab etwa 60&ndash;80&nbsp;km/h hören Sie ein tiefes, gleichmässiges
+        Ab etwa 60&ndash;80&nbsp;km/h hören Sie ein tiefes, gleichmäßiges
         Brummen oder Summen, das bei Kurvenfahrt leiser oder lauter wird.
         Das deutet fast immer auf ein <strong>verschlissenes Radlager</strong>
         {" "}hin. Einfacher Test: Wird das Geräusch in der Linkskurve
@@ -64,14 +64,14 @@ export function ArticleDE5Motorgerausche() {
         sind Spitzenreiter in der Statistik.
       </p>
       <p>
-        <strong>Risiko:</strong> Mittel bis hoch. Ein Radlager das
+        <strong>Risiko:</strong> Mittel bis hoch. Ein Radlager, das
         komplett ausfällt, kann zum Blockieren des Rades führen &mdash;
         lebensgefährlich bei hoher Geschwindigkeit. Kosten:{" "}
         <strong>150&ndash;450&nbsp;EUR</strong> pro Rad (inklusive Einbau).
       </p>
       <p>
         <strong>Was tun:</strong> Zeitnah prüfen lassen (innerhalb von
-        1&ndash;2 Wochen). AutoDiag EU&apos;s Drive-Test kann durch die
+        1&ndash;2 Wochen). AutoDiag EUs Drive-Test kann durch die
         Sensoren Ihres Smartphones (Beschleunigungsmesser und Gyroskop)
         Vibrationen erkennen, die auf Radlagerprobleme hindeuten.
       </p>
@@ -91,7 +91,7 @@ export function ArticleDE5Motorgerausche() {
         nachgibt.
       </p>
       <p>
-        <strong>Risiko:</strong> Mittel. Reisst der Riemen, fällt die
+        <strong>Risiko:</strong> Mittel. Reißt der Riemen, fällt die
         Lichtmaschine aus (Batterie leer innerhalb von Minuten), die
         Servolenkung wird schwergängig und die Kühlung kann ausfallen.
         Kosten: Riemenwechsel <strong>80&ndash;200&nbsp;EUR</strong>,
@@ -122,7 +122,7 @@ export function ArticleDE5Motorgerausche() {
         </li>
         <li>
           <strong>Pleuellager:</strong> Das schwerwiegendere Szenario. Ein
-          verschlissenes Pleuellager klopft stärker und gleichmässiger.
+          verschlissenes Pleuellager klopft stärker und gleichmäßiger.
           Wenn Sie dieses Geräusch hören, handeln Sie sofort &mdash; ein
           Pleuellagerschaden führt unausweichlich zum Motorschaden.
           Kosten: <strong>1.500&ndash;5.000&nbsp;EUR</strong> für eine

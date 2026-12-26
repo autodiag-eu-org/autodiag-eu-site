@@ -14,7 +14,7 @@ export function ArticleDERadlagergeraeusch() {
     },
     {
       q: "Was kostet ein Radlagerwechsel?",
-      a: "Zwischen 180 und 450&nbsp;EUR pro Rad, je nach Fahrzeug und Typ (Radlager in Nabe integriert oder separat). Bei einigen deutschen Fahrzeugen muss ausserdem das ABS neu codiert werden, das kostet 30 bis 60&nbsp;EUR zusätzliche Arbeitszeit.",
+      a: "Zwischen 180 und 450&nbsp;EUR pro Rad, je nach Fahrzeug und Typ (Radlager in Nabe integriert oder separat). Bei einigen deutschen Fahrzeugen muss außerdem das ABS neu codiert werden, das kostet 30 bis 60&nbsp;EUR zusätzliche Arbeitszeit.",
     },
     {
       q: "Kann ich mit einem brummenden Radlager weiterfahren?",
@@ -31,7 +31,7 @@ export function ArticleDERadlagergeraeusch() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Radlagergeräusch: Verschleiss vor dem TÜV erkennen"
+        title="Radlagergeräusch: Verschleiß vor dem TÜV erkennen"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
@@ -69,7 +69,7 @@ export function ArticleDERadlagergeraeusch() {
           Sind alle drei vorhanden, ist es zu 90&nbsp;% ein Radlager. Der
           Klang-Scan integriert diese Abhängigkeiten in seinen 138 Merkmalen:
           Er betrachtet nicht nur das Spektrum im Moment, sondern auch dessen
-          Entwicklung über die dreissig Sekunden der Aufnahme.
+          Entwicklung über die dreißig Sekunden der Aufnahme.
         </p>
 
         <h2>TUeV-Relevanz</h2>
@@ -88,7 +88,7 @@ export function ArticleDERadlagergeraeusch() {
           Ein kaputtes Radlager ist nicht nur ein Ersatzteil. Es bedeutet
           Hitze in der Nabe, den integrierten ABS-Sensor, der durchbrennt
           (150&nbsp;EUR zusätzlich), die Bremsscheibe, die asymmetrisch
-          heiss wird und sich verzieht (weitere 150&nbsp;EUR), und in
+          heiß wird und sich verzieht (weitere 150&nbsp;EUR), und in
           Extremfällen den Achsschenkel, der überhitzt und ebenfalls Spiel
           bekommt (450&nbsp;EUR). Ein Radlager für 220&nbsp;EUR, früh
           erkannt, wird zur Rechnung von 970&nbsp;EUR, wenn man es ein
@@ -99,9 +99,9 @@ export function ArticleDERadlagergeraeusch() {
         <p>
           Für eine verlässliche Erkennung muss man fahren. Ein Scan im
           Stand erfasst fast nichts von der Signatur. Das richtige Protokoll:
-          dreissig Sekunden auf ebener Strasse bei konstanten 70&ndash;90&nbsp;km/h,
+          dreißig Sekunden auf ebener Strasse bei konstanten 70&ndash;90&nbsp;km/h,
           mit zwei leichten Spurwechseln, um die Modulation durch Seitenlast
-          zu testen. Vermeiden Sie stark holprige Strassen, die die Signatur
+          zu testen. Vermeiden Sie stark holprige Straßen, die die Signatur
           in Fahrwerksgeräuschen untergehen lassen. Der SVM liefert eine
           Radlager-Konfidenz zwischen 0 und 100&nbsp;%. Über 60&nbsp;%
           wissen Sie, welche Seite zuerst zu prüfen ist.

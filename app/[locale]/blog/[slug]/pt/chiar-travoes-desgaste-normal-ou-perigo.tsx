@@ -14,15 +14,15 @@ export function ArticlePTChiarTravoes() {
     },
     {
       q: "O Scan Sonoro deteta um problema de travão parado?",
-      a: "Parcialmente. Algumas assinaturas (bronzina presa, backplate corroído) são audíveis em ralenti. Mas para uma analise fiável e preciso gravar em condições reais: três ou quatro travagens suaves entre 50 e 80 km/h dão o melhor resultado.",
+      a: "Parcialmente. Algumas assinaturas (bronzina presa, backplate corroído) são audíveis em ralenti. Mas para uma análise fiável e preciso gravar em condições reais: três ou quatro travagens suaves entre 50 e 80 km/h dão o melhor resultado.",
     },
     {
-      q: "Porque e que os meus travões só chiam em marcha-atrás?",
-      a: "E típico de uma pastilha descentrada na bronzina ou de um sentido de rotação assimétrico das ranhuras do disco. Normalmente benigno mas a verificar, porque também pode anunciar uma coluna de bronzina presa.",
+      q: "Porque é que os meus travões só chiam em marcha-atrás?",
+      a: "É típico de uma pastilha descentrada na bronzina ou de um sentido de rotação assimétrico das ranhuras do disco. Normalmente benigno mas a verificar, porque também pode anunciar uma coluna de bronzina presa.",
     },
     {
       q: "Posso passar na IPO com travões que chiam?",
-      a: "Sim, o chiar por si só não e motivo de reprovação. Mas o desgaste que sinaliza pode provocar um defeito de eficácia no banco de travagem, e isso e reprovação imediata.",
+      a: "Sim, o chiar por si só não é motivo de reprovação. Mas o desgaste que sinaliza pode provocar um defeito de eficácia no banco de travagem, e isso é reprovação imediata.",
     },
   ];
 
@@ -40,9 +40,9 @@ export function ArticlePTChiarTravoes() {
         <p>
           O chiar de travão faz parte dos sons mais mal interpretados
           pelos condutores. Alguns suportam-no durante meses pensando
-          que e &laquo;normal quando esta frio&raquo;, outros entram em
+          que é &laquo;normal quando está frio&raquo;, outros entram em
           pânico ao primeiro guincho e trocam todos os discos quando
-          bastaria um pano. A verdade e mais matizada, e o Scan Sonoro
+          bastaria um pano. A verdade é mais matizada, e o Scan Sonoro
           revela-a objetivamente.
         </p>
 
@@ -62,11 +62,11 @@ export function ArticlePTChiarTravoes() {
           Primeiro, o sinalizador de desgaste mecânico: uma lâmina
           metálica que toca o disco de propósito para avisar. E o chiar
           mais &laquo;amigável&raquo;, porque significa que o engenheiro
-          previu. Da-lhe tempo de ir a oficina sem pânico.
+          previu. Dá-lhe tempo de ir à oficina sem pânico.
         </p>
         <p>
           Segundo, a vitrificação. As pastilhas aquecem demasiado
-          (descida de serra, transito intenso), uma fina camada de resina
+          (descida de serra, trânsito intenso), uma fina camada de resina
           vitrifica-se e o coeficiente de fricção cai. O chiar torna-se
           constante, mesmo em pressão ligeira. Nesta fase e preciso
           mudar pastilhas E retificar discos.
@@ -75,14 +75,14 @@ export function ArticlePTChiarTravoes() {
           Terceiro, a corrosão do backplate. A placa metálica atrás da
           pastilha enferruja, deforma-se ligeiramente, cria mau contacto
           com o pistão da bronzina e induz vibrações. Uma simples
-          escovagem metálica e uma lubrificação cerâmica corrigem o
+          escovagem metálica é uma lubrificação cerâmica corrigem o
           problema em vinte minutos.
         </p>
         <p>
           Quarto, a bronzina presa. Uma coluna de guia agarrada faz
           trabalhar uma só pastilha, que se desgasta de forma enviesada,
           o disco aquece assimetricamente e o chiar aparece com um
-          puxão do veiculo ao travar. E o caso mais caro porque uma
+          puxão do veículo ao travar. E o caso mais caro porque uma
           bronzina nova custa entre 120 e 400 euros montada.
         </p>
 
@@ -112,7 +112,7 @@ export function ArticlePTChiarTravoes() {
         <h2>O protocolo de scan eficaz</h2>
         <p>
           Para um diagnóstico de travão fiável, não digitalize em ralenti.
-          Lance a app, conduza numa estrada com pouco transito, faca
+          Lance a app, conduza numa estrada com pouco trânsito, faça
           três travagens suaves entre 60 e 30 km/h espaçadas de cinco
           segundos, depois uma travagem mais forte. A gravação captura a
           assinatura em condições reais, com a vibração mecânica mas sem

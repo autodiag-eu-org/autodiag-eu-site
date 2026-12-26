@@ -6,11 +6,11 @@ export function ArticleESRodamientoRueda() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Como identificar el lado del rodamiento averiado?",
-      a: "Gire ligeramente el volante a la derecha en carretera libre: si el ruido disminuye, es el rodamiento IZQUIERDO (la carga pasa a la derecha, que esta sana). Si el ruido aumenta, es el DERECHO. El Escaneo Sonoro aporta la objetividad, pero esta prueba manual ayuda a confirmar.",
+      a: "Gire ligeramente el volante a la derecha en carretera libre: si el ruido disminuye, es el rodamiento IZQUIERDO (la carga pasa a la derecha, que está sana). Si el ruido aumenta, es el DERECHO. El Escaneo Sonoro aporta la objetividad, pero esta prueba manual ayuda a confirmar.",
     },
     {
       q: "&iquest;Es el rodamiento motivo de rechazo en la ITV?",
-      a: "Si, desde 2019 en Francia y también en la ITV española. Un juego excesivo de rodamiento o un ruido anormal audible en el banco de rodillos provoca una segunda visita. Lo mismo ocurre con el TUV alemán y el MOT británico.",
+      a: "Sí, desde 2019 en Francia y también en la ITV española. Un juego excesivo de rodamiento o un ruido anormal audible en el banco de rodillos provoca una segunda visita. Lo mismo ocurre con el TUV alemán y el MOT británico.",
     },
     {
       q: "&iquest;Cuanto cuesta cambiar un rodamiento?",
@@ -22,7 +22,7 @@ export function ArticleESRodamientoRueda() {
     },
     {
       q: "&iquest;Detecta el escaneo un rodamiento que empieza a fallar?",
-      a: "Si, ese es precisamente su punto fuerte. Un rodamiento incipiente produce un zumbido leve entre 200-400 Hz que el oído humano, sentado en un habitáculo ruidoso, no percibe. El SVM lo aisla entre sus 138 características.",
+      a: "Sí, ese es precisamente su punto fuerte. Un rodamiento incipiente produce un zumbido leve entre 200-400 Hz que el oído humano, sentado en un habitáculo ruidoso, no percibe. El SVM lo aísla entre sus 138 características.",
     },
   ];
 
@@ -38,7 +38,7 @@ export function ArticleESRodamientoRueda() {
         category="Prevencion"
       >
         <p>
-          El rodamiento de rueda es una de las piezas mas tramposas de un
+          El rodamiento de rueda es una de las piezas más tramposas de un
           coche. Empieza a fatigarse sobre los 90&nbsp;000 km, da la primera
           señal audible hacia los 110&nbsp;000 km y sigue rodando hasta los
           150&nbsp;000 km antes de ser realmente peligroso. El problema es
@@ -55,7 +55,7 @@ export function ArticleESRodamientoRueda() {
           cuando las superficies de contacto empiezan a marcarse: la grasa
           se degrada, las pistas internas presentan micro-escamas, y cada
           rotación genera un choque acústico modulado por la velocidad. La
-          frecuencia fundamental se situa entre 100 y 300 Hz a 80 km/h, con
+          frecuencia fundamental se sitúa entre 100 y 300 Hz a 80 km/h, con
           armónicos hasta 2 kHz. Es en esta zona donde el SVM es más
           preciso.
         </p>
@@ -65,17 +65,17 @@ export function ArticleESRodamientoRueda() {
           Tres características identifican con certeza un rodamiento: el
           ruido aumenta con la velocidad (proporcional), modula con la
           carga lateral (curva suave) y desaparece cuando alivia ligeramente
-          la rueda al decelerar. Si las tres estan presentes, es un
-          rodamiento con un 90&nbsp;% de certeza. El Escaneo Sonoro íntegra
+          la rueda al decelerar. Si las tres están presentes, es un
+          rodamiento con un 90&nbsp;% de certeza. El Escaneo Sonoro integra
           estas dependencias en sus 138 características: no mira solo el
           espectro en el instante T, sino también como evoluciona a lo
-          largo de los treinta segundos de grabacion.
+          largo de los treinta segundos de grabación.
         </p>
 
-        <h2>Lo que esta en juego en la ITV</h2>
+        <h2>Lo que está en juego en la ITV</h2>
         <p>
           Desde la reforma de la inspección técnica, los puntos de
-          verificación de suspensión y tren de rodaje son mas estrictos. Un
+          verificación de suspensión y tren de rodaje son más estrictos. Un
           juego de rodamiento medido con comparador supone un defecto
           grave con segunda visita obligatoria. Cuente 40 a 60 euros por la
           segunda visita además de la reparación. La misma lógica se aplica
@@ -89,7 +89,7 @@ export function ArticleESRodamientoRueda() {
           Un rodamiento que se suelta no es solo una pieza que cambiar. Es
           el calor que sube en el buje, el sensor ABS integrado que se
           quema (150 euros adicionales), el disco de freno que se calienta
-          asimetricamente y se alabea (150 euros mas), y en casos
+          asimetricamente y se alabea (150 euros más), y en casos
           extremos, la mangueta que se sobrecalienta y toma juego a su vez
           (450 euros). Un rodamiento de 220 euros detectado a tiempo se
           convierte en una factura de 970 euros si se deja seis meses.
@@ -97,14 +97,14 @@ export function ArticleESRodamientoRueda() {
 
         <h2>Protocolo de escaneo del rodamiento</h2>
         <p>
-          Para una deteccion fiable hay que rodar. Un escaneo estacionario
+          Para una detección fiable hay que rodar. Un escaneo estacionario
           capta muy poco de la firma. El protocolo correcto: treinta
           segundos en carretera plana a velocidad estable entre 70 y 90
           km/h, con dos cambios de carril suaves para probar la modulación
           por carga lateral. Evite las carreteras muy bacheadas que ahogan
-          la firma en los ruidos de suspensión. El SVM dara una confianza
+          la firma en los ruidos de suspensión. El SVM dará una confianza
           &laquo;rodamiento&raquo; entre 0 y 100&nbsp;%. Por encima del 60&nbsp;%,
-          ya sabe que lado verificar prioritariamente.
+          ya sabe qué lado verificar prioritariamente.
         </p>
 
         <h2>Lo que la adaptación auditiva le oculta</h2>
@@ -118,7 +118,7 @@ export function ArticleESRodamientoRueda() {
           hay que reaccionar aunque su oído diga &laquo;todo va bien&raquo;.
         </p>
 
-        <h2>Para ir mas lejos</h2>
+        <h2>Para ir más lejos</h2>
         <p>
           Lea también{" "}
           <Link href="/es/blog/controle-preventif-son-eviter-facture-cascade">
@@ -132,7 +132,7 @@ export function ArticleESRodamientoRueda() {
           <Link href="/es/codes/p0011">P0011</Link>{" "}
           o un problema de ABS aparece al mismo tiempo, es posiblemente el
           sensor de velocidad de rueda perturbado por el juego del
-          rodamiento. El OBD2 solo no dira cual de los dos es la causa
+          rodamiento. El OBD2 solo no dirá cuál de los dos es la causa
           raíz.
         </p>
       </ArticleLayoutV2>

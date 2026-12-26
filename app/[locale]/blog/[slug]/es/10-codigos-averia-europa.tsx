@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleES10CodigosAveria() {
   const faq: FaqItem[] = [
     {
-      q: "Cual es el código OBD2 más frecuente en Europa?",
-      a: "P0420 (eficacia del catalizador por debajo del umbral) es con diferencia el más frecuente en coches europeos de más de 8 anos. Suele deberse a una sonda lambda envejecida o a un catalizador fatigado.",
+      q: "Cuál es el código OBD2 más frecuente en Europa?",
+      a: "P0420 (eficacia del catalizador por debajo del umbral) es con diferencia el más frecuente en coches europeos de más de 8 años. Suele deberse a una sonda lambda envejecida o a un catalizador fatigado.",
     },
     {
       q: "Puedo pasar la ITV con un código activo?",
-      a: "No. Desde 2018, un testigo del motor encendido es causa de rechazo grave. Aunque el código este solo almacenado y el testigo apagado, algunos inspectores lo leen igualmente. Resuelve siempre la causa, no solo borres.",
+      a: "No. Desde 2018, un testigo del motor encendido es causa de rechazo grave. Aunque el código esté solo almacenado y el testigo apagado, algunos inspectores lo leen igualmente. Resuelve siempre la causa, no solo borres.",
     },
     {
       q: "Todos los códigos P afectan al motor?",
-      a: "Los códigos P (Powertrain) afectan a motor y transmisión. Los C a chasis (ABS, ESP), los B a carrocería (airbag, climatizacion) y los U al bus CAN y comunicación entre centralitas.",
+      a: "Los códigos P (Powertrain) afectan a motor y transmisión. Los C a chasis (ABS, ESP), los B a carrocería (airbag, climatización) y los U al bus CAN y comunicación entre centralitas.",
     },
     {
       q: "Cuanto cuesta la reparación más cara de esta lista?",
-      a: "Un catalizador original para un P0420 puede costar de 700 a 1600 EUR en España, mas en marcas premium. Un catalizador adaptable cuesta 220 a 480 EUR. La sonda lambda como causa real cuesta solo 70 a 160 EUR.",
+      a: "Un catalizador original para un P0420 puede costar de 700 a 1600 EUR en España, más en marcas premium. Un catalizador adaptable cuesta 220 a 480 EUR. La sonda lambda como causa real cuesta solo 70 a 160 EUR.",
     },
     {
       q: "Puedo leer estos códigos con el móvil?",
-      a: "Si. Un adaptador ELM327 Bluetooth (desde 20 EUR) combinado con AutoDiag EU lee los diez códigos en segundos y los explica en español. Sin diagnóstico caro en taller.",
+      a: "Sí. Un adaptador ELM327 Bluetooth (desde 20 EUR) combinado con AutoDiag EU lee los diez códigos en segundos y los explica en español. Sin diagnóstico caro en taller.",
     },
   ];
 
@@ -31,11 +31,11 @@ export function ArticleES10CodigosAveria() {
       <FaqJsonLd items={faq} />
       <ArticleLayout
         locale="es"
-        title="Los 10 códigos de avería OBD2 mas frecuentes en Europa"
+        title="Los 10 códigos de avería OBD2 más frecuentes en Europa"
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={11}
-        category="Codigos averia"
+        category="Códigos avería"
       >
         <p>
           De Lisboa a Berlin: los mismos diez códigos OBD2 son responsables
@@ -65,7 +65,7 @@ export function ArticleES10CodigosAveria() {
         </h2>
         <p>
           La centralita detecta poco combustible en la mezcla. Causas:
-          entrada de aire en el colector, caudalimetro sucio (limpieza 15
+          entrada de aire en el colector, caudalímetro sucio (limpieza 15
           EUR, sustitución 100 a 230 EUR), inyector defectuoso. Típico en
           coches con más de 120&thinsp;000 km.
         </p>
@@ -87,7 +87,7 @@ export function ArticleES10CodigosAveria() {
         </h2>
         <p>
           El sistema de recuperación de vapores de combustible tiene una
-          fuga. La causa más frecuente: tapón del deposito mal cerrado (0
+          fuga. La causa más frecuente: tapón del depósito mal cerrado (0
           EUR para apretar, 15 EUR para uno nuevo). Otras causas: válvulas
           EVAP defectuosas (50 a 140 EUR), canister con fuga.
         </p>
@@ -112,21 +112,21 @@ export function ArticleES10CodigosAveria() {
 
         <h2>7. P0401 &mdash; Flujo insuficiente de EGR</h2>
         <p>
-          La válvula de recirculacion de gases esta carbonizada o bloqueada.
+          La válvula de recirculacion de gases está carbonizada o bloqueada.
           Limpieza 70 a 180 EUR, sustitución 280 a 650 EUR. Típico en
-          diesel con mucho recorrido urbano.
+          diésel con mucho recorrido urbano.
         </p>
 
         <h2>8. P0455 &mdash; Fuga EVAP grande</h2>
         <p>
-          Como P0442, pero mas grande. Tapón defectuoso, tubo EVAP roto o
+          Como P0442, pero más grande. Tapón defectuoso, tubo EVAP roto o
           canister agrietado. Coste 25 a 280 EUR según la causa.
         </p>
 
         <h2>9. P0172 &mdash; Mezcla rica (banco 1)</h2>
         <p>
           Lo contrario de P0171. Regulador de presión defectuoso, inyector
-          con fuga, caudalimetro alterado. Sin resolver: consumo alto y
+          con fuga, caudalímetro alterado. Sin resolver: consumo alto y
           daño al catalizador. Coste 90 a 480 EUR según la causa.
         </p>
 
@@ -138,7 +138,7 @@ export function ArticleES10CodigosAveria() {
           1900 EUR.
         </p>
 
-        <h2>Conclusion</h2>
+        <h2>Conclusión</h2>
         <p>
           Estos diez códigos cubren cerca de tres cuartos de los casos de
           testigo del motor encendido en Europa. Con un adaptador ELM327

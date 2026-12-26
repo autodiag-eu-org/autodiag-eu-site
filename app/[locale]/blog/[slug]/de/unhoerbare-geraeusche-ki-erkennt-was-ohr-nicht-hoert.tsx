@@ -41,7 +41,7 @@ export function ArticleDESonsInaudibles() {
           Probieren Sie ein Experiment. Starten Sie Ihr Auto, lassen Sie
           es im Leerlauf und hören Sie aufmerksam zu. Sie hören den
           Motor, natürlich, aber was nehmen Sie wirklich wahr? Ein
-          gleichmässiges Schnurren. Ein leises Auspuffrauschen.
+          gleichmäßiges Schnurren. Ein leises Auspuffrauschen.
           Vielleicht einen sich einschaltenden Lüfter. Das war&apos;s.
           Doch ein Mikrofon am gleichen Ort nimmt weit mehr auf: etwa
           4000 mal mehr Information pro Sekunde als Ihr Gehirn bewusst

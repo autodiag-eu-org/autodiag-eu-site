@@ -6,7 +6,7 @@ export function ArticleESGolpeteoMotor() {
   const faq: FaqItem[] = [
     {
       q: "Mi motor golpea al arrancar en frío y luego desaparece, &iquest;es grave?",
-      a: "No necesariamente. Un golpeteo breve en frío que desaparece en 10-30 segundos suele indicar taques hidráulicos que se represurizan. Si es diario y el nivel de aceite esta bien, simplemente añade un aceite de buena calidad en el siguiente cambio. Si el golpeteo persiste en caliente o vuelve bajo carga, es otra cosa.",
+      a: "No necesariamente. Un golpeteo breve en frío que desaparece en 10-30 segundos suele indicar taqués hidráulicos que se represurizan. Si es diario y el nivel de aceite está bien, simplemente añade un aceite de buena calidad en el siguiente cambio. Si el golpeteo persiste en caliente o vuelve bajo carga, es otra cosa.",
     },
     {
       q: "&iquest;Que diferencia hay entre picado y golpeteo?",
@@ -14,15 +14,15 @@ export function ArticleESGolpeteoMotor() {
     },
     {
       q: "&iquest;El código P0325 significa que mi motor golpea?",
-      a: "No, el código P0325 concierne al circuito eléctrico del sensor de golpeteo, no al golpeteo en si. El sensor puede estar averiado sin que el motor pique, o el motor puede picar sin que el código se encienda si el sensor esta muerto. Un escaneo sonoro verifica la realidad del ruido independientemente del sensor.",
+      a: "No, el código P0325 concierne al circuito eléctrico del sensor de golpeteo, no al golpeteo en sí. El sensor puede estar averiado sin que el motor pique, o el motor puede picar sin que el código se encienda si el sensor está muerto. Un escaneo sonoro verifica la realidad del ruido independientemente del sensor.",
     },
     {
       q: "&iquest;Cuanto cuesta un motor que golpea ignorado?",
-      a: "Un golpeteo de biela severo destruye el motor completo en unos cientos de kilómetros. Sustitución: 2500 a 6000&nbsp;EUR. Deteccion temprana por escaneo sonoro: cambias los cojinetes por 400 a 900&nbsp;EUR.",
+      a: "Un golpeteo de biela severo destruye el motor completo en unos cientos de kilómetros. Sustitución: 2500 a 6000&nbsp;EUR. Detección temprana por escaneo sonoro: cambias los cojinetes por 400 a 900&nbsp;EUR.",
     },
     {
       q: "&iquest;Puedo rodar con un ligero golpeteo?",
-      a: "Hasta el taller si, despacio, sin regimenes altos. No más allá. Cada kilómetro con un golpeteo mecánico agrava el desgaste exponencialmente.",
+      a: "Hasta el taller si, despacio, sin regímenes altos. No más allá. Cada kilómetro con un golpeteo mecánico agrava el desgaste exponencialmente.",
     },
   ];
 
@@ -40,8 +40,8 @@ export function ArticleESGolpeteoMotor() {
         <p>
           Hay golpeteo y golpeteo. Un ruido metálico bajo el capot no
           tiene nada de excepcional &mdash; todos los motores producen
-          algunos, a diversos grados. El problema es saber cuales son
-          normales y cuales anuncian una reparación de 3000&nbsp;EUR. Sin
+          algunos, a diversos grados. El problema es saber cuáles son
+          normales y cuáles anuncian una reparación de 3000&nbsp;EUR. Sin
           herramienta, incluso un mecánico experimentado puede
           equivocarse. Con el Escaneo Sonoro de AutoDiag EU obtienes una
           respuesta en menos de un minuto, con nivel de confianza
@@ -52,13 +52,13 @@ export function ArticleESGolpeteoMotor() {
         <p>
           Primera familia: el picado de combustión, o knock. Un sonido
           metálico agudo al pisar el acelerador, a menudo en cuesta o en
-          reprise. La causa es una auto-inflamación del combustible antes
-          de la chispa de la bujía, tipicamente por índice de octano
+          recuperación. La causa es una auto-inflamación del combustible antes
+          de la chispa de la bujía, típicamente por índice de octano
           demasiado bajo, encendido demasiado avanzado o sensor de
           golpeteo defectuoso (código{" "}
           <Link href="/es/codes/p0325">P0325</Link>
           ). Segunda familia: el golpeteo mecánico, o pistón slap. Un
-          sonido mas sordo, sobre todo en frío, por holgura excesiva
+          sonido más sordo, sobre todo en frío, por holgura excesiva
           entre pistón y camisa. Tercera familia: el golpeteo de biela,
           el más grave. Un martilleo ritmado que signa cojinetes de biela
           gastados.
@@ -79,7 +79,7 @@ export function ArticleESGolpeteoMotor() {
           ataque rápido, decay exponencial, fundamental alrededor de
           200-400&nbsp;Hz con armónicos hasta 3&nbsp;kHz, y periodicidad
           rigurosamente sincronizada con la rotación del motor dividida
-          por dos. El pistón slap es más ancho en frecuencia, mas
+          por dos. El pistón slap es más ancho en frecuencia, más
           amortiguado, y disminuye claramente cuando el motor calienta.
           El knock de combustión es mucho más agudo, 5-8&nbsp;kHz, y solo
           aparece bajo carga.
@@ -95,15 +95,15 @@ export function ArticleESGolpeteoMotor() {
           <Link href="/es/codes/p0011">P0011</Link>{" "}
           sobre la distribución variable puede enmascarar o amplificar
           ciertos golpeteos. Esta fusión aumenta la precisión efectiva
-          del 91,3&nbsp;% a mas del 94&nbsp;%.
+          del 91,3&nbsp;% a más del 94&nbsp;%.
         </p>
 
-        <h2>Las causas mas frecuentes</h2>
+        <h2>Las causas más frecuentes</h2>
         <p>
           Por orden de frecuencia en clientela europea: combustible de
           mala calidad (15-20&nbsp;% de los golpeteos ligeros), reglaje
           de encendido desplazado (10&nbsp;%), sensor de golpeteo muerto
-          (15&nbsp;%), taques hidráulicos gastados o nivel de aceite
+          (15&nbsp;%), taqués hidráulicos gastados o nivel de aceite
           bajo (25&nbsp;%), holgura de pistón naciente (15&nbsp;%),
           desgaste de cojinetes (10&nbsp;%), y otros (10&nbsp;%). La
           buena noticia es que más de la mitad de esas causas se reparan
@@ -117,13 +117,13 @@ export function ArticleESGolpeteoMotor() {
           estado. La holgura mecánica crece, las partículas metálicas
           contaminan el aceite, y en seis meses pasas de una reparación
           de 500&nbsp;EUR a un cambio de motor completo. Por eso
-          insistimos tanto en la deteccion temprana.
+          insistimos tanto en la detección temprana.
         </p>
 
         <h2>Lo que hay que hacer</h2>
         <p>
-          Si oyes algo, lanza un escaneo sonoro. Si el sistema índica
-          knock con mas del 60&nbsp;% de confianza, contrasta con un
+          Si oyes algo, lanza un escaneo sonoro. Si el sistema indica
+          knock con más del 60&nbsp;% de confianza, contrasta con un
           escaneo en frío y otro en caliente. Si la confianza se mantiene
           alta, pasa rápido por taller, incluso sin testigo encendido.
         </p>

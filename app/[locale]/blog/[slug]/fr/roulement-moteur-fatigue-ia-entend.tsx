@@ -6,18 +6,18 @@ export function ArticleRoulementMoteurFatigue() {
   const faq: FaqItem[] = [
     {
       q: "Comment différencier un bruit de roulement moteur d&apos;un bruit de roulement de roue ?",
-      a: "Le roulement de roue varie avec la vitesse du véhicule et change dans les virages. Le roulement moteur varie avec le régime moteur, pas avec la vitesse, et reste identique quelle que soit la direction. Un test simple : au point mort, si le bruit persiste quand le régime monte, c&apos;est moteur. S&apos;il disparaît, c&apos;est probablement roue.",
+      a: "Le roulement de roue varie avec la vitesse du véhicule et change dans les virages. Le roulement moteur varie avec le régime moteur, pas avec la vitesse, et reste identique quelle que soit la direction. Un test simple : au point mort, si le bruit persiste quand le régime monte, c&apos;est moteur. S&apos;il disparaît, c&apos;est probablement la roue.",
     },
     {
       q: "Quels roulements à l&apos;intérieur du moteur peuvent s&apos;user ?",
-      a: "Les coussinets de bielle et de vilebrequin (les plus graves), les paliers d&apos;arbre a cames, les roulements de pompe a eau, de pompe a huile, et dans certains cas les roulements de turbo. Chacun a une signature sonore différente, localisée à une fréquence spécifique liée à sa position géométrique dans le moteur.",
+      a: "Les coussinets de bielle et de vilebrequin (les plus graves), les paliers d&apos;arbre à cames, les roulements de pompe à eau, de pompe à huile, et dans certains cas les roulements de turbo. Chacun a une signature sonore différente, localisée à une fréquence spécifique liée à sa position géométrique dans le moteur.",
     },
     {
       q: "Le niveau d&apos;huile bas peut-il faire bruit de roulement sans usure réelle ?",
-      a: "Oui. Un niveau d&apos;huile insuffisant prive les coussinets de leur film lubrifiant et produit des bruits métalliques semblables à un début d&apos;usure. Première chose à vérifier avant tout diagnostic : le niveau. Si le bruit disparaît après remise a niveau, vous avez évite une catastrophe. Sinon, l&apos;usure est réelle.",
+      a: "Oui. Un niveau d&apos;huile insuffisant prive les coussinets de leur film lubrifiant et produit des bruits métalliques semblables à un début d&apos;usure. Première chose à vérifier avant tout diagnostic : le niveau. Si le bruit disparaît après remise à niveau, vous avez évité une catastrophe. Sinon, l&apos;usure est réelle.",
     },
     {
-      q: "A quel kilométrage les coussinets commencent-ils a fatiguer ?",
+      q: "À quel kilométrage les coussinets commencent-ils à fatiguer ?",
       a: "Sur un moteur correctement entretenu avec des vidanges régulières, les coussinets tiennent 250 000 à 400 000 km sans problème. Avec des vidanges négligées, ça peut chuter à 120 000 km. Certains moteurs ont des défauts de conception connus qui réduisent encore la durée de vie. Vérifiez les retours sur votre motorisation.",
     },
     {
@@ -39,11 +39,11 @@ export function ArticleRoulementMoteurFatigue() {
       >
         <p>
           Dans la hiérarchie des pannes moteur, les roulements occupent une
-          place a part. Quand un coussinet de bielle lâche, ce n&apos;est pas
+          place à part. Quand un coussinet de bielle lâche, ce n&apos;est pas
           une réparation, c&apos;est un remplacement moteur. Quand un palier
-          d&apos;arbre a cames grippe, ce n&apos;est pas un désagrément,
+          d&apos;arbre à cames grippe, ce n&apos;est pas un désagrément,
           c&apos;est une casse en cascade. Heureusement, aucune de ces
-          pannes n&apos;arrive sans prévenir. Toutes produisent, des les
+          pannes n&apos;arrive sans prévenir. Toutes produisent, dès les
           premières centaines de kilomètres d&apos;usure, une signature
           sonore subtile mais parfaitement identifiable — à condition
           d&apos;avoir le bon outil pour l&apos;écouter.
@@ -53,7 +53,7 @@ export function ArticleRoulementMoteurFatigue() {
         <p>
           Un roulement en bonne santé tourne presque en silence. Un film
           d&apos;huile de quelques microns sépare les surfaces mobiles, et
-          tant que ce film est présent, l&apos;usure est nulle. Des que le
+          tant que ce film est présent, l&apos;usure est nulle. Dès que le
           film s&apos;amincit — huile trop vieille, niveau trop bas,
           surchauffe momentanée — les aspesites des deux surfaces
           s&apos;effleurent. Ces contacts produisent des micro-impacts
@@ -70,7 +70,7 @@ export function ArticleRoulementMoteurFatigue() {
           bielle produisent un grondement grave autour de 80-200 Hz, cale
           sur la rotation moteur. Les coussinets de vilebrequin sont
           similaires mais avec une empreinte plus large. Les paliers
-          d&apos;arbre a cames travaillent a moitié du régime moteur et
+          d&apos;arbre à cames travaillent à moitié du régime moteur et
           émettent vers 100-400 Hz. Les roulements de turbo, beaucoup plus
           petits et beaucoup plus rapides, produisent des pics étroits
           entre 8 et 14 kHz. Le SVM distingue ces quatre familles avec une
@@ -105,10 +105,10 @@ export function ArticleRoulementMoteurFatigue() {
         <p>
           Un coussinet détecte au stade d&apos;usure initiale (premiers 10%
           du jeu anormal) se remplace lors d&apos;une opération bielles,
-          pour 400 a 900 euros selon le véhicule et la main-d&apos;oeuvre.
-          Le même coussinet ignore jusqu&apos;a la casse détruit la
+          pour 400 à 900 euros selon le véhicule et la main-d&apos;œuvre.
+          Le même coussinet ignore jusqu&apos;à la casse détruit la
           manivelle, rayure les paliers, envoie des particules partout, et
-          impose un remplacement moteur complet pour 3500 a 6000 euros.
+          impose un remplacement moteur complet pour 3500 à 6000 euros.
           Cette asymétrie brutale est la raison principale pour laquelle
           le scan sonore préventif existe. Lisez aussi{" "}
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
@@ -119,8 +119,8 @@ export function ArticleRoulementMoteurFatigue() {
 
         <h2>Les faux positifs et comment les gérer</h2>
         <p>
-          Aucun classifieur n&apos;est parfait. Le SVM a 91.3% de précision,
-          donc environ 1 cas sur 11 est mal classe. Pour le bearing noise
+          Aucun classifieur n&apos;est parfait. Le SVM à 91.3% de précision,
+          donc environ 1 cas sur 11 est mal classé. Pour le bearing noise
           spécifiquement, les confusions les plus fréquentes sont avec les
           claquements légers (knock) et les bruits de distribution. Pour
           gérer ça, faites toujours un second scan 24-48h après une
@@ -135,10 +135,10 @@ export function ArticleRoulementMoteurFatigue() {
           Si votre scan indique bearing noise avec plus de 60% de
           confiance : primo, vérifiez le niveau d&apos;huile. Secondo,
           regardez sa couleur. Tertio, évitez les forts régimes et les
-          charges élevées jusqu&apos;a diagnostic. Quarto, prenez
-          rendez-vous dans la semaine. Un roulement qui commence a
+          charges élevées jusqu&apos;à diagnostic. Quarto, prenez
+          rendez-vous dans la semaine. Un roulement qui commence à
           marquer n&apos;est jamais stable : il s&apos;aggrave. La fenêtre
-          d&apos;intervention utile est de quelques semaines a quelques
+          d&apos;intervention utile est de quelques semaines à quelques
           mois selon l&apos;intensité. Si vous voyez un code{" "}
           <Link href="/codes/p0011">P0011</Link>{" "}
           en plus du scan, la priorité est encore plus haute. Pour

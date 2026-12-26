@@ -65,7 +65,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
         </p>
         <p>
           Kritisch (20 bis 25 Punkte): mehrfache Fehlzündungen,
-          Motortemperatur ausserhalb, niedriger Öldruck. Hoch (12 bis
+          Motortemperatur außerhalb, niedriger Öldruck. Hoch (12 bis
           18): müde Lambda, langanhaltend fettes oder mageres Gemisch,
           blockierte AGR. Mittel (6 bis 12): Katalysator am Limit,
           ABS-Sensor, Airbag. Niedrig (2 bis 5): informative Defekte,
@@ -86,7 +86,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
         <p>
           Die 11 SVM-Klassen haben nach Motor-Schwere kalibrierte
           Gewichte: knock und bearing noise haben die höchsten Gewichte
-          (tiefer mechanischer Verschleiss), belt noise und tick mittlere
+          (tiefer mechanischer Verschleiß), belt noise und tick mittlere
           Gewichte, air leak und exhaust leak mittlere bis niedrige
           Gewichte.
         </p>
@@ -96,7 +96,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
           Jeder visuelle Befund ist in drei Stufen klassifiziert. Klein
           (3 bis 5 Punkte Verlust): trockener Ölfleck, leichte
           Oberflächenkorrosion, Reifen mit ausreichender Tiefe aber
-          sichtbarem Verschleiss. Mittel (8 bis 12): aktive Leckage,
+          sichtbarem Verschleiß. Mittel (8 bis 12): aktive Leckage,
           aktive Korrosion, Belag unter 4&nbsp;mm, Reifen nahe
           gesetzlicher Grenze. Stark (15 bis 20): grosse Leckage,
           durchdringender Rost, Belag am Lebensende, Reifen an der

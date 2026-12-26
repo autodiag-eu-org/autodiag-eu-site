@@ -66,7 +66,7 @@ export function ArticleDELueftungspfeifen() {
           Geräusch nimmt zu, wenn Sie die Lüftung höherstellen. Lösung:
           15&nbsp;EUR für den Filter und zehn Minuten Wechsel. Das
           Problem: Wenn man es laufen lässt, zwingt man den Gebläsemotor
-          zur Überlast, sein Lager wird heiss, und die Rechnung steigt
+          zur Überlast, sein Lager wird heiß, und die Rechnung steigt
           von 15&nbsp;EUR auf 180&nbsp;EUR in wenigen Monaten.
         </p>
 
@@ -100,7 +100,7 @@ export function ArticleDELueftungspfeifen() {
         <p>
           Ein ermüdeter Kompressor zwingt den Kältekreislauf zum
           Überhitzen, was das Öl zersetzt, die Dichtungen schneller
-          verschleisst, eine Mikro-Leckage erzeugt, den Kompressor noch
+          verschleißt, eine Mikro-Leckage erzeugt, den Kompressor noch
           mehr belastet und noch stärker heizt. In sechs Monaten
           springen Sie von einem Pfeifen zu einer Gasnachfuellung UND
           einem Kompressortausch UND einer Desinfektion wegen Schimmel im

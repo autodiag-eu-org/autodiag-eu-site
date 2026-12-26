@@ -103,7 +103,7 @@ export function ArticleDEKIVisionLeckagen() {
           Reparatur binnen 15 Tagen. Moderate Leckage: Fahrten auf das
           Nötigste, Reparatur in 48 Stunden. Kritische Leckage von
           Brems- oder wichtiger Kühlflüssigkeit: nicht mehr fahren,
-          Abschleppen Pflicht. Derselbe Logik wie beim{" "}
+          Abschleppen Pflicht. Dieselbe Logik wie beim{" "}
           <Link href="/de/codes/p0128">Code P0128</Link> —
           antizipieren kostet immer weniger.
         </p>

@@ -113,7 +113,7 @@ export function ArticleDEVerstopfterKatalysator() {
           nicht bei gebrochenem Monolith. Kosten: 20 bis 40&nbsp;EUR pro
           Behandlung, über zwei oder drei Tankfuellungen. Die thermische
           Regeneration in der Werkstatt (der Kat wird bei kontrolliertem
-          Zyklus glüh heiss) kostet 100 bis 250&nbsp;EUR und kann einen
+          Zyklus glüh heiß) kostet 100 bis 250&nbsp;EUR und kann einen
           leicht verstopften Kat retten.
         </p>
 

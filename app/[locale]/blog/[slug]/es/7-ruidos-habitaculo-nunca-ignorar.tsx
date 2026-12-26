@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleES7RuidosHabitaculo() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cuales son los ruidos de habitáculo mas peligrosos de ignorar?",
-      a: "El golpe de dirección en una rotonda, el zumbido de un rodamiento que sube con la velocidad, y el golpe seco de la suspensión en los baches. Estos tres afectan directamente al comportamiento del coche y pueden acabar en perdida de control.",
+      q: "&iquest;Cuáles son los ruidos de habitáculo más peligrosos de ignorar?",
+      a: "El golpe de dirección en una rotonda, el zumbido de un rodamiento que sube con la velocidad, y el golpe seco de la suspensión en los baches. Estos tres afectan directamente al comportamiento del coche y pueden acabar en pérdida de control.",
     },
     {
       q: "Mi oído se ha acostumbrado al ruido, &iquest;es grave?",
-      a: "Si, y por eso existe el Escaneo Sonoro. El cerebro humano filtra automáticamente los sonidos repetidos a diario, un fenómeno llamado adaptación auditiva. La IA nunca se adapta: compara tu habitáculo con el modelo SVM de 7 clases entrenado al 75,05&nbsp;% de precisión sobre 138 características.",
+      a: "Sí, y por eso existe el Escaneo Sonoro. El cerebro humano filtra automáticamente los sonidos repetidos a diario, un fenómeno llamado adaptación auditiva. La IA nunca se adapta: compara tu habitáculo con el modelo SVM de 7 clases entrenado al 75,05&nbsp;% de precisión sobre 138 características.",
     },
     {
-      q: "&iquest;Con que frecuencia escanear el habitáculo?",
+      q: "&iquest;Con qué frecuencia escanear el habitáculo?",
       a: "Un escaneo al mes basta para detectar tendencias. Si la confianza de un chirrido empieza a subir de un mes al siguiente, es la señal para actuar antes de la visita al taller.",
     },
     {
       q: "&iquest;El escaneo se hace en marcha o parado?",
-      a: "EN MARCHA, ahí esta el interés. Muchos ruidos de habitáculo solo aparecen en carga: rodamiento que zumba a 70&nbsp;km/h, golpe de amortiguador en juntas de asfalto, silbido del climatizador a plena ventilación. La app graba varios segundos en condiciones reales.",
+      a: "EN MARCHA, ahí está el interés. Muchos ruidos de habitáculo solo aparecen en carga: rodamiento que zumba a 70&nbsp;km/h, golpe de amortiguador en juntas de asfalto, silbido del climatizador a plena ventilación. La app graba varios segundos en condiciones reales.",
     },
     {
       q: "&iquest;Que diferencia hay con el escaneo del motor?",
-      a: "El escaneo del motor analiza el vano (11 clases, golpeteo, turbo, correa). El escaneo del habitáculo analiza lo que oyes en el puesto de conducción: suspensión, rodamientos, frenos, dirección, climatizacion. Ambos son complementarios.",
+      a: "El escaneo del motor analiza el vano (11 clases, golpeteo, turbo, correa). El escaneo del habitáculo analiza lo que oyes en el puesto de conducción: suspensión, rodamientos, frenos, dirección, climatización. Ambos son complementarios.",
     },
   ];
 
@@ -61,7 +61,7 @@ export function ArticleES7RuidosHabitaculo() {
         <h2>2. El golpe seco en los baches</h2>
         <p>
           Un &laquo;tac&raquo; neto al pasar un badenn o una tapa de
-          alcantarilla: suspensión. Mas concretamente, un silentblock
+          alcantarilla: suspensión. Más concretamente, un silentblock
           cansado, un bieleta de barra estabilizadora muerta o un tope de
           amortiguador que golpea. En nuestra base de entrenamiento, este
           ruido cae en la clase &laquo;suspensión&raquo; con una firma
@@ -81,7 +81,7 @@ export function ArticleES7RuidosHabitaculo() {
         <h2>4. El golpe de dirección</h2>
         <p>
           Un clic repetitivo cuando giras a tope parado o en un parking, a
-          menudo es una junta homocinetica. Un golpe mas seco que aparece
+          menudo es una junta homocinetica. Un golpe más seco que aparece
           en reacción, es una rótula de dirección. Y un ruido mate en
           curvas cerradas, es la cremallera con holgura. Tres piezas, tres
           firmas, costes que van de 80 a 900&nbsp;EUR según la gravedad.
@@ -91,15 +91,15 @@ export function ArticleES7RuidosHabitaculo() {
         <p>
           No peligroso para el comportamiento, pero revelador. Un silbido
           constante del ventilador anuncia un filtro de habitáculo
-          colmatado o un rodamiento de turbina muriendo. Mas sutil: un
-          chasquido al enganchar el compresor de aire índica un embrague
+          colmatado o un rodamiento de turbina muriendo. Más sutil: un
+          chasquido al enganchar el compresor de aire indica un embrague
           magnético gastado, precursor de una reparación de 800&nbsp;EUR.
         </p>
 
         <h2>6. El ronroneo asimétrico de neumático</h2>
         <p>
           Un neumático desgastado en dientes de sierra produce un ronroneo
-          particular que varia al cambiar de carril. Suele ser señal de un
+          particular que varía al cambiar de carril. Suele ser señal de un
           amortiguador cansado que deja rebotar la rueda. Es también el
           comienzo del efecto cascada: amortiguador muerto destruye el
           neumático, neumático gastado mata la geometría, la geometría
@@ -114,11 +114,11 @@ export function ArticleES7RuidosHabitaculo() {
           el dibujo del neumático o una placa anti-ruido suelta. Benigno.
           El mismo cliqueteo que persiste al frenar, en cambio, es una
           pinza que ya no aprieta recta. El Escaneo Sonoro marca la
-          diferencia gracias a las 138 características extraidas del
+          diferencia gracias a las 138 características extraídas del
           audio.
         </p>
 
-        <h2>Por que una IA ve lo que tu ya no ves</h2>
+        <h2>Por qué una IA ve lo que tú ya no ves</h2>
         <p>
           El cerebro humano adapta su filtrado a los ruidos recurrentes.
           Es un mecanismo de economía cognitiva: si un sonido no ha
@@ -145,7 +145,7 @@ export function ArticleES7RuidosHabitaculo() {
           . Y si un código{" "}
           <Link href="/es/codes/p0325">P0325</Link>{" "}
           (sensor de golpeteo) aparece tras un escaneo, la causa viene de
-          mas profundo que la suspensión.
+          más profundo que la suspensión.
         </p>
       </ArticleLayoutV2>
     </>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo";
+import { LegalText } from "@/components/legal/LegalText";
+import { legalContent } from "@/content/legal";
 
 interface MentionsLegalesPageProps {
   params: Promise<{ locale: string }>;
@@ -9,7 +11,10 @@ export async function generateMetadata({
   params,
 }: MentionsLegalesPageProps): Promise<Metadata> {
   const { locale } = await params;
-  const isEn = locale !== "fr";
+  const own = legalContent("mentions-legales", locale);
+  if (own)
+    return generatePageMetadata({ title: own.metaTitle, description: own.description, locale, path: "mentions-legales" });
+  const isEn = locale === "en";
   return generatePageMetadata({
     title: isEn
       ? "Legal Notice — Impressum"
@@ -26,9 +31,10 @@ export default async function MentionsLegalesPage({
   params,
 }: MentionsLegalesPageProps) {
   const { locale } = await params;
-  const isEn = locale !== "fr";
+  const own = legalContent("mentions-legales", locale);
+  if (own) return <LegalText content={own} />;
 
-  if (isEn) {
+  if (locale === "en") {
     return (
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <h1 className="mb-8 text-3xl font-bold sm:text-4xl">Legal Notice</h1>
@@ -285,7 +291,7 @@ export default async function MentionsLegalesPage({
           <p>
             Les informations fournies sur ce site le sont à titre indicatif.
             AutoDiag EU ne saurait garantir l&apos;exactitude, la
-            completude ou l&apos;actualité des informations diffusées. Les
+            complétude ou l&apos;actualité des informations diffusées. Les
             diagnostics fournis par l&apos;application AutoDiag EU sont des
             indications et ne remplacent en aucun cas l&apos;avis d&apos;un
             mécanicien professionnel qualifie.
@@ -326,7 +332,7 @@ export default async function MentionsLegalesPage({
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">Contact</h2>
           <p>
-            Pour toute question relative aux presentes mentions legales,
+            Pour toute question relative aux présentes mentions légales,
             contactez-nous a{" "}
             <a
               href="mailto:info@autodiag-eu.com"

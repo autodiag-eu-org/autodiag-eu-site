@@ -10,15 +10,15 @@ export function ArticlePTCatalisadorEntupido() {
     },
     {
       q: "Quais os sintomas típicos de um catalisador entupido?",
-      a: "Perda de potência progressiva sobretudo em subida, motor que não sobe de rotação, calor anormal sob o veiculo (por vezes até derreter o tapete térmico), cheiro a ovo podre no escape (enxofre), consumo em alta e em casos extremos paragem ao ralenti. O ruído de escape pode tornar-se abafado.",
+      a: "Perda de potência progressiva sobretudo em subida, motor que não sobe de rotação, calor anormal sob o veículo (por vezes até derreter o tapete térmico), cheiro a ovo podre no escape (enxofre), consumo em alta e em casos extremos paragem ao ralenti. O ruído de escape pode tornar-se abafado.",
     },
     {
       q: "Pode-se desentupir um catalisador sem o trocar?",
-      a: "Em alguns casos, sim. Os aditivos para catalisador (20 a 40&nbsp;EUR o frasco) funcionam se a sujidade for química e moderada. Uma passagem por oficina para regeneração térmica (100 a 250&nbsp;EUR) também pode dar certo. Mas se o monólito estiver partido ou fundido, a substituição e inevitável. Não avalizamos a substituição por um tubo vazio &mdash; e ilegal na IPO.",
+      a: "Em alguns casos, sim. Os aditivos para catalisador (20 a 40&nbsp;EUR o frasco) funcionam se a sujidade for química e moderada. Uma passagem por oficina para regeneração térmica (100 a 250&nbsp;EUR) também pode dar certo. Mas se o monólito estiver partido ou fundido, a substituição é inevitável. Não avalizamos a substituição por um tubo vazio &mdash; é ilegal na IPO.",
     },
     {
       q: "Qual a causa mais frequente de um catalisador entupido?",
-      a: "O sobreaquecimento por mistura demasiado rica prolongada. Causas a montante: injetor a gotejar, sonda lambda a montante em fim de vida, vela morta que deixa passar combustível por queimar, falta de compressão. O catalisador nunca e a causa primeira, e a vitima de outra avaria que o proprietário ignorou.",
+      a: "O sobreaquecimento por mistura demasiado rica prolongada. Causas a montante: injetor a gotejar, sonda lambda a montante em fim de vida, vela morta que deixa passar combustível por queimar, falta de compressão. O catalisador nunca é a causa primeira, é a vítima de outra avaria que o proprietário ignorou.",
     },
     {
       q: "Quanto custa trocar um catalisador?",
@@ -39,7 +39,7 @@ export function ArticlePTCatalisadorEntupido() {
       >
         <p>
           Um catalisador que se entope nem sempre anuncia uma luz de
-          motor. As vezes o problema instala-se progressivamente:
+          motor. Às vezes o problema instala-se progressivamente:
           primeiro uma ligeira perda de binário em subida, depois um
           consumo que sobe, depois um cheiro estranho e finalmente o
           carro que recusa subir de rotação. Este artigo explica em
@@ -53,17 +53,17 @@ export function ArticlePTCatalisadorEntupido() {
           (HC, CO, NOx) em gases menos nocivos (CO2, N2, H2O) graças a
           metais preciosos depositados num monólito de cerâmica ou
           metálico. Trabalha a alta temperatura (400 a 800 graus).
-          Esta estrutura e frágil: um choque térmico ou uma sobrecarga
+          Esta estrutura é frágil: um choque térmico ou uma sobrecarga
           de combustível por queimar pode fundi-lá, entupir os canais
           ou partir o monólito.
         </p>
 
         <h2>Catalisador entupido vs pouco eficaz</h2>
         <p>
-          E preciso distingui-los. Um código{" "}
+          É preciso distingui-los. Um código{" "}
           <Link href="/pt/codes/p0420">P0420</Link> clássico sinaliza
           uma eficácia em queda: o catalisador já não depura mas a
-          passagem esta livre. Veja{" "}
+          passagem está livre. Veja{" "}
           
             o custo reparação catalisador P0420
           
@@ -82,12 +82,12 @@ export function ArticlePTCatalisadorEntupido() {
           excessivo sob o piso, por vezes até fundir os tapetes.
           Sintoma 5: cheiro a ovo podre ou enxofre característico.
           Sintoma 6: ruído de escape modificado, mais abafado. Um Scan
-          Sonoro deteta alias esta alteração acústica.
+          Sonoro deteta aliás esta alteração acústica.
         </p>
 
         <h2>Diagnóstico profissional: medida de contrapressão</h2>
         <p>
-          O teste definitivo e a medida de contrapressão. Desmonta-se
+          O teste definitivo é a medida de contrapressão. Desmonta-se
           a sonda lambda a montante e monta-se um manómetro no lugar.
           Motor ao ralenti: pressão inferior a 0,2&nbsp;bar. A
           2500&nbsp;rpm mantidas: inferior a 0,5&nbsp;bar. Acima destes
@@ -99,19 +99,19 @@ export function ArticlePTCatalisadorEntupido() {
         <h2>Antes de culpar o catalisador</h2>
         <p>
           Verifique sempre a montante antes de declarar o catalisador
-          culpado. Uma tomada de ar cronica ou um injetor a gotejar
-          pode enviar gasolina ao catalisador e mata-lo em poucos
+          culpado. Uma tomada de ar crónica ou um injetor a gotejar
+          pode enviar gasolina ao catalisador e matá-lo em poucos
           meses. Uma vela morta deixa passar combustível que se
           inflama no catalisador (pós-combustão). Um código{" "}
           <Link href="/pt/codes/p0300">P0300</Link> de falhas de
           ignição acompanha frequentemente estes cenários. Reparar a
-          causa ANTES do catalisador e essencial.
+          causa ANTES do catalisador é essencial.
         </p>
 
         <h2>Limpeza e regeneração possíveis</h2>
         <p>
           Os aditivos líquidos (Wynn&após;s, Bardahl, JLM) injetados
-          no deposito fazem subir a temperatura de escape e podem
+          no depósito fazem subir a temperatura de escape e podem
           queimar depósitos ligeiros. Funciona em sujidade moderada,
           não em monólito partido. Custo: 20 a 40&nbsp;EUR por
           tratamento, a fazer em dois ou três depósitos. A regeneração

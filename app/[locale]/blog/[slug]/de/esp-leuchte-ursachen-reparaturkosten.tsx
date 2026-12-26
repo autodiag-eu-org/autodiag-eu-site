@@ -126,7 +126,7 @@ export function ArticleDEESPLeuchte() {
           direkt anstrahlen, Sie können sie abreissen oder Wasser in
           den Stecker drücken. Zweite Regel: Eine gründliche Wartung
           von Belägen und Scheiben verhindert Sensorverschmutzung
-          durch Abrieb. Dritte Regel: Regelmässige Sichtkontrolle der
+          durch Abrieb. Dritte Regel: Regelmäßige Sichtkontrolle der
           Kabelstränge unter dem Fahrzeug erkennt Nagetiere und
           vorzeitige Scheuerstellen. Siehe{" "}
           

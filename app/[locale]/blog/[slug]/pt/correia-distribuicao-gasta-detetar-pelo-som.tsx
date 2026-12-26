@@ -5,11 +5,11 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTCorreiaDistribuicaoSom() {
   const faq: FaqItem[] = [
     {
-      q: "A quantos quilómetros e preciso trocar a correia de distribuição?",
-      a: "Depende do modelo: entre 60&nbsp;000 e 180&nbsp;000&nbsp;km conforme o fabricante, ou 5 a 10 anos. Verifique o livro de manutenção. Alguns motores recentes tem corrente em vez de correia, com vida superior mas que também pode falhar &mdash; e também tem assinatura sonora.",
+      q: "A quantos quilómetros é preciso trocar a correia de distribuição?",
+      a: "Depende do modelo: entre 60&nbsp;000 e 180&nbsp;000&nbsp;km conforme o fabricante, ou 5 a 10 anos. Verifique o livro de manutenção. Alguns motores recentes têm corrente em vez de correia, com vida superior mas que também pode falhar &mdash; e também tem assinatura sonora.",
     },
     {
-      q: "O que e um motor de interferência?",
+      q: "O que é um motor de interferência?",
       a: "Um motor onde as válvulas e os pistões se podem encontrar se a distribuição saltar ou partir. A maioria dos motores modernos são de interferência. Nesses motores, uma correia que salta dobra válvulas e por vezes danifica pistões, passando a fatura de 450&nbsp;EUR (troca de correia) para 2000-8000&nbsp;EUR (retificação de cabeça ou troca de motor).",
     },
     {
@@ -18,11 +18,11 @@ export function ArticlePTCorreiaDistribuicaoSom() {
     },
     {
       q: "Quais são os ruídos de alerta de uma distribuição fatigada?",
-      a: "Um gemido leve a frio, um tique rápido em regime médio, um ligeiro assobio regular que varia com o regime. Esses ruídos são frequentemente mascarados pelo resto do motor, razão pela qual o ouvido humano os perde. O Scan Sonoro isola a sua assinatura espectral especifica.",
+      a: "Um gemido leve a frio, um tique rápido em regime médio, um ligeiro assobio regular que varia com o regime. Esses ruídos são frequentemente mascarados pelo resto do motor, razão pela qual o ouvido humano os perde. O Scan Sonoro isola a sua assinatura espectral específica.",
     },
     {
       q: "Qual a diferença entre ruído de correia de acessórios e ruído de distribuição?",
-      a: "A correia de acessórios (alternador, ar condicionado, direção assistida) emite ruídos mais agudos, mais variados e mais audíveis. A correia de distribuição esta escondida atrás de uma tampa e emite sons abafados, mais graves, que se misturam com o ruído geral. O SVM separa-os graças aos 40 coeficientes MFCC.",
+      a: "A correia de acessórios (alternador, ar condicionado, direção assistida) emite ruídos mais agudos, mais variados e mais audíveis. A correia de distribuição está escondida atrás de uma tampa e emite sons abafados, mais graves, que se misturam com o ruído geral. O SVM separa-os graças aos 40 coeficientes MFCC.",
     },
   ];
 
@@ -44,7 +44,7 @@ export function ArticlePTCorreiaDistribuicaoSom() {
           motor de interferência &mdash; e a maioria dos motores
           modernos são &mdash; a fatura parte de 2000&nbsp;EUR e
           sobe rapidamente para 5000, 6000, mesmo 8000&nbsp;EUR
-          conforme o numero de válvulas tocadas e o estado dos
+          conforme o número de válvulas tocadas e o estado dos
           pistões. Ao lado disso, uma troca preventiva custa entre
           400 e 900&nbsp;EUR. A razão e de um para oito no melhor
           dos casos, de um para vinte no pior.
@@ -52,13 +52,13 @@ export function ArticlePTCorreiaDistribuicaoSom() {
 
         <h2>Porque a distribuição cede sem avisar (os humanos)</h2>
         <p>
-          A correia de distribuição esta escondida atrás de uma
+          A correia de distribuição está escondida atrás de uma
           tampa de plástico, geralmente do lado esquerdo do motor
           visto do capot. Essa tampa abafa os sons, e o ruído
           residual mistura-se com o resto do motor: explosões,
           admissão, escape, ventilador. Para um ouvido humano,
-          impossível isolar o ruído especifico da distribuição. Por
-          isso uma rotura parecera sempre &laquo;repentina&raquo;.
+          impossível isolar o ruído específico da distribuição. Por
+          isso uma rotura parecerá sempre &laquo;repentina&raquo;.
           Na realidade não e: os sinais estavam lá, no espectro,
           desde há semanas.
         </p>
@@ -67,7 +67,7 @@ export function ArticlePTCorreiaDistribuicaoSom() {
         <p>
           Uma correia nova tem assinatura limpa: pouco ruído
           próprio, harmónicos estáveis, sem picos parasitas. A
-          medida que se desgasta, varias coisas acontecem. O
+          medida que se desgasta, várias coisas acontecem. O
           tensor, que compensa o alongamento da correia, trabalha
           cada vez mais, produzindo um pico espectral a volta dos
           4-6&nbsp;kHz. Os dentes da correia também se desgastam,
@@ -88,7 +88,7 @@ export function ArticlePTCorreiaDistribuicaoSom() {
           alerta amarelo. A confiança atinge 50-70&nbsp;%. Há
           mudança nítida. Recomenda-se verificação por mecânico em
           duas semanas. Fase 3: alerta vermelho. Confiança acima
-          dos 80&nbsp;%. E preciso intervir imperativamente, o
+          dos 80&nbsp;%. É preciso intervir imperativamente, o
           tempo conta-se em dias.
         </p>
 
@@ -96,9 +96,9 @@ export function ArticlePTCorreiaDistribuicaoSom() {
         <p>
           Sejamos claros: o Scan Sonoro não substitui uma inspeção
           visual da correia. Deteta uma deriva, não o estado real
-          da correia a vista. Se o livro de manutenção diz que e
+          da correia a vista. Se o livro de manutenção diz que é
           hora de trocar a distribuição, troque-a, mesmo que o scan
-          esteja calmo. O scan e uma ferramenta complementar, não
+          esteja calmo. O scan é uma ferramenta complementar, não
           um substituto. O seu interesse e avisar entre duas
           revisões oficiais, quando ainda esta longe da
           quilometragem teórica mas a correia sofreu stress anormal.
@@ -109,12 +109,12 @@ export function ArticlePTCorreiaDistribuicaoSom() {
           Uma correia prevista para 120&nbsp;000&nbsp;km pode dar
           o ar da sua graça aos 60&nbsp;000&nbsp;km em certos
           casos. Aceleradores de desgaste conhecidos: fuga de
-          liquido de refrigeração ou óleo sobre a correia (a
+          líquido de refrigeração ou óleo sobre a correia (a
           borracha desagrega-se), tensor de origem fraco em certos
           modelos, uso em cidade intensivo com muitos arranques a
           frio, sobreaquecimento motor mesmo pontual, ou
           simplesmente uma troca anterior mal feita com peças
-          baratas. Se o seu veiculo sofreu um desses eventos, um
+          baratas. Se o seu veículo sofreu um desses eventos, um
           scan mensal e particularmente recomendável.
         </p>
 
@@ -127,10 +127,10 @@ export function ArticlePTCorreiaDistribuicaoSom() {
           dentes saltados. Um código{" "}
           <Link href="/pt/codes/p0300">P0300</Link> de falhas de
           ignição generalizadas pode resultar do mesmo problema. A
-          camada 5 da pipeline funde estas informações: quando um
-          desses códigos está presente E um belt noise e detetado
+          camada 5 dá pipeline funde estas informações: quando um
+          desses códigos está presente É um belt noise e detetado
           acima de 40&nbsp;%, o sistema eleva a prioridade do
-          diagnóstico. E um exemplo concreto do valor da fusão
+          diagnóstico. É um exemplo concreto do valor da fusão
           áudio + OBD2.
         </p>
 
@@ -143,7 +143,7 @@ export function ArticlePTCorreiaDistribuicaoSom() {
           5000&nbsp;EUR. Em motores premium ou V6, pode
           ultrapassar os 8000&nbsp;EUR. Comparado com os 450-900
           &nbsp;EUR de uma troca preventiva. Mesmo que o seu Scan
-          Sonoro só o avise uma única vez na vida do veiculo,
+          Sonoro só o avise uma única vez na vida do veículo,
           terá sido largamente rentabilizado. Para ir mais longe,
           leia o nosso artigo sobre{" "}
           <Link href="/pt/blog/prevenir-avaria-motor-diagnostico-sonoro-preventivo">

@@ -6,14 +6,14 @@ export function ArticleESPrepararITV2026() {
   const faq: FaqItem[] = [
     {
       q: "Cada cuanto hay que pasar la ITV en España?",
-      a: "Los coches nuevos pasan la primera ITV a los 4 anos. Luego cada 2 anos hasta los 10 anos, y después cada año. Taxis y vehículos profesionales tienen intervalos mas cortos. La pegatina de la ITV anterior índica la fecha límite.",
+      a: "Los coches nuevos pasan la primera ITV a los 4 años. Luego cada 2 años hasta los 10 años, y después cada año. Taxis y vehículos profesionales tienen intervalos más cortos. La pegatina de la ITV anterior indica la fecha límite.",
     },
     {
       q: "Cuanto cuesta la ITV 2026 en España?",
-      a: "Entre 35 y 60 EUR según comunidad autónoma. Madrid y Barcelona son las más caras, Andalucia y Extremadura mas baratas. Una segunda pasada tras un rechazo cuesta entre 5 y 15 EUR extra si se hace en los 2 meses siguientes.",
+      a: "Entre 35 y 60 EUR según comunidad autónoma. Madrid y Barcelona son las más caras, Andalucia y Extremadura más baratas. Una segunda pasada tras un rechazo cuesta entre 5 y 15 EUR extra si se hace en los 2 meses siguientes.",
     },
     {
-      q: "Que pasa si el testigo del motor esta encendido en la ITV?",
+      q: "Que pasa si el testigo del motor está encendido en la ITV?",
       a: "Desde 2018, un testigo MIL (malfuncion del motor) encendido es causa de defecto grave y rechazo inmediato. El inspector lee también los códigos almacenados. Borrarlos justo antes no funciona: los monitores de preparación quedan incompletos y el inspector lo detecta.",
     },
     {
@@ -35,10 +35,10 @@ export function ArticleESPrepararITV2026() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={10}
-        category="Guia ITV"
+        category="Guía ITV"
       >
         <p>
-          Cada 2 anos (o cada año si tu coche tiene más de 10) toca pasar la
+          Cada 2 años (o cada año si tu coche tiene más de 10) toca pasar la
           Inspección Técnica de Vehículos. En España, cerca del 20 por
           ciento de los coches son rechazados en la primera pasada. La buena
           noticia: la mitad de esos rechazos se pueden evitar con una
@@ -49,16 +49,16 @@ export function ArticleESPrepararITV2026() {
         <h2>La ITV en España 2026</h2>
         <p>
           La ITV es obligatoria y la gestionan estaciones autorizadas por
-          las comunidades autónomas. Las tarifas varian entre 35 y 60 EUR
+          las comunidades autónomas. Las tarifas varían entre 35 y 60 EUR
           según la región. Los defectos se clasifican en tres niveles:
           leves (se corrigen sin nueva ITV), graves (rechazo, 2 meses para
           reparar, tarifa reducida segunda pasada) y muy graves (rechazo y
-          prohibición de circular salvo al taller). Los tres motivos mas
+          prohibición de circular salvo al taller). Los tres motivos más
           habituales de rechazo son las luces, las emisiones y la
           suspensión.
         </p>
 
-        <h2>Paso 1: Prediagnostico OBD &mdash; el test mas importante</h2>
+        <h2>Paso 1: Prediagnostico OBD &mdash; el test más importante</h2>
         <p>
           Cuatro semanas antes de la cita: conecta un adaptador ELM327 al
           puerto OBD2 y lanza AutoDiag EU. Verifica tres cosas: códigos de
@@ -72,11 +72,11 @@ export function ArticleESPrepararITV2026() {
           &laquo;listo&raquo;.
         </p>
 
-        <h2>Paso 2: Emisiones y filtro de partículas diesel</h2>
+        <h2>Paso 2: Emisiones y filtro de partículas diésel</h2>
         <p>
-          En 2026, el control de emisiones diesel es más estricto en España.
+          En 2026, el control de emisiones diésel es más estricto en España.
           Un filtro de partículas saturado provoca casi siempre rechazo.
-          Antes del test: 30 minutos de autovia a entre 2500 y 3000 rpm
+          Antes del test: 30 minutos de autovía a entre 2500 y 3000 rpm
           para provocar una regeneración. Con AutoDiag EU puedes leer en
           tiempo real el nivel de hollín del DPF. Si supera el 70 por
           ciento, hay que actuar. Gasolinas: calentar el catalizador
@@ -85,11 +85,11 @@ export function ArticleESPrepararITV2026() {
 
         <h2>Paso 3: Frenos, dirección y suspensión</h2>
         <p>
-          Tras las luces, frenos y suspensión son las causas mas frecuentes
+          Tras las luces, frenos y suspensión son las causas más frecuentes
           de rechazo. El banco de rodillos mide la eficacia de frenado
           (mínimo 50 por ciento para freno de servicio). Comprueba:
           pastillas (indicador de desgaste), discos (surcos visibles),
-          liquido de frenos (DOT4 cada 2 anos). En la suspensión:
+          líquido de frenos (DOT4 cada 2 años). En la suspensión:
           rótulas gastadas, bieletas rotas, amortiguadores con fugas.
           Precios 2026 en España: pastillas 70 a 130 EUR por eje,
           amortiguadores 150 a 350 EUR el par.
@@ -99,9 +99,9 @@ export function ArticleESPrepararITV2026() {
         <p>
           Causa número uno de rechazos en España (cerca del 22 por ciento).
           Comprueba cada luz: cortas, largas, posición, freno,
-          intermitentes, marcha atrás, antiniebla, matrícula. La
+          intermitentes, marcha atrás, antiniebla, matrícula. El
           reglaje de faros es crítico: un desnivel excesivo provoca
-          rechazo. Para vehículos con xenon o LED, debe funcionar el
+          rechazo. Para vehículos con xenón o LED, debe funcionar el
           corrector automático. Limpiaparabrisas en buen estado, grietas en
           el parabrisas mayores de 10 mm en la zona del conductor =
           rechazo.
@@ -110,11 +110,11 @@ export function ArticleESPrepararITV2026() {
         <h2>Paso 5: Neumáticos y carrocería</h2>
         <p>
           Profundidad mínima legal 1,6 mm, pero los inspectores prefieren
-          ver 2 mm. Desgaste desigual índica problemas de dirección o
+          ver 2 mm. Desgaste desigual indica problemas de dirección o
           amortiguación. Deformaciones o cortes en los flancos = rechazo
           directo. En carrocería, la corrosión en elementos estructurales
           (faldones, largueros) es peligrosa sobre todo en coches de más
-          de 10 anos.
+          de 10 años.
         </p>
 
         <h2>Paso 6: Calendario ideal de preparación</h2>
@@ -131,20 +131,20 @@ export function ArticleESPrepararITV2026() {
             profundidad de neumáticos.
           </li>
           <li>
-            <strong>1 semana antes:</strong> niveles (liquido de frenos,
+            <strong>1 semana antes:</strong> niveles (líquido de frenos,
             refrigerante, lavaparabrisas, aceite). Segundo escaneo OBD para
             confirmar.
           </li>
           <li>
-            <strong>El día de la cita:</strong> 30 minutos de autovia,
+            <strong>El día de la cita:</strong> 30 minutos de autovía,
             vehículo limpio, papeles del coche y último informe de ITV.
           </li>
         </ul>
 
-        <h2>Conclusion</h2>
+        <h2>Conclusión</h2>
         <p>
-          La ITV no tiene por que ser un quebradero de cabeza. Empezando
-          4 semanas antes con un escaneo OBD, resolviendo los códigos mas
+          La ITV no tiene por qué ser un quebradero de cabeza. Empezando
+          4 semanas antes con un escaneo OBD, resolviendo los códigos más
           comunes, forzando la regeneración del DPF y revisando las luces,
           apruebas la ITV 2026 a la primera. AutoDiag EU es tu herramienta
           de preparación gratuita &mdash; no sustituye a la ITV, pero es la

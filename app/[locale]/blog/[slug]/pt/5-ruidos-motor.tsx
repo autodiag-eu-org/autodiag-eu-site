@@ -11,7 +11,7 @@ export function ArticlePT5RuidosMotor() {
       category="Diagnostico"
     >
       <p>
-        O motor do seu carro fala consigo todos os dias. O problema e que a
+        O motor do seu carro fala consigo todos os dias. O problema é que a
         maioria dos condutores não sabe interpretar o que ele está a dizer.
         Um ruído estranho que aparece de repente &mdash; ou que se instala
         gradualmente &mdash; pode ser um sinal precoce de uma avaria que,
@@ -25,13 +25,13 @@ export function ArticlePT5RuidosMotor() {
       <p>
         Um estalido metálico repetitivo, que acompanha a rotação do motor,
         e normalmente um sinal de balanceiros ou taquets hidráulicos
-        desgastados. Este som e mais audível quando o motor esta frio e
+        desgastados. Este som é mais audível quando o motor está frio e
         tende a diminuir a medida que o óleo aquece e ganha fluidez. Em
         muitos Renault com motor 1.6 e Volkswagen com motor 1.4 TSI, este
         ruído e relativamente comum após os 80 000 km.
       </p>
       <p>
-        <strong>Gravidade:</strong> Media. Não e uma emergência, mas não
+        <strong>Gravidade:</strong> Media. Não é uma emergência, mas não
         deve ser ignorado durante meses. Os taquets hidráulicos dependem
         da pressão do óleo para funcionar corretamente &mdash; se o ruído
         persistir após a troca de óleo, pode indicar desgaste mecânico.
@@ -109,7 +109,7 @@ export function ArticlePT5RuidosMotor() {
         de repente e for forte, pare o motor imediatamente.
       </p>
       <p>
-        <strong>Gravidade:</strong> Critica. Se for problema de biela ou
+        <strong>Gravidade:</strong> Crítica. Se for problema de biela ou
         casquilhos, conduzir pode destruir o motor em poucos quilómetros.
       </p>
       <p>
@@ -124,21 +124,21 @@ export function ArticlePT5RuidosMotor() {
         Um rangido agudo ao ligar o motor, que normalmente desaparece
         passados alguns segundos, e quase sempre causado pela correia de
         acessórios (também chamada correia de alternador ou correia
-        trapezoidal). Esta correia acciona o alternador, a direção
+        trapezoidal). Esta correia aciona o alternador, a direção
         assistida, o compressor do ar condicionado e, em alguns carros,
         a bomba de água. Com o tempo e a exposição ao calor, a correia
         perde aderência e começa a patinar nos roletes, produzindo o
         característico guincho.
       </p>
       <p>
-        Não confundir com o ruído da correia de distribuição, que e mais
+        Não confundir com o ruído da correia de distribuição, que é mais
         grave e normalmente manifesta-se como um estalido rítmico e não
         como um rangido. A correia de distribuição, se partir, pode causar
         danos catastróficos ao motor (válvulas dobradas, pistões danificados).
       </p>
       <p>
-        <strong>Gravidade:</strong> Baixa a media para a correia de
-        acessórios. Critica se for a correia de distribuição.
+        <strong>Gravidade:</strong> Baixa a média para a correia de
+        acessórios. Crítica se for a correia de distribuição.
       </p>
       <p>
         <strong>Custo estimado:</strong> Correia de acessórios:{" "}
@@ -150,7 +150,7 @@ export function ArticlePT5RuidosMotor() {
       <h2>Como o Scan Sonoro pode ajudar</h2>
       <p>
         O AutoDiag EU inclui uma funcionalidade chamada{" "}
-        <strong>Scan Sonoro</strong> &mdash; uma analise de áudio por
+        <strong>Scan Sonoro</strong> &mdash; uma análise de áudio por
         inteligência artificial que ouve o som do seu motor através do
         microfone do telemóvel. O algoritmo de IA foi treinado para
         reconhecer 11 classes de sons anómalos, incluindo os cinco
@@ -158,7 +158,7 @@ export function ArticlePT5RuidosMotor() {
         com o nível de confiança, a causa provável e a recomendação de
         ação. Não substitui a opinião de um mecânico, mas funciona como
         um primeiro filtro inteligente que lhe diz se vale a pena ir
-        a oficina ou se pode ficar descansado.
+        à oficina ou se pode ficar descansado.
       </p>
 
       <h2>Em resumo</h2>
@@ -166,7 +166,7 @@ export function ArticlePT5RuidosMotor() {
         Os ruídos do motor não são apenas irritantes &mdash; são avisos.
         Um estalido pode custar 50&euro; se resolvido a tempo, ou 2 000&euro;
         se ignorado. Um ronco que parece inofensivo pode significar um
-        rolamento de roda prestes a ceder. A regra e simples: se ouvir
+        rolamento de roda prestes a ceder. A regra é simples: se ouvir
         algo diferente do habitual, investigue. O seu ouvido e o primeiro
         sensor de diagnóstico &mdash; e com o Scan Sonoro do AutoDiag EU,
         pode ter uma segunda opinião em segundos.

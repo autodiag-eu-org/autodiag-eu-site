@@ -10,7 +10,7 @@ export function ArticleSonsInaudibles() {
     },
     {
       q: "L&apos;oreille humaine entend-elle vraiment jusqu&apos;à 20 kHz ?",
-      a: "En théorie oui, dans la jeunesse. En pratique, la limite chute de 1 kHz environ par décennie après 20 ans. A 50 ans, beaucoup de personnes ne dépassent plus 13 kHz. Pire, la sensibilité chute bien avant le seuil : une fréquence à 10 kHz est déjà 20 dB moins audible qu&apos;une fréquence à 1 kHz.",
+      a: "En théorie oui, dans la jeunesse. En pratique, la limite chute de 1 kHz environ par décennie après 20 ans. À 50 ans, beaucoup de personnes ne dépassent plus 13 kHz. Pire, la sensibilité chute bien avant le seuil : une fréquence à 10 kHz est déjà 20 dB moins audible qu&apos;une fréquence à 1 kHz.",
     },
     {
       q: "Pourquoi parler d&apos;infrasons pour un moteur ?",
@@ -40,9 +40,9 @@ export function ArticleSonsInaudibles() {
         <p>
           Essayez une expérience. Démarrez votre voiture, laissez tourner au
           ralenti, et écoutez attentivement. Vous entendez le moteur, bien
-          sur, mais que percevez-vous vraiment ? Un ronronnement régulier. Un
+          sûr, mais que percevez-vous vraiment ? Un ronronnement régulier. Un
           léger souffle d&apos;échappement. Peut-être un ventilateur qui
-          s&apos;enclenche. C&apos;est tout. Pourtant, un microphone place au
+          s&apos;enclenche. C&apos;est tout. Pourtant, un microphone placé au
           même endroit capte bien plus : environ 4000 fois plus
           d&apos;information par seconde que ce que votre cerveau traite
           consciemment. Cette différence, c&apos;est le terrain de chasse de
@@ -71,7 +71,7 @@ export function ArticleSonsInaudibles() {
           partiellement exploitable jusqu&apos;à 24 kHz pour une IA entraînée.
           En basses fréquences, le micro descend jusqu&apos;à 20 Hz, la ou
           l&apos;oreille ne sent plus que des vibrations dans la poitrine.
-          Pour une IA, cette plage élargie signifie accès a des signatures
+          Pour une IA, cette plage élargie signifie accès à des signatures
           invisibles pour un humain.
         </p>
 
@@ -91,7 +91,7 @@ export function ArticleSonsInaudibles() {
         <p>
           En dessous de 20 Hz, vous ne percevez plus des sons, vous percevez
           des vibrations. Un desequilibrage de volant moteur produit une
-          oscillation a environ 12-15 Hz qui fait trembler le levier de
+          oscillation à environ 12-15 Hz qui fait trembler le levier de
           vitesse mais que vous n&apos;identifiez pas comme un &quot;bruit&quot;.
           Le micro, lui, enregistre cette composante basse fréquence et le
           classifieur l&apos;isole dans les caractéristiques spectrales. Même
@@ -121,7 +121,7 @@ export function ArticleSonsInaudibles() {
           secondes, et au bout d&apos;un mois d&apos;aggravation lente, il a
           déjà intégré le nouveau son comme &quot;normal&quot;. L&apos;IA,
           elle, a 3963 références d&apos;entraînement en tête et ne
-          s&apos;habitue a rien.
+          s&apos;habitue à rien.
         </p>
 
         <h2>La signature ne ment jamais</h2>
@@ -129,12 +129,12 @@ export function ArticleSonsInaudibles() {
           Un son peut vous sembler anodin mais contenir une signature
           accablante. C&apos;est tout l&apos;intérêt du scan sonore : vous
           offrir une oreille qui ne fatigue pas, ne s&apos;habitue pas, et
-          compare chaque enregistrement a un référentiel statistique. Pour
+          compare chaque enregistrement à un référentiel statistique. Pour
           aller plus loin, découvrez{" "}
           <Link href="/blog/comment-fonctionne-svm-technologie-scan-sonore">
             comment le SVM traite les données en interne
           </Link>
-          , ou la liste complete des{" "}
+          , ou la liste complète des{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
             11 pannes détectables
           </Link>

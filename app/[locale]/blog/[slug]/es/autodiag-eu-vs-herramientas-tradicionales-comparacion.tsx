@@ -5,16 +5,16 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESAutodiagVsTradicionales() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;AutoDiag EU reemplaza a un escaner profesional?",
-      a: "Para el diagnóstico corriente, si. Para reprogramacion de centralita, codificación de un nuevo componente en BMW o Mercedes o adaptación de una DSG, sigue haciendo falta una herramienta de taller. Lo que cubrimos es la enorme zona gris entre el propietario que no sabe nada y el mecánico que factura una hora de diagnóstico.",
+      q: "&iquest;AutoDiag EU reemplaza a un escáner profesional?",
+      a: "Para el diagnóstico corriente, sí. Para reprogramacion de centralita, codificación de un nuevo componente en BMW o Mercedes o adaptación de una DSG, sigue haciendo falta una herramienta de taller. Lo que cubrimos es la enorme zona gris entre el propietario que no sabe nada y el mecánico que factura una hora de diagnóstico.",
     },
     {
-      q: "Torque Pro es más barato, &iquest;por que elegir AutoDiag EU?",
+      q: "Torque Pro es más barato, &iquest;por qué elegir AutoDiag EU?",
       a: "Torque Pro es excelente para leer códigos y mostrar PIDs, y no lo denigramos. La diferencia es que Torque Pro SOLO hace OBD2. Sin escaneo sonoro, sin visión IA, sin checkup visual. Para un usuario que solo quiere leer un código, Torque Pro hace su trabajo. Para un diagnóstico completo le faltan las otras dos capas.",
     },
     {
       q: "&iquest;Que hace mejor un Bosch KTS o Launch X431?",
-      a: "Leen las centralitas de confort, ABS, airbag, y sobre todo programan. Acceden a protocolos propietarios del fabricante que el OBD2 estandar no expone. Para un taller independiente multimarca es insustituible. Para un propietario queda sobredimensionado.",
+      a: "Leen las centralitas de confort, ABS, airbag, y sobre todo programan. Acceden a protocolos propietarios del fabricante que el OBD2 estándar no expone. Para un taller independiente multimarca es insustituible. Para un propietario queda sobredimensionado.",
     },
     {
       q: "&iquest;Car Scanner y EOBD Facile son comparables?",
@@ -22,7 +22,7 @@ export function ArticleESAutodiagVsTradicionales() {
     },
     {
       q: "&iquest;Puedo usar AutoDiag EU Y otra herramienta a la vez?",
-      a: "Si, y hasta es recomendable. Muchos de nuestros usuarios mantienen Torque Pro o Car Scanner para funciones específicas y usan AutoDiag EU para el escaneo sonoro y la visión IA. Se complementan.",
+      a: "Sí, y hasta es recomendable. Muchos de nuestros usuarios mantienen Torque Pro o Car Scanner para funciones específicas y usan AutoDiag EU para el escaneo sonoro y la visión IA. Se complementan.",
     },
   ];
 
@@ -44,16 +44,16 @@ export function ArticleESAutodiagVsTradicionales() {
           usamos algunas a diario, y creemos que cada una tiene su
           dominio de excelencia. Esta comparación es por tanto factual:
           donde cada herramienta brilla, donde encuentra sus límites, y
-          cual es el sitio de AutoDiag EU en ese ecosistema.
+          cuál es el sitio de AutoDiag EU en ese ecosistema.
         </p>
 
-        <h2>Torque Pro: el clásico que democratizo el OBD2</h2>
+        <h2>Torque Pro: el clásico que democratizó el OBD2</h2>
         <p>
-          Torque Pro abrio la puerta. Con un adaptador ELM327 de
+          Torque Pro abrió la puerta. Con un adaptador ELM327 de
           15&nbsp;EUR y una app de 4&nbsp;EUR, millones de propietarios
-          descubrieron que podian leer los códigos ellos mismos. Su
+          descubrieron que podían leer los códigos ellos mismos. Su
           interfaz configurable, los PIDs custom y los plugins lo han
-          convertido en un estandar de facto. Lo que no hace: ningún
+          convertido en un estándar de facto. Lo que no hace: ningún
           análisis sonoro, ninguna visión IA, ningún checkup visual,
           ninguna interpretación inteligente de datos. Es un lector, no
           un diagnosticador. Para leer{" "}
@@ -64,14 +64,14 @@ export function ArticleESAutodiagVsTradicionales() {
 
         <h2>Car Scanner: la extensión potente</h2>
         <p>
-          Car Scanner va mas lejos con bases específicas del fabricante
+          Car Scanner va más lejos con bases específicas del fabricante
           (VAG, BMW, Nissan) y PIDs avanzados. Probablemente la mejor
           herramienta OBD2 de consumo actual. Su recorrido sigue siendo
           el mismo: leer, mostrar, borrar. Sin micrófono, sin cámara,
           sin cruce multi-fuentes.
         </p>
 
-        <h2>EOBD Facile: el francofono histórico</h2>
+        <h2>EOBD Facile: el francófono histórico</h2>
         <p>
           Editado por Outils OBD Facile, tiene larga historia en el
           parque francés. Fuerza: buena cobertura de coches franceses,
@@ -95,7 +95,7 @@ export function ArticleESAutodiagVsTradicionales() {
         <p>
           Hemos abordado el problema al revés. En vez de partir de la
           centralita y tratar de enchufarlo todo, hemos partido del
-          propietario que tiene una pregunta: &iquest;mi coche esta
+          propietario que tiene una pregunta: &iquest;mi coche está
           bien? Esa pregunta no tiene una única respuesta en OBD2,
           necesita tres fuentes: el código eventual, el ruido que hace,
           lo que se ve al mirar. Hemos construido las tres capas en
@@ -109,7 +109,7 @@ export function ArticleESAutodiagVsTradicionales() {
         <h2>Tabla comparativa sintética</h2>
         <p>
           Lectura de códigos OBD2: Torque Pro si, Car Scanner si, EOBD
-          Facile si, Bosch KTS si, Launch X431 si, AutoDiag EU si.
+          Facile si, Bosch KTS si, Launch X431 si, AutoDiag EU sí.
           Escaneo sonoro motor con SVM entrenado: solo AutoDiag EU.
           Visión IA para fluidos y corrosión: solo AutoDiag EU.
           Reprogramacion centralita: solo Bosch KTS y Launch X431.
@@ -119,12 +119,12 @@ export function ArticleESAutodiagVsTradicionales() {
           AutoDiag EU gratis con Premium opcional a 49&nbsp;CHF al año.
         </p>
 
-        <h2>Que herramienta para que perfil</h2>
+        <h2>Qué herramienta para que perfil</h2>
         <p>
           Eres propietario y solo quieres entender un testigo: AutoDiag
           EU gratis basta. Eres apasionado y te gusta configurar PIDs:
           añade Torque Pro o Car Scanner. Eres mecánico profesional
-          multimarca: manten tu Launch X431 y completa con AutoDiag EU
+          multimarca: mantén tu Launch X431 y completa con AutoDiag EU
           para las averías mecánicas invisibles al OBD2. Compras de
           segunda mano: AutoDiag EU con escaneo sonoro y visión IA es la
           mejor protección que puedes tener por treinta minutos de

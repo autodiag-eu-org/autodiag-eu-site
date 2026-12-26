@@ -5,19 +5,19 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEVorzeitigerReifenverschleiss() {
   const faq: FaqItem[] = [
     {
-      q: "Wie erkenne ich anormalen Reifenverschleiss?",
+      q: "Wie erkenne ich anormalen Reifenverschleiß?",
       a: "Betrachten Sie das Profil der Laufläche: Ist die Mitte stärker abgenutzt als die Ränder, sind die Reifen zu stark aufgepumpt. Sind die Schultern stärker abgenutzt als die Mitte, chronischer Luftmangel. Ist die Innenseite glatt und die Aussenseite unbeschädigt, liegt ein Spur- oder Sturzproblem vor. Die Vision-KI erkennt diese fünf Muster in einem Foto.",
     },
     {
-      q: "Ist einseitiger Verschleiss immer ein mechanisches Problem?",
-      a: "Fast immer. Einseitiger Verschleiss heisst, dass der Kontaktwinkel nicht gerade ist: zu negativer Sturz, ermüdete Querlenkerlager, Spurstangenkopf mit Spiel oder ein abgesackter Federtopf.",
+      q: "Ist einseitiger Verschleiß immer ein mechanisches Problem?",
+      a: "Fast immer. Einseitiger Verschleiß heißt, dass der Kontaktwinkel nicht gerade ist: zu negativer Sturz, ermüdete Querlenkerlager, Spurstangenkopf mit Spiel oder ein abgesackter Federtopf.",
     },
     {
       q: "Was ist Cupping und wie erkenne ich es?",
-      a: "Cupping, Wellenverschleiss, zeigt welliges Profil auf der Laufläche. Sie spüren es auch beim Fahren: ein regelmässiges Brummen, das mit der Geschwindigkeit steigt. Das ist die Signatur eines ermüdeten Stossdämpfers, der das Rad bei jeder Unebenheit abspringen lässt.",
+      a: "Cupping, Wellenverschleiss, zeigt welliges Profil auf der Laufläche. Sie spüren es auch beim Fahren: ein regelmäßiges Brummen, das mit der Geschwindigkeit steigt. Das ist die Signatur eines ermüdeten Stossdämpfers, der das Rad bei jeder Unebenheit abspringen lässt.",
     },
     {
-      q: "Wie oft sollte ich den Reifenverschleiss prüfen?",
+      q: "Wie oft sollte ich den Reifenverschleiß prüfen?",
       a: "Ein Foto pro Reifen alle zwei Monate reicht, um die Entwicklung zu verfolgen. Zehn Sekunden pro Rad, vierzig insgesamt. Die KI vergleicht die aufeinanderfolgenden Aufnahmen und warnt, sobald sich das Profilmuster ändert.",
     },
     {
@@ -31,7 +31,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Vorzeitiger Reifenverschleiss: die KI sieht, was Sie nicht bemerken"
+        title="Vorzeitiger Reifenverschleiß: die KI sieht, was Sie nicht bemerken"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
@@ -56,7 +56,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
           Ausgeprägter Innenverschleiss: zu negativer Sturz oder
           geschlossene Vorspur, oft nach einem Bordsteinkontakt.
           Aussenverschleiss: offene Vorspur oder ermüdeter Querlenkerkopf.
-          Cupping: ermüdeter Stossdämpfer, der das Rad bei jeder
+          Cupping: ermüdeter Stoßdämpfer, der das Rad bei jeder
           Unebenheit abspringen lässt.
         </p>
 
@@ -91,9 +91,9 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
         <p>
           Cupping verdient seinen eigenen Abschnitt. Es ist das
           Geständnis, dass das Fahrwerk nicht mehr richtig dämpft: das
-          Rad springt, der Reifen reibt ungleichmässig, das Wellenmuster
+          Rad springt, der Reifen reibt ungleichmäßig, das Wellenmuster
           entsteht. Sehen Sie Cupping, ist das Problem nicht der Reifen,
-          sondern der Stossdämpfer. Den Reifen ohne das Fahrwerk zu
+          sondern der Stoßdämpfer. Den Reifen ohne das Fahrwerk zu
           tauschen, garantiert, dass der neue Reifen dasselbe Muster in
           sechs Monaten reproduziert. Die Vision-KI macht die Verbindung
           automatisch und leitet Sie zur richtigen Massnahme. Sie können
@@ -116,7 +116,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
           Voraus vorausschauen, den Reifensatz bestellen, wenn die Preise
           gut sind, und entspannt zum TÜV fahren. Ein komplett mittlerer
           Satz in 205/55 R16 kostet zwischen 380 und 520&nbsp;EUR. Am
-          Vortag hetzen heisst 15 bis 25&nbsp;% mehr zahlen.
+          Vortag hetzen heißt 15 bis 25&nbsp;% mehr zahlen.
         </p>
 
         <h2>Was die KI nicht sehen kann</h2>

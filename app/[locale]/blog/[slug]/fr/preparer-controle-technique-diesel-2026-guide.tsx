@@ -6,7 +6,7 @@ export function ArticlePreparerCTDiesel2026() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qui change au CT diesel en 2026 ?",
-      a: "Les seuils d&apos;opacimetrie restent exigeants : 1.5 m-1 pour les diesel post-2008 et 2.5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforces sur les systèmes de dépollution prennent encore plus d&apos;importance.",
+      a: "Les seuils d&apos;opacimétrie restent exigeants : 1.5 m-1 pour les diesel post-2008 et 2.5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforcés sur les systèmes de dépollution prennent encore plus d&apos;importance.",
     },
     {
       q: "Comment éviter une contre-visite pour opacité ?",
@@ -43,7 +43,7 @@ export function ArticlePreparerCTDiesel2026() {
           sont fragiles, et une contre-visite FAP peut coûter jusqu&apos;à
           2500 euros. Pourtant, avec une bonne préparation et quelques
           vérifications ciblées, la grande majorité des refus peuvent être
-          evites. Ce guide complet vous explique exactement quoi faire,
+          évités. Ce guide complet vous explique exactement quoi faire,
           quand le faire, et combien ça coûte si vous devez passer à la
           réparation.
         </p>
@@ -51,14 +51,14 @@ export function ArticlePreparerCTDiesel2026() {
         <h2>Les 5 points qui font échouer un CT diesel</h2>
         <p>
           Statistiquement, 60% des contre-visites diesel concernent un de
-          ces cinq points : opacimetrie trop élevée, FAP découpé ou absent,
+          ces cinq points : opacimétrie trop élevée, FAP découpé ou absent,
           défaillance AdBlue (SCR), fuite d&apos;échappement, ou capteur de
           pression différentielle bouché. Les quatre premiers sont
-          penalisants, le dernier est souvent détectable avant le CT par
+          pénalisants, le dernier est souvent détectable avant le CT par
           un simple scan OBD2.
         </p>
 
-        <h2>Opacimetrie : comprendre le test</h2>
+        <h2>Opacimétrie : comprendre le test</h2>
         <p>
           Le technicien monte un opacimetre sur la sortie d&apos;échappement
           et effectue trois accélérations libres moteur chaud. L&apos;appareil
@@ -70,12 +70,12 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>Préparer le FAP avant le CT</h2>
         <p>
-          Le FAP se régénère en phase active (passive a plus de 60 km/h) et
+          Le FAP se régénère en phase active (passive à plus de 60 km/h) et
           en phase forcée (post-injection, température 600 degrés). Si vous
           roulez majoritairement en ville, le FAP ne se régénère pas
           complètement et finit par se boucher. Deux semaines avant le CT,
           prenez l&apos;autoroute pour deux trajets de 30 minutes minimum a
-          un régime supérieur a 2500 tr/min. Cela force plusieurs cycles de
+          un régime supérieur à 2500 tr/min. Cela force plusieurs cycles de
           régénération et nettoie les suies accumulées. Pour aller plus
           loin, voir{" "}
           
@@ -90,10 +90,10 @@ export function ArticlePreparerCTDiesel2026() {
           un catalyseur SCR. Si le système défaille, le calculateur passe en
           mode dégradé et finit par bloquer le démarrage après un certain
           nombre de redémarrages. Les causes fréquentes : capteur NOx aval
-          en fin de vie (200 a 450 euros), injecteur AdBlue encrassé (180 a
+          en fin de vie (200 à 450 euros), injecteur AdBlue encrassé (180 à
           350 euros), cristallisation du réservoir en hiver, ou pompe
-          AdBlue fatiguée (350 a 600 euros). Un code{" "}
-          <Link href="/codes/p0420">P0420</Link> associe a des codes
+          AdBlue fatiguée (350 à 600 euros). Un code{" "}
+          <Link href="/codes/p0420">P0420</Link> associe à des codes
           P229F, P20EE ou P2BAD est typique. Scannez avant de passer le CT.
         </p>
 
@@ -102,9 +102,9 @@ export function ArticlePreparerCTDiesel2026() {
           Une fuite avant le catalyseur ou avant le FAP fausse les mesures
           et dégrade l&apos;efficacité de dépollution. Le technicien
           inspecte visuellement et teste avec son opacimetre. Les fuites
-          fréquentes se trouvent au collecteur (joint fatigue), au flexible
+          fréquentes se trouvent au collecteur (joint fatigué), au flexible
           inox après turbo (fissuration), ou sur le corps du silencieux
-          arrière (corrosion). Une petite réparation par soudure coûte 80 a
+          arrière (corrosion). Une petite réparation par soudure coûte 80 à
           150 euros. Un remplacement de ligne arrière complete entre 400 et
           900 euros. Le scan sonore détecte les fuites par leur signature
           typique — voir{" "}
@@ -120,7 +120,7 @@ export function ArticlePreparerCTDiesel2026() {
           coulures d&apos;huile sous le moteur, état des durites de
           turbo, absence de voyants allumés (moteur, ABS, airbag,
           AdBlue), fonctionnement des feux, état des pneus, jeux dans
-          les rotules et silentblocs. Un pre-contrôle visuel avec notre
+          les rotules et silentblocs. Un pré-contrôle visuel avec notre
           méthode en{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             cinq points
@@ -128,7 +128,7 @@ export function ArticlePreparerCTDiesel2026() {
           couvre l&apos;essentiel en moins de cinq minutes.
         </p>
 
-        <h2>Deux semaines avant : la checklist complete</h2>
+        <h2>Deux semaines avant : la checklist complète</h2>
         <p>
           Jour J-14 : deux trajets autoroute longs pour régénérer le FAP.
           Jour J-10 : scan OBD2 complet, correction des codes éventuels.
@@ -136,7 +136,7 @@ export function ArticlePreparerCTDiesel2026() {
           et des coulures d&apos;huile moteur. Jour J-5 : contrôle des
           pneus, des feux, du liquide lave-glace. Jour J-3 : scan sonore
           pour détecter tout bruit moteur anormal. Jour J : rendez-vous
-          pris, voiture chaude en arrivant, réservoir AdBlue au moins a
+          pris, voiture chaude en arrivant, réservoir AdBlue au moins à
           moitié.
         </p>
 
@@ -146,7 +146,7 @@ export function ArticlePreparerCTDiesel2026() {
           (émissions mesurées, systèmes présents), la ZFE vérifié la
           vignette Crit&apos;Air (catégorie administrative liée à la date de
           première immatriculation). Vous pouvez passer votre CT avec une
-          voiture Crit&apos;Air 4 ou 5, mais vous ne pouvez pas forcement
+          voiture Crit&apos;Air 4 ou 5, mais vous ne pouvez pas forcément
           rouler dedans en centre-ville. Le CT ne change pas votre
           Crit&apos;Air.
         </p>
@@ -154,9 +154,9 @@ export function ArticlePreparerCTDiesel2026() {
         <h2>Si la contre-visite tombe</h2>
         <p>
           Pas de panique. La contre-visite a lieu dans les deux mois et ne
-          remesure que les points refuses. Priorité : identifier
+          remesure que les points refusés. Priorité : identifier
           précisément le point bloquant grâce au procès-verbal, corriger
-          vite, et repasser. Pour un FAP refuse, envisagez un nettoyage
+          vite, et repasser. Pour un FAP refusé, envisagez un nettoyage
           professionnel plutôt qu&apos;un remplacement. Pour une fuite
           d&apos;échappement, une soudure ciblée est souvent suffisante.
           Pour un problème AdBlue, scannez d&apos;abord pour identifier

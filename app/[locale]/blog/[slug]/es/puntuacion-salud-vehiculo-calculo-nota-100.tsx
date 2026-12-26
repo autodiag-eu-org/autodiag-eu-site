@@ -6,19 +6,19 @@ export function ArticleESPuntuacionSaludVehiculo() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Como se calcula la puntuación?",
-      a: "Se parte de 100 puntos. Cada anomalía detectada resta un número de puntos según su gravedad, su fuente y la confianza asociada. Un código OBD2 crítico resta entre 15 y 25 puntos. Una firma sonora anormal con mas del 80&nbsp;% de confianza resta entre 8 y 15 puntos. Un elemento visual como una fuga mayor resta entre 10 y 20 puntos. La puntuación final esta topada en 100 y nunca es negativa.",
+      a: "Se parte de 100 puntos. Cada anomalía detectada resta un número de puntos según su gravedad, su fuente y la confianza asociada. Un código OBD2 crítico resta entre 15 y 25 puntos. Una firma sonora anormal con más del 80&nbsp;% de confianza resta entre 8 y 15 puntos. Un elemento visual como una fuga mayor resta entre 10 y 20 puntos. La puntuación final está topada en 100 y nunca es negativa.",
     },
     {
-      q: "&iquest;Que nota corresponde a que salud?",
-      a: "90 a 100: excelente, ninguna acción. 75 a 89: buen estado, algunos puntos a vigilar. 60 a 74: correcto pero varios elementos requieren atención. 40 a 59: preocupante, reparar rápido. 0 a 39: degradado, intervención urgente. Los umbrales estan calibrados para no alarmar sin razón a un coche que rueda normalmente.",
+      q: "&iquest;Que nota corresponde a qué salud?",
+      a: "90 a 100: excelente, ninguna acción. 75 a 89: buen estado, algunos puntos a vigilar. 60 a 74: correcto pero varios elementos requieren atención. 40 a 59: preocupante, reparar rápido. 0 a 39: degradado, intervención urgente. Los umbrales están calibrados para no alarmar sin razón a un coche que rueda normalmente.",
     },
     {
-      q: "&iquest;Por que la confianza del SVM influye en la puntuación?",
-      a: "Porque una deteccion al 55&nbsp;% no debe tratarse como una al 92&nbsp;%. El peso de la penalidad es proporcional a la confianza. Al 55&nbsp;%, se resta el 40&nbsp;% de la penalidad base. Al 92&nbsp;%, el 100&nbsp;%. Así se evitan falsos positivos que harian caer una nota injustamente.",
+      q: "&iquest;Por qué la confianza del SVM influye en la puntuación?",
+      a: "Porque una detección al 55&nbsp;% no debe tratarse como una al 92&nbsp;%. El peso de la penalidad es proporcional a la confianza. Al 55&nbsp;%, se resta el 40&nbsp;% de la penalidad base. Al 92&nbsp;%, el 100&nbsp;%. Así se evitan falsos positivos que harían caer una nota injustamente.",
     },
     {
       q: "&iquest;Evoluciona la puntuación en el tiempo?",
-      a: "Si, cada escaneo se historiza. Vera la curva de salud de su coche sobre las últimas semanas o meses. Una tendencia descendente habla más que un valor puntual. Si su puntuación cae de 92 a 78 en tres meses, es una señal clara de que algo se degrada progresivamente.",
+      a: "Sí, cada escaneo se historiza. Verá la curva de salud de su coche sobre las últimas semanas o meses. Una tendencia descendente habla más que un valor puntual. Si su puntuación cae de 92 a 78 en tres meses, es una señal clara de que algo se degrada progresivamente.",
     },
     {
       q: "&iquest;Sustituye la puntuación a una ITV?",
@@ -39,10 +39,10 @@ export function ArticleESPuntuacionSaludVehiculo() {
       >
         <p>
           Una cifra única que resume la salud de su coche es un viejo
-          sueño. Los intentos existen desde hace anos, a veces
+          sueño. Los intentos existen desde hace años, a veces
           simplificados al extremo (número de códigos por coeficiente)
           o tan complejos que se vuelven opacos. La puntuación AutoDiag
-          EU se diseño para ser robusta, comprensible y verificable. Así
+          EU se diseñó para ser robusta, comprensible y verificable. Así
           funciona.
         </p>
 
@@ -51,7 +51,7 @@ export function ArticleESPuntuacionSaludVehiculo() {
           Un coche perfectamente sano tiene 100 puntos. No puede ganar
           ninguno, solo perder. Cada escaneo calcula el total de
           penalidades de las tres fuentes (OBD2, sonido, visión) y lo
-          resta de 100. Esta lógica inversa es intuitiva: cuanto mas
+          resta de 100. Esta lógica inversa es intuitiva: cuanto más
           alta la nota, mejor.
         </p>
 
@@ -59,12 +59,12 @@ export function ArticleESPuntuacionSaludVehiculo() {
         <p>
           Un código resta entre 5 y 25 puntos según gravedad. Un código
           pending no confirmado resta la mitad que uno confirmado. Un
-          código histórico (borrado pero trazado) aun menos. Los
+          código histórico (borrado pero trazado) aún menos. Los
           códigos se clasifican en cuatro niveles:
         </p>
         <p>
           Crítico (20 a 25): fallos de encendido múltiples, temperatura
-          motor fuera de rango, presión aceite baja. Alto (12 a 18):
+          motor fuera de rango, presión aceité baja. Alto (12 a 18):
           lambda cansada, mezcla rica o pobre prolongada, EGR bloqueada.
           Medio (6 a 12): catalizador al límite, sensor ABS, airbag.
           Bajo (2 a 5): defectos informativos, testigos secundarios.
@@ -84,7 +84,7 @@ export function ArticleESPuntuacionSaludVehiculo() {
         </p>
         <p>
           Las 11 clases del SVM tienen pesos calibrados por gravedad
-          motor: knock y bearing noise tienen los pesos mas altos
+          motor: knock y bearing noise tienen los pesos más altos
           (desgaste mecánico profundo), belt noise y tick pesos medios,
           air leak y exhaust leak pesos medios a bajos.
         </p>
@@ -103,7 +103,7 @@ export function ArticleESPuntuacionSaludVehiculo() {
 
         <h2>Fusión y tope</h2>
         <p>
-          La suma bruta de penalidades esta topada en 100 para evitar
+          La suma bruta de penalidades está topada en 100 para evitar
           notas negativas sin sentido. Hay una regla anti-doble
           contabilidad: si un código OBD2 y un Escaneo Sonoro apuntan a
           la misma avería (por ejemplo un{" "}
@@ -115,17 +115,17 @@ export function ArticleESPuntuacionSaludVehiculo() {
 
         <h2>Interpretación honesta de los rangos</h2>
         <p>
-          Una nota de 88 en un coche de 10 anos es excelente. 88 en un
+          Una nota de 88 en un coche de 10 años es excelente. 88 en un
           coche nuevo es correcto pero no perfecto. La cifra se lee en
           contexto. La app muestra también el delta respecto a la nota
-          media de coches de la misma edad y motorizacion. Un Clio 4 de
-          2016 con 82 puntos esta en la media y no debe preocupar. El
+          media de coches de la misma edad y motorización. Un Clio 4 de
+          2016 con 82 puntos está en la media y no debe preocupar. El
           mismo con 55 puntos pide atención inmediata.
         </p>
 
         <h2>La tendencia cuenta más que el valor</h2>
         <p>
-          Lo que mas nos interesa no es la nota de hoy sino la derivada
+          Lo que más nos interesa no es la nota de hoy sino la derivada
           en el tiempo. Si su coche pierde 15 puntos en dos meses,
           algo pasa. Si se mantiene estable en 78 desde hace un año, es
           un equilibrio. Cada escaneo lleva marca temporal y ve la
@@ -140,7 +140,7 @@ export function ArticleESPuntuacionSaludVehiculo() {
           mecánico. Es un indicador pedagógico que le ayuda a entender
           el estado de su coche y a tomar decisiones informadas. Cuando
           la nota baja, sabe donde mirar. Cuando sube tras reparación,
-          tiene la prueba de que la intervención sirvio. Una
+          tiene la prueba de que la intervención sirvió. Una
           herramienta, no un oráculo.
         </p>
       </ArticleLayoutV2>

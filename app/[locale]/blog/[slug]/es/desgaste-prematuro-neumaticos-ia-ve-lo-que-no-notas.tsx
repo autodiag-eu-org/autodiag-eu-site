@@ -6,7 +6,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Como saber si mis neumáticos se desgastan de forma anormal?",
-      a: "Mira el perfil de la banda: si el centro esta mas gastado que los bordes, es sobreinflado. Si los hombros estan mas gastados que el centro, es subinflado crónico. Si el interior esta liso y el exterior intacto, es problema de alineación o de caída. La visión IA reconoce esos cinco patrones en una foto.",
+      a: "Mira el perfil de la banda: si el centro está más gastado que los bordes, es sobreinflado. Si los hombros están más gastados que el centro, es subinflado crónico. Si el interior está liso y el exterior intacto, es problema de alineación o de caída. La visión IA reconoce esos cinco patrones en una foto.",
     },
     {
       q: "&iquest;Un neumático que se gasta de un solo lado es siempre un problema mecánico?",
@@ -22,7 +22,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
     },
     {
       q: "&iquest;Un neumático gastado a 1,8&nbsp;mm hay que cambiarlo ya?",
-      a: "El límite legal en Europa es 1,6&nbsp;mm, pero el rendimiento en frenada en mojado cae desde 3&nbsp;mm. A 1,8&nbsp;mm estas en zona roja: pide tus neumáticos la semana siguiente. La IA mide la profundidad residual con una tolerancia de mas menos 0,3&nbsp;mm.",
+      a: "El límite legal en Europa es 1,6&nbsp;mm, pero el rendimiento en frenada en mojado cae desde 3&nbsp;mm. A 1,8&nbsp;mm estas en zona roja: pide tus neumáticos la semana siguiente. La IA mide la profundidad residual con una tolerancia de más menos 0,3&nbsp;mm.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Desgaste prematuro de neumáticos: la IA ve lo que tu no notas"
+        title="Desgaste prematuro de neumáticos: la IA ve lo que tú no notas"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
@@ -62,7 +62,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
         <h2>Lo que la foto capta y el ojo ignora</h2>
         <p>
           Toma una foto perpendicular a la banda, con buena iluminación.
-          La IA hace tres cosas que tu no haces. Primera, mide la
+          La IA hace tres cosas que tú no haces. Primera, mide la
           profundidad residual en cada surco con precisión de tres
           décimas de milímetro. Segunda, compara la profundidad interna y
           externa. Tercera, detecta el inicio del cupping mucho antes de
@@ -72,9 +72,9 @@ export function ArticleESDesgastePrematuroNeumaticos() {
         <h2>La historia de la caída mal ajustada</h2>
         <p>
           Un caso concreto: un Peugeot 308 que golpeo un bordillo hace
-          cuatro meses. El conductor no penso en revisar la geometría
+          cuatro meses. El conductor no pensó en revisar la geometría
           porque el coche iba recto. Cuatro meses después, el neumático
-          delantero izquierdo esta liso en el interior y casi nuevo en el
+          delantero izquierdo está liso en el interior y casi nuevo en el
           exterior. La foto de visión IA detecta una diferencia de
           2,4&nbsp;mm entre los dos bordes, estima la caída en menos de
           dos grados y alerta inmediatamente. Coste: 80&nbsp;EUR de
@@ -87,7 +87,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
           suspensión ya no amortigua correctamente: la rueda rebota, el
           neumático roza irregularmente. Si ves cupping, el problema no
           es el neumático, es el amortiguador. Cambiar el neumático sin
-          tocar la suspensión es garantizar que el nuevo reproducira el
+          tocar la suspensión es garantizar que el nuevo reproducirá el
           mismo patrón en seis meses. La visión IA hace el vínculo
           automáticamente. Puedes cruzar con una escucha de{" "}
           
@@ -103,7 +103,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
             ITV
           
           . Si pasas la ITV con neumáticos a 1,8&nbsp;mm, tienes una
-          reinspeccion casi asegurada. Con la visión IA puedes anticipar
+          reinspección casi asegurada. Con la visión IA puedes anticipar
           dos meses antes, pedir el tren de neumáticos cuando encuentras
           los mejores precios, y llegar a la ITV tranquilo. Un tren
           completo medio en 205/55 R16 cuesta entre 380 y 520&nbsp;EUR

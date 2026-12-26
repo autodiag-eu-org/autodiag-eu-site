@@ -120,8 +120,8 @@ export function ArticleDEKennzeichenScannen() {
           oder solche mit zu vielen Fantasiezeichen liefern eine saubere
           OCR, aber keine technischen Daten. Alte Kennzeichen (in
           Frankreich vor 2009, Format FNI) funktionieren, die Daten sind
-          aber weniger vollständig. Ausländische Kennzeichen ausserhalb
-          der EU (Norwegen, Serbien, Türkei) liegen ausserhalb des
+          aber weniger vollständig. Ausländische Kennzeichen außerhalb
+          der EU (Norwegen, Serbien, Türkei) liegen außerhalb des
           Bereichs. In diesen Fällen schlägt die App vor, direkt die
           VIN zu scannen, um die gleichen, vollständigeren Informationen
           zu erhalten.
@@ -142,7 +142,7 @@ export function ArticleDEKennzeichenScannen() {
           lesen. Mit diesen drei Schichten sehen Sie in fünfzehn
           Minuten, wofür eine traditionelle Inspektion eine Stunde
           braucht. Das ist die Kraft der{" "}
-          <Link href="/de/blog/autodiag-vs-garage">
+          <Link href="/de/blog/autodiag-vs-werkstatt-ersparnisse">
             Selbstdiagnose im Vergleich zum Werkstattbesuch
           </Link>
           .

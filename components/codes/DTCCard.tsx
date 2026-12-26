@@ -7,6 +7,9 @@ import CostRange from "@/components/shared/CostRange";
 import type { DTCCode } from "@/lib/dtc";
 import { getLocalised } from "@/lib/dtc";
 import { lp } from '@/lib/links';
+import { UI, countryForLocale, uiLang } from '@/lib/ui-text';
+import { categoryLabelKey } from '@/components/codes/DTCFilters';
+import { useTranslations } from 'next-intl';
 
 interface DTCCardProps {
   dtc: DTCCode;
@@ -14,29 +17,13 @@ interface DTCCardProps {
   locale?: string;
 }
 
-const COST_KEYS: Record<string, "fr" | "de" | "ch" | "es" | "pt" | "gb"> = {
-  fr: "fr", en: "gb", de: "de", es: "es", pt: "pt",
-};
-
-const CAN_DRIVE_YES: Record<string, string> = {
-  fr: "Peut rouler", en: "Safe to drive", de: "Fahrbar",
-  es: "Se puede conducir", pt: "Pode circular",
-};
-const CAN_DRIVE_NO: Record<string, string> = {
-  fr: "Arreter le vehicule", en: "Stop the vehicle", de: "Fahrzeug anhalten",
-  es: "Detener el vehiculo", pt: "Parar o veiculo",
-};
-const MAIN_CAUSE: Record<string, string> = {
-  fr: "Cause principale :", en: "Main cause:", de: "Hauptursache:",
-  es: "Causa principal:", pt: "Causa principal:",
-};
-const CURRENCY_MAP: Record<string, string | undefined> = {
-  en: "GBP", de: undefined, es: undefined, pt: undefined, fr: undefined,
-};
+const CURRENCY_MAP: Record<string, string | undefined> = { en: "GBP" };
 
 export default function DTCCard({ dtc, index, locale = "fr" }: DTCCardProps) {
   const firstCause = dtc.causes[0];
-  const costKey = COST_KEYS[locale] ?? "fr";
+  const t = useTranslations("codes");
+  const lang = uiLang(locale);
+  const costKey = countryForLocale(locale);
 
   return (
     <motion.div
@@ -91,19 +78,19 @@ export default function DTCCard({ dtc, index, locale = "fr" }: DTCCardProps) {
               </svg>
             )}
             {dtc.canDrive
-              ? (CAN_DRIVE_YES[locale] ?? CAN_DRIVE_YES.fr)
-              : (CAN_DRIVE_NO[locale] ?? CAN_DRIVE_NO.fr)}
+              ? UI.safeToDrive[lang]
+              : UI.stopVehicle[lang]}
           </span>
 
           <span className="rounded-md border border-border px-2 py-0.5 text-xs text-secondary">
-            {dtc.category}
+            {t(categoryLabelKey(dtc.category))}
           </span>
         </div>
 
         {firstCause && (
           <div className="border-t border-border pt-3">
             <p className="mb-1 text-xs text-secondary">
-              {MAIN_CAUSE[locale] ?? MAIN_CAUSE.fr}
+              {UI.mainCause[lang]}
             </p>
             <p className="text-xs font-medium text-white/80">
               {getLocalised(firstCause.name, locale)}

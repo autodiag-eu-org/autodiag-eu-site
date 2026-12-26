@@ -159,7 +159,7 @@ export function ArticleBestOBD2AppUK2026() {
       <h2>OBDeleven &mdash; the VAG specialist</h2>
       <p>
         OBDeleven is laser-focused on Volkswagen Group vehicles &mdash; VW,
-        Audi, Skoda, SEAT, Porsche, Lamborghini, and Bentley. It offers
+        Audi, Škoda, SEAT, Porsche, Lamborghini, and Bentley. It offers
         genuinely deep diagnostics and coding for these brands, with a
         community-driven &ldquo;One-Click Apps&rdquo; feature that lets you
         apply common coding changes with a single tap. Like Carly, it requires
@@ -183,7 +183,7 @@ export function ArticleBestOBD2AppUK2026() {
       </ul>
       <p>
         <strong>Verdict:</strong> The best tool available if you drive a VW,
-        Audi, Skoda, or SEAT. Completely irrelevant if you don&apos;t.
+        Audi, Škoda, or SEAT. Completely irrelevant if you don&apos;t.
       </p>
 
       <h2>AutoDiag EU &mdash; the new contender</h2>
@@ -278,7 +278,7 @@ export function ArticleBestOBD2AppUK2026() {
           subscription.
         </li>
         <li>
-          <strong>You drive a VW/Audi/Skoda/SEAT:</strong> OBDeleven is
+          <strong>You drive a VW/Audi/Škoda/SEAT:</strong> OBDeleven is
           purpose-built for you.
         </li>
         <li>

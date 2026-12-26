@@ -152,7 +152,7 @@ export function ArticleDEMotorkontrollleuchte() {
           Readiness-Monitore. Deshalb: Vor jedem HU-Termin mit AutoDiag EU den
           Speicher prüfen, Ursachen beheben (nicht löschen!), und eine
           längere Autobahnfahrt einplanen, damit die Monitore abgeschlossen
-          sind. Regelmässige Wartung (Ölwechsel, Kerzenwechsel alle 60&thinsp;000
+          sind. Regelmäßige Wartung (Ölwechsel, Kerzenwechsel alle 60&thinsp;000
           km, Luftfilter) reduziert das Risiko einer MKL erheblich.
         </p>
 

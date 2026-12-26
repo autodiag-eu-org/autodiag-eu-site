@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo";
+import { LegalText } from "@/components/legal/LegalText";
+import { legalContent } from "@/content/legal";
 
 interface ConfidentialitePageProps {
   params: Promise<{ locale: string }>;
@@ -9,7 +11,10 @@ export async function generateMetadata({
   params,
 }: ConfidentialitePageProps): Promise<Metadata> {
   const { locale } = await params;
-  const isEn = locale !== "fr";
+  const own = legalContent("confidentialite", locale);
+  if (own)
+    return generatePageMetadata({ title: own.metaTitle, description: own.description, locale, path: "confidentialite" });
+  const isEn = locale === "en";
   return generatePageMetadata({
     title: isEn
       ? "Privacy Policy — UK GDPR & Swiss nDSG"
@@ -26,9 +31,10 @@ export default async function ConfidentialitePage({
   params,
 }: ConfidentialitePageProps) {
   const { locale } = await params;
-  const isEn = locale !== "fr";
+  const own = legalContent("confidentialite", locale);
+  if (own) return <LegalText content={own} />;
 
-  if (isEn) {
+  if (locale === "en") {
     return (
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <h1 className="mb-8 text-3xl font-bold sm:text-4xl">
@@ -364,12 +370,12 @@ export default async function ConfidentialitePage({
               <strong>
                 Loi fédérale suisse sur la protection des données (nDSG)
               </strong>{" "}
-              entree en vigueur le 1er septembre 2023, ainsi que le{" "}
+              entrée en vigueur le 1er septembre 2023, ainsi que le{" "}
               <strong>
                 Règlement général sur la protection des données (RGPD)
               </strong>{" "}
-              de l&apos;Union europeenne. Cette double conformite garantit le
-              plus haut niveau de protection de vos donnees personnelles, que
+              de l&apos;Union européenne. Cette double conformité garantit le
+              plus haut niveau de protection de vos données personnelles, que
               vous soyez en Suisse ou dans l&apos;UE.
             </p>
           </div>
@@ -458,7 +464,7 @@ export default async function ConfidentialitePage({
               </p>
               <p className="mb-2">
                 <strong className="text-white">Base légale :</strong>{" "}
-                execution du contrat (article 6.1.b RGPD)
+                exécution du contrat (article 6.1.b RGPD)
               </p>
               <p>
                 <strong className="text-white">Finalité :</strong> fourniture
@@ -475,12 +481,12 @@ export default async function ConfidentialitePage({
           <ul className="list-inside list-disc space-y-2">
             <li>
               <strong className="text-white">Emails et données bêta :</strong>{" "}
-              conserves jusqu&apos;a votre desinscription ou demande de
+              conserves jusqu&apos;a votre désinscription ou demande de
               suppression
             </li>
             <li>
               <strong className="text-white">Diagnostics application :</strong>{" "}
-              purge automatique apres 30 jours (plan gratuit) ou 90 jours
+              purge automatique après 30 jours (plan gratuit) ou 90 jours
               (plan Premium), sauf historique conserve a la demande de
               l&apos;utilisateur
             </li>
@@ -498,11 +504,11 @@ export default async function ConfidentialitePage({
           <ul className="mt-3 list-inside list-disc space-y-2">
             <li>
               <strong className="text-white">Supabase (Singapour/EU) :</strong>{" "}
-              hebergement base de donnees, infrastructure conforme RGPD
+              hébergement base de données, infrastructure conforme RGPD
             </li>
             <li>
               <strong className="text-white">Vercel (USA) :</strong>{" "}
-              hebergement du site web, DPA signe
+              hébergement du site web, DPA signe
             </li>
             <li>
               <strong className="text-white">Infomaniak (Suisse) :</strong>{" "}
@@ -527,24 +533,24 @@ export default async function ConfidentialitePage({
           <ul className="list-inside list-disc space-y-2">
             <li>
               <strong className="text-white">Droit d&apos;accès :</strong>{" "}
-              savoir quelles donnees nous detenons sur vous
+              savoir quelles données nous détenons sur vous
             </li>
             <li>
               <strong className="text-white">Droit de rectification :</strong>{" "}
-              corriger des donnees inexactes
+              corriger des données inexactes
             </li>
             <li>
               <strong className="text-white">Droit de suppression :</strong>{" "}
-              demander l&apos;effacement de vos donnees
+              demander l&apos;effacement de vos données
             </li>
             <li>
               <strong className="text-white">Droit à la portabilité :</strong>{" "}
-              recevoir vos donnees dans un format structure et lisible par
+              recevoir vos données dans un format structure et lisible par
               machine
             </li>
             <li>
               <strong className="text-white">Droit d&apos;opposition :</strong>{" "}
-              vous opposer au traitement de vos donnees a des fins de
+              vous opposer au traitement de vos données a des fins de
               marketing
             </li>
             <li>
@@ -563,7 +569,7 @@ export default async function ConfidentialitePage({
             >
               info@autodiag-eu.com
             </a>{" "}
-            en precisant votre demande. Nous repondons dans un delai de 30
+            en précisant votre demande. Nous répondons dans un délai de 30
             jours.
           </p>
         </section>
@@ -618,7 +624,7 @@ export default async function ConfidentialitePage({
             </li>
             <li>
               <strong className="text-white">Allemagne :</strong>{" "}
-              Bundesbeauftragter fur den Datenschutz und die
+              Bundesbeauftragter für den Datenschutz und die
               Informationsfreiheit (BfDI) ou votre Landesdatenschutzbeauftragter
             </li>
           </ul>
@@ -640,7 +646,7 @@ export default async function ConfidentialitePage({
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">Contact</h2>
           <p>
-            Pour toute question relative a la protection de vos donnees,
+            Pour toute question relative a la protection de vos données,
             contactez-nous a{" "}
             <a
               href="mailto:info@autodiag-eu.com"

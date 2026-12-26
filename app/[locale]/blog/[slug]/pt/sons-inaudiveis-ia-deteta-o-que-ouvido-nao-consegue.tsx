@@ -10,18 +10,18 @@ export function ArticlePTSonsInaudiveis() {
     },
     {
       q: "O ouvido humano ouve mesmo até 20&nbsp;kHz?",
-      a: "Em teoria sim, na juventude. Na pratica, o limite cai cerca de 1&nbsp;kHz por década a partir dos 20 anos. Aos 50, muitas pessoas já não ultrapassam os 13&nbsp;kHz. Pior, a sensibilidade cai muito antes do limiar: uma frequência a 10&nbsp;kHz já e 20&nbsp;dB menos audível que uma a 1&nbsp;kHz.",
+      a: "Em teoria sim, na juventude. Na prática, o limite cai cerca de 1&nbsp;kHz por década a partir dos 20 anos. Aos 50, muitas pessoas já não ultrapassam os 13&nbsp;kHz. Pior, a sensibilidade cai muito antes do limiar: uma frequência a 10&nbsp;kHz já é 20&nbsp;dB menos audível que uma a 1&nbsp;kHz.",
     },
     {
       q: "Porque falar de infra-sons para um motor?",
       a: "As grandes massas em rotação &mdash; cambota, volante motor, embraiagem &mdash; produzem vibrações de muito baixa frequência, por vezes abaixo de 20&nbsp;Hz. Esses infra-sons são impossíveis de ouvir mas um microfone capta-os. Um desequilíbrio de cambota pode aparecer a 12-15&nbsp;Hz, uma zona totalmente surda para o ouvido.",
     },
     {
-      q: "Um microfone externo e mais preciso que o do telemóvel?",
-      a: "Um microfone de medida calibrado e mais fiel, sim, mas o microfone de smartphone moderno e suficiente para o diagnóstico. O que conta e que a resposta seja repetivel de uma medição para outra. A IA não precisa de precisão absoluta, precisa de coerência para comparar os seus scans ao longo do tempo.",
+      q: "Um microfone externo é mais preciso que o do telemóvel?",
+      a: "Um microfone de medida calibrado é mais fiel, sim, mas o microfone de smartphone moderno e suficiente para o diagnóstico. O que conta e que a resposta seja repetivel de uma medição para outra. A IA não precisa de precisão absoluta, precisa de coerência para comparar os seus scans ao longo do tempo.",
     },
     {
-      q: "Porque e que algumas avarias soam iguais para mim?",
+      q: "Porque é que algumas avarias soam iguais para mim?",
       a: "Porque o seu ouvido suaviza as diferenças. Não decompõe um ruído em frequências, percebe uma textura global. Dois sons muito diferentes espectralmente podem parecer-lhe idênticos. O classificador SVM, por sua vez, trabalha num espaço de 56 dimensões onde cada frequência tem o seu peso próprio.",
     },
   ];
@@ -39,12 +39,12 @@ export function ArticlePTSonsInaudiveis() {
       >
         <p>
           Tente uma experiência. Ligue o seu carro, deixe ao ralenti e
-          oiça com atenção. Ouve o motor, claro, mas o que e que percebe
+          oiça com atenção. Ouve o motor, claro, mas o que é que percebe
           realmente? Um ronronar regular. Um ligeiro sopro de escape.
           Talvez um ventilador a ligar. E tudo. No entanto, um microfone
-          colocado no mesmo sitio capta muito mais: cerca de 4000 vezes
+          colocado no mesmo sítio capta muito mais: cerca de 4000 vezes
           mais informação por segundo do que aquilo que o seu cérebro
-          trata conscientemente. Essa diferença e o terreno de caca da
+          trata conscientemente. Essa diferença e o terreno de caça da
           IA.
         </p>
 
@@ -52,10 +52,10 @@ export function ArticlePTSonsInaudiveis() {
         <p>
           Repete-se por todo o lado que o ouvido humano ouve de
           20&nbsp;Hz a 20&nbsp;kHz. Tecnicamente correto, mas enganador.
-          Esse intervalo só e valido para um jovem adulto em boa saúde,
+          Esse intervalo só é válido para um jovem adulto em boa saúde,
           em silêncio absoluto, com sons puros e intensos. Na vida real,
           a sensibilidade auditiva segue a curva de Fletcher-Munson:
-          muito sensível a volta de 2-4&nbsp;kHz (a frequência da voz),
+          muito sensível à volta de 2-4&nbsp;kHz (a frequência da voz),
           cai bruscamente nos graves (10&nbsp;dB menos a 100&nbsp;Hz) e
           nos agudos (20&nbsp;dB menos a 10&nbsp;kHz). Acrescente o
           ruído ambiente do habitáculo e o seu ouvido perde metade das
@@ -79,9 +79,9 @@ export function ArticlePTSonsInaudiveis() {
           Um rolamento de turbo a começar a marcar emite um pico
           espectral a volta de 14-16&nbsp;kHz, muito fino e muito
           breve. O seu ouvido, num habitáculo com ventilador, GPS a
-          falar e estrada, nunca o percebera. O SVM, por sua vez,
+          falar e estrada, nunca o perceberá. O SVM, por sua vez,
           identifica-o instantaneamente. Outro caso: um pistão a começar
-          a ter folga produz uma assinatura harmónica especifica a
+          a ter folga produz uma assinatura harmónica específica a
           volta de 3&nbsp;kHz com periodicidade ligada ao regime motor.
           Inaudível ao ralenti para o ouvido, mas muito claro nos 40
           coeficientes MFCC do pipeline.
@@ -111,11 +111,11 @@ export function ArticlePTSonsInaudiveis() {
           91,3&nbsp;% de precisão em 11 classes.
         </p>
 
-        <h2>Porque e que o seu cérebro o engana</h2>
+        <h2>Porque é que o seu cérebro o engana</h2>
         <p>
           O cérebro humano faz algo que a IA não faz: ignora o que
-          considera pouco importante. E pratico no dia-a-dia (senão
-          ouviria cada peça de roupa a roca-lhe a pele), mas
+          considera pouco importante. E prático no dia-a-dia (senão
+          ouviria cada peça de roupa a roçar-lhe a pele), mas
           catastrófico para o diagnóstico. O seu cérebro habitua-se ao
           ruído do seu motor em segundos, e ao fim de um mês de
           agravamento lento já integrou o novo som como

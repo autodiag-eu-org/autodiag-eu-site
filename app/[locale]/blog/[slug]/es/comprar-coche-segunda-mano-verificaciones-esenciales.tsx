@@ -5,23 +5,23 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESComprarSegundaManoVerifs() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Cual es la verificación mas importante antes de comprar?",
+      q: "&iquest;Cuál es la verificación más importante antes de comprar?",
       a: "El escaneo OBD2 completo, seguido inmediatamente de un Escaneo Sonoro de motor. El primero revela códigos ocultos y valores de envejecimiento (lambda, catalizador, fuel trims). El segundo detecta desgastes mecánicos que el vendedor no puede ocultar ni borrando códigos. Juntos dan una foto fiable de la salud real del vehículo en menos de diez minutos.",
     },
     {
       q: "&iquest;Se puede borrar un testigo justo antes de la venta?",
-      a: "Si, y muchos vendedores poco escrupulosos lo hacen. Pero algunos códigos vuelven tras pocos kilómetros, y sobre todo los valores de readiness (monitores OBD2) estan entonces a cero. Un vendedor honesto no borra los códigos justo antes de la visita: los monitores estan listos, lo que significa que la centralita ha tenido tiempo de reinicializarse tras las reparaciones.",
+      a: "Sí, y muchos vendedores poco escrupulosos lo hacen. Pero algunos códigos vuelven tras pocos kilómetros, y sobre todo los valores de readiness (monitores OBD2) están entonces a cero. Un vendedor honesto no borra los códigos justo antes de la visita: los monitores están listos, lo que significa que la centralita ha tenido tiempo de reinicializarse tras las reparaciones.",
     },
     {
       q: "&iquest;Como detectar un cuentakilómetros manipulado?",
-      a: "Cruce tres fuentes: el libro de mantenimiento con fechas y kilometrajes, el historial ITV o equivalente, y el kilometraje real medido por el escaner OBD2 en ciertas centralitas (ABS, caja). Una diferencia de más de 5000&nbsp;km entre fuentes es una señal clara. Las manipulaciones mas grandes superan los 50000&nbsp;km.",
+      a: "Cruce tres fuentes: el libro de mantenimiento con fechas y kilometrajes, el historial ITV o equivalente, y el kilometraje real medido por el escáner OBD2 en ciertas centralitas (ABS, caja). Una diferencia de más de 5000&nbsp;km entre fuentes es una señal clara. Las manipulaciones más grandes superan los 50000&nbsp;km.",
     },
     {
       q: "&iquest;Debo pagar una precompra en un mecánico?",
-      a: "Para un coche de más de 10000&nbsp;EUR, si es buena idea, cuente 100 a 200&nbsp;EUR. Por debajo, un escaneo completo con la app mas una prueba atenta cubre el 85&nbsp;% de los casos. Si tiene una duda concreta (embrague, caja), pasar por un taller especialista de la marca sigue siendo tranquilizador.",
+      a: "Para un coche de más de 10000&nbsp;EUR, si es buena idea, cuente 100 a 200&nbsp;EUR. Por debajo, un escaneo completo con la app más una prueba atenta cubre el 85&nbsp;% de los casos. Si tiene una duda concreta (embrague, caja), pasar por un taller especialista de la marca sigue siendo tranquilizador.",
     },
     {
-      q: "&iquest;Que documentos exigir imperativamente?",
+      q: "&iquest;Qué documentos exigir imperativamente?",
       a: "Permiso de circulación original, informe de la DGT, ITV de menos de 6 meses, libro de mantenimiento, facturas de grandes intervenciones (distribución, embrague, turbo). Para un coche importado, verifique que el certificado de conformidad europeo este presente. Rechace cualquier compra sin estos documentos básicos.",
     },
   ];
@@ -42,7 +42,7 @@ export function ArticleESComprarSegundaManoVerifs() {
           los vendedores son amables, las fotos son favorecedoras y sin
           embargo un comprador de cada tres se arrepiente en los seis
           meses según los estudios europeos. La buena noticia: el 80&nbsp;%
-          de los malos negocios podrian haberse evitado con una inspección
+          de los malos negocios podrían haberse evitado con una inspección
           metódica de treinta minutos. Aquí la checklist completa que un
           comprador informado debe seguir en 2026.
         </p>
@@ -51,7 +51,7 @@ export function ArticleESComprarSegundaManoVerifs() {
         <p>
           Escanee la matrícula o el VIN por OCR desde el anuncio para
           verificar la conformidad básica: marca, modelo, año,
-          combustible, motor. Un vendedor que se equívoca en su propio
+          combustible, motor. Un vendedor que sé equívoca en su propio
           coche es una señal. Consulte los historiales disponibles para
           verificar kilometraje, siniestros declarados y llamadas a
           revisión del fabricante.
@@ -61,20 +61,20 @@ export function ArticleESComprarSegundaManoVerifs() {
         <p>
           Empiece dando una vuelta al coche a plena luz del día. Busque
           diferencias de tono entre paneles (señal de repintado), restos
-          de masilla bajo los plásticos de aleta, desajustes de capo o
+          de masilla bajo los plásticos de aleta, desajustes de capó o
           puertas. Mida el grosor de pintura con un medidor (15 a
           30&nbsp;EUR) &mdash; un grosor superior a 250 micras delata una
           reparación importante. Verifique las tuercas de suspensión del
-          paso de rueda: si estan marcadas, el coche ha recibido un
+          paso de rueda: si están marcadas, el coche ha recibido un
           golpe.
         </p>
 
         <h2>Bajo el coche: las fugas que hablan</h2>
         <p>
-          Mire el suelo donde esta estacionado el coche. Una mancha
-          fresca marrón senala una fuga de aceite. Verde, rosa o naranja:
+          Mire el suelo donde está estacionado el coche. Una mancha
+          fresca marrón señala una fuga de aceite. Verde, rosa o naranja:
           es refrigerante. Roja: ATF de caja automática. Transparente:
-          liquido de frenos o condensado de climatizacion (benigno). Los
+          líquido de frenos o condensado de climatización (benigno). Los
           colores hablan.
         </p>
 
@@ -86,7 +86,7 @@ export function ArticleESComprarSegundaManoVerifs() {
           (cupping): suspensión o paralelismo. Desgaste uniforme por
           debajo de 3&nbsp;mm: neumáticos a cambiar, factor de
           negociación. Compruebe también las fechas de fabricación (DOT):
-          neumáticos de más de 6 anos endurecen y pierden adherencia
+          neumáticos de más de 6 años endurecen y pierden adherencia
           incluso con dibujo.
         </p>
 
@@ -104,7 +104,7 @@ export function ArticleESComprarSegundaManoVerifs() {
           advertencia seria.
         </p>
 
-        <h2>Escaneo Sonoro: una pista mas</h2>
+        <h2>Escaneo Sonoro: una pista más</h2>
         <p>
           Aunque el vendedor haya borrado los códigos de avería, el desgaste mecánico a menudo se oye. Grabe 30 segundos al ralenti con motor caliente y otros 30 a 2500&nbsp;rpm. El Escaneo Sonoro (función en beta) puede señalar un ruido anómalo: es una pista que debe confirmar un mecánico, no un veredicto.
         </p>
@@ -112,7 +112,7 @@ export function ArticleESComprarSegundaManoVerifs() {
         <h2>Prueba de carretera metódica</h2>
         <p>
           Mínimo 20 minutos en condiciones variadas: urbano, arranque
-          parado, autovia, frenada firme, curva cerrada. Escuche ruidos
+          parado, autovía, frenada firme, curva cerrada. Escuche ruidos
           sospechosos, verifique que los cambios pasen sin tirones, que
           la frenada sea franca y recta, que la dirección no tire, que el
           climatizador enfrie rápido. Pare el motor caliente, reinicie:
@@ -125,7 +125,7 @@ export function ArticleESComprarSegundaManoVerifs() {
           Permiso de circulación original a nombre del vendedor, informe
           DGT reciente, ITV de menos de 6 meses, libro de mantenimiento
           coherente con el kilometraje, facturas de intervenciones
-          importantes. Para coches de más de 5 anos, la factura de
+          importantes. Para coches de más de 5 años, la factura de
           distribución es capital. Vea también{" "}
           <Link href="/es/codes/p0420">el código P0420</Link>, motivo
           frecuente de negociación.
@@ -137,8 +137,8 @@ export function ArticleESComprarSegundaManoVerifs() {
           presupuesto de reparación, coste de puesta a punto, depreciación
           del vehículo. Un vendedor serio acepta una negociación
           documentada. Un vendedor que se agita por un presupuesto de
-          400&nbsp;EUR probablemente también esta sorprendido por lo que
-          ha encontrado. Vayase si hace falta &mdash; siempre hay otro
+          400&nbsp;EUR probablemente también está sorprendido por lo que
+          ha encontrado. Váyase si hace falta &mdash; siempre hay otro
           anuncio.
         </p>
       </ArticleLayoutV2>

@@ -6,7 +6,7 @@ export function ArticlePTComprarUsadoVerifs() {
   const faq: FaqItem[] = [
     {
       q: "Qual a verificação mais importante antes de comprar?",
-      a: "O scan OBD2 completo, seguido imediatamente de um Scan Sonoro do motor. O primeiro revela códigos ocultos e valores de envelhecimento (lambda, catalisador, fuel trims). O segundo deteta desgastes mecânicos que o vendedor não pode ocultar nem apagando códigos. Juntos, dão uma foto fiável da saúde real do veiculo em menos de dez minutos.",
+      a: "O scan OBD2 completo, seguido imediatamente de um Scan Sonoro do motor. O primeiro revela códigos ocultos e valores de envelhecimento (lambda, catalisador, fuel trims). O segundo deteta desgastes mecânicos que o vendedor não pode ocultar nem apagando códigos. Juntos, dão uma foto fiável da saúde real do veículo em menos de dez minutos.",
     },
     {
       q: "Pode-se apagar uma luz mesmo antes da venda?",
@@ -14,11 +14,11 @@ export function ArticlePTComprarUsadoVerifs() {
     },
     {
       q: "Como detetar um conta-quilómetros manipulado?",
-      a: "Cruze três fontes: o livro de manutenção com datas e quilometragens, o histórico IPO ou equivalente, e a quilometragem real medida pelo scanner OBD2 em certas centralinas (ABS, caixa). Uma diferença superior a 5000&nbsp;km entre fontes e um sinal claro. As maiores manipulações ultrapassam os 50000&nbsp;km.",
+      a: "Cruze três fontes: o livro de manutenção com datas e quilometragens, o histórico IPO ou equivalente, e a quilometragem real medida pelo scanner OBD2 em certas centralinas (ABS, caixa). Uma diferença superior a 5000&nbsp;km entre fontes é um sinal claro. As maiores manipulações ultrapassam os 50000&nbsp;km.",
     },
     {
       q: "Devo pagar uma pré-compra num mecânico?",
-      a: "Para um carro acima dos 10000&nbsp;EUR, sim, conte 100 a 200&nbsp;EUR. Abaixo disso, um scan completo com a app mais um teste de estrada cobre 85&nbsp;% dos casos. Se tiver uma duvida especifica (embraiagem, caixa), passar por uma oficina especialista da marca continua a ser tranquilizador.",
+      a: "Para um carro acima dos 10000&nbsp;EUR, sim, conte 100 a 200&nbsp;EUR. Abaixo disso, um scan completo com a app mais um teste de estrada cobre 85&nbsp;% dos casos. Se tiver uma dúvida específica (embraiagem, caixa), passar por uma oficina especialista da marca continua a ser tranquilizador.",
     },
     {
       q: "Que documentos exigir imperativamente?",
@@ -38,10 +38,10 @@ export function ArticlePTComprarUsadoVerifs() {
         category="Compra usado"
       >
         <p>
-          O mercado de usados e uma armadilha. Os anúncios brilham, os
+          O mercado de usados é uma armadilha. Os anúncios brilham, os
           vendedores são amáveis, as fotos favorecem, e no entanto um
           comprador em cada três lamenta a compra em seis meses segundo
-          estudos europeus. A boa noticia: 80&nbsp;% dos maus negócios
+          estudos europeus. A boa notícia: 80&nbsp;% dos maus negócios
           poderiam ter sido evitados com uma inspeção metódica de trinta
           minutos. Aqui a checklist completa que um comprador informado
           deve seguir em 2026.
@@ -49,10 +49,10 @@ export function ArticlePTComprarUsadoVerifs() {
 
         <h2>Antes mesmo de se deslocar</h2>
         <p>
-          Leia a matricula ou o VIN por OCR a partir do anuncio para
+          Leia a matrícula ou o VIN por OCR a partir do anúncio para
           verificar a conformidade básica: marca, modelo, ano,
           combustível, motorização. Um vendedor que se engana no próprio
-          carro e um sinal. Consulte os históricos disponíveis para
+          carro é um sinal. Consulte os históricos disponíveis para
           verificar quilometragem, sinistros declarados e recalls do
           fabricante.
         </p>
@@ -70,17 +70,17 @@ export function ArticlePTComprarUsadoVerifs() {
 
         <h2>Sob o carro: as fugas que falam</h2>
         <p>
-          Olhe para o chão onde o carro esta estacionado. Uma mancha
+          Olhe para o chão onde o carro está estacionado. Uma mancha
           fresca castanha sinaliza fuga de óleo. Verde, rosa ou laranja:
-          e liquido de refrigeração. Vermelha: ATF de caixa automática.
-          Transparente: liquido de travões ou condensado de ar
+          é líquido de refrigeração. Vermelha: ATF de caixa automática.
+          Transparente: líquido de travões ou condensado de ar
           condicionado (benigno). As cores falam.
         </p>
 
         <h2>Os pneus: uma história em quatro capítulos</h2>
         <p>
           Os pneus contam a geometria e o desgaste. Desgaste central:
-          sobrepressao cronica. Desgaste nos ombros: subpressao ou
+          sobrepressao crónica. Desgaste nos ombros: subpressao ou
           amortecedor morto. Desgaste em diagonal (cupping): suspensão ou
           paralelismo. Desgaste uniforme abaixo de 3&nbsp;mm: pneus a
           trocar, fator de negociação. Verifique também as datas de
@@ -103,7 +103,7 @@ export function ArticlePTComprarUsadoVerifs() {
 
         <h2>Scan Sonoro: mais uma pista</h2>
         <p>
-          Mesmo que o vendedor tenha apagado os códigos de erro, o desgaste mecânico ouve-se muitas vezes. Grave 30 segundos ao ralenti com motor quente e outros 30 a 2500&nbsp;rpm. O Scan Sonoro (função em beta) pode assinalar um ruído anómalo: e uma pista a confirmar por um mecânico, não um veredicto.
+          Mesmo que o vendedor tenha apagado os códigos de erro, o desgaste mecânico ouve-se muitas vezes. Grave 30 segundos ao ralenti com motor quente e outros 30 a 2500&nbsp;rpm. O Scan Sonoro (função em beta) pode assinalar um ruído anómalo: é uma pista a confirmar por um mecânico, não um veredicto.
         </p>
 
         <h2>Teste de estrada metódico</h2>
@@ -111,7 +111,7 @@ export function ArticlePTComprarUsadoVerifs() {
           Mínimo 20 minutos em condições variadas: urbano, arranque
           parado, autoestrada, travagem firme, curva apertada. Oiça
           ruídos suspeitos, verifique que as mudanças entram sem solavancos,
-          que a travagem e franca e direita, que a direção não puxa, que
+          que a travagem é franca e direita, que a direção não puxa, que
           o ar condicionado arrefece rápido. Pare o motor quente,
           arranque: um motor de arranque que força ou fumo ao arrancar
           são alertas maiores.
@@ -122,7 +122,7 @@ export function ArticlePTComprarUsadoVerifs() {
           Documento único em nome do vendedor, IPO com menos de 6 meses,
           livro de manutenção coerente com a quilometragem, faturas de
           intervenções importantes. Para carros com mais de 5 anos, a
-          fatura de distribuição e capital. Veja também{" "}
+          fatura de distribuição é capital. Veja também{" "}
           <Link href="/pt/codes/p0420">o código P0420</Link>, motivo
           frequente de negociação.
         </p>
@@ -130,11 +130,11 @@ export function ArticlePTComprarUsadoVerifs() {
         <h2>Negociar em bases factuais</h2>
         <p>
           Se a inspeção revela defeitos, negoceie com números: orçamento
-          de reparação, custo de reposição, depreciação do veiculo. Um
+          de reparação, custo de reposição, depreciação do veículo. Um
           vendedor sério aceita uma negociação documentada. Um vendedor
           que se agita por um orçamento de 400&nbsp;EUR provavelmente
-          também esta surpreendido pelo que encontrou. Saia se for
-          preciso &mdash; há sempre outro anuncio.
+          também está surpreendido pelo que encontrou. Saia se for
+          preciso &mdash; há sempre outro anúncio.
         </p>
       </ArticleLayoutV2>
     </>

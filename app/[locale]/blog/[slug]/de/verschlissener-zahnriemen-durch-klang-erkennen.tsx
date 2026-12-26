@@ -10,7 +10,7 @@ export function ArticleDEZahnriemenKlang() {
     },
     {
       q: "Was ist ein Motor mit Ventilüberschneidung?",
-      a: "Ein Motor, bei dem sich Ventile und Kolben treffen können, wenn die Distribution rutscht oder reisst. Die meisten modernen Motoren sind so. Bei diesen Motoren verbiegt ein reissender Riemen die Ventile und beschädigt manchmal die Kolben, was die Rechnung von 450&nbsp;EUR (Riemenwechsel) auf 2000 bis 8000&nbsp;EUR (Zylinderkopf oder Austauschmotor) treibt.",
+      a: "Ein Motor, bei dem sich Ventile und Kolben treffen können, wenn die Distribution rutscht oder reißt. Die meisten modernen Motoren sind so. Bei diesen Motoren verbiegt ein reissender Riemen die Ventile und beschädigt manchmal die Kolben, was die Rechnung von 450&nbsp;EUR (Riemenwechsel) auf 2000 bis 8000&nbsp;EUR (Zylinderkopf oder Austauschmotor) treibt.",
     },
     {
       q: "Kann der Klang-Scan eine Distribution am Lebensende wirklich erkennen?",
@@ -18,7 +18,7 @@ export function ArticleDEZahnriemenKlang() {
     },
     {
       q: "Welche Warngeräusche hat ein müdes Distributionsspiel?",
-      a: "Ein leichtes Stöhnen im Kalten, ein schnelles Ticken bei mittlerer Drehzahl, ein leises regelmässiges Pfeifen, das mit der Drehzahl variiert. Diese Geräusche sind oft vom restlichen Motor verdeckt, weshalb das menschliche Ohr sie verpasst. Der Klang-Scan isoliert ihre spezifische Spektralsignatur.",
+      a: "Ein leichtes Stöhnen im Kalten, ein schnelles Ticken bei mittlerer Drehzahl, ein leises regelmäßiges Pfeifen, das mit der Drehzahl variiert. Diese Geräusche sind oft vom restlichen Motor verdeckt, weshalb das menschliche Ohr sie verpasst. Der Klang-Scan isoliert ihre spezifische Spektralsignatur.",
     },
     {
       q: "Was ist der Unterschied zwischen Aggregatriemen- und Distributionsgeräusch?",
@@ -31,7 +31,7 @@ export function ArticleDEZahnriemenKlang() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Verschlissener Zahnriemen: Am Klang erkennen, bevor er reisst"
+        title="Verschlissener Zahnriemen: Am Klang erkennen, bevor er reißt"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
@@ -40,8 +40,8 @@ export function ArticleDEZahnriemenKlang() {
         <p>
           Wenn Sie nur einen einzigen Vorteil des Klang-Scans im Kopf
           behalten wollten, wäre es dieser: einen Zahnriemen am
-          Lebensende zu erkennen, bevor er reisst. Denn wenn ein Riemen
-          auf einem Motor mit Ventilüberschneidung reisst &mdash; und die
+          Lebensende zu erkennen, bevor er reißt. Denn wenn ein Riemen
+          auf einem Motor mit Ventilüberschneidung reißt &mdash; und die
           meisten modernen Motoren sind so &mdash; startet die Rechnung
           bei 2000&nbsp;EUR und klettert schnell auf 5000, 6000, sogar
           8000&nbsp;EUR je nach Zahl der betroffenen Ventile und Zustand
@@ -65,12 +65,12 @@ export function ArticleDEZahnriemenKlang() {
         <h2>Die Spektralsignatur müder Distribution</h2>
         <p>
           Ein neuer Riemen hat eine saubere Signatur: wenig Eigenlärm,
-          stabile Oberschwingungen, keine Störpeaks. Mit dem Verschleiss
+          stabile Oberschwingungen, keine Störpeaks. Mit dem Verschleiß
           passieren mehrere Dinge. Der Spanner, der die Riemendehnung
           ausgleicht, arbeitet immer stärker, was einen Spektralpeak bei
           4&ndash;6&nbsp;kHz erzeugt. Die Riemenzähne verschleissen
           ebenfalls, was gerade Oberschwingungen einführt, die an die
-          Zahnpassfrequenz auf den Ritzeln gekoppelt sind. Schliesslich
+          Zahnpassfrequenz auf den Ritzeln gekoppelt sind. Schließlich
           erscheint bei beginnender Verklemmung der Umlenkrolle ein
           zyklisches Geräusch bei der Rollendrehfrequenz. Diese drei
           Signale zusammen bilden einen Fingerabdruck, den das SVM mit
@@ -103,7 +103,7 @@ export function ArticleDEZahnriemenKlang() {
           erfahren hat.
         </p>
 
-        <h2>Faktoren, die den Verschleiss beschleunigen</h2>
+        <h2>Faktoren, die den Verschleiß beschleunigen</h2>
         <p>
           Ein für 120&nbsp;000&nbsp;km vorgesehener Riemen kann in
           bestimmten Fällen bei 60&nbsp;000&nbsp;km den Geist aufgeben.

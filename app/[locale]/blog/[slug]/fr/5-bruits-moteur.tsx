@@ -31,7 +31,7 @@ export function Article5BruitsMoteur() {
       <h3>Ce que ça peut signifier</h3>
       <ul>
         <li>
-          <strong>Poussoirs hydrauliques fatigues</strong> : les poussoirs
+          <strong>Poussoirs hydrauliques fatigués</strong> : les poussoirs
           (ou linguets hydrauliques) compensent le jeu aux soupapes. Quand ils
           s&apos;usent, ils ne compensent plus et vous entendez le métal
           taper. Ça se produit surtout à froid et disparaît parfois quand
@@ -46,7 +46,7 @@ export function Article5BruitsMoteur() {
         </li>
         <li>
           <strong>Chaîne de distribution tendue ou usée</strong> : sur les
-          moteurs a chaîne (BMW, VAG TSI/TFSI, PSA PureTech...), une chaîne
+          moteurs à chaîne (BMW, VAG TSI/TFSI, PSA PureTech...), une chaîne
           qui s&apos;allonge fait un cliquetis métallique assez
           caractéristique, surtout au démarrage.
         </li>
@@ -77,7 +77,7 @@ export function Article5BruitsMoteur() {
           tourner librement. Quand il s&apos;use, les billes (ou les
           rouleaux) ne tournent plus rond et créent une vibration grave. Le
           bruit change souvent dans les virages parce que le poids se
-          transfère et charge davantage le roulement use. Si le bruit
+          transfère et charge davantage le roulement usé. Si le bruit
           augmente en virant à droite, c&apos;est probablement le roulement
           gauche (et vice versa).
         </li>
@@ -109,9 +109,9 @@ export function Article5BruitsMoteur() {
       <ul>
         <li>
           <strong>Courroie d&apos;accessoires usée ou mal tendue</strong> :
-          c&apos;est la cause la plus fréquente. La courroie trapezoidale (ou
+          c&apos;est la cause la plus fréquente. La courroie trapézoïdale (ou
           poly-V) entraîné l&apos;alternateur, la climatisation, la direction
-          assistée et la pompe a eau. Quand elle s&apos;use, elle patine sur
+          assistée et la pompe à eau. Quand elle s&apos;use, elle patine sur
           les poulies et siffle. Le sifflement empire souvent quand il pleut
           (l&apos;eau fait patiner la courroie) ou quand vous allumez la
           climatisation (charge supplémentaire).
@@ -134,7 +134,7 @@ export function Article5BruitsMoteur() {
       <p>
         Une courroie d&apos;accessoires qui casse, c&apos;est la direction
         assistée qui disparaît, la batterie qui ne charge plus, et le moteur
-        qui surchauffe (si elle entraîne la pompe a eau). Coût : courroie 15
+        qui surchauffe (si elle entraîne la pompe à eau). Coût : courroie 15
         à 40 euros (pièces), remplacement en garage 80 à 200 euros. Turbo :
         1 000 à 3 000 euros.
       </p>
@@ -167,7 +167,7 @@ export function Article5BruitsMoteur() {
           <strong>Pre-allumage / cliquetis de détonation</strong> : le
           carburant s&apos;enflamme trop tôt dans le cylindre, créant une
           onde de choc. Ça se produit souvent sous charge (montée, forte
-          accélération) et peut être cause par un mauvais carburant, un
+          accélération) et peut être causé par un mauvais carburant, un
           capteur de cliquetis défaillant, ou un réglage moteur incorrect.
         </li>
       </ul>
@@ -177,7 +177,7 @@ export function Article5BruitsMoteur() {
         Un claquement de bielle, c&apos;est un moteur en sursis. Si vous
         continuez à rouler, la bielle peut percer le bloc moteur. Coût :
         moteur d&apos;échange 2 000 à 5 000 euros. Un injecteur diesel : 200
-        à 500 euros. Un pre-allumage non traite peut endommager les pistons.
+        à 500 euros. Un pré-allumage non traite peut endommager les pistons.
       </p>
 
       <h2>5. Le grincement — &laquo; crrrr &raquo;</h2>
@@ -199,13 +199,13 @@ export function Article5BruitsMoteur() {
           disque et le détruire.
         </li>
         <li>
-          <strong>Disque de frein raye</strong> : un petit caillou coincé
+          <strong>Disque de frein rayé</strong> : un petit caillou coincé
           entre la plaquette et le disque peut rayer le disque. Le grincement
           est présent à chaque tour de roue. Souvent, le caillou finit par
           se déloger, mais le disque reste rayé.
         </li>
         <li>
-          <strong>Roulement sec</strong> : un roulement (de roue, de pompe a
+          <strong>Roulement sec</strong> : un roulement (de roue, de pompe à
           eau, d&apos;alternateur) qui manque de graisse produit un grincement
           métallique continu.
         </li>
@@ -225,7 +225,7 @@ export function Article5BruitsMoteur() {
         Chez AutoDiag EU, on a développé une technologie unique : le
         <strong> Scan Sonore</strong>. C&apos;est une intelligence
         artificielle entraînée sur des milliers d&apos;enregistrements de
-        moteurs — sains et malades. Voila comment ça marche :
+        moteurs — sains et malades. Voilà comment ça marche :
       </p>
       <ul>
         <li>
@@ -277,11 +277,11 @@ export function Article5BruitsMoteur() {
           rendez-vous chez un mécanicien dans la semaine.
         </li>
         <li>
-          <strong>Le bruit est accompagne d&apos;un voyant</strong> :
+          <strong>Le bruit est accompagné d&apos;un voyant</strong> :
           diagnostic immédiat, ne laissez pas traîner.
         </li>
         <li>
-          <strong>Le bruit est fort et soudain</strong> : arrêtez-vous des que
+          <strong>Le bruit est fort et soudain</strong> : arrêtez-vous dès que
           possible en sécurité.
         </li>
       </ul>
@@ -298,7 +298,7 @@ export function Article5BruitsMoteur() {
           fuite
         </li>
         <li>
-          Écoutez d&apos;ou vient le bruit : avant, arrière, gauche, droite,
+          Écoutez d&apos;où vient le bruit : avant, arrière, gauche, droite,
           au démarrage, en roulant, au freinage
         </li>
         <li>
@@ -310,7 +310,7 @@ export function Article5BruitsMoteur() {
         Ces informations sont précieuses pour le mécanicien. Et avec
         AutoDiag EU, vous pouvez même enregistrer le bruit et le montrer —
         plus besoin d&apos;essayer de le reproduire au garage (on connaît tous
-        ce moment ou la voiture décidé de ne plus faire le bruit devant le
+        ce moment où la voiture décide de ne plus faire le bruit devant le
         mécanicien).
       </p>
 
@@ -321,7 +321,7 @@ export function Article5BruitsMoteur() {
         raconte une histoire. En apprenant à les reconnaître, vous pouvez
         réagir au bon moment, éviter les pannes coûteuses et garder votre
         voiture en bonne santé plus longtemps. Et si vous avez un doute,
-        le Scan Sonore d&apos;AutoDiag EU est la pour vous aider à mettre
+        le Scan Sonore d&apos;AutoDiag EU est là pour vous aider à mettre
         un nom sur le bruit.
       </p>
     </ArticleLayout>

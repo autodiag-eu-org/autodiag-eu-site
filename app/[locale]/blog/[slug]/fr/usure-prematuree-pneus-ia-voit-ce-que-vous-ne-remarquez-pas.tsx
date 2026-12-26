@@ -6,23 +6,23 @@ export function ArticleUsurePrematureePneus() {
   const faq: FaqItem[] = [
     {
       q: "Comment savoir si mes pneus s&apos;usent de manière anormale ?",
-      a: "Regardez le profil de la bande de roulement : si le centre est plus use que les bords, c&apos;est de la surgonflage. Si les épaules sont plus usées que le centre, c&apos;est un sous-gonflage chronique. Si l&apos;intérieur est lisse et l&apos;extérieur intact, c&apos;est un problème de parallélisme ou de carrossage. La Vision IA reconnaît ces cinq motifs en une photo.",
+      a: "Regardez le profil de la bande de roulement : si le centre est plus usé que les bords, c&apos;est de la surgonflage. Si les épaules sont plus usées que le centre, c&apos;est un sous-gonflage chronique. Si l&apos;intérieur est lisse et l&apos;extérieur intact, c&apos;est un problème de parallélisme ou de carrossage. La Vision IA reconnaît ces cinq motifs en une photo.",
     },
     {
       q: "Un pneu qui s&apos;use d&apos;un seul cote est-il toujours un problème mécanique ?",
-      a: "Presque toujours. Une usure unilatérale signifie que l&apos;angle de contact n&apos;est pas droit : carrossage négatif excessif, silent-blocs de triangle fatigues, rotule de direction avec du jeu, ou ressort affaisse. Un réglage géométrique règle le symptôme, mais la cause mécanique doit être traitée en amont.",
+      a: "Presque toujours. Une usure unilatérale signifie que l&apos;angle de contact n&apos;est pas droit : carrossage négatif excessif, silent-blocs de triangle fatigues, rotule de direction avec du jeu, ou ressort affaissé. Un réglage géométrique règle le symptôme, mais la cause mécanique doit être traitée en amont.",
     },
     {
       q: "Qu&apos;est-ce que le cupping et comment le reconnaître ?",
       a: "Le cupping, ou usure en creux, donne un aspect de vaguelettes sur la bande de roulement. On le sent aussi à la conduite : bourdonnement régulier qui monte avec la vitesse. C&apos;est la signature d&apos;un amortisseur fatigue qui laisse la roue rebondir à chaque bosse.",
     },
     {
-      q: "A quelle fréquence faut-il vérifier l&apos;usure des pneus ?",
-      a: "Une photo par pneu tous les deux mois suffit pour tracer l&apos;évolution. Dix secondes par roue, quarante secondes au total. L&apos;IA compare les clichés successifs et vous alerte des que le profil change de nature.",
+      q: "À quelle fréquence faut-il vérifier l&apos;usure des pneus ?",
+      a: "Une photo par pneu tous les deux mois suffit pour tracer l&apos;évolution. Dix secondes par roue, quarante secondes au total. L&apos;IA compare les clichés successifs et vous alerte dès que le profil change de nature.",
     },
     {
-      q: "Un pneu use à 1.8 mm doit-il être change immédiatement ?",
-      a: "La limite légale en Europe est 1.6 mm, mais les performances en freinage sur mouille chutent des 3 mm. A 1.8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. L&apos;IA mesure la profondeur résiduelle via la photo avec une tolérance de plus ou moins 0.3 mm.",
+      q: "Un pneu use à 1.8 mm doit-il être changé immédiatement ?",
+      a: "La limite légale en Europe est 1.6 mm, mais les performances en freinage sur mouille chutent des 3 mm. À 1.8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. L&apos;IA mesure la profondeur résiduelle via la photo avec une tolérance de plus ou moins 0.3 mm.",
     },
   ];
 
@@ -42,10 +42,10 @@ export function ArticleUsurePrematureePneus() {
           carnet de bord qui raconte, cliché après cliché, ce que votre
           voiture vit vraiment. Chaque motif d&apos;usure est la signature
           d&apos;un problème mécanique précis, et la plupart du temps, le
-          propriétaire ne voit rien jusqu&apos;au jour ou le contrôle
+          propriétaire ne voit rien jusqu&apos;au jour où le contrôle
           technique refuse le véhicule. La Vision IA d&apos;AutoDiag EU lit
           ce carnet à votre place. Vous prenez une photo de la bande de
-          roulement, elle identifie le motif, elle vous dit d&apos;ou il
+          roulement, elle identifie le motif, elle vous dit d&apos;où il
           vient.
         </p>
 
@@ -56,19 +56,19 @@ export function ArticleUsurePrematureePneus() {
           le contact se concentre au milieu et épargné les épaules. Usure des
           épaules : le pneu est sous-gonfle en permanence, les flancs
           s&apos;écrasent et déforment le contact. Usure interne marquée :
-          carrossage négatif excessif ou parallélisme en pince ferme, souvent
+          carrossage négatif excessif ou parallélisme en pincement fermé, souvent
           après un choc de trottoir. Usure externe : parallélisme en pince
           ouverte ou rotule de triangle fatiguée. Cupping en creux : un
           amortisseur fatigue qui laisse la roue rebondir à chaque
           imperfection de la chaussée.
         </p>
 
-        <h2>Ce que la photo capte que l&apos;oeil ignore</h2>
+        <h2>Ce que la photo capte que l&apos;œil ignore</h2>
         <p>
           Prenez une photo perpendiculaire à la bande, avec un bon éclairage.
           L&apos;IA fait trois choses que vous ne faites pas. Première chose,
           elle mesure la profondeur résiduelle dans chaque sillon avec une
-          précision de trois dixièmes de millimètre, alors que votre oeil
+          précision de trois dixièmes de millimètre, alors que votre œil
           estime vaguement en regardant les témoins. Deuxième chose, elle
           compare la profondeur interne et externe — si vous avez 3.2 mm à
           droite et 1.4 mm à gauche, l&apos;écart est énorme et invisible au
@@ -78,8 +78,8 @@ export function ArticleUsurePrematureePneus() {
 
         <h2>L&apos;histoire du carrossage mal réglé</h2>
         <p>
-          Prenons un cas concret : une Peugeot 308 qui a tape un trottoir il
-          y a quatre mois. Le conducteur n&apos;a pas pense à faire contrôler
+          Prenons un cas concret : une Peugeot 308 qui a tapé un trottoir il
+          y a quatre mois. Le conducteur n&apos;a pas pensé à faire contrôler
           la géométrie parce que la voiture roulait droit. Quatre mois plus
           tard, le pneu avant gauche est lisse sur l&apos;intérieur et
           presque neuf sur l&apos;extérieur. La photo de Vision IA détecte un
@@ -97,7 +97,7 @@ export function ArticleUsurePrematureePneus() {
           suspension n&apos;amortit plus correctement : la roue rebondit, le
           pneu frotte irrégulièrement, le motif en vaguelettes apparaît. Si
           vous voyez du cupping, le problème n&apos;est pas le pneu, c&apos;est
-          l&apos;amortisseur. Changer le pneu sans toucher a la suspension,
+          l&apos;amortisseur. Changer le pneu sans toucher à la suspension,
           c&apos;est garantir que le nouveau pneu reproduira le même motif
           en six mois. La Vision IA fait le lien automatiquement et vous
           redirigé vers la bonne intervention. Vous pouvez aussi croiser avec
@@ -110,12 +110,12 @@ export function ArticleUsurePrematureePneus() {
 
         <h2>Le timing qui change tout</h2>
         <p>
-          Un pneu se joue a deux semaines près au moment du{" "}
+          Un pneu se joue à deux semaines près au moment du{" "}
           <Link href="/blog/preparer-controle-technique">
             contrôle technique
           </Link>
           . Si vous passez le CT avec des pneus à 1.8 mm, vous avez une contre
-          visite quasi garantie des qu&apos;une inégalité droite-gauche
+          visite quasi garantie dès qu&apos;une inégalité droite-gauche
           dépassé quelques dixièmes. Avec la Vision IA, vous pouvez anticiper
           deux mois à l&apos;avance, commander le train de pneus quand vous
           trouvez les meilleurs prix, et arriver au CT serein. Pour un train
@@ -127,7 +127,7 @@ export function ArticleUsurePrematureePneus() {
         <h2>Ce que l&apos;IA ne peut pas voir</h2>
         <p>
           La photo ne détecte pas les hernies internes, les fils de carcasse
-          ronges par l&apos;humidité, ni les craquelures fines du flanc. Pour
+          rongés par l&apos;humidité, ni les craquelures fines du flanc. Pour
           ça, une inspection tactile reste obligatoire une fois par an, de
           préférence au moment du changement de saison. L&apos;IA est très
           bonne sur la bande de roulement, la surface qui touche le sol, mais
@@ -145,7 +145,7 @@ export function ArticleUsurePrematureePneus() {
           profondeur résiduelle descendre. Quand une roue prend du retard sur
           les autres, l&apos;alerte tombe. Vous intervenez avant que le
           problème se propage. C&apos;est la même philosophie que pour le{" "}
-          <Link href="/codes/p0300">code P0300 de ratées d&apos;allumage</Link>
+          <Link href="/codes/p0300">code P0300 de ratés d&apos;allumage</Link>
           {" "}: détecter tôt pour payer peu.
         </p>
       </ArticleLayoutV2>

@@ -20,7 +20,7 @@ export default function HoneypotField() {
       }}
     >
       <label htmlFor="website">
-        Ne pas remplir ce champ
+        Website
         <input
           type="text"
           id="website"

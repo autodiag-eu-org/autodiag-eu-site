@@ -6,7 +6,7 @@ export function ArticleScannerPlaque() {
   const faq: FaqItem[] = [
     {
       q: "Combien de temps prend le scan d&apos;une plaque d&apos;immatriculation ?",
-      a: "Moins de deux secondes en conditions normales. L&apos;OCR lit les caractères, interroge la base européenne, et renvoie marque, modèle, année, cylindrée et carburant. Si la lumière est mauvaise ou la plaque sale, le temps peut monter à quatre secondes mais le résultat reste fiable a plus de 95%.",
+      a: "Moins de deux secondes en conditions normales. L&apos;OCR lit les caractères, interroge la base européenne, et renvoie marque, modèle, année, cylindrée et carburant. Si la lumière est mauvaise ou la plaque sale, le temps peut monter à quatre secondes mais le résultat reste fiable à plus de 95%.",
     },
     {
       q: "Le scan de plaque fonctionne-t-il dans tous les pays européens ?",
@@ -51,14 +51,14 @@ export function ArticleScannerPlaque() {
 
         <h2>L&apos;OCR au service de l&apos;acheteur méfiant</h2>
         <p>
-          Le système repose sur deux briques techniques : un OCR optimise
+          Le système repose sur deux briques techniques : un OCR optimisé
           pour les formats de plaques européennes, et une base de données
           d&apos;immatriculations qui renvoie les caractéristiques techniques
           du véhicule. L&apos;OCR gère les neuf formats principaux de
           l&apos;UE, plus Suisse et UK. Il sait distinguer le zéro de la
           lettre O, le un de la lettre I, et il corrige automatiquement les
           inversions dues à un angle de prise de vue. Une fois les caractères
-          lus, ils sont envoyes à l&apos;API de référence qui renvoie la
+          lus, ils sont envoyés à l&apos;API de référence qui renvoie la
           fiche technique en quelques centaines de millisecondes.
         </p>
 
@@ -70,7 +70,7 @@ export function ArticleScannerPlaque() {
           l&apos;année de première mise en circulation, et la norme Euro
           d&apos;émissions (Euro 4, 5, 6, 6d). Pour un acheteur, ces
           informations permettent de vérifier si le véhicule est compatible
-          avec les zones a faibles émissions de votre ville, si la
+          avec les zones à faibles émissions de votre ville, si la
           motorisation annoncée correspond à la réalité, et si l&apos;année
           est cohérente avec le kilométrage affiche au compteur.
         </p>
@@ -82,7 +82,7 @@ export function ArticleScannerPlaque() {
           vendeur a flou la plaque, je demande une photo nette. Si la réponse
           de l&apos;IA ne correspond pas à l&apos;annonce (énergie
           différente, année décalée de deux ans, modèle plus bas de gamme),
-          je n&apos;ai même pas a me déplacer. J&apos;ai épargné un
+          je n&apos;ai même pas à me déplacer. J&apos;ai épargné un
           déplacement inutile, une heure de négociation et probablement un
           faux compteur. Sur dix annonces scanees de cette façon, en
           moyenne deux posent problème.
@@ -104,7 +104,7 @@ export function ArticleScannerPlaque() {
         <p>
           Si vous scannez la plaque de votre propre voiture, l&apos;application
           peut créer automatiquement un profil véhicule : marque, modèle,
-          année, carburant pre-remplis. Vous gagnez cinq minutes de saisie
+          année, carburant pré-remplis. Vous gagnez cinq minutes de saisie
           manuelle. Ce profil sert ensuite pour personnaliser les diagnostics
           OBD2, orienter le{" "}
           <Link href="/blog/preparer-ct-2026">contrôle technique</Link>{" "}
@@ -135,12 +135,12 @@ export function ArticleScannerPlaque() {
           </Link>{" "}
           pour récupérer l&apos;historique (accidents, kilométrage,
           entretien). Troisième couche : la connexion OBD2 si un dongle est
-          disponible, pour lire les codes stockes et les codes en attente.
+          disponible, pour lire les codes stockés et les codes en attente.
           Avec ces trois couches, vous voyez en quinze minutes ce
-          qu&apos;une inspection traditionnelle met une heure a trouver.
+          qu&apos;une inspection traditionnelle met une heure à trouver.
           C&apos;est le pouvoir de l&apos;{" "}
-          <Link href="/blog/autodiag-vs-garage">
-            autodiagnostic compare à la visite garage
+          <Link href="/blog/autodiag-vs-garage-economies">
+            autodiagnostic comparé à la visite garage
           </Link>
           .
         </p>

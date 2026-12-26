@@ -76,7 +76,7 @@ export function ArticleDECheckup5Punkte() {
           aufgepumpter Reifen, früh erkannt, erspart zweihundert Euro
           vorzeitigen Wechsel. Die Methode im Detail im Artikel{" "}
           <Link href="/de/blog/vorzeitiger-reifenverschleiss-ki-sieht-was-sie-nicht-bemerken">
-            vorzeitiger Reifenverschleiss
+            vorzeitiger Reifenverschleiß
           </Link>
           .
         </p>

@@ -6,15 +6,15 @@ export function ArticlePTTriploDiagnostico() {
   const faq: FaqItem[] = [
     {
       q: "Porque não basta o OBD2?",
-      a: "O OBD2 só vê o que a centralina decidiu codificar. Uma correia que range, um apoio de motor cansado, um liquido de travão que começa a escurecer: nada disto aparece em OBD2. O som e a visão apanham esta zona cega.",
+      a: "O OBD2 só vê o que a centralina decidiu codificar. Uma correia que range, um apoio de motor cansado, um líquido de travão que começa a escurecer: nada disto aparece em OBD2. O som e a visão apanham esta zona cega.",
     },
     {
       q: "O que o Scan Sonoro deteta que o OBD2 não vê?",
       a: "Batida mecânica precoce, fuga de ar de admissão, correia que patina, rolamento que ronca, amortecedor cansado, apoio de motor com folga, escape a fendilhar, compressor de climatização gripado. Todos invisíveis a centralina porque não são anomalias elétricas.",
     },
     {
-      q: "A visão IA lê as matriculas?",
-      a: "Não. A visão IA analisa fluidos (cor do óleo, nível do refrigerante, aspeto do liquido de travões), pontos de corrosão, estado visual de correias, fugas no bloco. E uma inspeção visual assistida, não reconhecimento de matriculas.",
+      q: "A visão IA lê as matrículas?",
+      a: "Não. A visão IA analisa fluidos (cor do óleo, nível do refrigerante, aspeto do líquido de travões), pontos de corrosão, estado visual de correias, fugas no bloco. É uma inspeção visual assistida, não reconhecimento de matrículas.",
     },
     {
       q: "As três camadas fundem-se automaticamente?",
@@ -73,7 +73,7 @@ export function ArticlePTTriploDiagnostico() {
           A visão IA tira fotos do compartimento do motor e analisa a
           cor e textura dos fluidos. Óleo escuro e grosso sinaliza falta
           de revisão. Refrigerante laranja em vez de verde indica
-          contaminação. Liquido de travão escuro na vasilha aponta
+          contaminação. Líquido de travão escuro na vasilha aponta
           humidade absorvida. Uma corrosão verde azulada num terminal de
           bateria anuncia um contacto deficiente. Tudo inacessível ao som.
         </p>
@@ -105,7 +105,7 @@ export function ArticlePTTriploDiagnostico() {
           O SVM dos 91,3&nbsp;% em motor e 75,05&nbsp;% em habitáculo e o
           pilar. O OBD2 afina por regras especialistas. A visão traz um
           peso entre 0 e 25&nbsp;pontos percentuais. Claude interpreta em
-          Português, mas nunca inventa o numero: o valor vem sempre do
+          Português, mas nunca inventa o número: o valor vem sempre do
           SVM fundido com o OBD2.
         </p>
 

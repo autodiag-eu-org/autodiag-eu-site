@@ -43,7 +43,7 @@ export function ArticleDEVINScannen() {
           ist die wahre DNA des Fahrzeugs: Sie kodiert Hersteller, Werk,
           Modelljahr, Motortyp, Karosserie, und jedes Exemplar erhält
           eine einzigartige Seriennummer. Diese VIN mit Ihrem Handy zu
-          scannen, heisst eine komplette Akte in zwei Sekunden zu öffnen
+          scannen, heißt eine komplette Akte in zwei Sekunden zu öffnen
           &mdash; und im Fall eines Gebrauchtkaufs Tausende Euro an bösen
           Überraschungen zu vermeiden.
         </p>

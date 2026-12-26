@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -12,6 +12,7 @@ import type { DTCCode } from "@/lib/dtc";
 import { getLocalised, getLocalisedArray } from "@/lib/dtc";
 import type { VehicleCompatibility } from "@/lib/vehicles";
 import { lp } from '@/lib/links';
+import { browserIsSwiss, countryForLocale } from '@/lib/ui-text';
 import { CODES_UPDATED, isManufacturerCode } from '@/lib/dtcMeta';
 import { ctCountries, CT_TITLE, PRICE_NOTE, PRICE_SOURCES, measuredFor, MEASURED_TITLE, MEASURED_CONTEXT, STEPS_TITLE, SEARCHED_BRANDS } from '@/lib/dtcExtras';
 
@@ -66,9 +67,10 @@ export default function DTCDetail({
   const t = useTranslations('dtcDetail');
   const isEN = locale === "en";
   const countries = isEN ? COUNTRY_KEYS_EN : COUNTRY_KEYS;
-  const defaultCountry: CountryKey = isEN ? "gb" : "fr";
 
-  const [selectedCountry, setSelectedCountry] = useState<CountryKey>(defaultCountry);
+  const [selectedCountry, setSelectedCountry] = useState<CountryKey>(countryForLocale(locale));
+  // Visiteur en Suisse : prix suisses proposés d'office
+  useEffect(() => { if (browserIsSwiss()) setSelectedCountry("ch"); }, []);
   const [expandedCauses, setExpandedCauses] = useState<Record<number, boolean>>(
     { 0: true }
   );

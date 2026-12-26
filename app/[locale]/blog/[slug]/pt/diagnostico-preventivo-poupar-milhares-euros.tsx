@@ -9,8 +9,8 @@ export function ArticlePTDiagnosticoPreventivo() {
       a: "Em uso normal com um carro com mais de cinco anos, observam-se facilmente entre 800 e 2500&nbsp;EUR de poupança por ano. Vem de avarias detetadas antes de partir (rolamentos, distribuição, lambda) e de peças trocadas no bom momento. A poupança não vem de uma só peça grande mas da acumulação de pequenas decisões a tempo.",
     },
     {
-      q: "Um Scan Sonoro mensal e realmente útil?",
-      a: "Sim. A maioria dos desgastes mecânicos evolui ao longo de semanas ou meses. Um scan mensal mostra a curva e não apenas a foto. Uma confiança que passa de 15&nbsp;% a 60&nbsp;% em bearing noise em três meses e um sinal claro impossível de detetar com um scan único.",
+      q: "Um Scan Sonoro mensal é realmente útil?",
+      a: "Sim. A maioria dos desgastes mecânicos evolui ao longo de semanas ou meses. Um scan mensal mostra a curva e não apenas a foto. Uma confiança que passa de 15&nbsp;% a 60&nbsp;% em bearing noise em três meses é um sinal claro impossível de detetar com um scan único.",
     },
     {
       q: "Que avarias são mais rentáveis de prevenir?",
@@ -18,11 +18,11 @@ export function ArticlePTDiagnosticoPreventivo() {
     },
     {
       q: "Como priorizar com vários alertas?",
-      a: "Use a pontuação de saúde: trate primeiro o que mais pesa. Um código OBD2 critico vai antes de uma anomalia sonora a 55&nbsp;% de confiança. Uma fuga visual ativa vai antes de uma corrosão superficial ligeira. A pontuação da a hierarquia num relance.",
+      a: "Use a pontuação de saúde: trate primeiro o que mais pesa. Um código OBD2 crítico vai antes de uma anomalia sonora a 55&nbsp;% de confiança. Uma fuga visual ativa vai antes de uma corrosão superficial ligeira. A pontuação dá a hierarquia num relance.",
     },
     {
-      q: "E preciso reparar tudo de imediato?",
-      a: "Não. Algumas anomalias podem ser vigiadas antes de tratadas, desde que sejam realmente vigiadas. A app segue a evolução e alerta quando se cruza um limiar. A reparação imediata só e necessária para avarias criticas ou de segurança.",
+      q: "É preciso reparar tudo de imediato?",
+      a: "Não. Algumas anomalias podem ser vigiadas antes de tratadas, desde que sejam realmente vigiadas. A app segue a evolução e alerta quando se cruza um limiar. A reparação imediata só é necessária para avarias críticas ou de segurança.",
     },
   ];
 
@@ -39,7 +39,7 @@ export function ArticlePTDiagnosticoPreventivo() {
       >
         <p>
           Ninguém gosta de pagar uma reparação não prevista. Um
-          orçamento de 1800&nbsp;EUR numa sexta a tarde e o momento em
+          orçamento de 1800&nbsp;EUR numa sexta à tarde é o momento em
           que se pergunta porque não viu nada a chegar. Na maioria das
           vezes, essas grandes faturas não são fatalidade. São pequenas
           avarias deixadas sem tratar até partirem outra coisa. O
@@ -69,7 +69,7 @@ export function ArticlePTDiagnosticoPreventivo() {
           centralina que compensa enriquecendo a mistura. Consumo em
           alta, catalisador sobrecarregado, depois um{" "}
           <Link href="/pt/codes/p0420">P0420</Link> quando o
-          catalisador esta atacado. Reparar a lambda a tempo: 80 a
+          catalisador está atacado. Reparar a lambda a tempo: 80 a
           150&nbsp;EUR. Reparar lambda + catalisador: 1200 a
           2000&nbsp;EUR. A deteção preventiva vê a deriva muito antes
           do limiar de código.
@@ -100,8 +100,8 @@ export function ArticlePTDiagnosticoPreventivo() {
           O pneu salta, o desgaste fica desigual, os discos aquecem
           mais, o trem rolante envelhece mais depressa. Um par de
           amortecedores: 300 a 500&nbsp;EUR. Não mudar: 400&nbsp;EUR de
-          pneus por ano mais desgaste acelerado. A analise
-          acelerometro do Drive Test mede o coeficiente zeta sem
+          pneus por ano mais desgaste acelerado. A análise
+          acelerómetro do Drive Test mede o coeficiente zeta sem
           desmontar.
         </p>
 
@@ -112,7 +112,7 @@ export function ArticlePTDiagnosticoPreventivo() {
           ocasional. Deixado demasiado tempo, danifica o pistão ou o
           FAP. Limpar ou trocar a tempo: 150 a 400&nbsp;EUR. Reparar os
           danos: 1500&nbsp;EUR e mais. A fusão Scan Sonoro (classe
-          injector noise) + OBD2 (fuel trims anormais) da uma deteção
+          injector noise) + OBD2 (fuel trims anormais) dá uma deteção
           precoce fiável.
         </p>
 
@@ -122,17 +122,17 @@ export function ArticlePTDiagnosticoPreventivo() {
           a app detetou: uma deriva lambda (reparada por 110&nbsp;EUR,
           1000&nbsp;EUR poupados no catalisador), um rolamento
           nascente (180&nbsp;EUR, 600&nbsp;EUR poupados em disco e
-          pneu), inicio de fuga turbo (400&nbsp;EUR de retoque,
+          pneu), início de fuga turbo (400&nbsp;EUR de retoque,
           1800&nbsp;EUR poupados na troca completa), e desgaste de
           pastilhas detetado antecipadamente (70&nbsp;EUR,
           250&nbsp;EUR poupados no disco riscado). Despesa total:
-          760&nbsp;EUR. Poupança total: 3650&nbsp;EUR. Margem liquida:
+          760&nbsp;EUR. Poupança total: 3650&nbsp;EUR. Margem líquida:
           cerca de 2890&nbsp;EUR no ano.
         </p>
 
         <h2>O paradoxo da prevenção</h2>
         <p>
-          O problema da prevenção e que nunca se veem as catástrofes
+          O problema da prevenção é que nunca se veem as catástrofes
           evitadas. Só se vê o preço das pequenas reparações feitas.
           Por isso muitos proprietários descuidam o diagnóstico
           preventivo. A pontuação de saúde, historiada na app, torna
@@ -143,11 +143,11 @@ export function ArticlePTDiagnosticoPreventivo() {
           .
         </p>
 
-        <h2>O verdadeiro luxo e a tranquilidade</h2>
+        <h2>O verdadeiro luxo é a tranquilidade</h2>
         <p>
           Para além dos números, o diagnóstico preventivo traz algo
           difícil de monetizar: sabe onde está o seu carro. Sem
-          duvidas, sem angustia, sem surpresas de orçamento. Parte de
+          dúvidas, sem angústia, sem surpresas de orçamento. Parte de
           fim de semana sabendo que esta tudo OK. Vende o seu carro
           com histórico claro e pontuação recente. Isso também tem
           valor.

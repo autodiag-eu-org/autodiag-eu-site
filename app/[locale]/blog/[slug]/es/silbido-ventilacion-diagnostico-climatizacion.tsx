@@ -13,16 +13,16 @@ export function ArticleESSilbidoVentilacion() {
       a: "El compresor de clima chasquea al engancharse (al encender el AC) y su ruido es constante en velocidad. El soplador, en cambio, cambia de frecuencia al subir la velocidad de ventilación. El Escaneo Sonoro separa ambos gracias a la modulación temporal.",
     },
     {
-      q: "&iquest;Por que mi ventilación silba mas en invierno?",
+      q: "&iquest;Por qué mi ventilación silba más en invierno?",
       a: "Dos razones: el aire frío es más denso y pasa peor por un filtro colmatado, y el sistema funciona casi continuamente para desempañar. Un filtro de habitáculo de 15 euros resuelve el 60&nbsp;% de los casos.",
     },
     {
       q: "&iquest;Detecta el escaneo una fuga de clima?",
-      a: "Indirectamente. Una fuga se traduce en un compresor que se engancha con mas frecuencia (ruido repetido) y a veces en un silbido del válvula de expansión por baja carga. El SVM no clasifica directamente una fuga, pero senala la anomalía de firma.",
+      a: "Indirectamente. Una fuga se traduce en un compresor que se engancha con más frecuencia (ruido repetido) y a veces en un silbido del válvula de expansión por baja carga. El SVM no clasifica directamente una fuga, pero señala la anomalía de firma.",
     },
     {
       q: "&iquest;Puede venir un silbido constante de otro sitio?",
-      a: "Si: una junta de puerta defectuosa que silba a 110 km/h, una toma de aire motor que sube por el salpicadero o un retrovisor mal ajustado. La IA distingue por la zona espectral: 2-4 kHz para las juntas, 6-10 kHz para la ventilación.",
+      a: "Sí: una junta de puerta defectuosa que silba a 110 km/h, una toma de aire motor que sube por el salpicadero o un retrovisor mal ajustado. La IA distingue por la zona espectral: 2-4 kHz para las juntas, 6-10 kHz para la ventilación.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleESSilbidoVentilacion() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Silbido de ventilación: diagnóstico de los ruidos de climatizacion"
+        title="Silbido de ventilación: diagnóstico de los ruidos de climatización"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
@@ -40,10 +40,10 @@ export function ArticleESSilbidoVentilacion() {
         <p>
           Se suelen ignorar los ruidos de ventilación porque no afectan a
           la seguridad. Gran error de apreciación: son a menudo las
-          primeras senales debiles de un sistema de climatizacion que
+          primeras señales débiles de un sistema de climatización que
           empieza a fatigarse, y el paso de un problema de 20 euros
           (filtro) a uno de 900 euros (compresor) se juega en tres a seis
-          meses. El Escaneo Sonoro de habitáculo capta estas senales muy
+          meses. El Escaneo Sonoro de habitáculo capta estas señales muy
           pronto.
         </p>
 
@@ -73,7 +73,7 @@ export function ArticleESSilbidoVentilacion() {
         <h2>La trampilla de distribución de aire</h2>
         <p>
           Un chasquido o un chirrido repetitivo al cambiar la dirección
-          de aire (pies, cara, parabrisas) índica un motor de trampilla
+          de aire (pies, cara, parabrisas) indica un motor de trampilla
           fatigado o una leva de plástico rota. En muchos vehículos el
           problema se vuelve invisible en el salpicadero y ya no se
           puede dirigir el aire. La sustitución cuesta entre 200 y 600
@@ -85,21 +85,21 @@ export function ArticleESSilbidoVentilacion() {
         <h2>El compresor de clima</h2>
         <p>
           El compresor puede producir varios sonidos. Un chasquido seco
-          al engancharse el botón AC índica un embrague magnético
-          desgastado. Un ronroneo ronco continuo índica los rodamientos
+          al engancharse el botón AC indica un embrague magnético
+          desgastado. Un ronroneo ronco continuo indica los rodamientos
           internos del compresor agotados. Un silbido agudo durante la
           regulación suele indicar una válvula de expansión obstruida.
           Las tres firmas tienen zonas espectrales bien distintas que el
-          análisis de 138 características aisla. Presupuesto: 120 euros
+          análisis de 138 características aísla. Presupuesto: 120 euros
           para un embrague, 400 a 900 euros para un compresor completo.
         </p>
 
-        <h2>Por que detectar pronto marca la diferencia</h2>
+        <h2>Por qué detectar pronto marca la diferencia</h2>
         <p>
           Un compresor que empieza a fatigarse fuerza al circuito
-          refrigerante a calentarse mas, lo que degrada el aceite, que
+          refrigerante a calentarse más, lo que degrada el aceite, que
           desgasta más rápido las juntas, que crean una microfuga, que
-          hace girar mas el compresor, que calienta aun más. En seis
+          hace girar más el compresor, que calienta aún más. En seis
           meses se pasa de un silbido a una recarga de gas Y una
           sustitución de compresor Y un desinfectante por moho en el
           evaporador. Factura total de la inacción: 1100 euros. Factura
@@ -117,7 +117,7 @@ export function ArticleESSilbidoVentilacion() {
           diagnóstico incluso con una sola medición.
         </p>
 
-        <h2>Para ir mas lejos</h2>
+        <h2>Para ir más lejos</h2>
         <p>
           Complete su lectura con los{" "}
           <Link href="/es/blog/7-bruits-habitacle-jamais-ignorer">
@@ -131,7 +131,7 @@ export function ArticleESSilbidoVentilacion() {
           <Link href="/es/codes/p0128">P0128</Link>{" "}
           (temperatura motor baja), es posiblemente el termostato que
           mantiene el circuito demasiado frío, forzando la ventilación a
-          trabajar mas para compensar en el desempanado.
+          trabajar más para compensar en el desempañado.
         </p>
       </ArticleLayoutV2>
     </>

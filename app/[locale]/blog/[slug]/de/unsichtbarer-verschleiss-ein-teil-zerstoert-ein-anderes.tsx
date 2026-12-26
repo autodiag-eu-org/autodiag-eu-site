@@ -6,10 +6,10 @@ export function ArticleDEUnsichtbarerVerschleiss() {
   const faq: FaqItem[] = [
     {
       q: "Was ist der Kaskadeneffekt in der Mechanik?",
-      a: "Das Phänomen, bei dem ein abgenutztes, aber noch funktionsfähiges Teil andere Teile um sich herum zerstört. Ein ermüdeter Motorhalter vibriert, die Vibration reisst den Abgaskrümmer ein, das Leck verfälscht die Lambdasonde, und der Motor läuft schlecht. Ein 80&nbsp;EUR-Teil wird zu einer 1200&nbsp;EUR-Rechnung.",
+      a: "Das Phänomen, bei dem ein abgenutztes, aber noch funktionsfähiges Teil andere Teile um sich herum zerstört. Ein ermüdeter Motorhalter vibriert, die Vibration reißt den Abgaskrümmer ein, das Leck verfälscht die Lambdasonde, und der Motor läuft schlecht. Ein 80&nbsp;EUR-Teil wird zu einer 1200&nbsp;EUR-Rechnung.",
     },
     {
-      q: "Wie erkennt der Klang-Scan unsichtbaren Verschleiss?",
+      q: "Wie erkennt der Klang-Scan unsichtbaren Verschleiß?",
       a: "Weil Teile, die beginnen zu ermüden, ihre akustische Signatur lange vor dem Bruch ändern. Eine Erhöhung von 5&nbsp;% in einer bestimmten Spektralzone, für das Ohr nicht wahrnehmbar, reicht, damit der SVM seine Klassifikation ändert.",
     },
     {
@@ -31,14 +31,14 @@ export function ArticleDEUnsichtbarerVerschleiss() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Unsichtbarer Verschleiss: wenn ein ermüdetes Teil ein anderes zerstört"
+        title="Unsichtbarer Verschleiß: wenn ein ermüdetes Teil ein anderes zerstört"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
         category="Praevention"
       >
         <p>
-          Ich werde Ihnen eine Wahrheit erzählen, die wenige ausserhalb
+          Ich werde Ihnen eine Wahrheit erzählen, die wenige außerhalb
           erfahrener Mechaniker verstehen: Ihr Auto bricht fast nie durch
           eine isolierte Panne. Es bricht durch Kaskaden. Ein ermüdetes
           Teil beginnt seine Nachbarn zu beeinträchtigen, die ihrerseits
@@ -74,7 +74,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
           spezifisches Geräusch: ein dumpfes &laquo;floc&raquo; beim
           Schaltwechsel und eine durch Drehzahl modulierte Vibration um
           25-40&nbsp;Hz im Leerlauf. Diese Signaturen erscheinen lange
-          bevor der Krümmer reisst, bevor die Lambdasonde betroffen ist,
+          bevor der Krümmer reißt, bevor die Lambdasonde betroffen ist,
           bevor die Motorkontrollleuchte kommt. Der Klang-Scan erfasst sie
           unter seinen 138 spektralen und zeitlichen Merkmalen.
         </p>
@@ -82,10 +82,10 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         <h2>Die häufigsten Kaskaden</h2>
         <p>
           Ich sehe sehr oft dieselben Muster. Erstens: ermüdeter
-          Stossdämpfer, der den Reifen zerstört, dann beansprucht der
+          Stoßdämpfer, der den Reifen zerstört, dann beansprucht der
           verschlissene Reifen die Geometrie, die die Lenkung ruiniert.
           Ausgangsbudget 180&nbsp;EUR, Kaskadenbudget 1400&nbsp;EUR.
-          Zweitens: Bremsbelag, der die Scheibe verschleisst, verzogene
+          Zweitens: Bremsbelag, der die Scheibe verschleißt, verzogene
           Scheibe, die den Sattel erhitzt, klemmender Sattel, der die
           Bremsflüssigkeit erhitzt, degradierte Flüssigkeit, die den
           Hauptbremszylinder angreift. Ausgangsbudget 60&nbsp;EUR,
@@ -110,7 +110,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
         <h2>Eine geschichtete Scan-Strategie</h2>
         <p>
           So empfehle ich vorzugehen. Einmal pro Monat ein Referenzscan:
-          kalter Motor, dreissig Sekunden Leerlauf, dann dreissig Sekunden
+          kalter Motor, dreißig Sekunden Leerlauf, dann dreißig Sekunden
           bei 50&nbsp;km/h. Einmal pro Quartal ein längerer Scan: fünf
           Minuten mit variierender Drehzahl und Geschwindigkeit, mit
           Bremsungen und Kurven. Einmal jährlich ein Vorprüfungs-

@@ -1,6 +1,8 @@
 "use client";
 
 import { useState, useCallback } from "react";
+import { useLocale } from "next-intl";
+import { UI, uiLang } from "@/lib/ui-text";
 
 interface ShareButtonProps {
   title?: string;
@@ -9,6 +11,7 @@ interface ShareButtonProps {
 }
 
 export default function ShareButton({ title, text, url }: ShareButtonProps) {
+  const lang = uiLang(useLocale());
   const [copied, setCopied] = useState(false);
 
   const handleShare = useCallback(async () => {
@@ -53,12 +56,12 @@ export default function ShareButton({ title, text, url }: ShareButtonProps) {
         >
           <path d="M13 4.5a2.5 2.5 0 11.702 1.737L6.97 9.604a2.518 2.518 0 010 .792l6.733 3.367a2.5 2.5 0 11-.671 1.341l-6.733-3.367a2.5 2.5 0 110-3.474l6.733-3.367A2.52 2.52 0 0113 4.5z" />
         </svg>
-        Partager
+        {UI.share[lang]}
       </button>
 
       {copied && (
         <span className="absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-cyan/90 px-3 py-1.5 text-xs font-medium text-black">
-          Lien copie dans le presse-papiers
+          {UI.copied[lang]}
         </span>
       )}
     </div>

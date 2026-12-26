@@ -18,11 +18,11 @@ export function ArticleSonMoteurParle() {
     },
     {
       q: "Quels types de pannes le scan sonore détecte-t-il ?",
-      a: "Onze classes de pannes : claquement moteur, cliquetis, bruit de roulement, fuite d&apos;air, fuite d&apos;échappement, sifflement turbo, bruit de courroie, bruit d&apos;injecteur, ratées d&apos;allumage, moteur normal, et bruit de distribution. Chaque classe couvre plusieurs défauts mécaniques réels.",
+      a: "Onze classes de pannes : claquement moteur, cliquetis, bruit de roulement, fuite d&apos;air, fuite d&apos;échappement, sifflement turbo, bruit de courroie, bruit d&apos;injecteur, ratés d&apos;allumage, moteur normal, et bruit de distribution. Chaque classe couvre plusieurs défauts mécaniques réels.",
     },
     {
       q: "Le scan sonore remplace-t-il un diagnostic OBD2 classique ?",
-      a: "Non, il le complete. L&apos;OBD2 lit les codes stockes par le calculateur, le scan sonore détecte les problèmes mécaniques que le calculateur ne voit pas : usure de roulement, tension de courroie, jeu de distribution, état des coussinets. Ensemble, ils couvrent 95% des pannes courantes.",
+      a: "Non, il le complète. L&apos;OBD2 lit les codes stockés par le calculateur, le scan sonore détecte les problèmes mécaniques que le calculateur ne voit pas : usure de roulement, tension de courroie, jeu de distribution, état des coussinets. Ensemble, ils couvrent 95% des pannes courantes.",
     },
   ];
 
@@ -38,7 +38,7 @@ export function ArticleSonMoteurParle() {
         category="Scan sonore"
       >
         <p>
-          Votre moteur est bavard. A chaque explosion dans un cylindre, à chaque
+          Votre moteur est bavard. À chaque explosion dans un cylindre, à chaque
           tour de vilebrequin, à chaque passage de courroie, il émet des sons.
           Certains sont normaux — le ronronnement régulier au ralenti, le
           sifflement doux du turbo qui monte en pression. D&apos;autres sont
@@ -54,8 +54,8 @@ export function ArticleSonMoteurParle() {
         <p>
           Un moteur quatre cylindres à 800 tr/min produit environ 26 explosions
           par seconde, soit une fréquence fondamentale autour de 26 Hz, avec
-          des harmoniques qui s&apos;étalent jusqu&apos;a plusieurs kilohertz.
-          Quand tout va bien, ces harmoniques suivent un motif prévisible. Des
+          des harmoniques qui s&apos;étalent jusqu&apos;à plusieurs kilohertz.
+          Quand tout va bien, ces harmoniques suivent un motif prévisible. Dès
           qu&apos;un élément se détériore — un roulement qui commence à
           marquer, une courroie qui glisse, un injecteur qui fuit — le spectre
           change. De nouvelles fréquences apparaissent, d&apos;anciennes
@@ -65,7 +65,7 @@ export function ArticleSonMoteurParle() {
 
         <h2>3963 enregistrements, 11 classes, une seule vérité</h2>
         <p>
-          Pour entraîner le modèle, nous avons collecte 3963 fichiers audio
+          Pour entraîner le modèle, nous avons collecté 3963 fichiers audio
           étiquetés : air leak (fuites d&apos;air), knock (claquement), bearing
           noise (roulements), belt noise (courroies), tick (cliquetis),
           injector noise (injecteurs), exhaust leak (fuites d&apos;échappement),
@@ -75,13 +75,13 @@ export function ArticleSonMoteurParle() {
           40 coefficients MFCC (Mel-Frequency Cepstral Coefficients) qui
           décrivent le timbre, plus 5 caractéristiques spectrales
           supplémentaires, plus quelques métriques temporelles. Le classifieur
-          SVM a kernel RBF apprend à séparer ces 11 classes dans cet espace à
+          SVM à noyau RBF apprend à séparer ces 11 classes dans cet espace à
           56 dimensions.
         </p>
 
         <h2>Pourquoi un SVM et pas un réseau de neurones ?</h2>
         <p>
-          La question revient souvent : pourquoi utiliser une machine a
+          La question revient souvent : pourquoi utiliser une machine à
           vecteurs de support plutôt qu&apos;un réseau de neurones profond comme
           tout le monde ? La réponse tient en trois points. D&apos;abord, le
           SVM fonctionne très bien sur des jeux de données de taille moyenne
@@ -91,19 +91,19 @@ export function ArticleSonMoteurParle() {
           standard. Enfin, ses décisions sont interpretables : on peut remonter
           aux fréquences qui ont déclenché la classification. Un avantage
           concret quand on doit expliquer au conducteur pourquoi l&apos;IA
-          pense que son turbo est fatigue.
+          pense que son turbo est fatigué.
         </p>
 
         <h2>Le pipeline en 7 couches</h2>
         <p>
           Un enregistrement audio ne passe pas directement dans le classifieur.
-          Il traverse d&apos;abord six étapes de pre-traitement et de fusion.
+          Il traverse d&apos;abord six étapes de pré-traitement et de fusion.
           Couche 1 : vérification qualité (volume suffisant, pas de saturation,
           durée correcte). Couche 2 : debruitage par filtre de Wiener pour
           retirer le bruit de fond (vent, circulation, chauffage habitacle).
           Couche 3 : extraction des 56 caractéristiques. Couche 4 :
           classification par le SVM. Couche 5 : fusion avec les données OBD2 si
-          un dongle est connecté — un code P0300 de ratées d&apos;allumage
+          un dongle est connecté — un code P0300 de ratés d&apos;allumage
           renforce une prédiction &quot;misfire&quot;. Couche 6 :
           interprétation par Claude API qui traduit le résultat brut en
           conseil clair. Couche 7 : affichage avec code couleur selon le seuil
@@ -113,12 +113,12 @@ export function ArticleSonMoteurParle() {
         <h2>Ce que le moteur dit vraiment</h2>
         <p>
           Quand vous lancez un scan, le système ne fait pas juste un snapshot.
-          Il enregistre plusieurs secondes de moteur, a différents régimes si
+          Il enregistre plusieurs secondes de moteur, à différents régimes si
           possible, et extrait le motif dominant. Un claquement qui arrive
           deux fois par tour à 2000 tr/min mais disparaît à 3500 tr/min, ce
           n&apos;est pas un défaut de roulement — c&apos;est probablement un
           jeu de distribution. Un sifflement continu qui monte avec le régime,
-          c&apos;est un turbo. Un souffle rythme sur le temps d&apos;échappement,
+          c&apos;est un turbo. Un souffle rythmé sur le temps d&apos;échappement,
           c&apos;est une fuite de collecteur. Le SVM apprend ces patterns
           temporels grâce aux MFCC qui intègrent l&apos;évolution du spectre
           au fil du temps.

@@ -5,7 +5,7 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTOBD2NaoBasta2026() {
   const faq: FaqItem[] = [
     {
-      q: "O OBD2 ainda e útil em 2026?",
+      q: "O OBD2 ainda é útil em 2026?",
       a: "Sim, absolutamente. E a porta de entrada oficial da unidade de comando do motor e continua indispensável para ler códigos de avaria, vigiar valores em tempo real e apagar uma luz depois de reparada a avaria. O que dizemos e que já não basta sozinho para cobrir todas as avarias mecânicas modernas.",
     },
     {
@@ -13,12 +13,12 @@ export function ArticlePTOBD2NaoBasta2026() {
       a: "A nossa estimativa interna, baseada em 3963 gravações áudio e respetivos contextos OBD2, situa entre 35 e 45&nbsp;% a parte de avarias mecânicas que nunca disparam um código. Rolamentos, suspensão, transmissão mecânica, escape depois do catalisador, desgaste de embraiagem: tudo escapa a unidade de comando.",
     },
     {
-      q: "Porque e que um código nem sempre e suficientemente preciso?",
-      a: "Um código aponta um sintoma, raramente a causa. O código P0171 indica mistura pobre, mas a causa pode ser uma entrada de ar, um MAF sujo, um injetor com fuga, pressão de combustível baixa ou uma sonda lambda cansada. Cinco causas, um código. E preciso um diagnóstico complementar para decidir.",
+      q: "Porque é que um código nem sempre é suficientemente preciso?",
+      a: "Um código aponta um sintoma, raramente a causa. O código P0171 indica mistura pobre, mas a causa pode ser uma entrada de ar, um MAF sujo, um injetor com fuga, pressão de combustível baixa ou uma sonda lambda cansada. Cinco causas, um código. É preciso um diagnóstico complementar para decidir.",
     },
     {
-      q: "Os carros recentes tem mais códigos disponíveis?",
-      a: "Sim, as normas Euro 6 e Euro 7 aumentaram muito o numero de sensores e portanto de códigos. Mas em paralelo, os sistemas tornaram-se mais complexos, e a probabilidade de um código apontar para um componente partilhado entre varias funções também cresceu. Mais códigos não significa mais precisão.",
+      q: "Os carros recentes têm mais códigos disponíveis?",
+      a: "Sim, as normas Euro 6 e Euro 7 aumentaram muito o número de sensores e portanto de códigos. Mas em paralelo, os sistemas tornaram-se mais complexos, e a probabilidade de um código apontar para um componente partilhado entre várias funções também cresceu. Mais códigos não significa mais precisão.",
     },
     {
       q: "Devo abandonar o meu scanner OBD2 atual?",
@@ -31,7 +31,7 @@ export function ArticlePTOBD2NaoBasta2026() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="pt"
-        title="Porque e que um scanner OBD2 sozinho já não basta em 2026"
+        title="Porque é que um scanner OBD2 sozinho já não basta em 2026"
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={9}
@@ -42,14 +42,14 @@ export function ArticlePTOBD2NaoBasta2026() {
           2001: uma tomada única, um protocolo normalizado, um acesso
           direto ao cérebro do motor. Desde então, toda a gente se
           habituou a pensar diagnóstico automóvel = leitura OBD2. Em
-          2026, esta equação já não e verdadeira. Não porque o OBD2
+          2026, esta equação já não é verdadeira. Não porque o OBD2
           seja mau, mas porque o campo das avarias transbordou o que
           ele sabe cobrir.
         </p>
 
         <h2>O que o OBD2 vê muito bem</h2>
         <p>
-          Comecemos por dar a césar o que e de césar. O OBD2 continua
+          Comecemos por dar a césar o que é de césar. O OBD2 continua
           imbatível para: ler os códigos armazenados e intermitentes,
           vigiar as sondas lambda a montante e jusante do catalisador,
           ler os valores em tempo real de rotação e carga, executar os
@@ -78,7 +78,7 @@ export function ArticlePTOBD2NaoBasta2026() {
 
         <h2>A ilusão do código único</h2>
         <p>
-          Mesmo quando aparece um código, raramente e suficiente. Pegue
+          Mesmo quando aparece um código, raramente é suficiente. Pegue
           no{" "}
           <Link href="/pt/codes/p0171">P0171</Link>, mistura pobre banco
           1. Diz-lhe que há demasiado ar ou falta gasolina. De acordo,
@@ -92,8 +92,8 @@ export function ArticlePTOBD2NaoBasta2026() {
 
         <h2>A nova realidade do parque automóvel</h2>
         <p>
-          O parque europeu envelhece. A idade media de um veiculo em
-          Franca, Alemanha e Itália ultrapassa os 12 anos. As avarias
+          O parque europeu envelhece. A idade média de um veículo em
+          França, Alemanha e Itália ultrapassa os 12 anos. As avarias
           típicas já não são falhas eletrónicas de carros recentes mas
           desgastes mecânicos acumulados: distribuição, embraiagem,
           suspensão, trem rodante, escape depois do catalisador. Num
@@ -103,7 +103,7 @@ export function ArticlePTOBD2NaoBasta2026() {
 
         <h2>Adicionar o ouvido e o olho</h2>
         <p>
-          E por isso que construimos o AutoDiag EU em torno de três
+          É por isso que construímos o AutoDiag EU em torno de três
           tecnologias e não de uma só. O scan sonoro cobre tudo o que
           faz barulho: as 11 classes de avarias de motor identificáveis
           por assinatura espetral e as 7 classes de ruídos de
@@ -133,12 +133,12 @@ export function ArticlePTOBD2NaoBasta2026() {
         <h2>O bom reflexo em 2026</h2>
         <p>
           Guarde o seu dongle ELM327, quase não custa nada e continua
-          essencial. Mas quando lhe da um código ou não lhe da nada e
-          sente que algo não esta bem, lance também um scan sonoro e um
+          essencial. Mas quando lhe dá um código ou não lhe dá nada e
+          sente que algo não está bem, lance também um scan sonoro e um
           checkup visual. Os três em conjunto acabam com respostas
           ambíguas e reparações ao calhas. Para ir mais longe, veja{" "}
           <Link href="/pt/blog/autodiag-eu-vs-outils-traditionnels-comparaison">
-            AutoDiag EU face as ferramentas tradicionais
+            AutoDiag EU face às ferramentas tradicionais
           </Link>
           .
         </p>

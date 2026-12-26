@@ -6,19 +6,19 @@ export function ArticleCatalyseurBouche() {
   const faq: FaqItem[] = [
     {
       q: "Quelle différence entre catalyseur bouché et catalyseur inefficace ?",
-      a: "Un catalyseur inefficace ne fait plus son travail de dépollution : il laisse passer les polluants, ce qui déclenche un code P0420. Un catalyseur bouché est physiquement obstrue : la section de passage se réduit, la contre-pression d&apos;échappement monte, le moteur s&apos;étouffé. Les symptômes sont totalement différents : perte de puissance massive dans le second cas, rien dans le premier.",
+      a: "Un catalyseur inefficace ne fait plus son travail de dépollution : il laisse passer les polluants, ce qui déclenche un code P0420. Un catalyseur bouché est physiquement obstrué : la section de passage se réduit, la contre-pression d&apos;échappement monte, le moteur s&apos;étouffé. Les symptômes sont totalement différents : perte de puissance massive dans le second cas, rien dans le premier.",
     },
     {
       q: "Quels sont les symptômes typiques d&apos;un catalyseur bouché ?",
-      a: "Perte de puissance progressive surtout en montée, moteur qui ne prend plus ses tours, chaleur anormale sous le véhicule (parfois jusqu&apos;à faire fondre le tapis thermique), odeur d&apos;oeuf pourri à l&apos;échappement (soufre), consommation en hausse, et dans les cas extrêmes calage au ralenti. Le bruit d&apos;échappement peut devenir sourd et étouffé.",
+      a: "Perte de puissance progressive surtout en montée, moteur qui ne prend plus ses tours, chaleur anormale sous le véhicule (parfois jusqu&apos;à faire fondre le tapis thermique), odeur d&apos;œuf pourri à l&apos;échappement (soufre), consommation en hausse, et dans les cas extrêmes calage au ralenti. Le bruit d&apos;échappement peut devenir sourd et étouffé.",
     },
     {
       q: "Peut-on déboucher un catalyseur sans le remplacer ?",
-      a: "Dans certains cas, oui. Les additifs pour catalyseur (20 à 40 euros le bidon) marchent si l&apos;encrassement est chimique et modéré. Un passage en atelier pour régénération thermique (100 à 250 euros) peut aussi réussir. Mais si le monolithe est casse ou fondu par surchauffe, le remplacement est inévitable. Nous ne cautionnons pas le remplacement par un tube vide — c&apos;est illégal au contrôle technique.",
+      a: "Dans certains cas, oui. Les additifs pour catalyseur (20 à 40 euros le bidon) marchent si l&apos;encrassement est chimique et modéré. Un passage en atelier pour régénération thermique (100 à 250 euros) peut aussi réussir. Mais si le monolithe est cassé ou fondu par surchauffe, le remplacement est inévitable. Nous ne cautionnons pas le remplacement par un tube vide — c&apos;est illégal au contrôle technique.",
     },
     {
       q: "Quelle est la cause la plus fréquente d&apos;un catalyseur bouché ?",
-      a: "La surchauffe due à un mélange trop riche prolonge. Les causes amont : injecteur qui fuit, sonde lambda amont en fin de vie, bougie morte qui laisse passer du carburant imbrule, manque de compression. Le catalyseur n&apos;est jamais la cause première, il est la victime d&apos;une autre panne que le propriétaire a ignorée.",
+      a: "La surchauffe due à un mélange trop riche prolongé. Les causes amont : injecteur qui fuit, sonde lambda amont en fin de vie, bougie morte qui laisse passer du carburant imbrûlé, manque de compression. Le catalyseur n&apos;est jamais la cause première, il est la victime d&apos;une autre panne que le propriétaire a ignorée.",
     },
     {
       q: "Combien coûte un remplacement de catalyseur ?",
@@ -52,10 +52,10 @@ export function ArticleCatalyseurBouche() {
         <p>
           Le catalyseur transforme chimiquement les polluants
           d&apos;échappement (HC, CO, NOx) en gaz moins nocifs (CO2,
-          N2, H2O) grâce a des métaux précieux déposés sur un monolithe
+          N2, H2O) grâce à des métaux précieux déposés sur un monolithe
           en céramique ou métallique. Il travaille à haute température
           (400 à 800 degrés). Cette structure est fragile : un choc
-          thermique ou une surcharge de carburant imbrule peut la
+          thermique ou une surcharge de carburant imbrûlé peut la
           fondre, boucher ses canaux, ou disloquer le monolithe.
         </p>
 
@@ -69,7 +69,7 @@ export function ArticleCatalyseurBouche() {
             le coût réparation catalyseur P0420
           
           . Un catalyseur physiquement bouché ne déclenche pas
-          forcement ce code — il ralentit l&apos;échappement et créé
+          forcément ce code — il ralentit l&apos;échappement et crée
           une contre-pression qui étouffe le moteur. Ce sont deux
           problèmes cousins mais distincts.
         </p>
@@ -82,7 +82,7 @@ export function ArticleCatalyseurBouche() {
           ou 4000 tr/min. Symptôme 3 : consommation en hausse sans
           raison apparente. Symptôme 4 : chaleur excessive sous le
           plancher, parfois jusqu&apos;à fondre les tapis. Symptôme 5 :
-          odeur d&apos;oeuf pourri ou de soufre caractéristique.
+          odeur d&apos;œuf pourri ou de soufre caractéristique.
           Symptôme 6 : bruit d&apos;échappement modifie, plus sourd.
           Un scan sonore détecte d&apos;ailleurs cette altération
           acoustique.
@@ -93,7 +93,7 @@ export function ArticleCatalyseurBouche() {
           Le test définitif est la mesure de contre-pression. On
           démonte la sonde lambda amont et on monte un manomètre à la
           place. Moteur au ralenti : la pression doit être inférieure
-          à 0.2 bar. A 2500 tr/min maintenus : inférieure à 0.5 bar.
+          à 0.2 bar. À 2500 tr/min maintenus : inférieure à 0.5 bar.
           Au-delà de ces valeurs, le catalyseur oppose une résistance
           anormale. C&apos;est une intervention d&apos;atelier qui
           coûte 30 à 80 euros mais qui tranche définitivement le
@@ -108,7 +108,7 @@ export function ArticleCatalyseurBouche() {
           catalyseur et le tuer en quelques mois. Une bougie morte
           laisse passer du carburant qui s&apos;enflamme dans le
           catalyseur (post-combustion). Un code{" "}
-          <Link href="/codes/p0300">P0300</Link> de ratées
+          <Link href="/codes/p0300">P0300</Link> de ratés
           d&apos;allumage accompagne souvent ces scénarios. Réparer la
           cause AVANT le catalyseur est essentiel, sinon le nouveau
           catalyseur ne tiendra pas longtemps.
@@ -116,22 +116,22 @@ export function ArticleCatalyseurBouche() {
 
         <h2>Nettoyage et régénération possibles</h2>
         <p>
-          Les additifs liquides (Wynn&apos;s, Bardahl, JLM) injectes
+          Les additifs liquides (Wynn&apos;s, Bardahl, JLM) injectés
           dans le réservoir font monter la température d&apos;échappement
           et peuvent brûler les dépôts légers. Cela fonctionne sur un
-          encrassement modéré, pas sur un monolithe casse. Coût : 20 à
+          encrassement modéré, pas sur un monolithe cassé. Coût : 20 à
           40 euros par traitement, à faire sur deux ou trois pleins.
           La régénération thermique en atelier (on chauffe le
-          catalyseur a blanc avec un cycle controlle) coûte 100 à 250
+          catalyseur à blanc avec un cycle controlle) coûte 100 à 250
           euros et peut récupérer un catalyseur légèrement bouché.
         </p>
 
         <h2>FAP diesel : cousin du catalyseur</h2>
         <p>
-          Sur diesel, le filtre a particules FAP peut aussi se boucher,
+          Sur diesel, le filtre à particules FAP peut aussi se boucher,
           avec des symptômes très similaires : perte de puissance,
           chaleur, consommation en hausse. Le FAP se régénère
-          normalement en roulant a vitesse soutenue (plus de 60 km/h
+          normalement en roulant à vitesse soutenue (plus de 60 km/h
           pendant 20 minutes). Un usage urbain exclusif finit par le
           boucher. Le diagnostic et le traitement différent mais le
           principe d&apos;inspection est le même. Voir{" "}
@@ -149,7 +149,7 @@ export function ArticleCatalyseurBouche() {
           moins cher. Pièce après-marche : qualité variable, à choisir
           chez un fabricant reconnu. Évitez impérativement les pièces
           très bas de gamme : elles sont souvent recyclées de
-          catalyseurs voles et n&apos;ont pas la charge de métaux
+          catalyseurs volés et n&apos;ont pas la charge de métaux
           précieux requise, le code P0420 revient en quelques mois.
         </p>
 

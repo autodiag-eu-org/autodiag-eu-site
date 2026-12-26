@@ -55,7 +55,7 @@ export function ArticleDEKatalysatorKostenP0420() {
           vordere Sonde, bedeutet das: der Katalysator wandelt kaum noch
           Schadstoffe um. Das Steuergerät setzt P0420 und schaltet die MKL
           ein. Wichtig: der Code sagt nichts darüber, was genau kaputt ist
-          &mdash; nur dass der Wirkungsgrad zu niedrig ist.
+          &mdash; nur, dass der Wirkungsgrad zu niedrig ist.
         </p>
 
         <h2>Die 5 möglichen Ursachen</h2>
@@ -93,7 +93,7 @@ export function ArticleDEKatalysatorKostenP0420() {
         <h3>4. Auspuffleck vor dem Kat (10 Prozent)</h3>
         <p>
           Falschluft verfälscht die Messungen der Lambdasonden.
-          Reparaturkosten: Flanschdichtung 30 bis 80 EUR, Krummer 150 bis
+          Reparaturkosten: Flanschdichtung 30 bis 80 EUR, Krümmer 150 bis
           400 EUR. Immer bei laufendem Motor auf Zischgeräusche achten.
         </p>
 
@@ -149,7 +149,7 @@ export function ArticleDEKatalysatorKostenP0420() {
           <li>
             <strong>Arbeitszeit überzogen:</strong> ein Lambdasondentausch
             dauert 20 bis 40 Minuten. Stundensatz mal 2 ist üblich.
-            Rechnungen über 150 EUR nur für den Einbau sind ueberteuert.
+            Rechnungen über 150 EUR nur für den Einbau sind überteuert.
           </li>
         </ol>
 

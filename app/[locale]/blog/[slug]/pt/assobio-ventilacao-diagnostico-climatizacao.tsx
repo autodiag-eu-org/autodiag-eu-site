@@ -5,7 +5,7 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTAssobioVentilacao() {
   const faq: FaqItem[] = [
     {
-      q: "Um assobio de ventilação e perigoso?",
+      q: "Um assobio de ventilação é perigoso?",
       a: "Não, nunca diretamente. Mas e muitas vezes um sinal precursor de um problema mais caro: filtro colmatado, rolamento do ventilador morto ou embraiagem do compressor de ar condicionado em fim de vida. Detetar cedo evita passar de uma reparação de 30 euros para uma fatura de 900 euros.",
     },
     {
@@ -13,7 +13,7 @@ export function ArticlePTAssobioVentilacao() {
       a: "O compressor do AC estala ao engatar (ao ligar o AC) e o seu ruído e constante em velocidade. O ventilador, pelo contrário, muda de frequência ao subir a velocidade. O Scan Sonoro separa ambos graças a modulação temporal.",
     },
     {
-      q: "Porque e que a ventilação assobia mais no inverno?",
+      q: "Porque é que a ventilação assobia mais no inverno?",
       a: "Duas razões: o ar frio e mais denso e passa pior num filtro colmatado, e o sistema funciona quase continuamente para o desembaciamento. Um filtro de habitáculo de 15 euros resolve 60&nbsp;% dos casos.",
     },
     {
@@ -52,7 +52,7 @@ export function ArticlePTAssobioVentilacao() {
           O motor de ventilação e um pequeno motor elétrico com um
           rolamento de esferas interno. Quando começa a fatigar-se emite
           um assobio modulado pela velocidade de rotação: leve na
-          velocidade 1, forte na velocidade 4. E muito característico. No
+          velocidade 1, forte na velocidade 4. É muito característico. No
           plano espetral, o rolamento fatigado acrescenta harmónicos
           entre 2-5 kHz que não existem num motor sadio. O SVM de
           habitáculo reconhece esta assinatura na sua classe
@@ -65,7 +65,7 @@ export function ArticlePTAssobioVentilacao() {
           enche de pólen, folhas e poeiras, o ar passa pior e cria um
           assobio a entrada. O ruído aumenta ao aumentar a ventilação.
           Solução: 15 euros de filtro e dez minutos de substituição. O
-          problema e que, deixando correr, o motor do ventilador força, o
+          problema é que, deixando correr, o motor do ventilador força, o
           seu rolamento aquece e a fatura passa de 15 euros para 180
           euros em poucos meses.
         </p>
@@ -85,10 +85,10 @@ export function ArticlePTAssobioVentilacao() {
         <p>
           O compressor pode produzir vários sons. Um estalido seco ao
           engatar o botão AC indica uma embraiagem magnética gasta. Um
-          ronronar rouco continuo indica os rolamentos internos do
+          ronronar rouco contínuo indica os rolamentos internos do
           compressor cansados. Um assobio agudo durante a regulação
           indica muitas vezes uma válvula de expansão entupida. As três
-          assinaturas tem zonas espetrais bem distintas que a analise de
+          assinaturas têm zonas espetrais bem distintas que a análise de
           138 características isola. Orçamento: 120 euros para uma
           embraiagem, 400 a 900 euros para um compressor completo.
         </p>
@@ -99,8 +99,8 @@ export function ArticlePTAssobioVentilacao() {
           refrigerante a aquecer mais, o que degrada o óleo, que desgasta
           mais rápido as juntas, que criam uma microfuga, que faz girar
           mais o compressor, que aquece ainda mais. Em seis meses passa
-          de um assobio para uma recarga de gás E uma substituição de
-          compressor E uma desinfeção por bolores no evaporador. Fatura
+          de um assobio para uma recarga de gás É uma substituição de
+          compressor É uma desinfeção por bolores no evaporador. Fatura
           total da inação: 1100 euros. Fatura de uma intervenção ao
           primeiro sinal: 180 euros.
         </p>
@@ -111,7 +111,7 @@ export function ArticlePTAssobioVentilacao() {
           uma das mais precisas porque os seus ruídos são muito
           característicos e pouco misturados com o resto. No nosso
           conjunto de teste ultrapassa os 80&nbsp;% de precisão individual
-          (enquanto a precisão global das 7 classes e de 75,05&nbsp;%). E
+          (enquanto a precisão global das 7 classes e de 75,05&nbsp;%). É
           uma classe onde pode confiar no diagnóstico mesmo com uma
           única medição.
         </p>
@@ -128,8 +128,8 @@ export function ArticlePTAssobioVentilacao() {
           </Link>
           . Se o seu assobio for acompanhado por um código{" "}
           <Link href="/pt/codes/p0128">P0128</Link>{" "}
-          (temperatura do motor baixa), e possivelmente o termostato que
-          mantém o circuito demasiado frio, forcando a ventilação a
+          (temperatura do motor baixa), e possivelmente o termóstato que
+          mantém o circuito demasiado frio, forçando a ventilação a
           trabalhar mais para compensar o desembaciamento.
         </p>
       </ArticleLayoutV2>

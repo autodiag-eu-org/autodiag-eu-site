@@ -39,7 +39,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
       >
         <p>
           Wenn der Verbrauch ohne erkennbaren Grund steigt, ist das selten
-          Schicksal. In 80&nbsp;% der Fälle findet eine methodische
+          Zufall. In 80&nbsp;% der Fälle findet eine methodische
           OBD2-Diagnose die Ursache in weniger als einer Stunde. Dieser
           Leitfaden gibt Ihnen die exakte Checkliste, den Übeltäter zu
           identifizieren &mdash; von harmlosen Ursachen bis zu ernsteren
@@ -119,7 +119,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
         <p>
           Ein festsitzender Bremssattel, der den Belag an der Scheibe
           schleifen lässt, erzeugt dauerhaften Widerstand &mdash;
-          übermässige Wärme einseitig, ungleicher Verschleiss, höherer
+          übermässige Wärme einseitig, ungleicher Verschleiß, höherer
           Verbrauch. Ein stark ermüdetes Radlager erzeugt ebenfalls
           Rollwiderstand. Im Sommer belassene Winterreifen heben den
           Verbrauch um 0,5&nbsp;L.

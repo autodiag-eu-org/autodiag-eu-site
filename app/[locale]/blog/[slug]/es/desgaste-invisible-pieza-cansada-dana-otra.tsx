@@ -6,10 +6,10 @@ export function ArticleESDesgasteInvisible() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Que es el efecto cascada en mecánica?",
-      a: "Es el fenómeno por el que una pieza gastada pero aun funcional acaba destruyendo a otras a su alrededor. Un soporte de motor cansado vibra, la vibración agrieta el colector de escape, la fuga enganna al lambda, y el motor va mal. Una pieza de 80&nbsp;EUR se convierte en una factura de 1200&nbsp;EUR.",
+      a: "Es el fenómeno por el que una pieza gastada pero aún funcional acaba destruyendo a otras a su alrededor. Un soporte de motor cansado vibra, la vibración agrieta el colector de escape, la fuga enganna al lambda, y el motor va mal. Una pieza de 80&nbsp;EUR se convierte en una factura de 1200&nbsp;EUR.",
     },
     {
-      q: "&iquest;Como detecta el escaneo sonoro un desgaste aun invisible?",
+      q: "&iquest;Como detecta el escaneo sonoro un desgaste aún invisible?",
       a: "Porque las piezas que empiezan a fatigarse cambian su firma acústica mucho antes de romperse. Un aumento del 5&nbsp;% en una zona espectral específica, imperceptible al oído, basta para que el SVM cambie su clasificación.",
     },
     {
@@ -17,12 +17,12 @@ export function ArticleESDesgasteInvisible() {
       a: "Para un coche reciente con menos de 60&nbsp;000&nbsp;km, un escaneo cada dos meses basta. Por encima de 100&nbsp;000&nbsp;km se justifica mensual, porque la probabilidad de degradación progresiva es mayor.",
     },
     {
-      q: "&iquest;Por que el oído humano pierde esas senales?",
+      q: "&iquest;Por qué el oído humano pierde esas señales?",
       a: "La adaptación auditiva. El cerebro clasifica automáticamente los sonidos recurrentes como ruido de fondo. Un sonido que aparece el día 1, lo percibes. El mismo sonido el día 30 se ha vuelto invisible. La IA no tiene ese sesgo.",
     },
     {
       q: "&iquest;El escaneo sonoro sustituye a la revisión del taller?",
-      a: "No, la prepara. El escaneo identifica las zonas prioritarias a revisar, el mecánico valida con inspección visual y mecánica. Herramienta de orientación, no diagnóstico final.",
+      a: "No, la prepara. El escaneo identifica las zonas prioritarias a revisar, el mecánico válida con inspección visual y mecánica. Herramienta de orientación, no diagnóstico final.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleESDesgasteInvisible() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Desgaste invisible: cuando una pieza cansada dana a otra"
+        title="Desgaste invisible: cuando una pieza cansada daña a otra"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
@@ -44,7 +44,7 @@ export function ArticleESDesgasteInvisible() {
           empieza a afectar a sus vecinas, que a su vez afectan a otras, y
           el problema inicial &mdash; 80&nbsp;EUR de reparación &mdash; se
           convierte en una intervención pesada de 1500&nbsp;EUR porque se
-          dejo correr seis meses de mas.
+          dejó correr seis meses de más.
         </p>
 
         <h2>El ejemplo del soporte de motor</h2>
@@ -52,7 +52,7 @@ export function ArticleESDesgasteInvisible() {
           Un caso concreto. Un soporte de motor en caucho y metal tiene
           una vida media de 120&nbsp;000 a 180&nbsp;000&nbsp;km. Cuando
           empieza a agrietarse, deja al bloque moverse unos milímetros de
-          mas. A ese estadio, ningún síntoma para el conductor, solo una
+          más. A ese estadio, ningún síntoma para el conductor, solo una
           vibración muy ligera al ralenti. Sin embargo, esa vibración se
           transmite al colector de escape que, fijado rígidamente al
           motor de un lado y flexiblemente al cat del otro, empieza a
@@ -63,11 +63,11 @@ export function ArticleESDesgasteInvisible() {
           <Link href="/es/codes/p0171">P0171</Link>{" "}
           (mezcla pobre) o P0420 (cat ineficiente). El mecánico cambia el
           cat &mdash; 900&nbsp;EUR &mdash; y el testigo vuelve dos semanas
-          después. &iquest;Por que? Porque la causa raíz, el soporte,
+          después. &iquest;Por qué? Porque la causa raíz, el soporte,
           sigue ahí.
         </p>
 
-        <h2>Por que el escaneo sonoro corta la cascada</h2>
+        <h2>Por qué el escaneo sonoro corta la cascada</h2>
         <p>
           Un soporte de motor que empieza a ceder produce un ruido muy
           específico: un &laquo;floc&raquo; sordo al cambiar de marcha y
@@ -79,7 +79,7 @@ export function ArticleESDesgasteInvisible() {
           150&nbsp;EUR.
         </p>
 
-        <h2>Las cascadas mas frecuentes</h2>
+        <h2>Las cascadas más frecuentes</h2>
         <p>
           Veo muy a menudo los mismos esquemas. Primero: amortiguador
           cansado que destruye el neumático, neumático gastado que
@@ -87,7 +87,7 @@ export function ArticleESDesgasteInvisible() {
           Presupuesto inicial 180&nbsp;EUR, presupuesto cascada
           1400&nbsp;EUR. Segundo: pastilla de freno que gasta el disco,
           disco deformado que calienta la pinza, pinza agarrotada que
-          calienta el liquido, liquido degradado que ataca el cilindro
+          calienta el líquido, líquido degradado que ataca el cilindro
           maestro. Presupuesto inicial 60&nbsp;EUR, cascada 900&nbsp;EUR.
           Tercero: fuelle de homocinetica rasgado que deja entrar agua y
           polvo, trípode gastado, transmisión rota, silentblock de caja
@@ -111,19 +111,19 @@ export function ArticleESDesgasteInvisible() {
           Así recomiendo proceder. Una vez al mes, un escaneo de
           referencia: motor frío, treinta segundos al ralenti, luego
           treinta segundos rodando a 50&nbsp;km/h. Una vez al trimestre,
-          un escaneo mas largo: cinco minutos variando régimen y
+          un escaneo más largo: cinco minutos variando régimen y
           velocidad, con frenadas y curvas. Una vez al año, un escaneo
           completo pre-ITV con todos los escenarios (parking, bache,
           velocidad constante, frenada, curva).
         </p>
 
-        <h2>El escaneo como deteccion de causa raíz</h2>
+        <h2>El escaneo como detección de causa raíz</h2>
         <p>
           Cuando se enciende el testigo de motor, el OBD2 te da un código
           síntoma. Un P0420 dice &laquo;cat ineficiente&raquo;, pero no
-          POR QUE. El escaneo sonoro busca la causa raíz: soporte de
+          POR QUÉ. El escaneo sonoro busca la causa raíz: soporte de
           motor, fuga de aire, correa que resbala, inyector sucio. La
-          combinación OBD2 mas audio da la imagen completa.
+          combinación OBD2 más audio da la imagen completa.
         </p>
 
         <h2>Para profundizar</h2>

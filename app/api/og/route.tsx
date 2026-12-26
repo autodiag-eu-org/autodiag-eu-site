@@ -15,7 +15,7 @@ export async function GET(request: NextRequest) {
   const title = searchParams.get("title") ?? "Diagnostic automobile intelligent";
   const description =
     searchParams.get("description") ??
-    "Scan audio IA, lecture codes DTC, 677 vehicules europeens compatibles.";
+    "Scan audio IA, lecture codes DTC, 677 véhicules européens compatibles.";
   const code = searchParams.get("code");
   const severity = searchParams.get("severity") ?? "medium";
 
@@ -137,7 +137,7 @@ export async function GET(request: NextRequest) {
             autodiag-eu.com
           </span>
           <span style={{ fontSize: "18px", color: "#8a90b044" }}>
-            Diagnostic auto intelligent
+            OBD2
           </span>
         </div>
       </div>

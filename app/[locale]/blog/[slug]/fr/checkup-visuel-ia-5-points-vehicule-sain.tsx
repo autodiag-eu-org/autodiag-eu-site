@@ -9,8 +9,8 @@ export function ArticleCheckup5Points() {
       a: "Cinq minutes si vous suivez le protocole, dix si vous débutez. L&apos;application vous guide point par point, elle reconnaît chaque prise de vue et vous confirme quand le cliché est exploitable. C&apos;est moins de temps qu&apos;il n&apos;en faut pour faire un plein.",
     },
     {
-      q: "A quelle fréquence dois-je faire ce checkup ?",
-      a: "Une fois par mois pour un usage quotidien. Tous les quinze jours si vous roulez beaucoup ou si votre véhicule a plus de douze ans. Avant un grand trajet, c&apos;est la routine la plus rentable que vous puissiez faire — cinq minutes pour détecter un problème qui vous aurait coûte votre voyage.",
+      q: "À quelle fréquence dois-je faire ce checkup ?",
+      a: "Une fois par mois pour un usage quotidien. Tous les quinze jours si vous roulez beaucoup ou si votre véhicule a plus de douze ans. Avant un grand trajet, c&apos;est la routine la plus rentable que vous puissiez faire — cinq minutes pour détecter un problème qui vous aurait coûté votre voyage.",
     },
     {
       q: "Ai-je besoin de matériel particulier ?",
@@ -18,7 +18,7 @@ export function ArticleCheckup5Points() {
     },
     {
       q: "Que fait l&apos;application avec mes photos ?",
-      a: "Elles sont analysées sur le serveur, le résultat est renvoye sous forme de diagnostic, puis les images sont effacées sous 48 heures sauf si vous autorisez leur conservation pour améliorer le modèle. Vous gardez uniquement le rapport, pas les photos.",
+      a: "Elles sont analysées sur le serveur, le résultat est renvoyé sous forme de diagnostic, puis les images sont effacées sous 48 heures sauf si vous autorisez leur conservation pour améliorer le modèle. Vous gardez uniquement le rapport, pas les photos.",
     },
     {
       q: "Le checkup détecte-t-il tout ?",
@@ -35,7 +35,7 @@ export function ArticleCheckup5Points() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
-        category="Prevention"
+        category="Prévention"
       >
         <p>
           La meilleure panne est celle qu&apos;on attrape avant qu&apos;elle
@@ -44,7 +44,7 @@ export function ArticleCheckup5Points() {
           quatre fois moins qu&apos;une réparation d&apos;urgence. Le
           problème, c&apos;est que la plupart des gens ne savent pas quoi
           regarder, ni quand. Le checkup visuel en cinq points est la
-          routine que nous avons conçue pour répondre exactement a ça :
+          routine que nous avons conçue pour répondre exactement à ça :
           cinq minutes, cinq zones, un téléphone, et la Vision IA qui fait
           le travail d&apos;expert.
         </p>
@@ -52,7 +52,7 @@ export function ArticleCheckup5Points() {
         <h2>Point 1 : le sol sous la voiture</h2>
         <p>
           Garez la voiture sur un sol clair et sec, attendez au moins deux
-          heures. Accroupissez-vous a un mètre de distance et prenez une
+          heures. Accroupissez-vous à un mètre de distance et prenez une
           photo de la zone située sous le bloc moteur. Puis une deuxième
           sous la boîte de vitesses. L&apos;IA cherche trois choses : une
           tache de liquide visible, une différence avec les clichés
@@ -74,9 +74,9 @@ export function ArticleCheckup5Points() {
           les motifs d&apos;usure anormale (centre, épaules, bords,
           cupping), compare avec l&apos;historique et vous alerte si un
           pneu dévié des autres. Cette étape est celle qui paie le plus
-          vite : un pneu mal gonflé décelé en avance vous évite deux cent
+          vite : un pneu mal gonflé décelé en avance vous évite deux cents
           euros de changement prématuré. Pour la méthode détaillée, voyez
-          l&apos;article dédié a l&apos;{" "}
+          l&apos;article dédié à l&apos;{" "}
           <Link href="/blog/usure-prematuree-pneus-ia-voit-ce-que-vous-ne-remarquez-pas">
             usure prématurée des pneus
           </Link>
@@ -85,15 +85,15 @@ export function ArticleCheckup5Points() {
 
         <h2>Point 3 : les plaquettes à travers les rayons</h2>
         <p>
-          Tournez le volant a fond pour exposer la plaquette avant droite,
+          Tournez le volant à fond pour exposer la plaquette avant droite,
           passez le téléphone entre les rayons, allumez la lampe, prenez la
-          photo. Puis pareil a gauche. La Vision IA mesure l&apos;épaisseur
+          photo. Puis pareil à gauche. La Vision IA mesure l&apos;épaisseur
           résiduelle de la garniture, détecte les traces de rainurage sur
-          le disque (aspect strie), les débuts de vitrification et les
+          le disque (aspect strié), les débuts de vitrification et les
           marques de chauffe (teinte bleutée qui trahit une surchauffe).
-          Une plaquette a moins de 3 mm déclenché une alerte rouge : vous
-          avez environ 2000 km d&apos;autonomie restante. Une plaquette a 6
-          mm est verte. Cette mesure précise épargné les surprises pendant
+          Une plaquette à moins de 3 mm déclenche une alerte rouge : vous
+          avez environ 2000 km d&apos;autonomie restante. Une plaquette à 6
+          mm est verte. Cette mesure précise épargne les surprises pendant
           un long trajet. Pour les détails, consultez{" "}
           <Link href="/blog/usure-plaquettes-disques-vision-ia-detecte">
             usure des plaquettes et disques détectée par Vision IA
@@ -109,16 +109,16 @@ export function ArticleCheckup5Points() {
           liquide de frein, et une vue générale des courroies visibles.
           L&apos;IA mesure les niveaux via la position du liquide dans les
           réservoirs translucides, détecte les craquelures naissantes sur
-          les courroies accessoires, repéré une traces de suintement sur
-          une durite. Si votre liquide de refroidissement est passe de vert
-          franc a brun rouille, c&apos;est la signature d&apos;une
+          les courroies accessoires, repéré une trace de suintement sur
+          une durite. Si votre liquide de refroidissement est passé de vert
+          franc à brun rouille, c&apos;est la signature d&apos;une
           contamination à surveiller. Si votre huile est opaque sur la
           jauge, vidange en retard. Quatre photos, quatre vérifications.
         </p>
 
         <h2>Point 5 : l&apos;éclairage extérieur</h2>
         <p>
-          Demandez a quelqu&apos;un d&apos;allumer successivement les feux
+          Demandez à quelqu&apos;un d&apos;allumer successivement les feux
           de croisement, les feux de route, les clignotants et les feux
           stop. Pour les feux stop, un pied sur la pédale suffit si vous
           êtes seul. Prenez une photo de face, une photo de trois quarts,
@@ -131,30 +131,30 @@ export function ArticleCheckup5Points() {
 
         <h2>Le rapport synthétique</h2>
         <p>
-          A la fin des cinq points, l&apos;application génère un rapport
+          À la fin des cinq points, l&apos;application génère un rapport
           unique avec un code couleur : vert si tout est bon, orange si un
           point demande surveillance, rouge si un point exige une action.
           Ce rapport s&apos;archive dans l&apos;historique de votre
           véhicule. Mois après mois, vous voyez les courbes : profondeur
           pneu qui descend, épaisseur plaquette qui diminue, niveaux qui
-          oscillent. Le jour ou une courbe bascule dans l&apos;anormal,
+          oscillent. Le jour où une courbe bascule dans l&apos;anormal,
           vous êtes prévenu avant même de percevoir quoi que ce soit.
         </p>
 
         <h2>La combinaison qui couvre 90% des cas</h2>
         <p>
-          Le checkup visuel n&apos;est pas un outil isole. Il fait partie
+          Le checkup visuel n&apos;est pas un outil isolé. Il fait partie
           d&apos;une triade : Vision IA pour l&apos;extérieur, scan sonore
           pour les bruits (voir{" "}
           
-          les 11 pannes détectables a l&apos;oreille
+          les 11 pannes détectables à l&apos;oreille
           
           ), scan OBD2 pour l&apos;électronique (voir{" "}
           <Link href="/codes/p0171">
             code P0171 et les codes de mélange pauvre
           </Link>
           ). Les trois ensemble couvrent plus de 90% des pannes courantes
-          des vehicules européens, dans leur phase précoce, la ou la
+          des véhicules européens, dans leur phase précoce, là où la
           réparation reste abordable. Cinq minutes par mois sur le visuel,
           trois minutes sur le sonore, deux minutes sur l&apos;électronique.
           Dix minutes mensuelles qui épargnent en moyenne 800 euros par an

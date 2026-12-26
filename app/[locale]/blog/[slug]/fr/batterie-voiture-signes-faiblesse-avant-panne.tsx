@@ -10,7 +10,7 @@ export function ArticleBatterieFaiblesse() {
     },
     {
       q: "Quels sont les signes d&apos;une batterie fatiguée ?",
-      a: "Démarrage lent le matin, surtout par temps froid. Horloge et réglages qui se remettent a zéro. Phares qui faiblissent à l&apos;arrêt moteur. Voyant batterie qui s&apos;allumé par moments. Coupure du Start/Stop qui devient permanente. Bruit de relais qui clique sans démarrage. La perte progressive de CCA (cold cranking amps) est mesurable avec un testeur à 20 euros.",
+      a: "Démarrage lent le matin, surtout par temps froid. Horloge et réglages qui se remettent à zéro. Phares qui faiblissent à l&apos;arrêt moteur. Voyant batterie qui s&apos;allumé par moments. Coupure du Start/Stop qui devient permanente. Bruit de relais qui clique sans démarrage. La perte progressive de CCA (cold cranking amps) est mesurable avec un testeur à 20 euros.",
     },
     {
       q: "Comment tester une batterie soi-même ?",
@@ -21,8 +21,8 @@ export function ArticleBatterieFaiblesse() {
       a: "Dépend de votre voiture. Une voiture sans Start/Stop et avec peu d&apos;électronique accepte une plomb classique à 80 à 150 euros. Une voiture avec Start/Stop exige une AGM ou EFB (130 à 300 euros) — une plomb classique ne tiendra pas 18 mois. Ne mettez jamais une plomb classique sur une voiture conçue pour AGM, vous abîmeriez aussi l&apos;alternateur.",
     },
     {
-      q: "Peut-on récupérer une batterie déjà a plat ?",
-      a: "Si elle n&apos;est pas trop dégradée, oui. Une charge lente (ampère faible pendant 10 heures) peut réveiller une batterie qui a pris froid ou été déchargée par oubli d&apos;accessoire. Un chargeur intelligent est indispensable pour ne pas la surchauffer. Par contre si la batterie est sulfatée (plus de 3 ans, déchargée complètement a plusieurs reprises), il n&apos;y a plus grand chose à faire.",
+      q: "Peut-on récupérer une batterie déjà à plat ?",
+      a: "Si elle n&apos;est pas trop dégradée, oui. Une charge lente (ampère faible pendant 10 heures) peut réveiller une batterie qui a pris froid ou été déchargée par oubli d&apos;accessoire. Un chargeur intelligent est indispensable pour ne pas la surchauffer. Par contre, si la batterie est sulfatée (plus de 3 ans, déchargée complètement à plusieurs reprises), il n&apos;y a plus grand-chose à faire.",
     },
   ];
 
@@ -52,9 +52,9 @@ export function ArticleBatterieFaiblesse() {
         <p>
           Une batterie de voiture commence à donner des signes de
           fatigue vers 3 ans et lâche complètement autour de 4 à 7 ans
-          selon l&apos;usage. A partir de 3 ans, faites un test de
+          selon l&apos;usage. À partir de 3 ans, faites un test de
           charge chaque automne — avant l&apos;hiver qui est la
-          période la plus exigeante. Une batterie qui a passe un été
+          période la plus exigeante. Une batterie qui a passé un été
           brûlant avec beaucoup d&apos;arrêts peut être plus fatiguée
           qu&apos;elle n&apos;y parait.
         </p>
@@ -62,7 +62,7 @@ export function ArticleBatterieFaiblesse() {
         <h2>Signe 1 : démarrage lent au froid</h2>
         <p>
           Le froid est l&apos;ennemi numéro un. Une batterie fatiguée
-          perd jusqu&apos;à 35% de sa capacité a zéro degré et 50% à
+          perd jusqu&apos;à 35% de sa capacité à zéro degré et 50% à
           moins 18. Si votre moteur tourne plus lentement en hiver
           qu&apos;en été, c&apos;est le premier signal. Un démarrage
           plus long au matin que l&apos;après-midi est aussi typique.
@@ -86,8 +86,8 @@ export function ArticleBatterieFaiblesse() {
         <p>
           Quand la batterie passe sous un certain seuil, même les
           reserves destinées aux mémoires électroniques s&apos;épuisent.
-          Résultat : horloge qui se remet a zéro, stations radio
-          perdues, compteurs d&apos;entretien a zéro, parfois même
+          Résultat : horloge qui se remet à zéro, stations radio
+          perdues, compteurs d&apos;entretien à zéro, parfois même
           voyants transitoires au démarrage. Si vous devez reprogrammer
           vos stations chaque semaine, la batterie est morte.
         </p>
@@ -104,7 +104,7 @@ export function ArticleBatterieFaiblesse() {
 
         <h2>Signe 5 : la tension chute au démarrage</h2>
         <p>
-          Avec un multimètre branche aux bornes batterie pendant le
+          Avec un multimètre branché aux bornes batterie pendant le
           démarrage, vous verrez la tension chuter. Sur une batterie
           saine, elle tombe de 12.6 à 10-11V le temps du démarrage puis
           remonte. Sur une batterie fatiguée, elle tombe sous 10V et
@@ -127,10 +127,10 @@ export function ArticleBatterieFaiblesse() {
           Une batterie qui ne tient pas la charge peut cacher un
           alternateur fatigue. Moteur tournant au ralenti, la tension
           aux bornes doit être entre 13.8 et 14.4V. Plus basse : charge
-          insuffisante, l&apos;alternateur est fatigue. Plus haute
+          insuffisante, l&apos;alternateur est fatigué. Plus haute
           (au-dessus de 15V) : régulateur fou qui surcharge et tue la
           batterie prématurément. Le scan sonore peut détecter un
-          alternateur qui commence a siffler. Voir{" "}
+          alternateur qui commence à siffler. Voir{" "}
           
           les 11 pannes détectables par analyse sonore
           
@@ -152,8 +152,8 @@ export function ArticleBatterieFaiblesse() {
         <p>
           Ne pas attendre la panne totale. Une batterie qui montre
           deux ou trois signes ci-dessus doit être changée dans le
-          mois. Comptez 80 a 300 euros selon type et capacité, plus
-          une posé par un pro si votre voiture nécessite un codage
+          mois. Comptez 80 à 300 euros selon type et capacité, plus
+          une pose par un pro si votre voiture nécessite un codage
           (BMW, Mercedes, Audi récentes). N&apos;oubliez jamais de
           coder la nouvelle batterie sur ces marques, sinon
           l&apos;alternateur la charge mal et elle meurt vite. Voir

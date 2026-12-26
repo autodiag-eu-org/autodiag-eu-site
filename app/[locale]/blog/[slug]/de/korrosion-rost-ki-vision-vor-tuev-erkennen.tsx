@@ -10,7 +10,7 @@ export function ArticleDEKorrosionKIVision() {
     },
     {
       q: "Welche Zonen soll man vorrangig fotografieren?",
-      a: "Das Rostdreieck eines europäischen Autos: Schweller, Radhäuser hinten, Bodenwannen, Heckquerträger, Fahrwerksgummis, und alle Befestigungspunkte der Aufhängung. Dazu die metallischen Bremsleitungen am Chassis: ein Rostpunkt darauf heisst sofortige Ablehnung.",
+      a: "Das Rostdreieck eines europäischen Autos: Schweller, Radhäuser hinten, Bodenwannen, Heckquerträger, Fahrwerksgummis, und alle Befestigungspunkte der Aufhängung. Dazu die metallischen Bremsleitungen am Chassis: ein Rostpunkt darauf heißt sofortige Ablehnung.",
     },
     {
       q: "Wird mein 15 Jahre altes Auto zwangsläufig durchfallen?",
@@ -70,7 +70,7 @@ export function ArticleDEKorrosionKIVision() {
           Kunststoffverkleidungen gefangen bleibt. Die Bodenwannen
           zwischen den Querträgern, wo Kondenswasser nie trocknet.
           Die Fahrwerksbefestigungspunkte, die Vibration und
-          Feuchtigkeit kombinieren. Schliesslich die metallischen
+          Feuchtigkeit kombinieren. Schließlich die metallischen
           Bremsleitungen, der TÜV-Albtraum: ein tiefer Rostpunkt
           darauf bedeutet sofortige Ablehnung und Fahrverbot.
         </p>

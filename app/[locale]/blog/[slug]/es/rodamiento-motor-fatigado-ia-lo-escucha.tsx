@@ -6,22 +6,22 @@ export function ArticleESRodamientoMotorFatigado() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Como diferenciar un ruido de rodamiento motor de un rodamiento de rueda?",
-      a: "El rodamiento de rueda varia con la velocidad del vehículo y cambia en curvas. El rodamiento motor varia con el régimen, no con la velocidad, y se mantiene idéntico sea cual sea la dirección. Test simple: en punto muerto, si el ruido persiste al subir régimen, es motor. Si desaparece, probablemente es rueda.",
+      a: "El rodamiento de rueda varía con la velocidad del vehículo y cambia en curvas. El rodamiento motor varía con el régimen, no con la velocidad, y se mantiene idéntico sea cual sea la dirección. Test simple: en punto muerto, si el ruido persiste al subir régimen, es motor. Si desaparece, probablemente es rueda.",
     },
     {
-      q: "&iquest;Que rodamientos internos del motor pueden desgastarse?",
+      q: "&iquest;Qué rodamientos internos del motor pueden desgastarse?",
       a: "Los cojinetes de biela y cigueenal (los más graves), los apoyos de árbol de levas, los rodamientos de bomba de agua, bomba de aceite y en ciertos casos los del turbo. Cada uno tiene firma sonora distinta, localizada en una frecuencia específica ligada a su posición geométrica en el motor.",
     },
     {
       q: "&iquest;El nivel de aceite bajo puede hacer ruido de rodamiento sin desgaste real?",
-      a: "Si. Un nivel de aceite insuficiente priva a los cojinetes de su película lubricante y produce ruidos metálicos similares a un principio de desgaste. Primero a comprobar antes de cualquier diagnóstico: el nivel. Si desaparece tras rellenar, has evitado una catástrofe. Si no, el desgaste es real.",
+      a: "Sí. Un nivel de aceite insuficiente priva a los cojinetes de su película lubricante y produce ruidos metálicos similares a un principio de desgaste. Primero a comprobar antes de cualquier diagnóstico: el nivel. Si desaparece tras rellenar, has evitado una catástrofe. Si no, el desgaste es real.",
     },
     {
-      q: "&iquest;A que kilometraje empiezan a fatigarse los cojinetes?",
-      a: "En un motor correctamente mantenido con cambios de aceite regulares, los cojinetes aguantan 250&nbsp;000 a 400&nbsp;000&nbsp;km sin problema. Con cambios descuidados puede caer a 120&nbsp;000&nbsp;km. Algunos motores tienen defectos de diseño conocidos que reducen aun más la vida útil. Consulta los retornos sobre tu motorizacion.",
+      q: "&iquest;A qué kilometraje empiezan a fatigarse los cojinetes?",
+      a: "En un motor correctamente mantenido con cambios de aceite regulares, los cojinetes aguantan 250&nbsp;000 a 400&nbsp;000&nbsp;km sin problema. Con cambios descuidados puede caer a 120&nbsp;000&nbsp;km. Algunos motores tienen defectos de diseño conocidos que reducen aún más la vida útil. Consulta los retornos sobre tu motorización.",
     },
     {
-      q: "&iquest;Por que el escaneo detecta un rodamiento antes de que yo lo oiga?",
+      q: "&iquest;Por qué el escaneo detecta un rodamiento antes de que yo lo oiga?",
       a: "Porque el desgaste produce primero un pico espectral estrecho, débil en amplitud, en una banda que tu oído procesa mal (50-300&nbsp;Hz o 8-14&nbsp;kHz según tipo de rodamiento). El clasificador, entrenado sobre 3963 grabaciones, localiza ese pico antes de que sea lo bastante fuerte para ser percibido conscientemente por un humano.",
     },
   ];
@@ -31,7 +31,7 @@ export function ArticleESRodamientoMotorFatigado() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Rodamiento motor fatigado: lo que la IA escucha antes que tu"
+        title="Rodamiento motor fatigado: lo que la IA escucha antes que tú"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
@@ -41,7 +41,7 @@ export function ArticleESRodamientoMotorFatigado() {
           En la jerarquía de las averías de motor, los rodamientos
           ocupan un lugar aparte. Cuando un cojinete de biela cede, no
           es una reparación, es un cambio de motor. Cuando un apoyo de
-          árbol de levas se gripa, no es una molestia, es una rotura en
+          árbol de levas sé gripa, no es una molestia, es una rotura en
           cascada. Por suerte, ninguna de estas averías llega sin
           avisar. Todas producen, desde los primeros cientos de
           kilómetros de desgaste, una firma sonora sutil pero
@@ -49,18 +49,18 @@ export function ArticleESRodamientoMotorFatigado() {
           la herramienta adecuada para escucharla.
         </p>
 
-        <h2>Por que los rodamientos son los primeros en traicionarse</h2>
+        <h2>Por qué los rodamientos son los primeros en traicionarse</h2>
         <p>
           Un rodamiento sano gira casi en silencio. Una película de
-          aceite de unas pocas micras separa las superficies moviles, y
-          mientras ese film esta presente, el desgaste es nulo. En
+          aceite de unas pocas micras separa las superficies móviles, y
+          mientras ese film está presente, el desgaste es nulo. En
           cuanto el film se adelgaza &mdash; aceite muy viejo, nivel
           bajo, sobrecalentamiento momentáneo &mdash; las asperezas de
           las dos superficies se rozan. Esos contactos producen
           microimpactos rápidos que emiten ondas acústicas
           características. El ruido es demasiado débil para ser audible
           de inmediato, pero el micrófono lo registra y el clasificador
-          lo aisla en los coeficientes MFCC.
+          lo aísla en los coeficientes MFCC.
         </p>
 
         <h2>Las firmas espectrales por tipo de rodamiento</h2>
@@ -69,11 +69,11 @@ export function ArticleESRodamientoMotorFatigado() {
           su geometría y posición en el motor. Los cojinetes de biela
           producen un retumbo grave alrededor de 80-200&nbsp;Hz,
           calibrado sobre la rotación motor. Los cojinetes de cigueenal
-          son similares pero con huella mas amplia. Los apoyos de
+          son similares pero con huella más amplia. Los apoyos de
           árbol de levas trabajan a la mitad del régimen motor y emiten
           sobre 100-400&nbsp;Hz. Los rodamientos de turbo, mucho más
           pequeños y rápidos, producen picos estrechos entre 8 y
-          14&nbsp;kHz. El SVM distingue estas cuatro familias con mas
+          14&nbsp;kHz. El SVM distingue estas cuatro familias con más
           del 93&nbsp;% de precisión en casos claros.
         </p>
 
@@ -93,21 +93,21 @@ export function ArticleESRodamientoMotorFatigado() {
         <p>
           Un indicador complementario muy fuerte: las partículas
           metálicas en el aceite. Si tienes una duda sobre un ruido y
-          el Escaneo Sonoro índica bearing noise con confianza media,
+          el Escaneo Sonoro indica bearing noise con confianza media,
           verifica el aceite. Un aceite normal es ámbar y traslúcido.
-          Un aceite con partículas de cojinete es más gris, mas opaco y
+          Un aceite con partículas de cojinete es más gris, más opaco y
           a veces deja una película metálica en una hoja de papel
           absorbente. Es una confirmación visual que vale por todos
           los diagnósticos.
         </p>
 
-        <h2>Deteccion precoz: la diferencia entre 500 y 5000&nbsp;EUR</h2>
+        <h2>Detección precoz: la diferencia entre 500 y 5000&nbsp;EUR</h2>
         <p>
           Un cojinete detectado en fase inicial de desgaste (primer
           10&nbsp;% del juego anormal) se cambia en una operación de
           bielas, por 400 a 900&nbsp;EUR según vehículo y mano de obra.
           El mismo cojinete ignorado hasta la rotura destruye el
-          cigueenal, raya los apoyos, envia partículas por todas
+          cigueenal, raya los apoyos, envía partículas por todas
           partes e impone un cambio completo de motor por 3500 a
           6000&nbsp;EUR. Esta asimetría brutal es la razón principal
           por la que existe el Escaneo Sonoro preventivo. Lee también{" "}
@@ -121,8 +121,8 @@ export function ArticleESRodamientoMotorFatigado() {
         <p>
           Ningún clasificador es perfecto. El SVM tiene 91.3&nbsp;% de
           precisión, así que aproximadamente 1 caso de cada 11 se
-          clasifica mal. Para el bearing noise especificamente, las
-          confusiones mas frecuentes son con los golpeteos leves
+          clasifica mal. Para el bearing noise específicamente, las
+          confusiones más frecuentes son con los golpeteos leves
           (knock) y los ruidos de distribución. Para gestionar eso,
           haz siempre un segundo escaneo 24-48&nbsp;h tras una alerta,
           idealmente en condiciones idénticas. Si los dos escaneos
@@ -132,15 +132,15 @@ export function ArticleESRodamientoMotorFatigado() {
 
         <h2>Que hacer cuando el escaneo alerta</h2>
         <p>
-          Si tu escaneo índica bearing noise con mas del 60&nbsp;% de
+          Si tu escaneo indica bearing noise con más del 60&nbsp;% de
           confianza: primero, verifica el nivel de aceite. Segundo,
-          mira su color. Tercero, evita altos regimenes y cargas
+          mira su color. Tercero, evita altos regímenes y cargas
           elevadas hasta diagnóstico. Cuarto, pide cita en la semana.
           Un rodamiento que empieza a marcar nunca es estable: empeora.
           La ventana de intervención útil es de unas semanas a unos
           meses según la intensidad. Si además ves un código{" "}
           <Link href="/es/codes/p0011">P0011</Link> junto al escaneo,
-          la prioridad es aun mayor. Para el conjunto de averías
+          la prioridad es aún mayor. Para el conjunto de averías
           detectables, mira la{" "}
           <Link href="/es/blog/11-averias-motor-detectables-analisis-sonoro">
             lista de las 11 clases

@@ -18,7 +18,7 @@ export function ArticleDiagnosticPreventifEconomies() {
     },
     {
       q: "Comment prioriser quand on a plusieurs alertes ?",
-      a: "Utilisez le score de santé : traitez d&apos;abord ce qui pèse le plus dans le calcul. Un code OBD2 critique passe avant une anomalie sonore à 55% de confiance. Une fuite visuelle active passe avant une légère corrosion superficielle. Le score indique la hiérarchie en un coup d&apos;oeil.",
+      a: "Utilisez le score de santé : traitez d&apos;abord ce qui pèse le plus dans le calcul. Un code OBD2 critique passe avant une anomalie sonore à 55% de confiance. Une fuite visuelle active passe avant une légère corrosion superficielle. Le score indique la hiérarchie en un coup d&apos;œil.",
     },
     {
       q: "Faut-il tout réparer immédiatement ?",
@@ -35,12 +35,12 @@ export function ArticleDiagnosticPreventifEconomies() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={10}
-        category="Economies"
+        category="Économies"
       >
         <p>
           Personne n&apos;aime payer une réparation non prévue. Un devis de
           1800 euros un vendredi après-midi, c&apos;est le genre de moment
-          ou on se demande pourquoi on n&apos;a rien vu venir. La plupart
+          où on se demande pourquoi on n&apos;a rien vu venir. La plupart
           du temps, ces grosses factures ne sont pas des fatalités. Ce sont
           des petites pannes laissées sans traitement jusqu&apos;à ce
           qu&apos;elles cassent autre chose. Le diagnostic préventif n&apos;a
@@ -49,7 +49,7 @@ export function ArticleDiagnosticPreventifEconomies() {
 
         <h2>La règle d&apos;or : détecter avant la casse</h2>
         <p>
-          Un roulement de roue qui commence a marquer coûte 150 euros a
+          Un roulement de roue qui commence à marquer coûte 150 euros à
           remplacer. Laisse en place trop longtemps, il détruit son moyeu
           (400 euros), abîmé le disque par échauffement (120 euros), use un
           pneu en biais (180 euros) et peut même fragiliser le porte-fusée
@@ -66,23 +66,23 @@ export function ArticleDiagnosticPreventifEconomies() {
         <h2>Cas n 1 : la sonde lambda fatiguée</h2>
         <p>
           Une sonde lambda amont a une durée de vie typique de 150000 km.
-          Quand elle commence a fatiguer, elle envoie des valeurs biaisées
+          Quand elle commence à fatiguer, elle envoie des valeurs biaisées
           au calculateur qui compense en enrichissant le mélange. Consommation
-          en hausse, catalyseur sursollicite, puis un{" "}
+          en hausse, catalyseur sursollicité, puis un{" "}
           <Link href="/codes/p0420">code P0420</Link> qui apparaît quand
-          le catalyseur est attaque. Réparer la lambda à temps : 80 à 150
+          le catalyseur est attaqué. Réparer la lambda à temps : 80 à 150
           euros. Réparer la lambda plus le catalyseur : 1200 à 2000 euros.
-          Détection préventive : le scan OBD2 voit les derives de lambda
+          Détection préventive : le scan OBD2 voit les dérivés de lambda
           bien avant que le seuil de code ne soit atteint.
         </p>
 
         <h2>Cas n 2 : la courroie de distribution</h2>
         <p>
-          Le scénario catastrophé par excellence. Sur un moteur dit a
+          Le scénario catastrophé par excellence. Sur un moteur dit à
           interférence (la majorité des moteurs modernes), une rupture de
           distribution casse les soupapes sur les pistons. Résultat :
-          réfection complete voire remplacement moteur, 3500 a 6000 euros.
-          Une distribution changée a temps (entre 100000 et 160000 km selon
+          réfection complete voire remplacement moteur, 3500 à 6000 euros.
+          Une distribution changée à temps (entre 100000 et 160000 km selon
           modèle) coûte entre 500 et 1200 euros. Le scan sonore identifie
           les signatures de desserrage ou tension anormale avant la casse.
           Voir{" "}
@@ -108,11 +108,11 @@ export function ArticleDiagnosticPreventifEconomies() {
         <p>
           Un amortisseur qui fuit cesse progressivement d&apos;amortir. Le
           pneu rebondit au lieu de suivre la route, l&apos;usure devient
-          inegale, les disques chauffent plus, le train roulant vieillit
+          inégale, les disques chauffent plus, le train roulant vieillit
           plus vite. Changer une paire d&apos;amortisseurs : 300 à 500
           euros. Ne pas les changer : une paire de pneus à 400 euros par an
           plus usure accélérée de tout le train. L&apos;analyse
-          accelerometre du Drive Test mesure le coefficient
+          accéléromètre du Drive Test mesure le coefficient
           d&apos;amortissement zeta en roulant sur un dos d&apos;ane, sans
           démontage.
         </p>
@@ -131,15 +131,15 @@ export function ArticleDiagnosticPreventifEconomies() {
 
         <h2>Le bilan annuel d&apos;un propriétaire attentif</h2>
         <p>
-          Prenons un exemple chiffre sur une voiture de 9 ans, 130000 km.
-          Sur l&apos;année, l&apos;application a détecte : une dérive
-          lambda (réparée pour 110 euros, 1000 euros économises sur le
+          Prenons un exemple chiffré sur une voiture de 9 ans, 130000 km.
+          Sur l&apos;année, l&apos;application a détecté : une dérive
+          lambda (réparée pour 110 euros, 1000 euros économisés sur le
           catalyseur), un roulement naissant (180 euros, 600 euros
-          économises sur le disque et le pneu), une amorce de fuite turbo
-          (400 euros de reprise d&apos;étanchéité, 1800 euros économises
+          économisés sur le disque et le pneu), une amorce de fuite turbo
+          (400 euros de reprise d&apos;étanchéité, 1800 euros économisés
           sur l&apos;échange complet), et une usure de plaquettes détectée
-          en avance (70 euros, 250 euros économises sur le disque raye).
-          Total dépensé : 760 euros. Total économise : 3650 euros. Marge
+          en avance (70 euros, 250 euros économisés sur le disque rayé).
+          Total dépensé : 760 euros. Total économisé : 3650 euros. Marge
           nette : environ 2890 euros sur l&apos;année.
         </p>
 
@@ -151,7 +151,7 @@ export function ArticleDiagnosticPreventifEconomies() {
           pour cette raison que beaucoup de propriétaires négligent le
           diagnostic préventif : ils n&apos;ont pas le réflexe de comparer
           le coût réel des interventions faites avec le coût qu&apos;elles
-          auraient atteint sans intervention. Le score de santé, historise
+          auraient atteint sans intervention. Le score de santé, historisé
           dans l&apos;application, rend ce comparatif visible et concret.
           Voir{" "}
           
@@ -163,7 +163,7 @@ export function ArticleDiagnosticPreventifEconomies() {
         <h2>Le vrai luxe, c&apos;est la tranquillité</h2>
         <p>
           Au-delà des chiffres, le diagnostic préventif apporte quelque
-          chose de difficile à monétiser : vous savez ou en est votre
+          chose de difficile à monétiser : vous savez où en est votre
           voiture. Plus de doute, plus d&apos;angoisse, plus de devis
           surprise. Vous partez en week-end en sachant que tout est OK.
           Vous vendez votre voiture avec un historique clair et un score

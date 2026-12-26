@@ -6,23 +6,23 @@ export function ArticleESCorrosionVisionIA() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Diferencia entre óxido de superficie y óxido estructural?",
-      a: "El óxido de superficie es oxidación marrón limitada a la capa mas externa del metal: se va cepillando y se repara con tratamiento antioxido. El óxido estructural ataca el espesor de la chapa, provoca perforaciones, fragiliza la pieza y es motivo de rechazo en ITV. La Visión IA clasifica en cuatro niveles para que sepa si tiene seis meses o ninguno.",
+      a: "El óxido de superficie es oxidación marrón limitada a la capa más externa del metal: se va cepillando y se repara con tratamiento antioxido. El óxido estructural ataca el espesor de la chapa, provoca perforaciones, fragiliza la pieza y es motivo de rechazo en ITV. La Visión IA clasifica en cuatro niveles para que sepa si tiene seis meses o ninguno.",
     },
     {
-      q: "&iquest;Que zonas fotografiar con prioridad?",
+      q: "&iquest;Qué zonas fotografiar con prioridad?",
       a: "El triángulo óxido de un coche europeo: bajos de puerta, pasos de rueda traseros, bajos del piso, travesero trasero, silentblocks de tren, y todos los puntos de fijación de la suspensión. Añada las tuberías de freno metálicas que bordean el chasis: un punto de corrosión sobre ellas implica rechazo inmediato.",
     },
     {
-      q: "&iquest;Mi coche de 15 anos va a rechazar la ITV seguro?",
-      a: "No, muchos vehículos de 15 a 20 anos pasan sin problema si la corrosión esta vigilada. El problema llega cuando se ignora. Un control Visión IA cada seis meses detecta la propagación pronto y permite tratamiento por 80 a 150&nbsp;EUR en vez de una reparación de carrocería por 600 a 1200&nbsp;EUR.",
+      q: "&iquest;Mi coche de 15 años va a rechazar la ITV seguro?",
+      a: "No, muchos vehículos de 15 a 20 años pasan sin problema si la corrosión está vigilada. El problema llega cuando se ignora. Un control Visión IA cada seis meses detecta la propagación pronto y permite tratamiento por 80 a 150&nbsp;EUR en vez de una reparación de carrocería por 600 a 1200&nbsp;EUR.",
     },
     {
       q: "&iquest;La pintura que burbujea es siempre signo de óxido activo?",
-      a: "En el 95&nbsp;% de los casos, si. Una burbuja de pintura significa que debajo un punto de óxido se hincha y levanta la capa. La Visión IA detecta esas burbujas incluso muy pequeñas, a veces invisibles a simple vista, analizando variaciones de tono y reflejo en la superficie pintada.",
+      a: "En el 95&nbsp;% de los casos, sí. Una burbuja de pintura significa que debajo un punto de óxido se hincha y levanta la capa. La Visión IA detecta esas burbujas incluso muy pequeñas, a veces invisibles a simple vista, analizando variaciones de tono y reflejo en la superficie pintada.",
     },
     {
       q: "&iquest;Puedo tratar yo mismo la corrosión detectada?",
-      a: "Para óxido nivel 1 (superficial), si: cepillado, convertidor de óxido, pintura antioxido, 40&nbsp;EUR de materiales. Para niveles 2 y superiores, o si la zona es estructural (larguero, punto de suspensión), la reparación debe hacerla un chapista competente.",
+      a: "Para óxido nivel 1 (superficial), sí: cepillado, convertidor de óxido, pintura antioxido, 40&nbsp;EUR de materiales. Para niveles 2 y superiores, o si la zona es estructural (larguero, punto de suspensión), la reparación debe hacerla un chapista competente.",
     },
   ];
 
@@ -48,7 +48,7 @@ export function ArticleESCorrosionVisionIA() {
           irreversibles.
         </p>
 
-        <h2>Por que detectar pronto lo cambia todo</h2>
+        <h2>Por qué detectar pronto lo cambia todo</h2>
         <p>
           El mecanismo del óxido es exponencial. Un primer punto de
           oxidación crea microporosidad que retiene humedad, que
@@ -57,7 +57,7 @@ export function ArticleESCorrosionVisionIA() {
           óxido superficial (tratable con 80&nbsp;EUR de productos) a
           óxido estructural (soldadura y corte, 400 a 1500&nbsp;EUR).
           Cuando lo ve a simple vista al cerrar el maletero, ya es
-          tarde. La Visión IA ve los primeros puntos cuando aun miden
+          tarde. La Visión IA ve los primeros puntos cuando aún miden
           milímetros.
         </p>
 
@@ -86,7 +86,7 @@ export function ArticleESCorrosionVisionIA() {
           Nivel 3, perforación inminente: chapa adelgazada, la pieza
           pierde rigidez, intervención en 3 meses obligatoria, 400 a
           800&nbsp;EUR. Nivel 4, perforación o estructural: la ITV
-          rechazara, intervención inmediata, 600 a 1500&nbsp;EUR
+          rechazará, intervención inmediata, 600 a 1500&nbsp;EUR
           según zona. En cada nivel, una recomendación clara, sin
           zona gris.
         </p>
@@ -97,7 +97,7 @@ export function ArticleESCorrosionVisionIA() {
           muy cuidadoso que lo lava cada mes. Al fotografiar bajo el
           tren trasero para un checkup de rutina, la Visión IA detecta
           un nivel 2 en un punto de fijación de la barra Panhard. El
-          ojo no veia nada, solo una mancha marrón entre el negro
+          ojo no veía nada, solo una mancha marrón entre el negro
           sucio. El chapista confirma, trata la zona por 180&nbsp;EUR.
           Seis meses después, misma zona, misma foto: nivel 1,
           estabilizado. Coste evitado: unos 700&nbsp;EUR de
@@ -111,7 +111,7 @@ export function ArticleESCorrosionVisionIA() {
           sistema compara el historial y le alerta cuando una zona
           progresa un nivel. Esa progresión es mucho más informativa
           que un estado instantáneo: una corrosión nivel 1 estable
-          desde hace tres anos no es urgente. Una corrosión nivel 1
+          desde hace tres años no es urgente. Una corrosión nivel 1
           que ha pasado a nivel 2 en seis meses es una alerta. El
           tiempo es un dato de entrada.
         </p>
@@ -138,7 +138,7 @@ export function ArticleESCorrosionVisionIA() {
           derecho, izquierdo, paso de rueda trasero derecho, izquierdo,
           bajo tren delantero, bajo tren trasero, y dos fotos a las
           tuberías de freno visibles. La app le guía, reconoce los
-          ángulos y le senala si la foto no es suficientemente nítida.
+          ángulos y le señala si la foto no es suficientemente nítida.
           Diez minutos, dos veces al año. Combinado con el{" "}
           <Link href="/es/blog/checkup-visual-ia-5-puntos-vehiculo-sano">
             checkup visual en cinco puntos

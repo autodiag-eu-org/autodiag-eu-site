@@ -34,14 +34,14 @@ export function ArticleDETUVVorbereitung() {
       <p>
         Die Kosten liegen je nach Prüfstelle und Fahrzeugtyp zwischen{" "}
         <strong>80 und 150&nbsp;EUR</strong> für einen PKW. Wer den Termin
-        überzieht, riskiert ein Bussgeld von 15&ndash;60&nbsp;EUR &mdash;
+        überzieht, riskiert ein Bußgeld von 15&ndash;60&nbsp;EUR &mdash;
         und ab zwei Monaten Überschreitung wird eine erweiterte HU
         (Ergänzungsuntersuchung) fällig, die nochmal 20&nbsp;% Aufschlag
         kostet. Punkte in Flensburg gibt es bei mehr als acht Monaten
         Verspätung.
       </p>
       <p>
-        Zum Vergleich: In der Schweiz heisst die Prüfung MFK
+        Zum Vergleich: In der Schweiz heißt die Prüfung MFK
         (Motorfahrzeugkontrolle), in Frankreich Controle Technique (CT). Die
         Anforderungen sind ähnlich, aber die Prüfintervalle und Kosten
         variieren leicht.
@@ -66,7 +66,7 @@ export function ArticleDETUVVorbereitung() {
         Der Prüfer misst die Bremsleistung auf einem Rollenprüfstand. Die
         Betriebsbremse muss mindestens <strong>58&nbsp;% Bremswirkung</strong>
         {" "}erreichen, die Feststellbremse mindestens{" "}
-        <strong>16&nbsp;%</strong>. Prüfen Sie: Bremsbel&auml;ge (Verschleiss-
+        <strong>16&nbsp;%</strong>. Prüfen Sie: Bremsbel&auml;ge (Verschleiß-
         anzeiger beachten), Bremsscheiben auf Rillen oder Riefen,
         Bremsflüssigkeitsstand, Handbremse (muss das Fahrzeug auf einer
         Steigung halten). Kosten: Bremsbeläge 80&ndash;150&nbsp;EUR pro
@@ -76,7 +76,7 @@ export function ArticleDETUVVorbereitung() {
       <h3>Abgase (AU)</h3>
       <p>
         Bei Benzinern werden CO- und HC-Werte gemessen, bei Dieseln der
-        Truebungswert (Opazität). Ein leuchtender Motorkontrollleuchte ist
+        Trübungswert (Opazität). Eine leuchtende Motorkontrollleuchte ist
         seit 2010 ein <strong>erheblicher Mangel</strong> und führt direkt
         zum Durchfallen. Deshalb: Fehlerspeicher vorher mit AutoDiag EU
         auslesen. Wenn Codes vorhanden sind, die Ursache beheben &mdash;
@@ -90,20 +90,20 @@ export function ArticleDETUVVorbereitung() {
       <p>
         Gesetzliche Mindestprofiltiefe in Deutschland:{" "}
         <strong>1,6&nbsp;mm</strong>. Empfohlen werden aber mindestens
-        3&nbsp;mm (Sommer) bzw. 4&nbsp;mm (Winter). Prüfen Sie ausserdem:
-        gleichmässige Abnutzung (ungleichmässig = Fahrwerks- oder
+        3&nbsp;mm (Sommer) bzw. 4&nbsp;mm (Winter). Prüfen Sie außerdem:
+        gleichmäßige Abnutzung (ungleichmäßig = Fahrwerks- oder
         Spurproblem), Seitenwandbeschädigungen, Beulen, Risse und korrekte
-        Reifengrösse laut Fahrzeugschein. Kosten: Reifen je nach Klasse
+        Reifengröße laut Fahrzeugschein. Kosten: Reifen je nach Klasse
         60&ndash;200&nbsp;EUR pro Stück.
       </p>
 
       <h3>Lenkung und Fahrwerk</h3>
       <p>
         Spurstangenköpfe, Traggelenke, Stabilisatorkoppelstangen,
-        Stossdämpfer und Federn werden geprüft. Achten Sie auf: Klapper-
+        Stoßdämpfer und Federn werden geprüft. Achten Sie auf: Klapper-
         oder Poltergeräuschen beim Überfahren von Bodenwellen, ungleich-
-        mässigen Reifenverschleiss, ölfeuchte Stossdämpfer. Kosten:
-        Stossdämpfer 150&ndash;350&nbsp;EUR pro Paar, Koppelstangen
+        mäßigen Reifenverschleiß, ölfeuchte Stoßdämpfer. Kosten:
+        Stoßdämpfer 150&ndash;350&nbsp;EUR pro Paar, Koppelstangen
         40&ndash;100&nbsp;EUR pro Seite, Federn 80&ndash;200&nbsp;EUR pro
         Ecke.
       </p>
@@ -111,7 +111,7 @@ export function ArticleDETUVVorbereitung() {
       <h3>Sicht</h3>
       <p>
         Windschutzscheibe auf Risse und Steinschläge prüfen &mdash;
-        Schäden grösser als 10&nbsp;mm im Sichtfeld des Fahrers führen
+        Schäden größer als 10&nbsp;mm im Sichtfeld des Fahrers führen
         zum Durchfallen. Scheibenwischer müssen die Scheibe sauber wischen,
         die Scheibenwaschanlage muss funktionieren, und alle Spiegel müssen
         unbeschädigt und fest montiert sein. Wischerblatt-Wechsel:
@@ -123,8 +123,8 @@ export function ArticleDETUVVorbereitung() {
         Rost an tragenden Teilen (Schweller, Längsbräger, Radaufnahmen)
         ist ein häufiger Durchfallgrund, besonders bei älteren Fahrzeugen
         und Autos aus Küstenregionen oder mit viel Salzbelastung. Scharfe
-        Kanten an der Karosserie, die Fussgänger verletzen könnten, werden
-        ebenfalls beanstandet. Schweissarbeiten: 80&ndash;250&nbsp;EUR für
+        Kanten an der Karosserie, die Fußgänger verletzen könnten, werden
+        ebenfalls beanstandet. Schweißarbeiten: 80&ndash;250&nbsp;EUR für
         kleinere Reparaturen, 200&ndash;600&nbsp;EUR pro Schweller.
       </p>
 
@@ -191,7 +191,7 @@ export function ArticleDETUVVorbereitung() {
         </li>
         <li>
           <strong>Am Tag selbst:</strong> 20 Minuten Autobahn fahren
-          (Katalysator warmlaufen, Monitore abschliessen). Sauber zum
+          (Katalysator warmlaufen, Monitore abschließen). Sauber zum
           Termin erscheinen &mdash; Prüfer schätzen ein gepflegtes
           Fahrzeug.
         </li>

@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTComoFuncionaSVM() {
   const faq: FaqItem[] = [
     {
-      q: "O que e um SVM em termos simples?",
-      a: "Um SVM (Support Vector Machine, máquina de vetores suporte) e um algoritmo de classificação que procura traçar fronteiras ótimas entre varias categorias num espaço de grande dimensão. Imagine 3963 pontos dispersos num espaço de 56 dimensões: o SVM encontra as superfícies que melhor separam os 11 grupos de avarias. Um som novo e classificado olhando para que lado das superfícies cai.",
+      q: "O que é um SVM em termos simples?",
+      a: "Um SVM (Support Vector Machine, máquina de vetores suporte) e um algoritmo de classificação que procura traçar fronteiras ótimas entre várias categorias num espaço de grande dimensão. Imagine 3963 pontos dispersos num espaço de 56 dimensões: o SVM encontra as superfícies que melhor separam os 11 grupos de avarias. Um som novo é classificado olhando para que lado das superfícies cai.",
     },
     {
       q: "Porque 56 características exatamente?",
-      a: "Porque e o numero que da o melhor compromisso precisão/velocidade para a nossa pipeline. 40 coeficientes MFCC cobrem o timbre percetual, 5 características espectrais adicionam info geral (centroide, largura de banda, rolloff, fluxo, contraste) e algumas métricas temporais completam o conjunto. Para lá disso, a precisão estagna mas o tempo de calculo aumenta.",
+      a: "Porque é o número que dá o melhor compromisso precisão/velocidade para a nossa pipeline. 40 coeficientes MFCC cobrem o timbre percetual, 5 características espectrais adicionam info geral (centroide, largura de banda, rolloff, fluxo, contraste) e algumas métricas temporais completam o conjunto. Para lá disso, a precisão estagna mas o tempo de cálculo aumenta.",
     },
     {
       q: "Porque kernel RBF e não linear?",
@@ -18,11 +18,11 @@ export function ArticlePTComoFuncionaSVM() {
     },
     {
       q: "Qual o tamanho do modelo final?",
-      a: "Cerca de 12&nbsp;MB para o ficheiro .pkl serializado. E pequeno comparado com uma rede neuronal profunda (frequentemente varias centenas de MB). Essa leveza e uma vantagem concreta: o modelo carrega-se em memória em menos de um segundo e uma predição demora cerca de 30&nbsp;ms num servidor padrão.",
+      a: "Cerca de 12&nbsp;MB para o ficheiro .pkl serializado. E pequeno comparado com uma rede neuronal profunda (frequentemente várias centenas de MB). Essa leveza é uma vantagem concreta: o modelo carrega-se em memória em menos de um segundo e uma predição demora cerca de 30&nbsp;ms num servidor padrão.",
     },
     {
       q: "Como se gere o equilíbrio entre as 11 classes?",
-      a: "O dataset não esta perfeitamente equilibrado: certas classes tem mais exemplos que outras (air leak com 1005, normal engine com 269). Usamos uma ponderação por classe durante o treino para compensar esse desequilíbrio, o que evita que o modelo favoreça as classes maioritárias em detrimento das minoritárias.",
+      a: "O dataset não esta perfeitamente equilibrado: certas classes têm mais exemplos que outras (air leak com 1005, normal engine com 269). Usamos uma ponderação por classe durante o treino para compensar esse desequilíbrio, o que evita que o modelo favoreça as classes maioritárias em detrimento das minoritárias.",
     },
   ];
 
@@ -51,13 +51,13 @@ export function ArticlePTComoFuncionaSVM() {
 
         <h2>Camada 1: verificação de qualidade</h2>
         <p>
-          Antes de qualquer analise, verifica-se se a gravação e
+          Antes de qualquer análise, verifica-se se a gravação e
           explorvel. Volume muito baixo? Recusa-se. Saturação
           detetada? Recusa-se. Duração insuficiente (menos de 3
           segundos)? Recusa-se. Ruído de fundo a esmagar o sinal
           motor? Avisa-se o utilizador. Esta porta de qualidade,
           implementada com librosa, evita dar resultados fantasiosos
-          a partir de gravações ruins. E um investimento que
+          a partir de gravações ruins. É um investimento que
           aumenta a fiabilidade efetiva do sistema em condições
           reais.
         </p>
@@ -68,16 +68,16 @@ export function ArticlePTComoFuncionaSVM() {
           vento, tráfego, aquecimento do habitáculo, vozes
           envolventes. A camada 2 aplica um filtro de Wiener via a
           biblioteca noisereduce para estimar o ruído de fundo e
-          retira-lo sem danificar o sinal útil. O filtro funciona
+          retirá-lo sem danificar o sinal útil. O filtro funciona
           sobre uma estimação espectral: identifica as bandas de
-          frequência dominadas pelo ruído estacionário e reduz ai
+          frequência dominadas pelo ruído estacionário e reduz aí
           a amplitude, preservando os transitórios que são a
           informação interessante.
         </p>
 
         <h2>Camada 3: extração das 56 características</h2>
         <p>
-          E aqui que o áudio se torna matemática. O sinal e
+          É aqui que o áudio se torna matemática. O sinal é
           dividido em janelas de 25&nbsp;ms que se sobrepõem, cada
           janela passa por uma transformada de Fourier, depois por
           uma projeção sobre a escala Mel que corresponde a
@@ -133,12 +133,12 @@ export function ArticlePTComoFuncionaSVM() {
           a fazer. Importante: a Claude nunca recebe o áudio
           bruto. Recebe apenas a classe predita, a confiança e o
           contexto OBD2. A percentagem de confiança vem sempre do
-          SVM, nunca da Claude. E uma regra absoluta da pipeline.
+          SVM, nunca da Claude. É uma regra absoluta dá pipeline.
         </p>
 
         <h2>Camada 7: visualização e limiares</h2>
         <p>
-          A ultima camada, no frontend, aplica os limiares de
+          A última camada, no frontend, aplica os limiares de
           confiança para determinar a cor e o tom da mensagem.
           Pelo menos 80&nbsp;% de confiança: verde, diagnóstico
           fiável, ação recomendada. Entre 60 e 79&nbsp;%: laranja,
@@ -155,11 +155,11 @@ export function ArticlePTComoFuncionaSVM() {
           Podíamos ter ido por um CNN deep learning, na moda há
           dez anos. Não o fizemos por três razões: o tamanho do
           dataset (3963 e confortável para SVM, justo para CNN),
-          a restrição de latência (30&nbsp;ms para SVM, varias
+          a restrição de latência (30&nbsp;ms para SVM, várias
           centenas de ms para um CNN clássico) e a
           interpretabilidade (com SVM pode-se remontar as
           frequências influentes, com rede profunda e mais
-          difícil). O SVM e uma escolha pragmática, não uma
+          difícil). O SVM é uma escolha pragmática, não uma
           limitação. Quando o nosso dataset atingir 15&nbsp;000
           amostras, provavelmente passaremos a um modelo híbrido
           CNN + SVM, mas a arquitetura em 7 camadas manter-se-a.

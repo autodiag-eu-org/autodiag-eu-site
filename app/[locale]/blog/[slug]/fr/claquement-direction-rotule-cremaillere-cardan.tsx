@@ -10,7 +10,7 @@ export function ArticleClaquementDirection() {
     },
     {
       q: "Comment distinguer cardan, rotule et crémaillère à l&apos;oreille ?",
-      a: "Cardan : clic-clic-clic rapide en virage serre à basse vitesse (parking). Rotule : &quot;toc&quot; sec au passage d&apos;une bosse ou au freinage. Crémaillère : claquement mat dans le volant en ligne droite sur une route cahoteuse. Les trois ont des signatures spectrales bien différenciées que l&apos;IA isole avec 138 caractéristiques.",
+      a: "Cardan : clic-clic-clic rapide en virage serré à basse vitesse (parking). Rotule : &quot;toc&quot; sec au passage d&apos;une bosse ou au freinage. Crémaillère : claquement mat dans le volant en ligne droite sur une route cahoteuse. Les trois ont des signatures spectrales bien différenciées que l&apos;IA isole avec 138 caractéristiques.",
     },
     {
       q: "Puis-je rouler quelques jours avec une rotule qui claque ?",
@@ -18,11 +18,11 @@ export function ArticleClaquementDirection() {
     },
     {
       q: "Une crémaillère peut-elle être réparée ou doit-elle être remplacée ?",
-      a: "Sur la plupart des modèles européens modernes, c&apos;est un échange standard. Seuls certains vehicules de collection ou utilitaires gardent une crémaillère démontable. Budget typique : 600 à 1200 euros posée.",
+      a: "Sur la plupart des modèles européens modernes, c&apos;est un échange standard. Seuls certains véhicules de collection ou utilitaires gardent une crémaillère démontable. Budget typique : 600 à 1200 euros posée.",
     },
     {
       q: "Le Scan Sonore fonctionne-t-il en tournant le volant à l&apos;arrêt ?",
-      a: "Oui pour détecter les cardans uses, moins bien pour les rotules qui nécessitent une charge dynamique. Le meilleur protocole est un scan mixte : dix secondes à l&apos;arrêt en tournant le volant a fond, puis trente secondes en roulant sur une route variée.",
+      a: "Oui pour détecter les cardans usés, moins bien pour les rotules qui nécessitent une charge dynamique. Le meilleur protocole est un scan mixte : dix secondes à l&apos;arrêt en tournant le volant à fond, puis trente secondes en roulant sur une route variée.",
     },
   ];
 
@@ -50,15 +50,15 @@ export function ArticleClaquementDirection() {
         <h2>Le cardan de transmission</h2>
         <p>
           Si vous entendez un &quot;clic-clic-clic&quot; rapide quand vous
-          braquez a fond en manoeuvrant dans un parking, c&apos;est un
+          braquez à fond en manœuvrant dans un parking, c&apos;est un
           soufflet de cardan déchiré. La graisse s&apos;est échappée,
           l&apos;eau et la poussière sont entrées, les billes du tripode
           s&apos;usent et créent ce bruit de crécelle. Au début, ça ne
           gêne pas : la transmission tient plusieurs milliers de
           kilomètres. Au bout d&apos;un certain temps, les billes se
           désintègrent et la transmission casse net. Coût d&apos;un
-          soufflet seul : 80 euros pose. Coût d&apos;une transmission
-          complete : 450 à 900 euros selon le véhicule.
+          soufflet seul : 80 euros posé. Coût d&apos;une transmission
+          complète : 450 à 900 euros selon le véhicule.
         </p>
 
         <h2>La rotule de direction</h2>
@@ -84,12 +84,12 @@ export function ArticleClaquementDirection() {
           progressivement sur des dizaines de milliers de kilomètres, et
           c&apos;est exactement la situation ou l&apos;adaptation
           auditive du conducteur fait le plus de mal : vous ne vous en
-          apercevez qu&apos;au moment ou le jeu devient énorme.
+          apercevez qu&apos;au moment où le jeu devient énorme.
         </p>
 
         <h2>L&apos;effet cascade du système de direction</h2>
         <p>
-          Voici ce qui arrive quand on néglige ces bruits. Un cardan use
+          Voici ce qui arrive quand on néglige ces bruits. Un cardan usé
           finit par casser : la voiture ne roule plus, remorquage 150
           euros, transmission 700 euros, plus éventuellement un silentbloc
           de boîte déformé par le choc de la casse, ajoutez 200 euros.
@@ -104,11 +104,11 @@ export function ArticleClaquementDirection() {
         <h2>Le protocole de scan direction</h2>
         <p>
           Pour un scan efficace, je recommande une séquence en trois
-          temps. D&apos;abord trois rotations de volant a fond à
+          temps. D&apos;abord trois rotations de volant à fond à
           l&apos;arrêt, moteur tournant : détecte cardans et coupelles
           d&apos;amortisseur. Ensuite trente secondes en roulant à basse
           vitesse sur une route légèrement cahoteuse avec deux ou trois
-          manoeuvres de créneau : détecte les rotules. Enfin trente
+          manœuvres de créneau : détecte les rotules. Enfin trente
           secondes en ligne droite à 90 km/h sur route variée : détecte
           la crémaillère et les roulements de colonne. Un seul
           enregistrement continu suffit.
@@ -116,7 +116,7 @@ export function ArticleClaquementDirection() {
 
         <h2>SVM et écoute objective</h2>
         <p>
-          Le modèle SVM 7 classes, échantillonne à 16 kHz, est capable de
+          Le modèle SVM 7 classes, échantillonné à 16 kHz, est capable de
           séparer les trois sources dans 75% des cas. Quand la confiance
           &quot;direction&quot; sort à 70% et plus, il faut agir. Quand
           elle est à 30-50%, surveiller au scan suivant. Le plus utile
@@ -139,7 +139,7 @@ export function ArticleClaquementDirection() {
           (qui peut imiter une rotule). Pour un problème électrique de
           direction assistée, un code{" "}
           <Link href="/codes/p0171">P0171</Link>{" "}
-          couple a une pompe hydraulique bruyante peut orienter vers une
+          couplé à une pompe hydraulique bruyante peut orienter vers une
           fuite d&apos;air moteur qui fausse le ralenti.
         </p>
       </ArticleLayoutV2>

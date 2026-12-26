@@ -6,7 +6,7 @@ export function ArticlePTCorrosaoVisaoIA() {
   const faq: FaqItem[] = [
     {
       q: "Diferença entre ferrugem de superfície e ferrugem estrutural?",
-      a: "A ferrugem de superfície e uma oxidação castanha limitada a camada mais externa do metal: sai a escova e repara-se com tratamento anti-ferrugem. A ferrugem estrutural ataca a espessura da chapa, provoca perfurações, fragiliza a peça e torna-se motivo de reprovação na IPO. A Visão IA classifica em quatro níveis para saber se tem seis meses ou nenhum.",
+      a: "A ferrugem de superfície é uma oxidação castanha limitada a camada mais externa do metal: sai a escova e repara-se com tratamento anti-ferrugem. A ferrugem estrutural ataca a espessura da chapa, provoca perfurações, fragiliza a peça e torna-se motivo de reprovação na IPO. A Visão IA classifica em quatro níveis para saber se tem seis meses ou nenhum.",
     },
     {
       q: "Que zonas fotografar com prioridade?",
@@ -17,7 +17,7 @@ export function ArticlePTCorrosaoVisaoIA() {
       a: "Não, muitos veículos de 15 a 20 anos passam sem problema se a corrosão for vigiada. O problema chega quando foi ignorada. Um controlo Visão IA de seis em seis meses deteta a propagação cedo e permite tratamento por 80 a 150&nbsp;EUR em vez de reparação de chaparia por 600 a 1200&nbsp;EUR.",
     },
     {
-      q: "A tinta a bolhar e sempre sinal de ferrugem ativa?",
+      q: "A tinta a bolhar é sempre sinal de ferrugem ativa?",
       a: "Em 95&nbsp;% dos casos, sim. Uma bolha de tinta significa que por baixo um ponto de ferrugem incha e levanta a camada. A Visão IA deteta essas bolhas mesmo muito pequenas, por vezes invisíveis a olho nu, analisando variações de tom e reflexo na superfície pintada.",
     },
     {
@@ -39,7 +39,7 @@ export function ArticlePTCorrosaoVisaoIA() {
       >
         <p>
           A ferrugem e o assassino silencioso dos veículos europeus.
-          Em Franca, Alemanha, Bélgica ou Suíça, o inverno e o sal de
+          Em França, Alemanha, Bélgica ou Suíça, o inverno e o sal de
           estrada trabalham os seus fundos enquanto anda. Um ponto de
           ferrugem do tamanho de uma moeda de dois euros pode tornar-se,
           em dezoito meses sem ação, uma perfuração que reprova o seu
@@ -55,7 +55,7 @@ export function ArticlePTCorrosaoVisaoIA() {
           dobra a superfície afetada. Em dezoito meses passa de
           ferrugem superficial (tratável com 80&nbsp;EUR de produtos) a
           ferrugem estrutural (soldadura e corte, 400 a
-          1500&nbsp;EUR). Quando a vê a olho nu ao fechar a mala, já e
+          1500&nbsp;EUR). Quando a vê a olho nu ao fechar a mala, já é
           tarde. A Visão IA vê os primeiros pontos quando ainda medem
           milímetros.
         </p>
@@ -79,7 +79,7 @@ export function ArticlePTCorrosaoVisaoIA() {
           O modelo Visão IA classifica cada foto em quatro níveis.
           Nível 1, ferrugem superficial: mancha castanha, sem inchaço,
           tratamento em casa por 40 a 80&nbsp;EUR. Nível 2, ferrugem
-          ativa com inchaço: tinta a bolhar, inicio de descolamento,
+          ativa com inchaço: tinta a bolhar, início de descolamento,
           tratamento em chapeiro em 6 meses por 150 a 300&nbsp;EUR.
           Nível 3, perfuração iminente: chapa fina, a peça perde
           rigidez, intervenção em 3 meses obrigatória, 400 a
@@ -104,13 +104,13 @@ export function ArticlePTCorrosaoVisaoIA() {
 
         <h2>A comparação antes-depois</h2>
         <p>
-          A verdadeira força da Visão IA não e uma foto isolada, e a
+          A verdadeira força da Visão IA não é uma foto isolada, e a
           série. Fotografa as mesmas zonas a cada seis meses, o
           sistema compara o histórico e alerta quando uma zona
-          progride um nível. Essa progressão e muito mais informativa
+          progride um nível. Essa progressão é muito mais informativa
           do que um estado instantâneo: uma corrosão nível 1 estável
-          há três anos não e urgente. Uma corrosão nível 1 que passou
-          a nível 2 em seis meses e um alerta. O tempo e um dado de
+          há três anos não é urgente. Uma corrosão nível 1 que passou
+          a nível 2 em seis meses e um alerta. O tempo é um dado de
           entrada.
         </p>
 

@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESLeerCodigosOBD2Movil() {
   const faq: FaqItem[] = [
     {
-      q: "Que adaptador ELM327 es recomendable en España?",
+      q: "Qué adaptador ELM327 es recomendable en España?",
       a: "Un adaptador Bluetooth Vgate (iCar 2 o iCar Pro) cuesta de 20 a 40 EUR y funciona bien con Android. Los adaptadores chinos de 10 EUR suelen ser clones imprecisos. Para iPhone necesitas un adaptador BLE (Bluetooth Low Energy), no Bluetooth clásico.",
     },
     {
       q: "Es legal leer los códigos OBD2 uno mismo?",
-      a: "Si, totalmente. El puerto OBD2 es un estandar legal obligatorio para diagnóstico. Puedes leer todas las veces que quieras. Al borrar códigos antes de la ITV hay que tener cuidado: los monitores de preparación se reinician y el inspector puede detectarlo.",
+      a: "Sí, totalmente. El puerto OBD2 es un estándar legal obligatorio para diagnóstico. Puedes leer todas las veces que quieras. Al borrar códigos antes de la ITV hay que tener cuidado: los monitores de preparación se reinician y el inspector puede detectarlo.",
     },
     {
       q: "Desde que año tiene mi coche puerto OBD2?",
-      a: "En Europa, los coches de gasolina desde 2001 y los diesel desde 2004 llevan OBD2 obligatorio. Los anteriores solo tienen conectores propios de marca que no funcionan con ELM327.",
+      a: "En Europa, los coches de gasolina desde 2001 y los diésel desde 2004 llevan OBD2 obligatorio. Los anteriores solo tienen conectores propios de marca que no funcionan con ELM327.",
     },
     {
-      q: "Donde esta el puerto OBD2?",
-      a: "En el 90 por ciento de los casos, debajo del volante a la izquierda de la columna de dirección. En algunos modelos tras una tapa, en la consola central o en la guantera. El manual del coche índica la ubicación exacta.",
+      q: "Donde está el puerto OBD2?",
+      a: "En el 90 por ciento de los casos, debajo del volante a la izquierda de la columna de dirección. En algunos modelos tras una tapa, en la consola central o en la guantera. El manual del coche indica la ubicación exacta.",
     },
     {
       q: "Puedo ver datos en tiempo real también?",
-      a: "Si. AutoDiag EU muestra datos en vivo: rpm, temperatura del refrigerante, sonda lambda, caudalimetro y trim de combustible. Así puedes detectar problemas antes de que se guarde un código de avería.",
+      a: "Sí. AutoDiag EU muestra datos en vivo: rpm, temperatura del refrigerante, sonda lambda, caudalímetro y trim de combustible. Así puedes detectar problemas antes de que se guarde un código de avería.",
     },
   ];
 
@@ -42,23 +42,23 @@ export function ArticleESLeerCodigosOBD2Movil() {
           60 EUR, y hasta 90 EUR en concesionarios. Lo absurdo: el mecánico
           conecta un adaptador, lee el código y te pasa la factura. Con 20
           EUR para un adaptador ELM327 y una app gratuita como AutoDiag EU,
-          haces exactamente lo mismo tu mismo en menos de 60 segundos. Aquí
-          esta la guía paso a paso.
+          haces exactamente lo mismo tú mismo en menos de 60 segundos. Aquí
+          está la guía paso a paso.
         </p>
 
         <h2>Que es el OBD2?</h2>
         <p>
           OBD2 significa &laquo;On-Board Diagnostics 2&raquo;. Desde 2001
-          (gasolina) y 2004 (diesel), todos los coches nuevos matriculados
-          en la UE llevan un puerto estandar de 16 pines. A través de el,
-          talleres (y tu!) pueden leer códigos de avería, datos en tiempo
+          (gasolina) y 2004 (diésel), todos los coches nuevos matriculados
+          en la UE llevan un puerto estándar de 16 pines. A través de él,
+          talleres (y tú!) pueden leer códigos de avería, datos en tiempo
           real y valores de emisiones. Los códigos son internacionales: un
           P0420 en un SEAT significa lo mismo que en un Ford o un Renault.
         </p>
 
         <h2>Paso 1: Elige el adaptador correcto</h2>
         <p>
-          El famoso <strong>chip ELM327</strong> es el estandar de facto.
+          El famoso <strong>chip ELM327</strong> es el estándar de facto.
           Lo encuentras en cientos de adaptadores desde 10 EUR. Nuestras
           recomendaciones para España:
         </p>
@@ -91,7 +91,7 @@ export function ArticleESLeerCodigosOBD2Movil() {
 
         <h2>Paso 3: Conecta el adaptador</h2>
         <p>
-          Busca el puerto OBD2. En el 90 por ciento de casos esta debajo
+          Busca el puerto OBD2. En el 90 por ciento de casos está debajo
           del volante a la izquierda de la columna de dirección. En
           algunos modelos oculto tras una tapa (BMW, Audi). Gira la llave
           a posición II (contacto, sin arrancar) o enciende el motor. El
@@ -103,13 +103,13 @@ export function ArticleESLeerCodigosOBD2Movil() {
           Ve a los ajustes de Bluetooth del móvil y busca &laquo;OBDII&raquo;
           o &laquo;Vgate&raquo;. El código suele ser{" "}
           <strong>1234</strong> o <strong>0000</strong>. Una vez
-          emparejado, se conectara automáticamente. Abre AutoDiag EU y la
-          app detectara el adaptador y establecera la conexión OBD2.
+          emparejado, se conectará automáticamente. Abre AutoDiag EU y la
+          app detectará el adaptador y establecerá la conexión OBD2.
         </p>
 
         <h2>Paso 5: Lee los códigos de avería</h2>
         <p>
-          Pulsa &laquo;Leer códigos&raquo;. En cinco segundos veras todos
+          Pulsa &laquo;Leer códigos&raquo;. En cinco segundos verás todos
           los códigos activos y almacenados. Cada código se explica en
           español con causas típicas y rango de precios. Ejemplos:{" "}
           <Link href="/es/codes/p0420">P0420</Link>,{" "}
@@ -122,7 +122,7 @@ export function ArticleESLeerCodigosOBD2Movil() {
         <h2>Paso 6: Datos en tiempo real y escaneo audio</h2>
         <p>
           Más allá de los códigos, AutoDiag EU ofrece datos en vivo: rpm,
-          refrigerante, sonda lambda, caudalimetro y muchos mas. El
+          refrigerante, sonda lambda, caudalímetro y muchos más. El
           escaneo audio es útil: acerca el móvil al motor y la IA analiza
           el sonido para detectar problemas típicos como rodamientos,
           picado o correas.
@@ -131,7 +131,7 @@ export function ArticleESLeerCodigosOBD2Movil() {
         <h2>Paso 7: Borrar códigos &mdash; con cuidado</h2>
         <p>
           Borrar es posible pero recuerda: la causa no desaparece. El
-          código volvera en 50 a 200 km. Sobre todo NO borres justo antes
+          código volverá en 50 a 200 km. Sobre todo NO borres justo antes
           de la ITV! Los monitores se reinician y el inspector lo detecta
           al instante. Primero arregla la causa, luego borra, luego conduce
           200 km.
@@ -141,13 +141,13 @@ export function ArticleESLeerCodigosOBD2Movil() {
         <p>
           Un conductor medio en España enciende el testigo del motor 2 o 3
           veces al año. A 40 EUR por diagnóstico, son 80 a 120 EUR al año.
-          El adaptador de 25 EUR se amortiza a la primera. En 5 anos: más
+          El adaptador de 25 EUR se amortiza a la primera. En 5 años: más
           de 400 EUR de ahorro &mdash; sin tocar una sola pieza.
         </p>
 
-        <h2>Conclusion</h2>
+        <h2>Conclusión</h2>
         <p>
-          Un adaptador de 25 EUR mas una app gratuita sustituye cualquier
+          Un adaptador de 25 EUR más una app gratuita sustituye cualquier
           visita al taller para el simple diagnóstico. AutoDiag EU lo hace
           todo en español y explica cada código en lenguaje comprensible.
           Mantienes el control de tu coche &mdash; y de tu cartera.

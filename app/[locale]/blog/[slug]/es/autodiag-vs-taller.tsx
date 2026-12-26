@@ -13,25 +13,25 @@ export function ArticleESAutodiagVsTaller() {
       <p>
         Ir al taller cada vez que se enciende un testigo o suena un ruido
         raro puede ser muy caro. Y lo peor no es el precio de la reparación
-        en si &mdash; es el coste del diagnóstico. En España, una simple
+        en sí &mdash; es el coste del diagnóstico. En España, una simple
         lectura de códigos de avería cuesta entre 20 y 50&nbsp;&euro; en un
         taller independiente, y un diagnóstico completo puede llegar a
         50&ndash;100&nbsp;&euro; en un concesionario. Multiplica eso por
         varias visitas al año y la factura se dispara.
       </p>
       <p>
-        &iquest;Y si pudieras hacer ese diagnóstico tu mismo, desde casa, con
+        &iquest;Y si pudieras hacer ese diagnóstico tú mismo, desde casa, con
         tu móvil? Eso es exactamente lo que ofrece AutoDiag EU. Vamos a hacer
         cuentas.
       </p>
 
       <h2>El coste del diagnóstico en Europa</h2>
       <p>
-        Los precios varian según el país y el tipo de taller:
+        Los precios varían según el país y el tipo de taller:
       </p>
       <ul>
         <li>
-          <strong>Espana</strong> &mdash; Lectura de códigos:
+          <strong>España</strong> &mdash; Lectura de códigos:
           20&ndash;50&nbsp;&euro;. Diagnóstico completo:
           50&ndash;100&nbsp;&euro;. Borrado de códigos:
           10&ndash;30&nbsp;&euro;.
@@ -64,7 +64,7 @@ export function ArticleESAutodiagVsTaller() {
         María conduce un SEAT Ibiza 1.0 TSI de 2019. Se enciende el testigo
         del motor y va al taller. El mecánico le cobra 35&nbsp;&euro; por la
         lectura de códigos y le dice que tiene un P0171 (mezcla pobre). Le
-        propone un diagnóstico mas profundo por 70&nbsp;&euro; adicionales.
+        propone un diagnóstico más profundo por 70&nbsp;&euro; adicionales.
         Total: 105&nbsp;&euro; solo por el diagnóstico, sin reparar nada.
       </p>
       <p>
@@ -96,20 +96,20 @@ export function ArticleESAutodiagVsTaller() {
         Ana tiene un Volkswagen Golf VII 2.0 TDI de 2015. Le toca la ITV y
         quiere ir segura. En el taller le hacen un pre-ITV por
         60&nbsp;&euro;. Le dicen que tiene un código de avería de emisiones
-        pendiente y que las pastillas de freno estan justas.
+        pendiente y que las pastillas de freno están justas.
       </p>
       <p>
-        <strong>Con AutoDiag EU:</strong> Ana hace el pre-ITV con la app.
+        <strong>Con AutoDiag EU:</strong> Ana hace él pre-ITV con la app.
         Lee todos los códigos, verifica los monitores de preparación y revisa
         los datos en tiempo real. Ve que tiene un P0401 (flujo de EGR
-        insuficiente) y que los monitores del catalizador no estan listos.
+        insuficiente) y que los monitores del catalizador no están listos.
         Hace un viaje de 30 minutos por autopista, los monitores se completan
         y el código no vuelve a aparecer (era intermitente). Las pastillas las
         revisa visualmente. Pasa la ITV a la primera. Ahorro:
         60&nbsp;&euro;.
       </p>
 
-      <h2>Calculo anual: España</h2>
+      <h2>Cálculo anual: España</h2>
       <p>
         Un conductor español medio lleva su coche al taller para diagnóstico
         entre 2 y 4 veces al año (testigo del motor, ruido extraño,
@@ -157,7 +157,7 @@ export function ArticleESAutodiagVsTaller() {
           <strong>AutoDiag EU</strong> &mdash; Compatible con todas las marcas,
           diagnóstico audio con IA, pre-ITV 5 países, Drive Test sin dongle,
           fusión de datos multi-sensor. 49 CHF/año todo incluido, sin créditos
-          ni compras in-app ocultas.
+          ni compras ocultas en la app.
         </li>
       </ul>
 
@@ -182,7 +182,7 @@ export function ArticleESAutodiagVsTaller() {
         Con AutoDiag EU, dejas de pagar por información que tu coche ya tiene
         almacenada en su centralita. Un dongle de 25&nbsp;&euro;, una app
         inteligente y 5 minutos de tu tiempo &mdash; eso es todo lo que
-        necesitas para saber exactamente que le pasa a tu coche, sin pasar por
+        necesitas para saber exactamente qué le pasa a tu coche, sin pasar por
         caja en el taller. El ahorro medio anual supera los
         100&nbsp;&euro;, y la tranquilidad que te da no tiene precio.
       </p>

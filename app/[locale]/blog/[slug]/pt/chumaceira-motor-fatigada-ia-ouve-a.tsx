@@ -6,19 +6,19 @@ export function ArticlePTChumaceiraFatigada() {
   const faq: FaqItem[] = [
     {
       q: "Como diferenciar um ruído de chumaceira motor de um rolamento de roda?",
-      a: "O rolamento de roda varia com a velocidade do veiculo e muda nas curvas. A chumaceira motor varia com o regime, não com a velocidade, e mantém-se idêntica seja qual for a direção. Teste simples: em ponto morto, se o ruído persiste ao subir regime, e motor. Se desaparece, provavelmente e roda.",
+      a: "O rolamento de roda varia com a velocidade do veículo e muda nas curvas. A chumaceira motor varia com o regime, não com a velocidade, e mantém-se idêntica seja qual for a direção. Teste simples: em ponto morto, se o ruído persiste ao subir regime, e motor. Se desaparece, provavelmente e roda.",
     },
     {
       q: "Que chumaceiras internas do motor se podem desgastar?",
-      a: "As chumaceiras de biela e cambota (as mais graves), os apoios de árvore de cames, as chumaceiras de bomba de água, bomba de óleo e em certos casos as do turbo. Cada uma tem assinatura sonora distinta, localizada numa frequência especifica ligada a sua posição geométrica no motor.",
+      a: "As chumaceiras de biela e cambota (as mais graves), os apoios de árvore de cames, as chumaceiras de bomba de água, bomba de óleo e em certos casos as do turbo. Cada uma tem assinatura sonora distinta, localizada numa frequência específica ligada a sua posição geométrica no motor.",
     },
     {
       q: "O nível de óleo baixo pode fazer ruído de chumaceira sem desgaste real?",
-      a: "Sim. Um nível de óleo insuficiente priva as chumaceiras da sua película lubrificante e produz ruídos metálicos semelhantes a um inicio de desgaste. Primeira coisa a verificar antes de qualquer diagnóstico: o nível. Se o ruído desaparece após atestar, evitou uma catástrofe. Senão, o desgaste e real.",
+      a: "Sim. Um nível de óleo insuficiente priva as chumaceiras da sua película lubrificante e produz ruídos metálicos semelhantes a um início de desgaste. Primeira coisa a verificar antes de qualquer diagnóstico: o nível. Se o ruído desaparece após atestar, evitou uma catástrofe. Senão, o desgaste e real.",
     },
     {
       q: "A que quilometragem começam as chumaceiras a fatigar?",
-      a: "Num motor corretamente mantido com mudanças de óleo regulares, as chumaceiras aguentam 250&nbsp;000 a 400&nbsp;000&nbsp;km sem problema. Com mudanças negligenciadas, pode cair para 120&nbsp;000&nbsp;km. Alguns motores tem defeitos de conceição conhecidos que reduzem ainda mais a vida útil. Verifique os retornos sobre a sua motorização.",
+      a: "Num motor corretamente mantido com mudanças de óleo regulares, as chumaceiras aguentam 250&nbsp;000 a 400&nbsp;000&nbsp;km sem problema. Com mudanças negligenciadas, pode cair para 120&nbsp;000&nbsp;km. Alguns motores têm defeitos de conceição conhecidos que reduzem ainda mais a vida útil. Verifique os retornos sobre a sua motorização.",
     },
     {
       q: "Porque o scan deteta uma chumaceira antes de eu a ouvir?",
@@ -40,8 +40,8 @@ export function ArticlePTChumaceiraFatigada() {
         <p>
           Na hierarquia das avarias de motor, as chumaceiras ocupam
           um lugar a parte. Quando uma chumaceira de biela cede,
-          não e uma reparação, e uma troca de motor. Quando um
-          apoio de árvore de cames encrava, não e um incomodo, e
+          não é uma reparação, e uma troca de motor. Quando um
+          apoio de árvore de cames encrava, não é um incómodo, e
           uma rotura em cascata. Felizmente, nenhuma dessas
           avarias chega sem avisar. Todas produzem, desde as
           primeiras centenas de quilómetros de desgaste, uma
@@ -94,12 +94,12 @@ export function ArticlePTChumaceiraFatigada() {
         <h2>O que o óleo conta</h2>
         <p>
           Um indicador complementar muito forte: as partículas
-          metálicas no óleo. Se tem duvida sobre um ruído e o
-          Scan Sonoro indica bearing noise com confiança media,
-          verifique o óleo. Um óleo normal e âmbar e translucido.
-          Um óleo com partículas de chumaceira e mais cinzento,
+          metálicas no óleo. Se tem dúvida sobre um ruído e o
+          Scan Sonoro indica bearing noise com confiança média,
+          verifique o óleo. Um óleo normal e âmbar e translúcido.
+          Um óleo com partículas de chumaceira é mais cinzento,
           mais opaco e por vezes deixa uma película metálica numa
-          folha de papel absorvente. E uma confirmação visual que
+          folha de papel absorvente. É uma confirmação visual que
           vale por todos os diagnósticos.
         </p>
 
@@ -108,7 +108,7 @@ export function ArticlePTChumaceiraFatigada() {
           Uma chumaceira detetada em fase inicial de desgaste
           (primeiros 10&nbsp;% da folga anormal) troca-se numa
           operação de bielas, por 400 a 900&nbsp;EUR conforme o
-          veiculo e a mão de obra. A mesma chumaceira ignorada até
+          veículo e a mão de obra. A mesma chumaceira ignorada até
           a rotura destrói a cambota, risca os apoios, envia
           partículas por todo o lado e impõe uma troca de motor
           completa por 3500 a 6000&nbsp;EUR. Esta assimetria
@@ -127,10 +127,10 @@ export function ArticlePTChumaceiraFatigada() {
           classificado. Para o bearing noise especificamente, as
           confusões mais frequentes são com as batidas leves
           (knock) e os ruídos de distribuição. Para gerir isso,
-          faca sempre um segundo scan 24-48&nbsp;h após um alerta,
+          faça sempre um segundo scan 24-48&nbsp;h após um alerta,
           idealmente em condições idênticas. Se os dois scans
-          concordam, o resultado e fiável. Se o segundo da uma
-          classe diferente, faca um terceiro. A estatística faz o
+          concordam, o resultado e fiável. Se o segundo dá uma
+          classe diferente, faça um terceiro. A estatística faz o
           resto.
         </p>
 
@@ -141,7 +141,7 @@ export function ArticlePTChumaceiraFatigada() {
           óleo. Segundo, olhe para a cor. Terceiro, evite regimes
           altos e cargas elevadas até diagnóstico. Quarto, marque
           a sua oficina dentro da semana. Uma chumaceira que
-          começa a marcar nunca e estável: piora. A janela de
+          começa a marcar nunca é estável: piora. A janela de
           intervenção útil e de algumas semanas a alguns meses
           conforme a intensidade. Se vê ainda um código{" "}
           <Link href="/pt/codes/p0011">P0011</Link> além do scan,

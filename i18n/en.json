@@ -431,7 +431,7 @@
   },
   "blog": {
     "title": "The AutoDiag EU blog",
-    "subtitle": "Tips, tutorials and news to help you understand your car better.",
+    "subtitle": "Practical guides and mechanic's tips, explained simply. No jargon, just the essentials.",
     "readMore": "Read more",
     "publishedOn": "Published on",
     "readingTime": "min read",
@@ -488,8 +488,8 @@
     "title": "Pre-MOT check",
     "subtitle": "Prepare for your MOT with our interactive checklist.",
     "selectCountry": "Select your country",
-    "france": "France — Controle technique",
-    "germany": "Germany — TUV",
+    "france": "France — Contrôle technique",
+    "germany": "Germany — TÜV",
     "switzerland": "Switzerland — MFK",
     "spain": "Spain — ITV",
     "portugal": "Portugal — IPO",
@@ -516,7 +516,8 @@
     "verdictProblem": "We recommend getting these points checked before your MOT.",
     "ctaFullDiag": "Run a full diagnostic with AutoDiag EU",
     "shareTitle": "Pre-MOT check — AutoDiag EU",
-    "shareReady": "Vehicle ready for its MOT!"
+    "shareReady": "Vehicle ready for its MOT!",
+    "greatBritain": "Great Britain — MOT"
   },
   "savings": {
     "title": "Calculate your savings",

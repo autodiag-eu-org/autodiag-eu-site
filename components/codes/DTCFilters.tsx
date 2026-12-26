@@ -12,8 +12,8 @@ const CATEGORY_IDS = [
   "moteur",
   "emissions",
   "transmission",
-  "abs_freinage",
-  "airbag_securite",
+  "abs",
+  "airbag",
   "electrique",
   "climatisation",
   "reseau",
@@ -24,12 +24,17 @@ const CATEGORY_KEY_MAP: Record<string, string> = {
   moteur: "filterEngine",
   emissions: "filterEmission",
   transmission: "filterTransmission",
-  abs_freinage: "filterBraking",
-  airbag_securite: "filterAirbag",
+  abs: "filterBraking",
+  airbag: "filterAirbag",
   electrique: "filterElectric",
   climatisation: "filterClimate",
   reseau: "filterNetwork",
 };
+
+/** Clé du libellé traduit d'une catégorie de code. */
+export function categoryLabelKey(category: string): string {
+  return CATEGORY_KEY_MAP[category.toLowerCase()] ?? "filterEngine";
+}
 
 export default function DTCFilters({
   activeCategory,

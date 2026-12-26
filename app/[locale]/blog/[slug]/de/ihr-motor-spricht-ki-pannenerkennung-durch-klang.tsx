@@ -128,9 +128,9 @@ export function ArticleDEMotorSpricht() {
         <p>
           Das Hauptinteresse des Klang-Scans ist nicht, eine Panne
           festzustellen &mdash; eine Lampe oder ein offensichtliches
-          Geräusch reichen dafür. Es geht darum, Verschleiss zu
+          Geräusch reichen dafür. Es geht darum, Verschleiß zu
           erkennen, BEVOR er zur Panne wird. Ein Lager, das anfängt zu
-          markieren, zeigt sich ab 5&nbsp;% anormalem Verschleiss im
+          markieren, zeigt sich ab 5&nbsp;% anormalem Verschleiß im
           Spektrum, lange bevor Sie etwas hören. Wenn Sie Ihren Motor
           einmal pro Monat scannen, wiederholen Sie die Messung und sehen
           die Entwicklung. Steigt die Konfidenz &laquo;bearing noise&raquo;

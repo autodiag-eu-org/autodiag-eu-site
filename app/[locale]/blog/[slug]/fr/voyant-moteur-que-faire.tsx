@@ -39,7 +39,7 @@ export function ArticleVoyantMoteurQueFaire() {
       >
         <p>
           Un petit témoin orange vient de s&apos;allumer sur votre tableau de
-          bord. Il ressemble à un moteur stylise, parfois suivi d&apos;un
+          bord. Il ressemble à un moteur stylisé, parfois suivi d&apos;un
           point d&apos;exclamation, et vous vous demandez si vous devez vous
           arrêter immédiatement, appeler un dépanneur, ou continuer votre
           route. Respirez : dans 90% des cas, ce voyant ne signifie pas que
@@ -57,7 +57,7 @@ export function ArticleVoyantMoteurQueFaire() {
         </p>
         <p>
           <strong>Orange fixe :</strong> c&apos;est le cas le plus courant.
-          Votre calculateur moteur a détecte une anomalie, mais elle
+          Votre calculateur moteur a détecté une anomalie, mais elle
           n&apos;est pas critique. Vous pouvez rouler normalement, terminer
           votre trajet, rentrer chez vous. Mais dans les jours qui suivent,
           faites un diagnostic pour comprendre le problème. Plus vous
@@ -66,7 +66,7 @@ export function ArticleVoyantMoteurQueFaire() {
         <p>
           <strong>Orange clignotant :</strong> ça devient sérieux. Le voyant
           clignotant signale presque toujours des ratés d&apos;allumage
-          importants. A chaque rate, du carburant non brûlé arrive dans
+          importants. À chaque rate, du carburant non brûlé arrive dans
           l&apos;échappement et surchauffe le catalyseur. En quelques dizaines
           de kilomètres, vous pouvez littéralement faire fondre votre
           catalyseur, ce qui transforme une réparation de 80 euros (bougies)
@@ -77,7 +77,7 @@ export function ArticleVoyantMoteurQueFaire() {
           <strong>Voyant rouge :</strong> stop. Que ce soit la température
           moteur, la pression d&apos;huile, ou la batterie, un voyant rouge
           signifie un problème immédiat qui peut détruire votre moteur si
-          vous continuez. Garez-vous des que possible, coupez le contact,
+          vous continuez. Garez-vous dès que possible, coupez le contact,
           et appelez une assistance.
         </p>
 
@@ -86,7 +86,7 @@ export function ArticleVoyantMoteurQueFaire() {
           Un voyant moteur allumé, c&apos;est comme une notification sur un
           téléphone : ça vous dit qu&apos;il y a quelque chose, mais pas
           quoi. Pour savoir ce qui se passe vraiment, il faut aller lire les
-          codes défaut stockes dans le calculateur. Ces codes sont
+          codes défaut stockés dans le calculateur. Ces codes sont
           standardisés : ils commencent par une lettre (P pour moteur, C pour
           châssis, B pour carrosserie, U pour réseau) suivie de quatre
           chiffres. Un code comme P0420 veut toujours dire la même chose,
@@ -100,7 +100,7 @@ export function ArticleVoyantMoteurQueFaire() {
           AutoDiag EU. Vous branchez le dongle sur la prise OBD2 de votre
           voiture (sous le volant dans la plupart des cas), vous ouvrez
           l&apos;app, et en dix secondes vous voyez tous les codes actifs,
-          expliques en français, avec les causes probables et une estimation
+          expliqués en français, avec les causes probables et une estimation
           du coût de réparation.
         </p>
 
@@ -113,7 +113,7 @@ export function ArticleVoyantMoteurQueFaire() {
         <ul>
           <li>
             <Link href="/codes/p0420">P0420 — efficacité catalyseur</Link>{" "}
-            : très fréquent sur les voitures de plus de 8 ans, lie a la
+            : très fréquent sur les voitures de plus de 8 ans, lie à la
             sonde lambda ou au catalyseur lui-même.
           </li>
           <li>
@@ -153,7 +153,7 @@ export function ArticleVoyantMoteurQueFaire() {
           le niveau de liquide de refroidissement. Écoutez aussi les bruits
           inhabituels au ralenti — un sifflement peut indiquer une prise
           d&apos;air, un cliquetis une bougie défaillante. Enfin, notez si
-          vous avez remarque un changement récent : perte de puissance,
+          vous avez remarqué un changement récent : perte de puissance,
           consommation en hausse, démarrage difficile. Ces indices aident
           énormément au diagnostic.
         </p>
@@ -180,7 +180,7 @@ export function ArticleVoyantMoteurQueFaire() {
           changez vos bougies tous les 60 000 km, nettoyez votre capteur MAF
           une fois par an avec un produit spécifique, et surtout : utilisez
           un carburant de qualité. Beaucoup de pannes liées aux injecteurs et
-          au catalyseur viennent d&apos;un carburant souille ou de longues
+          au catalyseur viennent d&apos;un carburant souillé ou de longues
           périodes sans rouler. Un diagnostic mensuel avec AutoDiag EU prend
           deux minutes et vous permet de détecter les petits soucis avant
           qu&apos;ils deviennent de gros problèmes.

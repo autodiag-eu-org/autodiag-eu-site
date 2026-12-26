@@ -6,11 +6,11 @@ export function ArticlePourquoiOBD2Insuffisant() {
   const faq: FaqItem[] = [
     {
       q: "L&apos;OBD2 est-il encore utile en 2026 ?",
-      a: "Oui, absolument. C&apos;est la porte d&apos;entrée officielle du calculateur moteur et il reste indispensable pour lire les codes défauts, surveiller les valeurs en temps réel et effacer un voyant une fois la panne réparée. Ce que nous disons, c&apos;est qu&apos;il ne suffit plus a lui seul pour couvrir toutes les pannes mécaniques modernes.",
+      a: "Oui, absolument. C&apos;est la porte d&apos;entrée officielle du calculateur moteur et il reste indispensable pour lire les codes défauts, surveiller les valeurs en temps réel et effacer un voyant une fois la panne réparée. Ce que nous disons, c&apos;est qu&apos;il ne suffit plus à lui seul pour couvrir toutes les pannes mécaniques modernes.",
     },
     {
       q: "Quel pourcentage des pannes est invisible à l&apos;OBD2 ?",
-      a: "Notre estimation interne, basée sur 3963 enregistrements audio et leurs contextes OBD2, situe entre 35 et 45% la part des pannes mécaniques qui ne déclenchent jamais de code défaut. Roulements, suspension, transmission mécanique, organes d&apos;échappement après catalyseur, usure d&apos;embrayage : tout cela échappe au calculateur.",
+      a: "Notre estimation interne, basée sur 3963 enregistrements audio et leurs contextes OBD2, situé entre 35 et 45% la part des pannes mécaniques qui ne déclenchent jamais de code défaut. Roulements, suspension, transmission mécanique, organes d&apos;échappement après catalyseur, usure d&apos;embrayage : tout cela échappe au calculateur.",
     },
     {
       q: "Pourquoi un code défaut n&apos;est-il pas toujours assez précis ?",
@@ -18,7 +18,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
     },
     {
       q: "Les voitures récentes ont-elles plus de codes disponibles ?",
-      a: "Oui, les normes Euro 6 et Euro 7 ont énormément augmente le nombre de capteurs et donc de codes défaut. Mais en parallèle, les systèmes sont devenus plus complexes, et la probabilité qu&apos;un code pointe un composant partage entre plusieurs fonctions a aussi augmente. Plus de codes ne veut pas dire plus de précision.",
+      a: "Oui, les normes Euro 6 et Euro 7 ont énormément augmenté le nombre de capteurs et donc de codes défaut. Mais en parallèle, les systèmes sont devenus plus complexes, et la probabilité qu&apos;un code pointe un composant partagé entre plusieurs fonctions a aussi augmenté. Plus de codes ne veut pas dire plus de précision.",
     },
     {
       q: "Dois-je abandonner mon scanner OBD2 actuel ?",
@@ -38,19 +38,19 @@ export function ArticlePourquoiOBD2Insuffisant() {
         category="Strategie"
       >
         <p>
-          L&apos;OBD2 a fête ses 25 ans en Europe cette année. C&apos;était une
-          révolution en 2001 : une prise unique, un protocole normalise, un
+          L&apos;OBD2 a fêté ses 25 ans en Europe cette année. C&apos;était une
+          révolution en 2001 : une prise unique, un protocole normalisé, un
           accès direct au cerveau du moteur. Depuis, tout le monde a pris
           l&apos;habitude de penser diagnostic automobile = lecture OBD2. En
           2026, cette équation n&apos;est plus vraie. Pas parce que
           l&apos;OBD2 est mauvais, mais parce que le champ des pannes a
-          déborde ce qu&apos;il sait couvrir.
+          débordé ce qu&apos;il sait couvrir.
         </p>
 
         <h2>Ce que l&apos;OBD2 voit très bien</h2>
         <p>
-          Commençons par rendre a Cesar ce qui lui appartient. L&apos;OBD2
-          reste imbattable pour : lire les codes défauts stockes et
+          Commençons par rendre à Cesar ce qui lui appartient. L&apos;OBD2
+          reste imbattable pour : lire les codes défauts stockés et
           intermittents, surveiller les lambda avant et après catalyseur, lire
           les valeurs temps réel de régime et charge, effectuer les tests de
           readiness requis au contrôle technique, et naturellement effacer les
@@ -68,7 +68,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           perd sa charge d&apos;azote, une direction assistée qui devient
           bruyante, une courroie accessoires qui patine, une boîte qui
           grince au débrayage, des plaquettes qui crissent : aucun de ces
-          signaux n&apos;arrive jusqu&apos;a lui. Pire, certaines pannes
+          signaux n&apos;arrive jusqu&apos;à lui. Pire, certaines pannes
           moteur elles-mêmes peuvent rester silencieuses cote OBD2. Un jeu
           de distribution naissant n&apos;allumé pas de voyant, une usure de
           coussinet non plus, une fuite de collecteur d&apos;échappement en
@@ -101,7 +101,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           des composants que l&apos;OBD2 ne voit pas.
         </p>
 
-        <h2>Ajouter l&apos;oreille et l&apos;oeil</h2>
+        <h2>Ajouter l&apos;oreille et l&apos;œil</h2>
         <p>
           C&apos;est pour cette raison que nous avons construit AutoDiag EU
           autour de trois technologies et pas d&apos;une seule. Le scan
@@ -120,7 +120,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
         <h2>Un exemple qui parle : le turbo qui siffle</h2>
         <p>
           Un Volkswagen Golf 7 TDI affiche en code{" "}
-          <Link href="/codes/p0300">P0300</Link> — ratées d&apos;allumage
+          <Link href="/codes/p0300">P0300</Link> — ratés d&apos;allumage
           multiples. L&apos;OBD2 dit le symptôme. Le scan sonore dit :
           sifflement turbo anormal à 78% de confiance. La Vision IA dit :
           trace d&apos;huile sur la durite d&apos;admission cote compresseur.

@@ -52,8 +52,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           Torque Pro hat die Tür geöffnet. Mit einem ELM327-Dongle für
           15&nbsp;EUR und einer App für 4&nbsp;EUR haben Millionen Halter
           entdeckt, dass sie Fehlercodes selbst lesen können. Konfigurierbare
-          Oberfläche, Custom-PIDs und Plugins haben es zum De-facto-
-          Standard gemacht. Was es nicht tut: keine Klanganalyse, keine
+          Oberfläche, Custom-PIDs und Plugins haben es zum De-facto-Standard gemacht. Was es nicht tut: keine Klanganalyse, keine
           Vision-KI, kein visueller Checkup, keine intelligente
           Dateninterpretation. Ein Leser, kein Diagnostiker. Um{" "}
           <Link href="/de/codes/p0420">einen Code P0420</Link> zu lesen,
@@ -126,7 +125,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           Ihren Launch X431 und ergänzen Sie mit AutoDiag EU für
           mechanische Pannen, die für OBD2 unsichtbar sind. Sie kaufen
           gebraucht: AutoDiag EU mit Klang-Scan und Vision-KI ist der
-          beste Schutz, den Sie für dreissig Minuten Inspektion haben
+          beste Schutz, den Sie für dreißig Minuten Inspektion haben
           können.
         </p>
 

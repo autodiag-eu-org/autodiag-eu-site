@@ -11,12 +11,12 @@ export function ArticleES5RuidosMotor() {
       category="Diagnostico"
     >
       <p>
-        Tu coche te habla. Si, literalmente. Cada ruido, cada vibración, cada
+        Tu coche te habla. Sí, literalmente. Cada ruido, cada vibración, cada
         cambio en el sonido del motor es una pista sobre su estado de salud.
         El problema es que la mayoría de conductores no saben interpretar esas
-        senales &mdash; y acaban ignorando ruidos que podrian evitarles
-        averías de miles de euros. En este artículo te ensenamos a reconocer
-        los 5 ruidos mas peligrosos que puede hacer tu motor y que debes
+        señales &mdash; y acaban ignorando ruidos que podrían evitarles
+        averías de miles de euros. En este artículo te enseñamos a reconocer
+        los 5 ruidos más peligrosos que puede hacer tu motor y que debes
         hacer en cada caso.
       </p>
 
@@ -27,13 +27,13 @@ export function ArticleES5RuidosMotor() {
         calienta.
       </p>
       <p>
-        <strong>Causas probables:</strong> Taques hidráulicos que han perdido
+        <strong>Causas probables:</strong> Taqués hidráulicos que han perdido
         presión de aceite durante la noche, o una cadena de distribución
         destensada. En los motores TSI/TFSI de Volkswagen y los motores N47
         de BMW, este ruido es especialmente conocido.
       </p>
       <p>
-        <strong>Riesgo:</strong> Medio a alto. Si son los taques, un cambio
+        <strong>Riesgo:</strong> Medio a alto. Si son los taqués, un cambio
         de aceite con la viscosidad correcta puede solucionarlo. Si es la
         cadena de distribución, ignorarlo puede provocar un salto de cadena y
         la destrucción del motor.
@@ -51,7 +51,7 @@ export function ArticleES5RuidosMotor() {
       </p>
       <p>
         <strong>Causas probables:</strong> Rodamiento de rueda desgastado. Si
-        el zumbido cambia al girar (se atenua en un sentido y se amplifica en
+        el zumbido cambia al girar (se atenúa en un sentido y se amplifica en
         el otro), casi seguro es un rodamiento. También puede ser el
         diferencial en coches con tracción trasera.
       </p>
@@ -68,20 +68,20 @@ export function ArticleES5RuidosMotor() {
       <h2>3. Silbido agudo al acelerar</h2>
       <p>
         <strong>Como suena:</strong> Un silbido fino y agudo, sobre todo al
-        pisar el acelerador con fuerza, que puede ir acompañado de perdida de
+        pisar el acelerador con fuerza, que puede ir acompañado de pérdida de
         potencia.
       </p>
       <p>
         <strong>Causas probables:</strong> Fuga en el circuito de admisión
         del turbo. Puede ser un manguito suelto, un intercooler perforado o
-        la propia turbina dañada. En diesel con turbo de geometría variable,
+        la propia turbina dañada. En diésel con turbo de geometría variable,
         también puede indicar un problema en la válvula de descarga
         (wastegate).
       </p>
       <p>
         <strong>Riesgo:</strong> Medio. El coche pierde rendimiento y consume
-        mas, pero no vas a quedarte tirado inmediatamente. Sin embargo, si la
-        turbina esta dañada y sueltas esquirlas metálicas en la admisión, el
+        más, pero no vas a quedarte tirado inmediatamente. Sin embargo, si la
+        turbina está dañada y sueltas esquirlas metálicas en la admisión, el
         daño puede extenderse al motor.
       </p>
       <p>
@@ -124,13 +124,13 @@ export function ArticleES5RuidosMotor() {
       <p>
         <strong>Causas probables:</strong> Correa de accesorios (correa poly-V)
         desgastada, destensada o con el tensor defectuoso. También puede ser
-        la correa de la dirección asistida en coches mas antiguos.
+        la correa de la dirección asistida en coches más antiguos.
       </p>
       <p>
         <strong>Riesgo:</strong> Medio. La correa no va a romperse
-        inmediatamente, pero si lo hace, perderas la dirección asistida, el
+        inmediatamente, pero si lo hace, perderás la dirección asistida, el
         alternador y el aire acondicionado de golpe. En algunos motores, la
-        bomba de agua también va en esa correa, lo que provocaria
+        bomba de agua también va en esa correa, lo que provocaría
         sobrecalentamiento.
       </p>
       <p>
@@ -141,7 +141,7 @@ export function ArticleES5RuidosMotor() {
 
       <h2>Como te ayuda el Escaneo Sonoro de AutoDiag EU</h2>
       <p>
-        AutoDiag EU íntegra una función única en el mercado: el{" "}
+        AutoDiag EU integra una función única en el mercado: el{" "}
         <strong>Escaneo Sonoro</strong>. Graba el sonido de tu motor con el
         micrófono del móvil durante 15 segundos y nuestra inteligencia
         artificial (modelo SVM entrenado con más de 3.900 muestras de audio
@@ -157,9 +157,9 @@ export function ArticleES5RuidosMotor() {
       <h2>En resumen</h2>
       <p>
         Un coche que hace ruidos raros no es un coche que haya que ignorar
-        &mdash; es un coche que te esta pidiendo atención. Traqueteo, zumbido,
+        &mdash; es un coche que te está pidiendo atención. Traqueteo, zumbido,
         silbido, golpeteo o chirrido: cada sonido tiene un significado, y
-        ahora ya sabes cual. Escucha a tu coche, actualo a tiempo y ahorrate
+        ahora ya sabes cuál. Escucha a tu coche, actúalo a tiempo y ahórrate
         averías costosas. Con AutoDiag EU, tienes un mecánico en el bolsillo
         que entiende cada ruido.
       </p>

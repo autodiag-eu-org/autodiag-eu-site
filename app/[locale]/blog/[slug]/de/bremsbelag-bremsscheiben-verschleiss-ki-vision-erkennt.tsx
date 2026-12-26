@@ -104,7 +104,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           Reflexen: Das ist ein überhitzter Belag, oft wegen eines teils
           festen Bremssattels. Ein markanter Unterschied zwischen innerem
           und äusserem Belag ist die Signatur eines Sattelkolbens, der
-          nicht mehr korrekt zurückkehrt. Asymmetrischer Verschleiss
+          nicht mehr korrekt zurückkehrt. Asymmetrischer Verschleiß
           zwischen links und rechts derselben Achse deutet auf ein
           hydraulisches Problem oder einen unter Druck sich aufblähenden
           Bremsschlauch. All diese Anomalien erscheinen im Bericht mit

@@ -10,11 +10,11 @@ export function ArticlePT7RuidosHabitaculo() {
     },
     {
       q: "O meu ouvido já se habituou ao barulho, e grave?",
-      a: "Sim, e e exatamente por isso que o Scan Sonoro existe. O cérebro humano filtra automaticamente os sons repetidos diariamente, um fenómeno chamado adaptação auditiva. A IA não se adapta: compara o seu habitáculo ao modelo SVM 7 classes treinado a 75,05&nbsp;% de precisão sobre 138 características.",
+      a: "Sim, e é exatamente por isso que o Scan Sonoro existe. O cérebro humano filtra automaticamente os sons repetidos diariamente, um fenómeno chamado adaptação auditiva. A IA não se adapta: compara o seu habitáculo ao modelo SVM 7 classes treinado a 75,05&nbsp;% de precisão sobre 138 características.",
     },
     {
       q: "Com que frequência devo escanear o meu habitáculo?",
-      a: "Um scan por mês chega para detetar tendências. Se um rangido começar a subir em confiança de um mês para o outro, e o sinal para agir antes da visita a oficina.",
+      a: "Um scan por mês chega para detetar tendências. Se um rangido começar a subir em confiança de um mês para o outro, e o sinal para agir antes da visita à oficina.",
     },
     {
       q: "O scan faz-se a andar ou parado?",
@@ -41,8 +41,8 @@ export function ArticlePT7RuidosHabitaculo() {
           Conhece aquele momento em que, passadas duas semanas de
           condução, já não repara no pequeno clique na curva a esquerda
           nem no ligeiro zumbido a 90&nbsp;km/h. O seu cérebro classificou-os
-          como ruídos normais. O problema e que o seu carro não os
-          considera normais. Está a avisa-lo, mas você já não ouve. Aqui
+          como ruídos normais. O problema é que o seu carro não os
+          considera normais. Está a avisá-lo, mas você já não ouve. Aqui
           ficam os sete ruídos de habitáculo que nunca deve deixar passar.
         </p>
 
@@ -80,7 +80,7 @@ export function ArticlePT7RuidosHabitaculo() {
         <p>
           Um clique repetitivo quando vira a fundo parado ou num parque,
           e frequentemente uma junta de transmissão. Um estalido mais
-          seco em retoma, e uma rotula de direção. E um ruído baco nas
+          seco em retoma, e uma rótula de direção. É um ruído baco nas
           curvas apertadas, e a cremalheira a ganhar folga. Três peças,
           três assinaturas, três custos entre 80 e 900&nbsp;EUR.
         </p>
@@ -98,7 +98,7 @@ export function ArticlePT7RuidosHabitaculo() {
         <p>
           Um pneu gasto em serra produz um ronco particular que varia
           quando muda de faixa. Em geral sinal de amortecedor cansado que
-          faz a roda saltar em vez de a pousar no solo. E o inicio do
+          faz a roda saltar em vez de a pousar no solo. E o início do
           efeito cascata: amortecedor morto destrói o pneu, pneu gasto
           mata a geometria, geometria arruína a cremalheira. Um
           amortecedor a 180&nbsp;EUR evita 1400&nbsp;EUR de fatura total.
@@ -116,7 +116,7 @@ export function ArticlePT7RuidosHabitaculo() {
         <h2>Porque uma IA vê o que você já não vê</h2>
         <p>
           O cérebro humano adapta a sua filtragem aos ruídos recorrentes.
-          E um mecanismo de economia cognitiva. A IA não se adapta. Cada
+          É um mecanismo de economia cognitiva. A IA não se adapta. Cada
           scan e comparado friamente ao modelo SVM 7 classes a 16&nbsp;kHz,
           treinado em centenas de gravações etiquetadas. Diz-lhe
           objetivamente se o ruído subiu de um mês para o outro.

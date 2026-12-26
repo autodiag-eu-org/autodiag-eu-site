@@ -211,7 +211,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
         <li>
           <strong>Fehlercodes blind löschen:</strong> Das Löschen eines
           Codes behebt nicht das Problem. Es ist wie Fieberthermometer
-          zurücksetzen, ohne den Infekt zu behandeln. Ausserdem setzt das
+          zurücksetzen, ohne den Infekt zu behandeln. Außerdem setzt das
           Löschen die Readiness-Monitore zurück, was beim TÜV zu einer
           Wiedervorstellung führen kann.
         </li>
@@ -222,7 +222,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
         </li>
         <li>
           <strong>Codes ignorieren:</strong> Ein kleiner Fehler heute kann
-          ein grosser Schaden morgen sein. P0300 (Fehlzündung) wird
+          ein großer Schaden morgen sein. P0300 (Fehlzündung) wird
           ungefiltert zum Katalysatorschaden &mdash; statt 80&nbsp;EUR für
           eine Zündspule zahlen Sie plötzlich 1.200&nbsp;EUR für einen
           neuen Kat.

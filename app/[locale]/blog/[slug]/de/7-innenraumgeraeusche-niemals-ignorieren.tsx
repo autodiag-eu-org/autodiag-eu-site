@@ -51,7 +51,7 @@ export function ArticleDE7Innenraumgeraeusche() {
         <p>
           Ein hohes Pfeifen beim Bremsen: der mechanische Verschleissanzeiger
           schleift auf der Scheibe. Wenn er kommt, bleiben meist noch 500 bis
-          2000&nbsp;km bis Metall auf Metall. Ignorieren heisst die Scheibe
+          2000&nbsp;km bis Metall auf Metall. Ignorieren heißt die Scheibe
           zerstören (200 bis 400&nbsp;EUR mehr) und manchmal den Sattel. Der
           Klang-Scan erkennt die spektrale Signatur dieses Quietschens schon
           bei den ersten Fahrten, lange bevor die Warnleuchte im Cockpit
@@ -100,7 +100,7 @@ export function ArticleDE7Innenraumgeraeusche() {
         <p>
           Ein sägezahnförmig abgenutzter Reifen erzeugt ein besonderes
           Brummen, das sich beim Spurwechsel verändert. Meist ein ermüdeter
-          Stossdämpfer, der das Rad abfedern lässt, statt es auf die
+          Stoßdämpfer, der das Rad abfedern lässt, statt es auf die
           Strasse zu drücken. Das ist auch der Beginn der Kaskade: toter
           Dämpfer zerstört den Reifen, verschlissener Reifen kippt die
           Geometrie, die Geometrie ruiniert die Lenkung. Ein Dämpfer für
@@ -109,7 +109,7 @@ export function ArticleDE7Innenraumgeraeusche() {
 
         <h2>7. Das Klicken bei konstanter Geschwindigkeit</h2>
         <p>
-          Ein kleines regelmässiges Klicken bei 80&nbsp;km/h auf flacher
+          Ein kleines regelmäßiges Klicken bei 80&nbsp;km/h auf flacher
           Strecke, das beim Bremsen verschwindet, ist oft ein Steinchen im
           Profil oder ein loses Antigeräuschblech. Harmlos. Dasselbe
           Klicken, das beim Bremsen anhält, ist dagegen ein Bremssattel,
@@ -136,7 +136,7 @@ export function ArticleDE7Innenraumgeraeusche() {
           </Link>
           , die{" "}
           <Link href="/de/blog/fahrwerksgeraeusch-ki-erkennt-stossdaempfer">
-            Stossdämpfer-Diagnose per KI
+            Stoßdämpfer-Diagnose per KI
           </Link>{" "}
           und das{" "}
           <Link href="/de/blog/radlagergeraeusch-vor-tuev-erkennen">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { UI, uiLang } from "@/lib/ui-text";
 import { notFound, permanentRedirect } from "next/navigation";
 import { lp } from "@/lib/links";
 import { generateArticleMetadata } from "@/lib/seo";
@@ -19,7 +20,7 @@ export async function generateMetadata({
 }: BlogPostPageProps): Promise<Metadata> {
   const { locale, slug } = await params;
   const post = getBlogPost(slug);
-  if (!post) return { title: "Article introuvable | AutoDiag EU" };
+  if (!post) return { title: `${UI.articleNotFound[uiLang(locale)]} | AutoDiag EU` };
 
   return generateArticleMetadata({
     title: post.title,

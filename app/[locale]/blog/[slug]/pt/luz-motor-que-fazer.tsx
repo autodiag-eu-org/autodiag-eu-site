@@ -18,11 +18,11 @@ export function ArticlePTLuzMotorQueFazer() {
     },
     {
       q: "A luz do motor pode apagar-se sozinha?",
-      a: "Sim, em alguns casos. Se o problema foi pontual (por exemplo um tampão de deposito mal fechado com código P0442), a luz apaga-se após alguns ciclos de arranque. Mas não conte com isso: a maioria dos códigos exige intervenção.",
+      a: "Sim, em alguns casos. Se o problema foi pontual (por exemplo um tampão de depósito mal fechado com código P0442), a luz apaga-se após alguns ciclos de arranque. Mas não conte com isso: a maioria dos códigos exige intervenção.",
     },
     {
       q: "Quais são os códigos mais frequentes quando a luz acende?",
-      a: "Os mais frequentes em carros europeus são P0420 (eficácia do catalisador), P0171 (mistura pobre), P0300 (falhas de ignição), P0442 (fuga EVAP pequena) e P0128 (termostato). Juntos representam cerca de 60 por cento das luzes do motor acesas.",
+      a: "Os mais frequentes em carros europeus são P0420 (eficácia do catalisador), P0171 (mistura pobre), P0300 (falhas de ignição), P0442 (fuga EVAP pequena) e P0128 (termóstato). Juntos representam cerca de 60 por cento das luzes do motor acesas.",
     },
   ];
 
@@ -48,19 +48,19 @@ export function ArticlePTLuzMotorQueFazer() {
 
         <h2>1. Observe a cor e o comportamento da luz</h2>
         <p>
-          A primeira informação útil e o estado da própria luz. Pode
+          A primeira informação útil é o estado da própria luz. Pode
           assumir três formas: laranja fixa, laranja a piscar ou vermelha.
           Cada uma tem um significado muito diferente.
         </p>
         <p>
           <strong>Laranja fixa:</strong> o caso mais comum. A centralina
-          do motor detetou uma anomalia, mas não e critica. Pode conduzir
+          do motor detetou uma anomalia, mas não é crítica. Pode conduzir
           normalmente, terminar a sua viagem, voltar a casa. Mas nos
-          próximos dias, faca um diagnóstico para perceber o problema.
+          próximos dias, faça um diagnóstico para perceber o problema.
           Quanto mais esperar, mais cara a fatura pode ficar.
         </p>
         <p>
-          <strong>Laranja a piscar:</strong> a coisa torna-se seria. Quase
+          <strong>Laranja a piscar:</strong> a coisa torna-se séria. Quase
           sempre indica falhas de ignição importantes. A cada falha,
           combustível por queimar chega ao escape e sobreaquece o
           catalisador. Em poucas dezenas de quilómetros, pode literalmente
@@ -77,8 +77,8 @@ export function ArticlePTLuzMotorQueFazer() {
 
         <h2>2. Leia o código de erro</h2>
         <p>
-          Uma luz do motor acesa e como uma notificação do telemóvel:
-          diz-lhe que há algo, mas não o que. Para saber realmente, e
+          Uma luz do motor acesa é como uma notificação do telemóvel:
+          diz-lhe que há algo, mas não o que. Para saber realmente, é
           preciso ler os códigos guardados na centralina. São
           padronizados: começam por uma letra (P para motor, C para
           chassis, B para carroçaria, U para rede) seguida de quatro
@@ -107,7 +107,7 @@ export function ArticlePTLuzMotorQueFazer() {
           </li>
           <li>
             <Link href="/pt/codes/p0171">P0171 &mdash; mistura pobre</Link>
-            : muitas vezes entrada de ar no coletor ou caudalimetro sujo.
+            : muitas vezes entrada de ar no coletor ou caudalímetro sujo.
           </li>
           <li>
             <Link href="/pt/codes/p0300">P0300 &mdash; falhas de ignição</Link>
@@ -115,11 +115,11 @@ export function ArticlePTLuzMotorQueFazer() {
           </li>
           <li>
             <Link href="/pt/codes/p0442">P0442 &mdash; fuga EVAP pequena</Link>
-            : muitas vezes apenas um tampão de deposito mal fechado.
+            : muitas vezes apenas um tampão de depósito mal fechado.
           </li>
           <li>
-            <Link href="/pt/codes/p0128">P0128 &mdash; termostato</Link>:
-            motor que não atinge a temperatura, termostato bloqueado
+            <Link href="/pt/codes/p0128">P0128 &mdash; termóstato</Link>:
+            motor que não atinge a temperatura, termóstato bloqueado
             aberto.
           </li>
         </ul>
@@ -128,24 +128,24 @@ export function ArticlePTLuzMotorQueFazer() {
         <p>
           Antes mesmo de ler códigos, verifique estas cinco coisas que
           podem apagar a luz sem ferramentas. Primeiro, aperte bem o
-          tampão do deposito &mdash; um tampão mal fechado e responsável
+          tampão do depósito &mdash; um tampão mal fechado é responsável
           por 20 por cento das luzes do motor acesas na Europa. Depois
           verifique o nível de óleo: um nível baixo pode disparar a luz.
-          Em seguida o liquido de refrigeração. Oiça também ruídos
+          Em seguida o líquido de refrigeração. Oiça também ruídos
           estranhos ao ralenti &mdash; um assobio pode indicar entrada de
           ar, um estalido uma vela defeituosa. Por fim, anote se notou
           alguma mudança recente: perda de potência, consumo elevado,
           arranque difícil.
         </p>
 
-        <h2>5. Quando ir a oficina?</h2>
+        <h2>5. Quando ir à oficina?</h2>
         <p>
           Tudo o que afeta a segurança (travões, direção, airbags) ou
           sistemas anti-poluição complexos (catalisador, FAP, válvula EGR
           avariada) merece a intervenção de um profissional. Mas para
-          intervenções simples &mdash; velas, caudalimetro sujo, tampão,
+          intervenções simples &mdash; velas, caudalímetro sujo, tampão,
           sensor de temperatura &mdash; um tutorial YouTube e um jogo de
-          chaves chegam. O erro clássico e pagar 250 EUR na oficina por
+          chaves chegam. O erro clássico é pagar 250 EUR na oficina por
           uma intervenção de 25 EUR em peças e 15 minutos de trabalho.
           AutoDiag EU ajuda-o a distinguir.
         </p>
@@ -154,7 +154,7 @@ export function ArticlePTLuzMotorQueFazer() {
         <p>
           A melhor forma de não ver a luz do motor acesa e a manutenção
           preventiva. Respeite os intervalos de mudança de óleo, troque
-          as velas a cada 60&thinsp;000 km, limpe o caudalimetro uma vez
+          as velas a cada 60&thinsp;000 km, limpe o caudalímetro uma vez
           por ano, e sobretudo use combustível de qualidade. Um
           diagnóstico mensal com AutoDiag EU leva dois minutos e permite
           detetar pequenos problemas antes que se tornem grandes. Também
@@ -164,10 +164,10 @@ export function ArticlePTLuzMotorQueFazer() {
 
         <h2>Em resumo</h2>
         <p>
-          Uma luz do motor acesa não e uma condenação. Veja a cor, leia o
+          Uma luz do motor acesa não é uma condenação. Veja a cor, leia o
           código, identifique a causa e aja em conformidade. Com AutoDiag
           EU e um adaptador de 20 EUR, tem um diagnóstico profissional no
-          bolso. Poupa 50 EUR a cada visita a oficina por uma simples
+          bolso. Poupa 50 EUR a cada visita à oficina por uma simples
           leitura e conduz sabendo exatamente o que se passa no motor.
         </p>
       </ArticleLayout>

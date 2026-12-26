@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESTripleDiagnostico() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Por que combinar tres tecnologías en vez de una?",
-      a: "Porque ninguna tecnología por si sola cubre todas las averías. El OBD2 lee los códigos de fallo guardados por la centralita, el escaneo sonoro oye los desgastes mecánicos que la ECU ignora, y la visión IA detecta las anomalías visibles (fugas, óxido, neumáticos). Juntas, las tres capas se cruzan y producen un diagnóstico que supera con frecuencia el 90&nbsp;% de confianza.",
+      q: "&iquest;Por qué combinar tres tecnologías en vez de una?",
+      a: "Porque ninguna tecnología por sí sola cubre todas las averías. El OBD2 lee los códigos de fallo guardados por la centralita, el escaneo sonoro oye los desgastes mecánicos que la ECU ignora, y la visión IA detecta las anomalías visibles (fugas, óxido, neumáticos). Juntas, las tres capas se cruzan y producen un diagnóstico que supera con frecuencia el 90&nbsp;% de confianza.",
     },
     {
-      q: "&iquest;Cual es una avería típica que una sola tecnología falla?",
-      a: "Un rodamiento de cigueenal que empieza a fatigarse: el OBD2 no ve nada porque no se dispara ningún código, la visión IA no accede al interior del cárter, pero el escaneo sonoro detecta la firma acústica del 5&nbsp;% de desgaste anormal. A la inversa, una fuga de liquido de frenos en el cilindro principal no se oye pero se ve al instante.",
+      q: "&iquest;Cuál es una avería típica que una sola tecnología falla?",
+      a: "Un rodamiento de cigueenal que empieza a fatigarse: el OBD2 no ve nada porque no se dispara ningún código, la visión IA no accede al interior del cárter, pero el escaneo sonoro detecta la firma acústica del 5&nbsp;% de desgaste anormal. A la inversa, una fuga de líquido de frenos en el cilindro principal no se oye pero se ve al instante.",
     },
     {
       q: "&iquest;Necesito obligatoriamente un adaptador OBD2?",
@@ -18,7 +18,7 @@ export function ArticleESTripleDiagnostico() {
     },
     {
       q: "&iquest;Como fusiona la app las tres fuentes?",
-      a: "La capa 5 del pipeline, llamada fusión de sensores, aplica reglas expertas: si un código P0300 llega al mismo tiempo que una firma sonora de fallo de encendido con mas del 75&nbsp;% de confianza, el veredicto pasa de vigilar a certero.",
+      a: "La capa 5 del pipeline, llamada fusión de sensores, aplica reglas expertas: si un código P0300 llega al mismo tiempo que una firma sonora de fallo de encendido con más del 75&nbsp;% de confianza, el veredicto pasa de vigilar a certero.",
     },
     {
       q: "&iquest;Funciona el triple diagnóstico en todas las marcas?",
@@ -56,14 +56,14 @@ export function ArticleESTripleDiagnostico() {
           lambda, avance al encendido) y disparar tests específicos. Es
           rápido, quirúrgico, y un código como{" "}
           <Link href="/es/codes/p0420">P0420</Link> te dice enseguida que
-          el catalizador esta al final.
+          el catalizador está al final.
         </p>
         <p>
           Pero el OBD2 tiene un defecto mayor: solo ve lo que la
           centralita sabe ver. Un rodamiento de rueda gastado, una correa
           que empieza a resbalar, un amortiguador que gotea, nada de eso
-          dispara código. Los sensores estan concentrados en combustión y
-          descontaminacion. Todo lo demás es invisible para el.
+          dispara código. Los sensores están concentrados en combustión y
+          descontaminacion. Todo lo demás es invisible para él.
         </p>
 
         <h2>Capa 2: el escaneo sonoro, el oído que no se cansa</h2>
@@ -86,10 +86,10 @@ export function ArticleESTripleDiagnostico() {
 
         <h2>Capa 3: la visión IA, el ojo que no se cansa</h2>
         <p>
-          Una foto del suelo bajo el coche puede contener mas información
-          que un escaneo completo. El color del liquido delata la
-          naturaleza de la fuga, el tamaño de la mancha índica la
-          velocidad de la perdida, la posición bajo el vehículo senala el
+          Una foto del suelo bajo el coche puede contener más información
+          que un escaneo completo. El color del líquido delata la
+          naturaleza de la fuga, el tamaño de la mancha indica la
+          velocidad de la pérdida, la posición bajo el vehículo señala el
           componente culpable. La visión IA hace todo eso en dos segundos
           y después pasa a los neumáticos, las pastillas vistas entre los
           radios de llanta, la corrosión naciente bajo el paso de rueda.

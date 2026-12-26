@@ -14,7 +14,7 @@ export function ArticleDEVorbeugendeDiagnose() {
     },
     {
       q: "Welche Pannen lohnen sich am meisten zu verhindern?",
-      a: "In der Reihenfolge: Motorbruch durch vernachlässigten Zahnriemen (bis 5000&nbsp;EUR Ersparnis), durch müde Lambda zerstörter Katalysator (1500 bis 2500&nbsp;EUR), durch Ölmangel gegrillter Turbo (1500 bis 3000&nbsp;EUR), durch rutschende Kupplung überfordertes Getriebe (2000 bis 4500&nbsp;EUR), und durch Spurfehler oder Stossdämpfer verschlissene Reifen (300 bis 800&nbsp;EUR).",
+      a: "In der Reihenfolge: Motorbruch durch vernachlässigten Zahnriemen (bis 5000&nbsp;EUR Ersparnis), durch müde Lambda zerstörter Katalysator (1500 bis 2500&nbsp;EUR), durch Ölmangel gegrillter Turbo (1500 bis 3000&nbsp;EUR), durch rutschende Kupplung überfordertes Getriebe (2000 bis 4500&nbsp;EUR), und durch Spurfehler oder Stoßdämpfer verschlissene Reifen (300 bis 800&nbsp;EUR).",
     },
     {
       q: "Wie priorisiert man bei mehreren Warnungen?",
@@ -55,7 +55,7 @@ export function ArticleDEVorbeugendeDiagnose() {
           einen Reifen schief ab (180&nbsp;EUR) und schwächt sogar den
           Achsschenkel (250&nbsp;EUR). Früh erkannt: 150&nbsp;EUR. Spät:
           900&nbsp;EUR. Der Klang-Scan erkennt die bearing-noise-Signatur
-          ab 5&nbsp;% abnormem Verschleiss. Siehe{" "}
+          ab 5&nbsp;% abnormem Verschleiß. Siehe{" "}
           
           den Artikel über müde Lager
           
@@ -96,14 +96,14 @@ export function ArticleDEVorbeugendeDiagnose() {
           3000&nbsp;EUR, plus Ölschäden, wenn es weit geht.
         </p>
 
-        <h2>Fall 4: Stossdämpfer und Folgeschäden</h2>
+        <h2>Fall 4: Stoßdämpfer und Folgeschäden</h2>
         <p>
-          Ein undichter Stossdämpfer dämpft immer schlechter. Der
+          Ein undichter Stoßdämpfer dämpft immer schlechter. Der
           Reifen springt statt der Strasse zu folgen, Abnutzung wird
           ungleich, Bremsscheiben heizen mehr, das Fahrwerk altert
-          schneller. Ein Paar Stossdämpfer: 300 bis 500&nbsp;EUR. Nicht
+          schneller. Ein Paar Stoßdämpfer: 300 bis 500&nbsp;EUR. Nicht
           wechseln: 400&nbsp;EUR Reifen pro Jahr plus beschleunigter
-          Verschleiss. Die Drive-Test-Accelerometer-Analyse misst den
+          Verschleiß. Die Drive-Test-Accelerometer-Analyse misst den
           Daempfungskoeffizienten zeta ohne Demontage.
         </p>
 

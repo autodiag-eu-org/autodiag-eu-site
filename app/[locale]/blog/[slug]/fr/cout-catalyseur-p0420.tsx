@@ -6,7 +6,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
   const faq: FaqItem[] = [
     {
       q: "Combien coûte en moyenne une réparation de catalyseur pour un code P0420 ?",
-      a: "En France, la fourchette typique va de 150 euros (simple remplacement de sonde lambda arrière) à 1 500 euros (catalyseur complet sur véhicule premium allemand). Le cas le plus fréquent est le remplacement d'un catalyseur standard après 180 000 km : comptez 600 à 900 euros pièces et main d'oeuvre.",
+      a: "En France, la fourchette typique va de 150 euros (simple remplacement de sonde lambda arrière) à 1 500 euros (catalyseur complet sur véhicule premium allemand). Le cas le plus fréquent est le remplacement d'un catalyseur standard après 180 000 km : comptez 600 à 900 euros pièces et main d'œuvre.",
     },
     {
       q: "Puis-je rouler avec un code P0420 actif ?",
@@ -21,7 +21,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
       a: "Rarement, mais parfois oui. Les additifs type Cataclean ou Wynns contiennent des produits qui peuvent nettoyer un catalyseur encrassé par un carburant de mauvaise qualité. Ça marche uniquement sur les catalyseurs encore en bon état structurel. Si le nid d'abeille est fondu ou casse, aucun additif ne le réparera. Coût : 20 à 35 euros pour une tentative qui peut faire gagner 700 euros.",
     },
     {
-      q: "Est-ce que le catalyseur peut être réparé au lieu d'être remplace ?",
+      q: "Est-ce que le catalyseur peut être réparé au lieu d'être remplacé ?",
       a: "Non, un catalyseur ne se répare pas. Son intérieur est un nid d'abeille en céramique recouvert de métaux précieux (platine, palladium, rhodium). Une fois fondu, casse ou encrassé en profondeur, le seul recours est le remplacement. Il existe des catalyseurs de remplacement homologues Euro 5 / 6 nettement moins chers que les pièces constructeur.",
     },
   ];
@@ -35,7 +35,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={9}
-        category="Couts reparation"
+        category="Coûts réparation"
       >
         <p>
           Vous avez un code <Link href="/codes/p0420">P0420</Link> qui
@@ -43,8 +43,8 @@ export function ArticleCoutReparationCatalyseurP0420() {
           combien la facture va vous coûter. Question légitime : les
           fourchettes trouvées sur internet vont de 80 euros à 3 000 euros,
           ce qui n&apos;aide pas vraiment à préparer son budget. Voici la
-          vraie grillé de prix 2026, basée sur les scénarios réels, les
-          pièces, la main d&apos;oeuvre, et les différences entre les
+          vraie grille de prix 2026, basée sur les scénarios réels, les
+          pièces, la main d&apos;œuvre, et les différences entre les
           marques.
         </p>
 
@@ -73,7 +73,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
         </p>
         <ul>
           <li>Pièce (sonde Bosch ou NTK) : 40 à 150 euros</li>
-          <li>Main d&apos;oeuvre : 30 à 90 euros (15 à 45 minutes)</li>
+          <li>Main d&apos;œuvre : 30 à 90 euros (15 à 45 minutes)</li>
           <li>Total typique : 100 à 250 euros</li>
         </ul>
         <p>
@@ -94,9 +94,9 @@ export function ArticleCoutReparationCatalyseurP0420() {
           correctement.
         </p>
         <ul>
-          <li>Catalyseur adaptable homologue : 250 à 600 euros</li>
+          <li>Catalyseur adaptable homologué : 250 à 600 euros</li>
           <li>Catalyseur constructeur d&apos;origine : 500 à 1 500 euros</li>
-          <li>Main d&apos;oeuvre : 100 à 250 euros (1 à 3 heures)</li>
+          <li>Main d&apos;œuvre : 100 à 250 euros (1 à 3 heures)</li>
           <li>Total typique : 400 à 1 500 euros</li>
         </ul>
         <p>
@@ -116,7 +116,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
         </p>
         <ul>
           <li>Joint d&apos;échappement : 5 à 20 euros</li>
-          <li>Main d&apos;oeuvre : 40 à 120 euros</li>
+          <li>Main d&apos;œuvre : 40 à 120 euros</li>
           <li>Total typique : 50 à 150 euros</li>
         </ul>
         <p>
@@ -141,12 +141,12 @@ export function ArticleCoutReparationCatalyseurP0420() {
         <h2>Les pièges à éviter</h2>
         <p>
           <strong>Piège 1 :</strong> accepter un devis pour un catalyseur
-          neuf sans avoir teste la sonde lambda arrière. La sonde coûte 10
+          neuf sans avoir testé la sonde lambda arrière. La sonde coûte 10
           fois moins cher et résout le problème dans près de 40% des cas.
         </p>
         <p>
           <strong>Piège 2 :</strong> acheter un catalyseur universel non
-          homologue à 80 euros. Ces pièces ne passent pas le contrôle
+          homologué à 80 euros. Ces pièces ne passent pas le contrôle
           technique, et vous devrez tout recommencer quelques mois plus
           tard.
         </p>
@@ -159,7 +159,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
         <h2>Comment économiser sur cette réparation</h2>
         <p>
           La méthode AutoDiag EU : avant de payer un diagnostic garage à
-          50 euros, faites votre propre pre-diagnostic. L&apos;app regarde
+          50 euros, faites votre propre pré-diagnostic. L&apos;app regarde
           les données en temps réel des deux sondes lambda, calcule leur
           amplitude et leur fréquence, et vous indique laquelle est
           défaillante. Vous arrivez chez le garagiste en disant &laquo; la
@@ -168,10 +168,10 @@ export function ArticleCoutReparationCatalyseurP0420() {
           faire vendre un catalyseur complet inutile.
         </p>
 
-        <h2>Grillé de prix 2026 — récapitulatif</h2>
+        <h2>Grille de prix 2026 — récapitulatif</h2>
         <ul>
           <li>Sonde lambda arrière seule : 100 à 250 euros</li>
-          <li>Catalyseur adaptable homologue : 400 à 800 euros</li>
+          <li>Catalyseur adaptable homologué : 400 à 800 euros</li>
           <li>Catalyseur constructeur d&apos;origine : 800 à 1 500 euros</li>
           <li>Sur véhicule premium (Audi, BMW, Mercedes) : jusqu&apos;à 2 500 euros</li>
           <li>Joint d&apos;échappement amont : 50 à 150 euros</li>
@@ -180,13 +180,13 @@ export function ArticleCoutReparationCatalyseurP0420() {
         <h2>En résume</h2>
         <p>
           Un code <Link href="/codes/p0420">P0420</Link> ne veut pas
-          forcement dire &laquo; catalyseur à 1 500 euros &raquo;. Dans
+          forcément dire &laquo; catalyseur à 1 500 euros &raquo;. Dans
           40% des cas, c&apos;est juste une sonde à 100 euros. Dans la
           majorité des cas restants, un catalyseur adaptable à 500 euros
           fait parfaitement le travail. Avec un diagnostic précis via
           AutoDiag EU et un garagiste honnête, vous pouvez diviser la
           facture par 3. Ne payez jamais un catalyseur complet sans avoir
-          teste la sonde lambda d&apos;abord.
+          testé la sonde lambda d&apos;abord.
         </p>
       </ArticleLayoutV2>
     </>

@@ -22,7 +22,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
     },
     {
       q: "Was tun, wenn der Scan kurz vor dem Termin ein Problem meldet?",
-      a: "Rufen Sie einen vertrauten Mechaniker mit den Scan-Ergebnissen an. Er kann Ihr Fahrzeug priorisieren, wenn er genau weiss, welches Teil zu prüfen ist. Ohne Scan beginnt er mit einer Blind-Diagnose, die Zeit kostet und teurer ist.",
+      a: "Rufen Sie einen vertrauten Mechaniker mit den Scan-Ergebnissen an. Er kann Ihr Fahrzeug priorisieren, wenn er genau weiß, welches Teil zu prüfen ist. Ohne Scan beginnt er mit einer Blind-Diagnose, die Zeit kostet und teurer ist.",
     },
   ];
 
@@ -64,9 +64,9 @@ export function ArticleDEVorbeugendeKlangpruefung() {
           auf.
         </p>
         <p>
-          Erster Scan: dreissig Sekunden bei 80&nbsp;km/h auf flacher
+          Erster Scan: dreißig Sekunden bei 80&nbsp;km/h auf flacher
           Strasse. Ziel: Radlager, Sägezahnreifen, aerodynamisches Pfeifen.
-          Zweiter Scan: dreissig Sekunden auf holpriger Strecke zwischen 40
+          Zweiter Scan: dreißig Sekunden auf holpriger Strecke zwischen 40
           und 60&nbsp;km/h. Ziel: Fahrwerk, Gummilager, Koppelstangen.
           Dritter Scan: zehn Sekunden Rangiermanöver im Parkplatz mit
           vollem Lenkeinschlag. Ziel: Antriebswellen, Spurstangenköpfe,
@@ -130,7 +130,7 @@ export function ArticleDEVorbeugendeKlangpruefung() {
         <p>
           Diese Präventionsstrategie ist auch in unserem Artikel{" "}
           <Link href="/de/blog/unsichtbarer-verschleiss-ein-teil-zerstoert-ein-anderes">
-            zu unsichtbarem Verschleiss und Kaskadeneffekt
+            zu unsichtbarem Verschleiß und Kaskadeneffekt
           </Link>{" "}
           vertieft. Für die Details der Zielgeräusche siehe{" "}
           <Link href="/de/blog/7-innenraumgeraeusche-niemals-ignorieren">

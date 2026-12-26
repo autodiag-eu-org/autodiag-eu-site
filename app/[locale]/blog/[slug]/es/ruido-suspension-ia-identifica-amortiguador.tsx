@@ -10,11 +10,11 @@ export function ArticleESRuidoSuspension() {
     },
     {
       q: "&iquest;Es fiable la prueba manual de rebote?",
-      a: "Parcialmente. Detecta los amortiguadores totalmente muertos pero falla en el 50-70&nbsp;% de desgaste, que es sin embargo la causa principal de perdida de agarre en carretera mojada. El análisis sonoro rodando es notablemente mas sensible.",
+      a: "Parcialmente. Detecta los amortiguadores totalmente muertos pero falla en el 50-70&nbsp;% de desgaste, que es sin embargo la causa principal de pérdida de agarre en carretera mojada. El análisis sonoro rodando es notablemente más sensible.",
     },
     {
       q: "&iquest;Pueden unos amortiguadores gastados provocar desgaste del neumático?",
-      a: "Si, y es incluso la primera etapa del efecto cascada. Un amortiguador fatigado deja rebotar la rueda, el neumático se desgasta en sierra (cupping), y la adherencia se desploma. El mismo neumático gastado acaba desalineando la geometría, que arruina la cremallera.",
+      a: "Sí, y es incluso la primera etapa del efecto cascada. Un amortiguador fatigado deja rebotar la rueda, el neumático se desgasta en sierra (cupping), y la adherencia se desploma. El mismo neumático gastado acaba desalineando la geometría, que arruina la cremallera.",
     },
     {
       q: "&iquest;Cuando hay que sustituir los amortiguadores por pares?",
@@ -38,21 +38,21 @@ export function ArticleESRuidoSuspension() {
         category="Diagnostico"
       >
         <p>
-          El amortiguador es uno de los elementos mas engañosos de su
+          El amortiguador es uno de los elementos más engañosos de su
           coche. Se desgasta tan progresivamente que no se siente nada.
           Un día conduce un coche que se pega a la carretera como un
           carril, un año después una pieza que rebota como un colchón
-          &mdash; y juraria que nada ha cambiado. El Escaneo Sonoro, en
+          &mdash; y juraría que nada ha cambiado. El Escaneo Sonoro, en
           cambio, ve la inflexión desde el primer escaneo comparado al
           anterior.
         </p>
 
-        <h2>Por que el oído no basta</h2>
+        <h2>Por qué el oído no basta</h2>
         <p>
           Un amortiguador sano aplasta un bache en un solo movimiento.
           Un amortiguador al 60&nbsp;% de desgaste deja pasar un rebote
           residual de unos pocos milímetros de amplitud &mdash;
-          imperceptible al oído, pero que se traduce en una perdida de
+          imperceptible al oído, pero que se traduce en una pérdida de
           apoyo medible en carretera mojada. El análisis espectral del
           audio de habitáculo captura este rebote residual como una
           firma característica alrededor de 8-15 Hz combinada con un
@@ -92,13 +92,13 @@ export function ArticleESRuidoSuspension() {
 
         <h2>El efecto cascada neumático-geometría-cremallera</h2>
         <p>
-          Esta es la secuencia que veo mas a menudo en taller. Un
+          Esta es la secuencia que veo más a menudo en taller. Un
           amortiguador fatigado desde hace dieciocho meses. El conductor
           no se da cuenta. Los neumáticos empiezan a marcar un cupping
-          irregular. Al cabo de un año mas, uno de los neumáticos
+          irregular. Al cabo de un año más, uno de los neumáticos
           delanteros hay que cambiarlo cuando le quedan 20&nbsp;000 km
           menos de lo previsto &mdash; primer sobrecoste: 180 euros. La
-          geometría esta entonces falseada por el ángulo de caída
+          geometría está entonces falseada por el ángulo de caída
           dinámico modificado por el rebote. La cremallera toma juego
           en seis meses: 800 euros suplementarios. Total final:
           1&nbsp;380 euros en vez de los 350 euros de amortiguadores de
@@ -109,11 +109,11 @@ export function ArticleESRuidoSuspension() {
         <h2>SVM 7 clases y 75,05&nbsp;%: que significa concretamente</h2>
         <p>
           Nuestro modelo de habitáculo separa siete categorías: freno,
-          suspensión, rodamiento, dirección, climatizacion, neumático y
+          suspensión, rodamiento, dirección, climatización, neumático y
           silencio de referencia. En un conjunto de prueba
           independiente, alcanza el 75,05&nbsp;% de precisión. Es menos
           que el 91,3&nbsp;% del escaneo motor, y no es casualidad: los
-          ruidos de habitáculo son mas variados, mas breves, mas
+          ruidos de habitáculo son más variados, más breves, más
           mezclados con el tráfico exterior. Pero 75&nbsp;% sigue
           estando muy por encima del oído humano en condiciones reales,
           sobre todo cuando el conductor se ha habituado a los sonidos
@@ -127,12 +127,12 @@ export function ArticleESRuidoSuspension() {
           &laquo;suspensión&raquo; al 62&nbsp;%. Manda revisar, el
           amortiguador delantero izquierdo pierde. Reparación 350
           euros, ITV pasada sin problema. Si hubiera llegado el día de
-          la ITV, rechazo inmediato, mas una segunda visita a pagar,
-          mas el riesgo de que el neumático también haya que
+          la ITV, rechazo inmediato, más una segunda visita a pagar,
+          más el riesgo de que el neumático también haya que
           cambiarlo.
         </p>
 
-        <h2>Para ir mas lejos</h2>
+        <h2>Para ir más lejos</h2>
         <p>
           Continue la lectura con el artículo sobre el{" "}
           <Link href="/es/blog/usure-invisible-composant-fatigue-endommage-autre">

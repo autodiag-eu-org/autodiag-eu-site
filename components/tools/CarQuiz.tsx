@@ -2,24 +2,16 @@
 
 import { useState, useCallback, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from "next-intl";
-import questionsData from "@/data/quiz/questions.json";
+import { useLocale, useTranslations } from "next-intl";
+import questions from "@/data/quiz/questions.json";
+import { uiLang } from "@/lib/ui-text";
 
 /* ------------------------------------------------------------------ */
 /*  Types                                                              */
 /* ------------------------------------------------------------------ */
 
-interface Question {
-  id: number;
-  question: string;
-  options: string[];
-  correctIndex: number;
-  explanation: string;
-}
-
 type Phase = "playing" | "result";
 
-const questions: Question[] = questionsData;
 const TOTAL = questions.length;
 const TIMER_SECONDS = 30;
 
@@ -83,6 +75,7 @@ function TimerRing({ seconds }: { seconds: number }) {
 
 export default function CarQuiz() {
   const t = useTranslations('quiz');
+  const lang = uiLang(useLocale());
   const [phase, setPhase] = useState<Phase>("playing");
   const [currentIndex, setCurrentIndex] = useState(0);
   const [score, setScore] = useState(0);
@@ -90,7 +83,8 @@ export default function CarQuiz() {
   const [timer, setTimer] = useState(TIMER_SECONDS);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
-  const question = questions[currentIndex];
+  const { id, correctIndex } = questions[currentIndex];
+  const question = { id, correctIndex, ...questions[currentIndex][lang] };
   const isAnswered = selectedOption !== null;
 
   /* Timer countdown */
@@ -245,7 +239,7 @@ export default function CarQuiz() {
         </span>
         <div className="flex items-center gap-4">
           <span className="text-sm font-semibold text-white">
-            {t('scoreLabel')} : {score}
+            {t('scoreLabel')}{lang === 'fr' ? ' : ' : ': '}{score}
           </span>
           <TimerRing seconds={timer} />
         </div>

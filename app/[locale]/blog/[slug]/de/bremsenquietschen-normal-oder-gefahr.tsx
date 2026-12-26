@@ -6,7 +6,7 @@ export function ArticleDEBremsenquietschen() {
   const faq: FaqItem[] = [
     {
       q: "Ist ein Bremsenquietschen immer ein Verschleisszeichen?",
-      a: "Nein. Ein Quietschen, das nur in den ersten Morgenkilometern auftritt, ist oft oberflächliche Korrosion der Scheiben, die nach wenigen Bremsungen verschwindet. Ein dauerhaftes Quietschen oder eines, das bei Druck schlimmer wird, zeigt dagegen fast immer echten Verschleiss an.",
+      a: "Nein. Ein Quietschen, das nur in den ersten Morgenkilometern auftritt, ist oft oberflächliche Korrosion der Scheiben, die nach wenigen Bremsungen verschwindet. Ein dauerhaftes Quietschen oder eines, das bei Druck schlimmer wird, zeigt dagegen fast immer echten Verschleiß an.",
     },
     {
       q: "Wie lange reicht die Lebensdauer noch, wenn das Quietschen beginnt?",
@@ -22,7 +22,7 @@ export function ArticleDEBremsenquietschen() {
     },
     {
       q: "Kann ich mit quietschenden Bremsen zum TÜV?",
-      a: "Ja, das Quietschen allein ist kein Ausschlussgrund. Aber der Verschleiss, den es signalisiert, kann zu einem Effizienzmangel am Bremsprüfstand führen &mdash; und das ist ein sofortiger Durchfall.",
+      a: "Ja, das Quietschen allein ist kein Ausschlussgrund. Aber der Verschleiß, den es signalisiert, kann zu einem Effizienzmangel am Bremsprüfstand führen &mdash; und das ist ein sofortiger Durchfall.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleDEBremsenquietschen() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Bremsenquietschen: normaler Verschleiss oder echte Gefahr?"
+        title="Bremsenquietschen: normaler Verschleiß oder echte Gefahr?"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
@@ -53,7 +53,7 @@ export function ArticleDEBremsenquietschen() {
           Hochfrequenzschwingung, typischerweise zwischen 4 und 12&nbsp;kHz,
           die sich im Metallteil ausbreitet. Bei neuen Belägen dämpft das
           organische oder keramische Material diese Schwingung. Bei
-          Verschleiss rückt der Metallträger näher an die Scheibe, und
+          Verschleiß rückt der Metallträger näher an die Scheibe, und
           die Dämpfung bricht zusammen. Das Quietschen erscheint.
         </p>
 
@@ -82,7 +82,7 @@ export function ArticleDEBremsenquietschen() {
         <p>
           Viertens der klemmende Sattel. Eine festgegangene Führung
           belastet nur einen Belag, der schief abnutzt, die Scheibe wird
-          asymmetrisch heiss, und das Quietschen kommt mit einem Ziehen
+          asymmetrisch heiß, und das Quietschen kommt mit einem Ziehen
           des Fahrzeugs beim Bremsen. Das ist der teuerste Fall, denn ein
           neuer Sattel kostet eingebaut zwischen 120 und 400&nbsp;EUR.
         </p>
@@ -103,7 +103,7 @@ export function ArticleDEBremsenquietschen() {
         <p>
           Unser Innenraum-SVM ist auf 7 Klangklassen trainiert, mit 138
           in Echtzeit extrahierten Merkmalen. Er erreicht 75,05&nbsp;%
-          Genauigkeit, das heisst, von zehn Scans sind sieben bis acht
+          Genauigkeit, das heißt, von zehn Scans sind sieben bis acht
           Diagnosen auf Anhieb korrekt. Besser noch: Er vergleicht Ihren
           heutigen Scan mit denen der Vormonate. Wenn die
           Bremsen-Konfidenz von 15&nbsp;% im Januar auf 55&nbsp;% im

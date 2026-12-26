@@ -1,0 +1,522 @@
+{
+ "countries": [
+  {
+   "code": "FR",
+   "flag": "🇫🇷",
+   "short": "CT",
+   "name": {
+    "fr": "Contrôle technique (France)",
+    "en": "Contrôle technique (France)",
+    "de": "Contrôle technique (Frankreich)",
+    "es": "Contrôle technique (Francia)",
+    "pt": "Contrôle technique (França)"
+   },
+   "authority": {
+    "fr": "UTAC-OTC",
+    "en": "UTAC-OTC",
+    "de": "UTAC-OTC",
+    "es": "UTAC-OTC",
+    "pt": "UTAC-OTC"
+   },
+   "frequency": {
+    "fr": "4 ans après la première immatriculation, puis tous les 2 ans",
+    "en": "4 years after first registration, then every 2 years",
+    "de": "4 Jahre nach der Erstzulassung, danach alle 2 Jahre",
+    "es": "4 años después de la primera matriculación y luego cada 2 años",
+    "pt": "4 anos após a primeira matrícula, depois de 2 em 2 anos"
+   }
+  },
+  {
+   "code": "DE",
+   "flag": "🇩🇪",
+   "short": "TÜV",
+   "name": {
+    "fr": "Hauptuntersuchung – TÜV (Allemagne)",
+    "en": "Hauptuntersuchung – TÜV (Germany)",
+    "de": "Hauptuntersuchung – HU (Deutschland)",
+    "es": "Hauptuntersuchung – TÜV (Alemania)",
+    "pt": "Hauptuntersuchung – TÜV (Alemanha)"
+   },
+   "authority": {
+    "fr": "TÜV, DEKRA, GTÜ, KÜS",
+    "en": "TÜV, DEKRA, GTÜ, KÜS",
+    "de": "TÜV, DEKRA, GTÜ, KÜS",
+    "es": "TÜV, DEKRA, GTÜ, KÜS",
+    "pt": "TÜV, DEKRA, GTÜ, KÜS"
+   },
+   "frequency": {
+    "fr": "3 ans après la première immatriculation, puis tous les 2 ans",
+    "en": "3 years after first registration, then every 2 years",
+    "de": "3 Jahre nach der Erstzulassung, danach alle 2 Jahre",
+    "es": "3 años después de la primera matriculación y luego cada 2 años",
+    "pt": "3 anos após a primeira matrícula, depois de 2 em 2 anos"
+   }
+  },
+  {
+   "code": "CH",
+   "flag": "🇨🇭",
+   "short": "MFK",
+   "name": {
+    "fr": "Expertise – MFK (Suisse)",
+    "en": "Vehicle inspection – MFK (Switzerland)",
+    "de": "Motorfahrzeugkontrolle – MFK (Schweiz)",
+    "es": "Inspección – MFK (Suiza)",
+    "pt": "Inspeção – MFK (Suíça)"
+   },
+   "authority": {
+    "fr": "Service des automobiles du canton",
+    "en": "Cantonal road traffic office",
+    "de": "Strassenverkehrsamt des Kantons",
+    "es": "Oficina de tráfico del cantón",
+    "pt": "Serviço de automóveis do cantão"
+   },
+   "frequency": {
+    "fr": "5 ans après la première mise en circulation, puis 3 ans après, ensuite tous les 2 ans",
+    "en": "5 years after first registration, then 3 years later, then every 2 years",
+    "de": "5 Jahre nach der ersten Inverkehrsetzung, dann nach 3 Jahren, danach alle 2 Jahre",
+    "es": "5 años después de la primera puesta en circulación, luego a los 3 años y después cada 2 años",
+    "pt": "5 anos após a primeira entrada em circulação, depois ao fim de 3 anos e, a seguir, de 2 em 2 anos"
+   }
+  },
+  {
+   "code": "ES",
+   "flag": "🇪🇸",
+   "short": "ITV",
+   "name": {
+    "fr": "Inspección Técnica de Vehículos – ITV (Espagne)",
+    "en": "Inspección Técnica de Vehículos – ITV (Spain)",
+    "de": "Inspección Técnica de Vehículos – ITV (Spanien)",
+    "es": "Inspección Técnica de Vehículos – ITV (España)",
+    "pt": "Inspección Técnica de Vehículos – ITV (Espanha)"
+   },
+   "authority": {
+    "fr": "Communautés autonomes, ministère de l’Industrie",
+    "en": "Regional governments, Ministry of Industry",
+    "de": "Autonome Gemeinschaften, Industrieministerium",
+    "es": "Comunidades autónomas, Ministerio de Industria",
+    "pt": "Comunidades autónomas, Ministério da Indústria"
+   },
+   "frequency": {
+    "fr": "4 ans après la première immatriculation, puis tous les 2 ans ; tous les ans à partir de 10 ans",
+    "en": "4 years after first registration, then every 2 years; every year from 10 years old",
+    "de": "4 Jahre nach der Erstzulassung, danach alle 2 Jahre; ab 10 Jahren jährlich",
+    "es": "4 años después de la primera matriculación, luego cada 2 años; cada año a partir de los 10 años",
+    "pt": "4 anos após a primeira matrícula, depois de 2 em 2 anos; todos os anos a partir dos 10 anos"
+   }
+  },
+  {
+   "code": "PT",
+   "flag": "🇵🇹",
+   "short": "IPO",
+   "name": {
+    "fr": "Inspeção Periódica Obrigatória – IPO (Portugal)",
+    "en": "Inspeção Periódica Obrigatória – IPO (Portugal)",
+    "de": "Inspeção Periódica Obrigatória – IPO (Portugal)",
+    "es": "Inspeção Periódica Obrigatória – IPO (Portugal)",
+    "pt": "Inspeção Periódica Obrigatória – IPO (Portugal)"
+   },
+   "authority": {
+    "fr": "IMT",
+    "en": "IMT",
+    "de": "IMT",
+    "es": "IMT",
+    "pt": "IMT"
+   },
+   "frequency": {
+    "fr": "4 ans après la première immatriculation, puis tous les 2 ans ; tous les ans à partir de 8 ans",
+    "en": "4 years after first registration, then every 2 years; every year from 8 years old",
+    "de": "4 Jahre nach der Erstzulassung, danach alle 2 Jahre; ab 8 Jahren jährlich",
+    "es": "4 años después de la primera matriculación, luego cada 2 años; cada año a partir de los 8 años",
+    "pt": "4 anos após a primeira matrícula, depois de 2 em 2 anos; todos os anos a partir dos 8 anos"
+   }
+  },
+  {
+   "code": "GB",
+   "flag": "🇬🇧",
+   "short": "MOT",
+   "name": {
+    "fr": "MOT (Grande-Bretagne)",
+    "en": "MOT test (Great Britain)",
+    "de": "MOT (Großbritannien)",
+    "es": "MOT (Gran Bretaña)",
+    "pt": "MOT (Grã-Bretanha)"
+   },
+   "authority": {
+    "fr": "DVSA",
+    "en": "DVSA",
+    "de": "DVSA",
+    "es": "DVSA",
+    "pt": "DVSA"
+   },
+   "frequency": {
+    "fr": "3 ans après la première immatriculation, puis tous les ans",
+    "en": "3 years after first registration, then every year",
+    "de": "3 Jahre nach der Erstzulassung, danach jährlich",
+    "es": "3 años después de la primera matriculación y luego cada año",
+    "pt": "3 anos após a primeira matrícula, depois todos os anos"
+   }
+  }
+ ],
+ "points": [
+  {
+   "id": "p01",
+   "obd2Checkable": true,
+   "name": {
+    "fr": "Éclairage et signalisation",
+    "en": "Lights and signalling",
+    "de": "Beleuchtung und Signale",
+    "es": "Alumbrado y señalización",
+    "pt": "Iluminação e sinalização"
+   },
+   "description": {
+    "fr": "Feux de croisement et de route, clignotants, feux stop, feux de recul, antibrouillard et éclairage de plaque : tout doit fonctionner. Hauteur des faisceaux réglée.",
+    "en": "Dipped and main beam, indicators, brake lights, reversing lights, fog lights and number plate light must all work. Headlamp aim must be correct.",
+    "de": "Abblend- und Fernlicht, Blinker, Bremslichter, Rückfahrlicht, Nebelschlussleuchte und Kennzeichenbeleuchtung müssen funktionieren. Leuchtweite richtig eingestellt.",
+    "es": "Luces de cruce y de carretera, intermitentes, luces de freno, de marcha atrás, antiniebla y de matrícula: todo debe funcionar. Altura de los faros regulada.",
+    "pt": "Médios e máximos, piscas, luzes de travagem, de marcha-atrás, de nevoeiro e da matrícula: tudo tem de funcionar. Altura dos faróis regulada."
+   }
+  },
+  {
+   "id": "p02",
+   "obd2Checkable": true,
+   "name": {
+    "fr": "Freinage",
+    "en": "Brakes",
+    "de": "Bremsen",
+    "es": "Frenos",
+    "pt": "Travões"
+   },
+   "description": {
+    "fr": "Efficacité du frein de service et du frein de stationnement. Épaisseur des disques et des plaquettes, état des flexibles, niveau du liquide de frein.",
+    "en": "Service brake and parking brake efficiency. Disc and pad thickness, condition of the hoses, brake fluid level.",
+    "de": "Wirkung der Betriebs- und der Feststellbremse. Dicke der Bremsscheiben und Bremsbeläge, Zustand der Bremsschläuche, Stand der Bremsflüssigkeit.",
+    "es": "Eficacia del freno de servicio y del freno de estacionamiento. Grosor de discos y pastillas, estado de los latiguillos, nivel del líquido de frenos.",
+    "pt": "Eficácia do travão de serviço e do travão de estacionamento. Espessura dos discos e das pastilhas, estado dos tubos flexíveis, nível do líquido dos travões."
+   }
+  },
+  {
+   "id": "p03",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Direction",
+    "en": "Steering",
+    "de": "Lenkung",
+    "es": "Dirección",
+    "pt": "Direção"
+   },
+   "description": {
+    "fr": "Jeu dans la direction, état des rotules, des biellettes et des soufflets de crémaillère. Fonctionnement de l'assistance.",
+    "en": "Play in the steering, condition of the ball joints, track rods and rack gaiters. Power steering must work.",
+    "de": "Spiel in der Lenkung, Zustand der Kugelgelenke, Spurstangen und Lenkmanschetten. Funktion der Servolenkung.",
+    "es": "Holgura en la dirección, estado de las rótulas, bieletas y fuelles de la cremallera. Funcionamiento de la dirección asistida.",
+    "pt": "Folga na direção, estado das rótulas, das barras e dos foles da cremalheira. Funcionamento da direção assistida."
+   }
+  },
+  {
+   "id": "p04",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Visibilité",
+    "en": "Visibility",
+    "de": "Sicht",
+    "es": "Visibilidad",
+    "pt": "Visibilidade"
+   },
+   "description": {
+    "fr": "Pare-brise sans fissure ni impact dans le champ de vision du conducteur. Essuie-glaces et lave-glace en état de marche.",
+    "en": "No crack or chip in the driver's field of view on the windscreen. Wipers and washers must work.",
+    "de": "Keine Risse oder Steinschläge im Sichtfeld des Fahrers. Scheibenwischer und Scheibenwaschanlage funktionieren.",
+    "es": "Parabrisas sin grietas ni impactos en el campo de visión del conductor. Limpiaparabrisas y lavaparabrisas en buen estado.",
+    "pt": "Para-brisas sem fissuras nem impactos no campo de visão do condutor. Limpa-para-brisas e lava-para-brisas a funcionar."
+   }
+  },
+  {
+   "id": "p05",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Suspension",
+    "en": "Suspension",
+    "de": "Federung und Dämpfung",
+    "es": "Suspensión",
+    "pt": "Suspensão"
+   },
+   "description": {
+    "fr": "État des amortisseurs, des ressorts, des silentblocs et des bras de suspension. Pas de fuite d'huile sur les amortisseurs.",
+    "en": "Condition of the shock absorbers, springs, bushes and suspension arms. No oil leaking from the shock absorbers.",
+    "de": "Zustand der Stoßdämpfer, Federn, Gummilager und Querlenker. Kein Ölaustritt an den Stoßdämpfern.",
+    "es": "Estado de los amortiguadores, muelles, silentblocks y brazos de suspensión. Sin fugas de aceite en los amortiguadores.",
+    "pt": "Estado dos amortecedores, molas, silentblocks e braços de suspensão. Sem fugas de óleo nos amortecedores."
+   }
+  },
+  {
+   "id": "p06",
+   "obd2Checkable": true,
+   "name": {
+    "fr": "Émissions polluantes",
+    "en": "Exhaust emissions",
+    "de": "Abgas",
+    "es": "Emisiones contaminantes",
+    "pt": "Emissões poluentes"
+   },
+   "description": {
+    "fr": "Mesure des gaz d'échappement : CO et lambda en essence, opacité des fumées en diesel. Catalyseur, sonde lambda et filtre à particules en bon état.",
+    "en": "Exhaust gas test: CO and lambda for petrol, smoke opacity for diesel. Catalytic converter, lambda sensor and particulate filter in good condition.",
+    "de": "Abgasmessung: CO und Lambda beim Benziner, Trübungswert beim Diesel. Katalysator, Lambdasonde und Partikelfilter in gutem Zustand.",
+    "es": "Medición de los gases de escape: CO y lambda en gasolina, opacidad en diésel. Catalizador, sonda lambda y filtro de partículas en buen estado.",
+    "pt": "Medição dos gases de escape: CO e lambda na gasolina, opacidade no gasóleo. Catalisador, sonda lambda e filtro de partículas em bom estado."
+   }
+  },
+  {
+   "id": "p07",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Pneus",
+    "en": "Tyres",
+    "de": "Reifen",
+    "es": "Neumáticos",
+    "pt": "Pneus"
+   },
+   "description": {
+    "fr": "Profondeur des sculptures : 1,6 mm au minimum. Pas de hernie ni de coupure, usure régulière, mêmes dimensions sur un même essieu.",
+    "en": "Tread depth: 1.6 mm minimum. No bulges or cuts, even wear, same size on the same axle.",
+    "de": "Profiltiefe: mindestens 1,6 mm. Keine Beulen oder Schnitte, gleichmäßiger Verschleiß, gleiche Größe auf einer Achse.",
+    "es": "Profundidad del dibujo: 1,6 mm como mínimo. Sin bultos ni cortes, desgaste regular, mismas medidas en un mismo eje.",
+    "pt": "Profundidade do piso: 1,6 mm no mínimo. Sem bolhas nem cortes, desgaste regular, mesmas medidas no mesmo eixo."
+   }
+  },
+  {
+   "id": "p08",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Carrosserie et châssis",
+    "en": "Body and chassis",
+    "de": "Karosserie und Rahmen",
+    "es": "Carrocería y bastidor",
+    "pt": "Carroçaria e quadro"
+   },
+   "description": {
+    "fr": "Pas de corrosion perforante ni de déformation dangereuse. Éléments de carrosserie bien fixés, longerons et plancher sains.",
+    "en": "No rust holes or dangerous deformation. Body panels secure, chassis members and floor sound.",
+    "de": "Keine Durchrostung, keine gefährliche Verformung. Karosserieteile fest, Längsträger und Bodengruppe in Ordnung.",
+    "es": "Sin corrosión perforante ni deformaciones peligrosas. Elementos de carrocería bien fijados, largueros y piso en buen estado.",
+    "pt": "Sem corrosão perfurante nem deformações perigosas. Elementos da carroçaria bem fixos, longarinas e piso em bom estado."
+   }
+  },
+  {
+   "id": "p09",
+   "obd2Checkable": true,
+   "name": {
+    "fr": "Équipements de sécurité",
+    "en": "Safety equipment",
+    "de": "Sicherheitsausstattung",
+    "es": "Equipos de seguridad",
+    "pt": "Equipamentos de segurança"
+   },
+   "description": {
+    "fr": "Ceintures en bon état et qui se verrouillent. Voyant d'airbag éteint moteur tournant. Triangle et gilet là où ils sont obligatoires.",
+    "en": "Seat belts in good condition and locking properly. Airbag light off with the engine running. Warning triangle and hi-vis vest where required.",
+    "de": "Sicherheitsgurte in gutem Zustand und mit funktionierender Verriegelung. Airbag-Leuchte bei laufendem Motor aus. Warndreieck, Weste und Verbandkasten, wo vorgeschrieben.",
+    "es": "Cinturones en buen estado y que se bloquean. Testigo del airbag apagado con el motor en marcha. Dispositivos de emergencia y chaleco donde sean obligatorios.",
+    "pt": "Cintos em bom estado e a bloquear corretamente. Luz do airbag apagada com o motor a trabalhar. Triângulo e colete onde são obrigatórios."
+   }
+  },
+  {
+   "id": "p10",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Moteur et boîte",
+    "en": "Engine and gearbox",
+    "de": "Motor und Getriebe",
+    "es": "Motor y caja de cambios",
+    "pt": "Motor e caixa"
+   },
+   "description": {
+    "fr": "Pas de fuite d'huile, de liquide de refroidissement ou de direction assistée. Durites, courroie d'accessoires et supports moteur en bon état.",
+    "en": "No oil, coolant or power steering fluid leaks. Hoses, auxiliary belt and engine mounts in good condition.",
+    "de": "Kein Austritt von Öl, Kühlmittel oder Servoöl. Schläuche, Keilrippenriemen und Motorlager in gutem Zustand.",
+    "es": "Sin fugas de aceite, de refrigerante ni de dirección asistida. Manguitos, correa de accesorios y soportes del motor en buen estado.",
+    "pt": "Sem fugas de óleo, de líquido de arrefecimento ou de direção assistida. Mangueiras, correia de acessórios e apoios do motor em bom estado."
+   }
+  },
+  {
+   "id": "p11",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Roues et transmission",
+    "en": "Wheels and driveshafts",
+    "de": "Räder und Antriebswellen",
+    "es": "Ruedas y transmisión",
+    "pt": "Rodas e transmissão"
+   },
+   "description": {
+    "fr": "Pas de jeu dans les roulements de roue. Cardans et soufflets en bon état, jantes non voilées, roues bien serrées.",
+    "en": "No play in the wheel bearings. Driveshafts and gaiters in good condition, wheels not buckled and properly tightened.",
+    "de": "Kein Spiel in den Radlagern. Antriebswellen und Manschetten in gutem Zustand, Felgen ohne Schlag, Räder fest angezogen.",
+    "es": "Sin holgura en los rodamientos. Palieres y fuelles en buen estado, llantas sin alabeo, ruedas bien apretadas.",
+    "pt": "Sem folga nos rolamentos. Semieixos e foles em bom estado, jantes sem empeno, rodas bem apertadas."
+   }
+  },
+  {
+   "id": "p12",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Identification du véhicule",
+    "en": "Vehicle identification",
+    "de": "Fahrzeugidentifikation",
+    "es": "Identificación del vehículo",
+    "pt": "Identificação do veículo"
+   },
+   "description": {
+    "fr": "Plaques lisibles et conformes. Le numéro de châssis (VIN) correspond aux papiers du véhicule.",
+    "en": "Number plates legible and compliant. The chassis number (VIN) matches the vehicle documents.",
+    "de": "Kennzeichen lesbar und vorschriftsmäßig. Die Fahrgestellnummer (FIN) stimmt mit den Fahrzeugpapieren überein.",
+    "es": "Matrículas legibles y conformes. El número de bastidor (VIN) coincide con la documentación.",
+    "pt": "Matrículas legíveis e conformes. O número de chassis (VIN) corresponde aos documentos do veículo."
+   }
+  },
+  {
+   "id": "p13",
+   "obd2Checkable": true,
+   "name": {
+    "fr": "Système OBD (antipollution)",
+    "en": "OBD system (emissions)",
+    "de": "OBD-System (Abgas)",
+    "es": "Sistema OBD (emisiones)",
+    "pt": "Sistema OBD (emissões)"
+   },
+   "description": {
+    "fr": "Lecture par la prise OBD2 : pas de code défaut lié aux émissions, voyant moteur éteint, autotests (readiness) terminés.",
+    "en": "Read through the OBD2 port: no emissions-related fault code, engine light off, self-tests (readiness) completed.",
+    "de": "Auslesen über die OBD2-Buchse: kein abgasrelevanter Fehlercode, Motorleuchte aus, Selbsttests (Readiness) abgeschlossen.",
+    "es": "Lectura por la toma OBD2: ningún código de avería de emisiones, testigo del motor apagado, autocomprobaciones (readiness) terminadas.",
+    "pt": "Leitura pela tomada OBD2: nenhum código de avaria de emissões, luz do motor apagada, autotestes (readiness) concluídos."
+   }
+  },
+  {
+   "id": "p14",
+   "obd2Checkable": true,
+   "name": {
+    "fr": "Circuit électrique",
+    "en": "Electrical system",
+    "de": "Elektrik",
+    "es": "Sistema eléctrico",
+    "pt": "Sistema elétrico"
+   },
+   "description": {
+    "fr": "Batterie bien fixée et sans fuite. Câblage visible, fusibles et relais en bon état.",
+    "en": "Battery secure and not leaking. Visible wiring, fuses and relays in good condition.",
+    "de": "Batterie fest und dicht. Sichtbare Kabel, Sicherungen und Relais in gutem Zustand.",
+    "es": "Batería bien fijada y sin fugas. Cableado visible, fusibles y relés en buen estado.",
+    "pt": "Bateria bem fixa e sem fugas. Cablagem visível, fusíveis e relés em bom estado."
+   }
+  },
+  {
+   "id": "p15",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Échappement",
+    "en": "Exhaust",
+    "de": "Auspuff",
+    "es": "Escape",
+    "pt": "Escape"
+   },
+   "description": {
+    "fr": "Ligne étanche et bien fixée, sans bruit anormal ni corrosion perforante.",
+    "en": "System sealed and secure, no abnormal noise and no rust holes.",
+    "de": "Anlage dicht und fest, kein ungewöhnliches Geräusch, keine Durchrostung.",
+    "es": "Línea estanca y bien fijada, sin ruidos anormales ni corrosión perforante.",
+    "pt": "Linha estanque e bem fixa, sem ruídos anormais nem corrosão perfurante."
+   }
+  },
+  {
+   "id": "p16",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Rétroviseurs",
+    "en": "Mirrors",
+    "de": "Spiegel",
+    "es": "Retrovisores",
+    "pt": "Espelhos retrovisores"
+   },
+   "description": {
+    "fr": "Rétroviseurs intérieur et extérieurs présents, bien fixés, miroir en bon état.",
+    "en": "Interior and door mirrors present and secure, glass in good condition.",
+    "de": "Innen- und Außenspiegel vorhanden und fest, Spiegelfläche in gutem Zustand.",
+    "es": "Retrovisores interior y exteriores presentes y bien fijados, espejo en buen estado.",
+    "pt": "Espelhos interior e exteriores presentes e bem fixos, vidro em bom estado."
+   }
+  },
+  {
+   "id": "p17",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Antivol et contacteur",
+    "en": "Steering lock and ignition",
+    "de": "Zündschloss und Lenkradschloss",
+    "es": "Contacto y bloqueo de la dirección",
+    "pt": "Ignição e bloqueio da direção"
+   },
+   "description": {
+    "fr": "Le contacteur de démarrage et le blocage de la direction fonctionnent.",
+    "en": "The ignition switch and the steering lock work.",
+    "de": "Zündschloss und Lenkradsperre funktionieren.",
+    "es": "El contacto de arranque y el bloqueo de la dirección funcionan.",
+    "pt": "O contacto de ignição e o bloqueio da direção funcionam."
+   }
+  },
+  {
+   "id": "p18",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Avertisseur sonore",
+    "en": "Horn",
+    "de": "Hupe",
+    "es": "Claxon",
+    "pt": "Buzina"
+   },
+   "description": {
+    "fr": "Le klaxon fonctionne, avec un son continu et assez fort.",
+    "en": "The horn works, with a continuous and loud enough sound.",
+    "de": "Die Hupe funktioniert, mit gleichmäßigem und ausreichend lautem Ton.",
+    "es": "El claxon funciona, con un sonido continuo y suficientemente fuerte.",
+    "pt": "A buzina funciona, com um som contínuo e suficientemente forte."
+   }
+  },
+  {
+   "id": "p19",
+   "obd2Checkable": false,
+   "name": {
+    "fr": "Réservoir et carburant",
+    "en": "Fuel tank and lines",
+    "de": "Tank und Kraftstoffleitungen",
+    "es": "Depósito y combustible",
+    "pt": "Depósito e combustível"
+   },
+   "description": {
+    "fr": "Pas de fuite ni d'odeur de carburant. Bouchon étanche, réservoir et canalisations bien fixés.",
+    "en": "No fuel leak or fuel smell. Sealed filler cap, tank and lines secure.",
+    "de": "Kein Kraftstoffaustritt, kein Benzingeruch. Tankdeckel dicht, Tank und Leitungen fest.",
+    "es": "Sin fugas ni olor a combustible. Tapón estanco, depósito y tuberías bien fijados.",
+    "pt": "Sem fugas nem cheiro a combustível. Tampão estanque, depósito e tubagens bem fixos."
+   }
+  },
+  {
+   "id": "p20",
+   "obd2Checkable": true,
+   "name": {
+    "fr": "Tableau de bord et voyants",
+    "en": "Dashboard and warning lights",
+    "de": "Armaturenbrett und Warnleuchten",
+    "es": "Cuadro de instrumentos y testigos",
+    "pt": "Painel e luzes de aviso"
+   },
+   "description": {
+    "fr": "Le compteur de vitesse fonctionne. Les voyants (ABS, airbag, moteur) s'allument au contact, puis s'éteignent.",
+    "en": "The speedometer works. The warning lights (ABS, airbag, engine) come on with the ignition, then go out.",
+    "de": "Der Tacho funktioniert. Die Warnleuchten (ABS, Airbag, Motor) leuchten beim Einschalten der Zündung auf und gehen dann aus.",
+    "es": "El velocímetro funciona. Los testigos (ABS, airbag, motor) se encienden al dar el contacto y luego se apagan.",
+    "pt": "O velocímetro funciona. As luzes de aviso (ABS, airbag, motor) acendem ao ligar a ignição e depois apagam-se."
+   }
+  }
+ ]
+}

@@ -8,12 +8,12 @@ export function ArticleESPrepararITV() {
       date="2026-03-10"
       author="AutoDiag EU"
       readingTime={9}
-      category="Guia practica"
+      category="Guía practica"
     >
       <p>
         La ITV (Inspección Técnica de Vehículos) es obligatoria en España
         &mdash; y en toda Europa. Sin embargo, cada año miles de coches son
-        rechazados por defectos que podrian haberse detectado y corregido
+        rechazados por defectos que podrían haberse detectado y corregido
         fácilmente antes de la cita. Según las estadísticas de las estaciones
         ITV, aproximadamente <strong>un 30% de los vehículos</strong> no
         supera la inspección a la primera. Y eso supone tiempo perdido, dinero
@@ -33,20 +33,20 @@ export function ArticleESPrepararITV() {
       <ul>
         <li>
           <strong>España (ITV)</strong> &mdash; Obligatoria a partir de los 4
-          anos, cada 2 anos hasta los 10, y luego cada año. Coste:
+          años, cada 2 años hasta los 10, y luego cada año. Coste:
           30&ndash;50&nbsp;&euro; según comunidad autónoma.
         </li>
         <li>
-          <strong>Francia (CT)</strong> &mdash; Cada 2 anos desde los 4 anos
+          <strong>Francia (CT)</strong> &mdash; Cada 2 años desde los 4 años
           del vehículo. Coste: 70&ndash;90&nbsp;&euro;.
         </li>
         <li>
-          <strong>Alemania (TUV)</strong> &mdash; Cada 2 anos (HU +
+          <strong>Alemania (TUV)</strong> &mdash; Cada 2 años (HU +
           AU). Coste: 100&ndash;150&nbsp;&euro;.
         </li>
         <li>
-          <strong>Suiza (MFK)</strong> &mdash; A los 4 anos, luego cada 3
-          anos. Coste: 50&ndash;80 CHF.
+          <strong>Suiza (MFK)</strong> &mdash; A los 4 años, luego cada 3
+          años. Coste: 50&ndash;80 CHF.
         </li>
         <li>
           <strong>Portugal (IPO)</strong> &mdash; Régimen similar al español.
@@ -62,7 +62,7 @@ export function ArticleESPrepararITV() {
         intermitentes delanteros y traseros, luces de posición, luces de
         freno, luz de marcha atrás, luz de matrícula y antiniebla (si los
         tienes). Comprueba que no hay ninguna bombilla fundida, que los faros
-        estan bien alineados y que las ópticas no estan demasiado
+        están bien alineados y que las ópticas no están demasiado
         amarillentas o rayadas. Un faro desalineado es motivo de rechazo.
       </p>
 
@@ -72,19 +72,19 @@ export function ArticleESPrepararITV() {
         visualmente el desgaste de las pastillas a través de las llantas. El
         freno de mano debe inmovilizar el coche en pendiente. Si notas
         vibraciones al frenar, puede que tengas un disco alabeado. Revisa
-        también el nivel del liquido de frenos &mdash; debe estar entre el
+        también el nivel del líquido de frenos &mdash; debe estar entre el
         mínimo y el máximo.
       </p>
 
       <h3>3. Emisiones</h3>
       <p>
-        Este es uno de los puntos mas críticos, especialmente en diesel. El
-        inspector medira las emisiones del escape (opacimetria en diesel,
+        Este es uno de los puntos más críticos, especialmente en diésel. El
+        inspector medirá las emisiones del escape (opacimetria en diésel,
         análisis de gases en gasolina). Si tu coche tiene filtro de
-        partículas (FAP/DPF), asegurate de que no esta obstruido. Un viaje
+        partículas (FAP/DPF), asegúrate de que no está obstruido. Un viaje
         largo por autopista a buen régimen antes de la ITV ayuda a regenerar
         el filtro. Si tienes un código de avería activo relacionado con
-        emisiones, la ITV sera un rechazo seguro.
+        emisiones, la ITV será un rechazo seguro.
       </p>
 
       <h3>4. Neumáticos</h3>
@@ -110,7 +110,7 @@ export function ArticleESPrepararITV() {
       <p>
         El parabrisas no debe tener grietas en la zona de barrido del
         limpiaparabrisas. Las escobillas deben limpiar correctamente y el
-        deposito del lavaparabrisas debe tener liquido. Los retrovisores
+        depósito del lavaparabrisas debe tener líquido. Los retrovisores
         deben estar completos y bien sujetos. Los cristales no pueden tener
         láminas tintadas no homologadas.
       </p>
@@ -119,7 +119,7 @@ export function ArticleESPrepararITV() {
       <p>
         Revisa que no haya puntos de óxido perforante en los bajos, los
         pasos de rueda o las zonas estructurales. Las puertas deben abrir y
-        cerrar correctamente. El capo y el maletero deben disponer de su
+        cerrar correctamente. El capó y el maletero deben disponer de su
         sistema de retención. La matrícula debe ser legible y estar bien
         fijada.
       </p>
@@ -137,9 +137,9 @@ export function ArticleESPrepararITV() {
       <p>
         Con AutoDiag EU puedes hacer un pre-chequeo completo antes de ir a la
         ITV. La app lee todos los códigos de avería almacenados en la
-        centralita y te índica cuales son motivo de rechazo. También
+        centralita y te indica cuáles son motivo de rechazo. También
         comprueba los <strong>monitores de preparación</strong> (readiness
-        monitors) &mdash; si alguno no esta listo, el inspector puede
+        monitors) &mdash; si alguno no está listo, el inspector puede
         rechazar el vehículo. Además, puedes consultar los datos en tiempo
         real del motor para verificar que todo funciona dentro de los
         parámetros normales.
@@ -148,17 +148,17 @@ export function ArticleESPrepararITV() {
       <h2>Calendario ideal de preparación</h2>
       <ul>
         <li><strong>2 semanas antes</strong> &mdash; Lectura OBD2 completa con AutoDiag EU. Repara cualquier código activo.</li>
-        <li><strong>1 semana antes</strong> &mdash; Revisión visual completa: luces, neumáticos, liquidos, limpiaparabrisas.</li>
-        <li><strong>3 dias antes</strong> &mdash; Viaje largo por autopista (30 min a 3.000 RPM) para regenerar el FAP y completar los monitores.</li>
-        <li><strong>El día anterior</strong> &mdash; Segunda lectura OBD2 para confirmar que todo esta limpio.</li>
+        <li><strong>1 semana antes</strong> &mdash; Revisión visual completa: luces, neumáticos, líquidos, limpiaparabrisas.</li>
+        <li><strong>3 días antes</strong> &mdash; Viaje largo por autopista (30 min a 3.000 RPM) para regenerar el FAP y completar los monitores.</li>
+        <li><strong>El día anterior</strong> &mdash; Segunda lectura OBD2 para confirmar que todo está limpio.</li>
         <li><strong>El día de la ITV</strong> &mdash; Llega con el motor caliente (los monitores dan mejor lectura en caliente).</li>
       </ul>
 
-      <h2>Los 5 motivos de rechazo mas frecuentes</h2>
+      <h2>Los 5 motivos de rechazo más frecuentes</h2>
       <ol>
         <li><strong>Iluminación defectuosa</strong> &mdash; bombillas fundidas o faros desalineados (28% de los rechazos)</li>
         <li><strong>Emisiones fuera de norma</strong> &mdash; FAP obstruido, catalizador gastado, sonda lambda averiada (22%)</li>
-        <li><strong>Frenos desgastados</strong> &mdash; pastillas al límite, discos alabeados, liquido bajo (18%)</li>
+        <li><strong>Frenos desgastados</strong> &mdash; pastillas al límite, discos alabeados, líquido bajo (18%)</li>
         <li><strong>Suspensión deteriorada</strong> &mdash; amortiguadores vencidos, rótulas con holgura (15%)</li>
         <li><strong>Neumáticos en mal estado</strong> &mdash; dibujo insuficiente, deformaciones, presión incorrecta (10%)</li>
       </ol>
@@ -167,8 +167,8 @@ export function ArticleESPrepararITV() {
       <p>
         Pasar la ITV a la primera no es cuestión de suerte &mdash; es cuestión
         de preparación. Con esta lista de comprobación y una lectura OBD2
-        previa con AutoDiag EU, reduces drasticamente el riesgo de rechazo.
-        Invierte 30 minutos en revisar tu coche antes de la cita y ahorrate
+        previa con AutoDiag EU, reduces drásticamente el riesgo de rechazo.
+        Invierte 30 minutos en revisar tu coche antes de la cita y ahórrate
         el tiempo, el dinero y la frustración de tener que volver.
       </p>
     </ArticleLayout>

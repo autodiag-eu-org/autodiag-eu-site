@@ -10,7 +10,7 @@ export function ArticleDETeuerstePannen2026() {
     },
     {
       q: "Welches Alter ist am riskantesten für grosse Pannen?",
-      a: "Zwischen 8 und 14 Jahren für die Mehrheit der schweren mechanischen Pannen. Das ist die Periode, in der der Zahnriemen das Ende erreicht, der Turbo zu ermüden beginnt, und Zwischenverschleissteile (Kupplung, Stossdämpfer) ihre Schäden kumulieren.",
+      a: "Zwischen 8 und 14 Jahren für die Mehrheit der schweren mechanischen Pannen. Das ist die Periode, in der der Zahnriemen das Ende erreicht, der Turbo zu ermüden beginnt, und Zwischenverschleissteile (Kupplung, Stoßdämpfer) ihre Schäden kumulieren.",
     },
     {
       q: "Kann man all diese Pannen vorhersehen?",

@@ -5,8 +5,8 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleConsommationExcessiveCarburant() {
   const faq: FaqItem[] = [
     {
-      q: "A partir de quelle différence une consommation est-elle anormale ?",
-      a: "Au-delà de 15% d&apos;écart par rapport à la consommation annoncée (WLTP ou constructeur), ou au-delà de 20% de la moyenne que vous aviez habituellement, c&apos;est un signal. Par exemple si votre voiture consomme normalement 6L pour 100 km et qu&apos;elle passe à 7.5L sans changement d&apos;usage, quelque chose a dérive. Les variations saisonnières expliquent 5 à 10%, au-delà il faut chercher.",
+      q: "À partir de quelle différence une consommation est-elle anormale ?",
+      a: "Au-delà de 15% d&apos;écart par rapport à la consommation annoncée (WLTP ou constructeur), ou au-delà de 20% de la moyenne que vous aviez habituellement, c&apos;est un signal. Par exemple si votre voiture consomme normalement 6L pour 100 km et qu&apos;elle passe à 7.5L sans changement d&apos;usage, quelque chose a dérivé. Les variations saisonnières expliquent 5 à 10%, au-delà il faut chercher.",
     },
     {
       q: "Quelle est la cause la plus fréquente de surconsommation ?",
@@ -14,11 +14,11 @@ export function ArticleConsommationExcessiveCarburant() {
     },
     {
       q: "Le style de conduite compte-t-il vraiment ?",
-      a: "Énormément. Un pied lourd peut doubler la consommation en ville. Les accélération franches, freinages brutaux et vitesses élevées sur autoroute sont les trois principaux facteurs. A 130 km/h on consomme typiquement 30% de plus qu&apos;à 110 km/h. Un conducteur attentif économise facilement 1 à 2 litres aux 100 km sans rien changer à sa voiture.",
+      a: "Énormément. Un pied lourd peut doubler la consommation en ville. Les accélérations franches, freinages brutaux et vitesses élevées sur autoroute sont les trois principaux facteurs. À 130 km/h on consomme typiquement 30% de plus qu&apos;à 110 km/h. Un conducteur attentif économise facilement 1 à 2 litres aux 100 km sans rien changer à sa voiture.",
     },
     {
       q: "Comment diagnostiquer via OBD2 ?",
-      a: "Les valeurs clés à lire : short term fuel trim (STFT) et long term fuel trim (LTFT). Normalement entre -5% et +5%. Au-delà de +10% durablement, le calculateur enrichit pour compenser une prise d&apos;air ou un capteur sous-lisant. Au-delà de +20%, c&apos;est critique. Regardez aussi la valeur MAF en g/s a différents régimes et comparez aux valeurs attendues pour votre moteur.",
+      a: "Les valeurs clés à lire : short term fuel trim (STFT) et long term fuel trim (LTFT). Normalement entre -5% et +5%. Au-delà de +10% durablement, le calculateur enrichit pour compenser une prise d&apos;air ou un capteur sous-lisant. Au-delà de +20%, c&apos;est critique. Regardez aussi la valeur MAF en g/s à différents régimes et comparez aux valeurs attendues pour votre moteur.",
     },
     {
       q: "Une vidange peut-elle réduire la consommation ?",
@@ -50,8 +50,8 @@ export function ArticleConsommationExcessiveCarburant() {
         <p>
           Avant de sortir l&apos;OBD2, éliminer les fausses alertes.
           Pression des pneus : un sous-gonflage de 0.5 bar augmente la
-          consommation de 3 à 5%. Filtre a air : un filtre colmaté peut
-          coster 0.3 à 0.5 litres au cent. Barres de toit ou coffre de
+          consommation de 3 à 5%. Filtre à air : un filtre colmaté peut
+          coûter 0.3 à 0.5 litres aux cent. Barres de toit ou coffre de
           toit : jusqu&apos;à 1.5 litres de plus sur autoroute. Essence
           de mauvaise qualité ou mélange avec de l&apos;E85 non prévu :
           ça existe plus souvent qu&apos;on ne le croit. Conditions
@@ -70,7 +70,7 @@ export function ArticleConsommationExcessiveCarburant() {
           MAF sous-lisant, sonde lambda amont fatiguée, pression de
           carburant basse. Voir le code{" "}
           <Link href="/codes/p0171">P0171</Link> qui accompagne
-          typiquement ces derives.
+          typiquement ces dérivés.
         </p>
 
         <h2>MAF et MAP : les capteurs de mesure d&apos;air</h2>
@@ -78,7 +78,7 @@ export function ArticleConsommationExcessiveCarburant() {
           Le capteur MAF (debimetre massique) ou MAP (pression
           d&apos;admission) indique au calculateur la quantité
           d&apos;air qui entre dans le moteur. S&apos;il ment, le
-          mélange est fausse. Un MAF encrassé sous-estime le débit, le
+          mélange est faussé. Un MAF encrassé sous-estime le débit, le
           calculateur applique moins de carburant, puis écoute le
           retour des lambdas et corrige en enrichissant durablement.
           Résultat : LTFT élevé, consommation en hausse. Nettoyage au
@@ -88,12 +88,12 @@ export function ArticleConsommationExcessiveCarburant() {
 
         <h2>Sondes lambda : le relais de la régulation</h2>
         <p>
-          La sonde amont pilote la régulation du mélange a chaque
+          La sonde amont pilote la régulation du mélange à chaque
           seconde. Une sonde fatiguée (plus de 150000 km) réagit
           lentement, le calculateur régulé moins bien, la consommation
-          dérive. Le remplacement coûte 80 a 200 euros la pièce plus
+          dérive. Le remplacement coûte 80 à 200 euros la pièce plus
           posé. Les sondes universelles (NTK, Bosch) sont aussi
-          performantes que les pièces constructeur a prix divisé par
+          performantes que les pièces constructeur à prix divisé par
           deux. Voir{" "}
           
             le coût réparation catalyseur P0420
@@ -101,7 +101,7 @@ export function ArticleConsommationExcessiveCarburant() {
           qui discute aussi des lambdas.
         </p>
 
-        <h2>Injecteurs fatigues ou encrassés</h2>
+        <h2>Injecteurs fatigués ou encrassés</h2>
         <p>
           Sur diesel, les injecteurs fuient légèrement avec l&apos;âge et
           envoient plus de carburant que prévu. Sur essence, ils peuvent
@@ -119,17 +119,17 @@ export function ArticleConsommationExcessiveCarburant() {
           mais ne touche pas la consommation. Un FAP colmaté augmente
           la contre-pression d&apos;échappement et donc le travail
           moteur : consommation en hausse notable. Un diagnostic OBD2
-          lit les positions EGR et les derives, mais seul un test route
+          lit les positions EGR et les dérivés, mais seul un test route
           confirme.
         </p>
 
         <h2>Pneus, freins et train roulant</h2>
         <p>
-          Un étrier grippe qui laisse traîner la plaquette sur le disque
-          créé une résistance permanente — chauffe excessive d&apos;un
-          côté, usure inegale, consommation en hausse. Un roulement très
-          fatigue produit aussi de la résistance au roulement. Des
-          pneus-neige laisses en été font monter la conso de 0.5 litre.
+          Un étrier grippé qui laisse traîner la plaquette sur le disque
+          crée une résistance permanente — chauffe excessive d&apos;un
+          côté, usure inégale, consommation en hausse. Un roulement très
+          fatigué produit aussi de la résistance au roulement. Des
+          pneus-neige laissés en été font monter la conso de 0.5 litre.
           Voir{" "}
           
           détecter un bruit de roulement
@@ -140,11 +140,11 @@ export function ArticleConsommationExcessiveCarburant() {
         <h2>Style de conduite : le facteur numéro un</h2>
         <p>
           Avant de chercher une panne, interrogez-vous sur vos
-          habitudes. Avez-vous change de trajet ? De conditions ?
+          habitudes. Avez-vous changé de trajet ? De conditions ?
           Faites-vous plus de courts trajets ? L&apos;eco-conduite
           économise facilement 15% sur un même véhicule. Anticiper,
-          lever le pied a temps, rouler a 110 plutôt que 130, couper le
-          moteur a l&apos;arrêt prolonge, tout ça cumule fait une vraie
+          lever le pied à temps, rouler à 110 plutôt que 130, couper le
+          moteur à l&apos;arrêt prolonge, tout ça cumule fait une vraie
           différence. Voir aussi{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             le diagnostic préventif et ses économies concrètes
@@ -157,7 +157,7 @@ export function ArticleConsommationExcessiveCarburant() {
           Si après vérification des points ci-dessus la consommation
           reste anormale, un passage chez un mécanicien avec outil
           diagnostic avance permet de lire les modes constructeur et
-          d&apos;accéder a des paramètres que l&apos;OBD2 standard
+          d&apos;accéder à des paramètres que l&apos;OBD2 standard
           n&apos;expose pas. Comptez 50 à 100 euros pour un diagnostic
           motorisé sérieux, largement rentable sur la facture de
           carburant économisée dans les mois suivants.

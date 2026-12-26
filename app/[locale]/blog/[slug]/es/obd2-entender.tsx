@@ -12,28 +12,28 @@ export function ArticleESOBD2Entender() {
     >
       <p>
         Seguro que has oído hablar del OBD2, pero &iquest;sabes realmente que
-        es y para que sirve? En este artículo te lo explicamos todo de forma
-        clara y rápida, sin jerga técnica innecesaria. En 5 minutos tendras
-        una visión completa del sistema que lleva tu coche bajo el capo
+        es y para qué sirve? En este artículo te lo explicamos todo de forma
+        clara y rápida, sin jerga técnica innecesaria. En 5 minutos tendrás
+        una visión completa del sistema que lleva tu coche bajo el capó
         &mdash; y como puedes aprovecharlo para ahorrar dinero y evitar
         sustos.
       </p>
 
       <h2>Un poco de historia</h2>
       <p>
-        Todo empezo en California en los anos 80. La CARB (California Air
+        Todo empezó en California en los años 80. La CARB (California Air
         Resources Board) obligo a los fabricantes a incluir un sistema de
-        autodiagnostico en los coches para controlar las emisiones
-        contaminantes. Ese primer sistema se llamo <strong>OBD1</strong>, y
-        cada fabricante tenia su propio formato &mdash; un auténtico caos.
+        autodiagnóstico en los coches para controlar las emisiones
+        contaminantes. Ese primer sistema se llamó <strong>OBD1</strong>, y
+        cada fabricante tenía su propio formato &mdash; un auténtico caos.
       </p>
       <p>
-        En 1996, se estandarizo el sistema con <strong>OBD2</strong>: un
+        En 1996, se estandarizó el sistema con <strong>OBD2</strong>: un
         conector universal de 16 pines, un protocolo de comunicación común y
         un catálogo de códigos de fallo estandarizados. En Europa, la
         variante se llama <strong>EOBD</strong> (European On-Board
         Diagnostics) y es obligatoria desde 2001 para gasolina y 2004 para
-        diesel.
+        diésel.
       </p>
 
       <h2>La centralita: el cerebro de tu coche</h2>
@@ -46,7 +46,7 @@ export function ArticleESOBD2Entender() {
         rendimiento, el consumo y las emisiones.
       </p>
       <p>
-        Cuando algo no funciona como deberia, la centralita registra un
+        Cuando algo no funciona como debería, la centralita registra un
         código de fallo (DTC) y enciende el testigo del motor. Esos códigos
         son los que puedes leer con un lector OBD2.
       </p>
@@ -75,11 +75,11 @@ export function ArticleESOBD2Entender() {
         <li><strong>SAE J1850 VPW</strong> &mdash; General Motors (EEUU principalmente)</li>
       </ul>
       <p>
-        La buena noticia: no necesitas saber cual usa tu coche. Los dongles
+        La buena noticia: no necesitas saber cuál usa tu coche. Los dongles
         ELM327 modernos y AutoDiag EU detectan el protocolo automáticamente.
       </p>
 
-      <h2>Dongles OBD2: &iquest;cual elegir?</h2>
+      <h2>Dongles OBD2: &iquest;cuál elegir?</h2>
       <p>
         Un dongle OBD2 es un pequeño dispositivo que se conecta al conector de
         16 pines de tu coche y se comunica con tu móvil por Bluetooth (BLE).
@@ -90,13 +90,13 @@ export function ArticleESOBD2Entender() {
         dan problemas de conexión.
       </p>
 
-      <h2>&iquest;Que puedes hacer con el OBD2?</h2>
+      <h2>&iquest;Qué puedes hacer con el OBD2?</h2>
       <ul>
-        <li><strong>Leer códigos de avería</strong> &mdash; Saber exactamente que le pasa a tu coche cuando se enciende el testigo</li>
+        <li><strong>Leer códigos de avería</strong> &mdash; Saber exactamente qué le pasa a tu coche cuando se enciende el testigo</li>
         <li><strong>Borrar códigos de avería</strong> &mdash; Tras reparar el problema, apagar el testigo sin ir al taller</li>
-        <li><strong>Datos en tiempo real</strong> &mdash; Ver RPM, temperatura, consumo instantáneo, presión turbo y mas mientras conduces</li>
-        <li><strong>Monitores de preparación</strong> &mdash; Verificar que todos los sistemas de emisiones estan listos para pasar la ITV</li>
-        <li><strong>Pruebas de sensores</strong> &mdash; Verificar el estado de las sondas lambda, el caudalimetro, el sensor MAP, etc.</li>
+        <li><strong>Datos en tiempo real</strong> &mdash; Ver RPM, temperatura, consumo instantáneo, presión turbo y más mientras conduces</li>
+        <li><strong>Monitores de preparación</strong> &mdash; Verificar que todos los sistemas de emisiones están listos para pasar la ITV</li>
+        <li><strong>Pruebas de sensores</strong> &mdash; Verificar el estado de las sondas lambda, el caudalímetro, el sensor MAP, etc.</li>
         <li><strong>Diagnóstico preventivo</strong> &mdash; Detectar problemas antes de que se conviertan en averías costosas</li>
       </ul>
 
@@ -110,12 +110,12 @@ export function ArticleESOBD2Entender() {
         sin dongle físico, en más de 40 marcas.
       </p>
       <p>
-        Y luego esta el enfoque de AutoDiag EU: combinar el OBD2 clásico con
-        sensores del teléfono (micrófono, acelerometro, giroscopio, GPS) para
+        Y luego está el enfoque de AutoDiag EU: combinar el OBD2 clásico con
+        sensores del teléfono (micrófono, acelerómetro, giroscopio, GPS) para
         un diagnóstico <strong>multi-sensor</strong> mucho más completo.
-        Escaneo Sonoro por IA, Drive Test sin dongle, deteccion de vibraciones
+        Escaneo Sonoro por IA, Drive Test sin dongle, detección de vibraciones
         anormales &mdash; el futuro del diagnóstico es la fusión de datos, y
-        ya esta aquí.
+        ya está aquí.
       </p>
 
       <h2>En resumen</h2>
@@ -123,7 +123,7 @@ export function ArticleESOBD2Entender() {
         El OBD2 es la puerta de entrada al cerebro de tu coche. Con un dongle
         de 25&nbsp;&euro; y una app inteligente como AutoDiag EU, tienes
         acceso al mismo nivel de información que un taller profesional
-        &mdash; pero en tu bolsillo. Ya no hay excusa para no saber que le
+        &mdash; pero en tu bolsillo. Ya no hay excusa para no saber qué le
         pasa a tu coche.
       </p>
     </ArticleLayout>

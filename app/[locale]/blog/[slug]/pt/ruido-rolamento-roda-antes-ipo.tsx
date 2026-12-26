@@ -9,12 +9,12 @@ export function ArticlePTRolamentoRoda() {
       a: "Vire ligeiramente o volante para a direita em estrada livre: se o ruído diminui, e o rolamento ESQUERDO (a carga passa para a direita, que esta sã). Se o ruído aumenta, e o DIREITO. O Scan Sonoro traz objetividade, mas este teste manual ajuda a confirmar.",
     },
     {
-      q: "O rolamento e motivo de reprovação na IPO?",
-      a: "Sim. Uma folga excessiva do rolamento ou um ruído anormal audível no banco de rolos provoca reinspecao. O mesmo se aplica ao TUV alemão, ITV espanhol e MOT britânico.",
+      q: "O rolamento é motivo de reprovação na IPO?",
+      a: "Sim. Uma folga excessiva do rolamento ou um ruído anormal audível no banco de rolos provoca reinspeção. O mesmo se aplica ao TUV alemão, ITV espanhol e MOT britânico.",
     },
     {
       q: "Quanto custa substituir um rolamento?",
-      a: "Entre 180 e 450 euros por roda, consoante o veiculo e o tipo (rolamento integrado no cubo ou separado). Em alguns modelos alemães e preciso recodificar o ABS, o que acrescenta 30 a 60 euros de mão de obra.",
+      a: "Entre 180 e 450 euros por roda, consoante o veículo e o tipo (rolamento integrado no cubo ou separado). Em alguns modelos alemães e preciso recodificar o ABS, o que acrescenta 30 a 60 euros de mão de obra.",
     },
     {
       q: "Posso continuar a conduzir com um rolamento a zumbir?",
@@ -39,10 +39,10 @@ export function ArticlePTRolamentoRoda() {
       >
         <p>
           O rolamento de roda e uma das peças mais traiçoeiras de um
-          carro. Começa a fatigar-se perto dos 90&nbsp;000 km, da um
+          carro. Começa a fatigar-se perto dos 90&nbsp;000 km, dá um
           primeiro sinal audível por volta dos 110&nbsp;000 km e continua
           a rolar até aos 150&nbsp;000 km antes de se tornar realmente
-          perigoso. O problema e que, durante todo esse tempo, o condutor
+          perigoso. O problema é que, durante todo esse tempo, o condutor
           habitua-se ao som. Um ano depois, tornou-se o &laquo;ruído
           normal&raquo; do carro dele. O Scan Sonoro, por seu lado, nunca
           esquece o ruído de referência.
@@ -76,7 +76,7 @@ export function ArticlePTRolamentoRoda() {
         <p>
           Os pontos de verificação de suspensão e trem rodante são cada
           vez mais rigorosos. Uma folga de rolamento medida com
-          comparador provoca um defeito maior com reinspecao obrigatória.
+          comparador provoca um defeito maior com reinspeção obrigatória.
           A mesma lógica aplica-se ao TUV alemão, ao MFK suíço e a ITV
           espanhola. Detetar o rolamento duas semanas antes da inspeção
           permite reparar sem pressão e passar a primeira.
@@ -84,7 +84,7 @@ export function ArticlePTRolamentoRoda() {
 
         <h2>O efeito em cascata do rolamento negligenciado</h2>
         <p>
-          Um rolamento que se solta não e só uma peça a trocar. E o calor
+          Um rolamento que se solta não é só uma peça a trocar. E o calor
           que sobe no cubo, o sensor ABS integrado que queima (150 euros
           adicionais), o disco de travão que aquece assimetricamente e
           empena (mais 150 euros), e em casos extremos a manga de eixo
@@ -107,7 +107,7 @@ export function ArticlePTRolamentoRoda() {
 
         <h2>O que a adaptação auditiva lhe esconde</h2>
         <p>
-          Repito esta ideia porque e central: o seu cérebro adapta a
+          Repito esta ideia porque é central: o seu cérebro adapta a
           perceao aos ruídos recorrentes. Um rolamento que começa a
           zumbir a 70 km/h, ouve-o no primeiro dia, esquece-o na segunda
           semana e já não o nota ao fim de um mês. A IA, por sua vez,

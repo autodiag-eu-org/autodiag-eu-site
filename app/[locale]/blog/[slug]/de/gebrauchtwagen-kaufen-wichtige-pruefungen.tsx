@@ -6,11 +6,11 @@ export function ArticleDEGebrauchtwagenKaufen() {
   const faq: FaqItem[] = [
     {
       q: "Was ist die wichtigste Prüfung vor dem Kauf?",
-      a: "Der komplette OBD2-Scan, direkt gefolgt von einem Motor-Klang-Scan. Der erste enthüllt versteckte Codes und Alterungswerte (Lambda, Katalysator, Fuel Trims). Der zweite erkennt mechanischen Verschleiss, den der Verkäufer auch durch Löschen der Codes nicht verbergen kann. Zusammen geben sie in weniger als zehn Minuten ein verlässliches Bild vom realen Zustand.",
+      a: "Der komplette OBD2-Scan, direkt gefolgt von einem Motor-Klang-Scan. Der erste enthüllt versteckte Codes und Alterungswerte (Lambda, Katalysator, Fuel Trims). Der zweite erkennt mechanischen Verschleiß, den der Verkäufer auch durch Löschen der Codes nicht verbergen kann. Zusammen geben sie in weniger als zehn Minuten ein verlässliches Bild vom realen Zustand.",
     },
     {
       q: "Kann man eine Warnleuchte kurz vor dem Verkauf löschen?",
-      a: "Ja, und viele zweifelhafte Verkäufer tun das. Aber einige Codes kommen nach wenigen Kilometern zurück, und vor allem stehen die Readiness-Werte (OBD2-Monitore) dann auf Null. Ein ehrlicher Verkäufer löscht nicht kurz vor der Besichtigung: die Monitore sind bereit, das heisst, das Steuergerät hatte Zeit, sich nach Reparaturen zu initialisieren.",
+      a: "Ja, und viele zweifelhafte Verkäufer tun das. Aber einige Codes kommen nach wenigen Kilometern zurück, und vor allem stehen die Readiness-Werte (OBD2-Monitore) dann auf Null. Ein ehrlicher Verkäufer löscht nicht kurz vor der Besichtigung: die Monitore sind bereit, das heißt, das Steuergerät hatte Zeit, sich nach Reparaturen zu initialisieren.",
     },
     {
       q: "Wie erkennt man einen manipulierten Tacho?",
@@ -22,7 +22,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
     },
     {
       q: "Welche Dokumente sind zwingend zu verlangen?",
-      a: "Originalfahrzeugbrief, Unbedenklichkeitsbescheinigung, HU jünger als 6 Monate, Scheckheft, Rechnungen grosser Eingriffe (Zahnriemen, Kupplung, Turbo). Bei Importfahrzeug prüfen, dass die EU-Übereinstimmungsbescheinigung vorliegt. Verweigern Sie jeden Kauf ohne diese Grunddokumente.",
+      a: "Originalfahrzeugbrief, Unbedenklichkeitsbescheinigung, HU jünger als 6 Monate, Scheckheft, Rechnungen großer Eingriffe (Zahnriemen, Kupplung, Turbo). Bei Importfahrzeug prüfen, dass die EU-Übereinstimmungsbescheinigung vorliegt. Verweigern Sie jeden Kauf ohne diese Grunddokumente.",
     },
   ];
 
@@ -86,11 +86,11 @@ export function ArticleDEGebrauchtwagenKaufen() {
 
         <h2>Die Reifen: eine Geschichte in vier Kapiteln</h2>
         <p>
-          Reifen erzählen die Geometrie und den Verschleiss. Verschleiss
-          Mitte: chronischer Überdruck. Verschleiss an den Schultern:
-          Unterdruck oder defekter Stossdämpfer. Schräger Verschleiss
+          Reifen erzählen die Geometrie und den Verschleiß. Verschleiß
+          Mitte: chronischer Überdruck. Verschleiß an den Schultern:
+          Unterdruck oder defekter Stoßdämpfer. Schräger Verschleiß
           (Cupping): Fahrwerk oder Achsvermessung. Gleichmässiger
-          Verschleiss mit weniger als 3&nbsp;mm Profil: Reifen zum Wechseln,
+          Verschleiß mit weniger als 3&nbsp;mm Profil: Reifen zum Wechseln,
           Verhandlungsfaktor. Prüfen Sie auch die Herstellungsdaten (DOT):
           Reifen über 6 Jahre verhärten und verlieren Grip, selbst mit
           Profil.
@@ -98,11 +98,11 @@ export function ArticleDEGebrauchtwagenKaufen() {
 
         <h2>OBD2-Scan: die Ehrlichkeit des Steuergeräts</h2>
         <p>
-          Schliessen Sie Ihren ELM327-Dongle an und führen Sie einen
+          Schließen Sie Ihren ELM327-Dongle an und führen Sie einen
           kompletten Scan durch. Drei Dinge unbedingt prüfen. Erstens: die
           aktiven und ausstehenden Codes. Zweitens: die OBD2-Monitore
           (Readiness Tests) &mdash; sie müssen mehrheitlich auf ready
-          stehen, Zeichen dass das Auto lange genug normal fährt, damit
+          stehen, Zeichen, dass das Auto lange genug normal fährt, damit
           das Steuergerät alle Systeme testen konnte. Drittens: die
           Kilometerstände aus bestimmten Steuergeräten (ABS, Getriebe) zur
           Kreuzprüfung mit dem Tacho. Ein anstehender Code{" "}
@@ -112,7 +112,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
 
         <h2>Klang-Scan: was der Verkäufer nicht verbergen kann</h2>
         <p>
-          Selbst wenn der Verkäufer die Fehlercodes gelöscht hat, ist mechanischer Verschleiss oft hörbar. Nehmen Sie 30 Sekunden warm im Leerlauf und 30 Sekunden bei 2500&nbsp;U/min auf. Der Klang-Scan (Beta-Funktion) kann ein auffälliges Geräusch melden: ein Hinweis, den eine Werkstatt bestätigen sollte, kein Urteil.
+          Selbst wenn der Verkäufer die Fehlercodes gelöscht hat, ist mechanischer Verschleiß oft hörbar. Nehmen Sie 30 Sekunden warm im Leerlauf und 30 Sekunden bei 2500&nbsp;U/min auf. Der Klang-Scan (Beta-Funktion) kann ein auffälliges Geräusch melden: ein Hinweis, den eine Werkstatt bestätigen sollte, kein Urteil.
         </p>
 
         <h2>Methodische Probefahrt</h2>
@@ -121,7 +121,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
           Anfahrt aus dem Stand, Autobahn, kräftige Bremsung, enger
           Kurvenradius. Horchen Sie auf verdächtige Geräusche, prüfen
           Sie, dass Gänge ohne Stoss schalten, dass die Bremse klar und
-          gerade greift, dass die Lenkung nicht zieht, dass die Klima
+          gerade greift, dass die Lenkung nicht zieht, dass die Klimaanlage
           schnell kühlt. Motor warm abstellen, neu starten: ein Anlasser,
           der kämpft, oder Rauch beim Start sind grosse Warnungen.
         </p>

@@ -6,11 +6,11 @@ export function ArticleVisionFuitesSousVoiture() {
   const faq: FaqItem[] = [
     {
       q: "Comment la Vision IA distingue-t-elle une fuite d&apos;huile d&apos;une fuite de liquide de refroidissement ?",
-      a: "Le modèle analyse trois signaux à la fois : la couleur de la tache (brun-noir pour l&apos;huile moteur, vert/orange/rose pour le coolant), la viscosité estimée par la forme de l&apos;auréole, et la position sous le véhicule. Une tache vert fluor devant le moteur = coolant à 95% de probabilité. Une tache brun-noir au milieu = huile moteur.",
+      a: "Le modèle analyse trois signaux à la fois : la couleur de la tache (brun-noir pour l&apos;huile moteur, vert/orange/rose pour le liquide de refroidissement), la viscosité estimée par la forme de l&apos;auréole, et la position sous le véhicule. Une tache vert fluor devant le moteur = liquide de refroidissement à 95% de probabilité. Une tache brun-noir au milieu = huile moteur.",
     },
     {
-      q: "A partir de quelle taille de tache dois-je m&apos;inquiéter ?",
-      a: "En dessous de 2 centimètres, on parle de suintement : à surveiller, pas urgent. Entre 2 et 10 centimètres, le joint ou la durite fatigue vraiment, prévoyez une intervention sous 15 jours. Au-delà de 10 centimètres ou si la tache réapparaît en quelques heures, ne roulez pas : remorquage conseille.",
+      q: "À partir de quelle taille de tache dois-je m&apos;inquiéter ?",
+      a: "En dessous de 2 centimètres, on parle de suintement : à surveiller, pas urgent. Entre 2 et 10 centimètres, le joint ou la durite fatigue vraiment, prévoyez une intervention sous 15 jours. Au-delà de 10 centimètres ou si la tache réapparaît en quelques heures, ne roulez pas : remorquage conseillé.",
     },
     {
       q: "Puis-je rouler si je vois une goutte par jour sous ma voiture ?",
@@ -40,7 +40,7 @@ export function ArticleVisionFuitesSousVoiture() {
         <p>
           Vous reculez votre voiture le matin et vous apercevez une tache sur
           le béton. Votre premier réflexe est de plisser les yeux et de vous
-          demander si elle était la hier. Votre deuxième réflexe, à partir de
+          demander si elle était là hier. Votre deuxième réflexe, à partir de
           maintenant, devrait être de sortir votre téléphone. La Vision IA
           d&apos;AutoDiag EU identifie en quelques secondes ce qui fuit, ou,
           et avec quelle sévérité. Pas besoin d&apos;être mécanicien, pas
@@ -55,23 +55,23 @@ export function ArticleVisionFuitesSousVoiture() {
           ambiant. Deuxième dimension, la texture et la viscosité estimées à
           partir de la forme du bord et de l&apos;auréole diffuse. Troisième
           dimension, la position sous le véhicule — l&apos;utilisateur indique
-          ou se trouvait la roue avant gauche, et le modèle triangule le
+          où se trouvait la roue avant gauche, et le modèle triangule le
           point d&apos;origine probable.
         </p>
 
         <h2>Le catalogue chromatique des liquides</h2>
         <p>
-          Chaque liquide d&apos;une voiture a sa signature. L&apos;huile
+          Chaque liquide d&apos;une voiture à sa signature. L&apos;huile
           moteur commence ambrée quand elle est neuve et vire au brun-noir
           après quelques milliers de kilomètres : sa tache est grasse, dense,
           et tombe toujours sous le bloc. Le liquide de refroidissement existe
           en vert fluo, en orange, en rose ou en jaune selon la chimie (IAT,
-          OAT, HOAT) — il est fluide, légèrement sucre, et se trouve près du
-          radiateur ou des durites. Le liquide de frein est transparent a
+          OAT, HOAT) — il est fluide, légèrement sucré, et se trouve près du
+          radiateur ou des durites. Le liquide de frein est transparent à
           jaune paille, très fluide, et fuit près des roues ou du maître
           cylindre. Le liquide de transmission automatique est rouge cerise
-          quand il est neuf, marron quand il est use. La direction assistée
-          est rouge ambre. Le lave-glace est bleu clair. Voila la palette.
+          quand il est neuf, marron quand il est usé. La direction assistée
+          est rouge ambré. Le lave-glace est bleu clair. Voilà la palette.
         </p>
 
         <h2>La gravité selon le débit</h2>
@@ -94,7 +94,7 @@ export function ArticleVisionFuitesSousVoiture() {
           euros à remplacer. Le même joint ignore pendant six mois descend
           jusqu&apos;au volant moteur et contamine l&apos;embrayage : la
           facture saute à 1400 euros. Une durite de radiateur qui goutte
-          coûte 60 euros en main d&apos;oeuvre. La même durite qui lâche sur
+          coûte 60 euros en main d&apos;œuvre. La même durite qui lâche sur
           l&apos;autoroute surchauffe le moteur et fait sauter le joint de
           culasse : 2000 euros minimum. La Vision IA vous donne une semaine
           ou deux d&apos;avance, c&apos;est ce qui change tout.
@@ -102,7 +102,7 @@ export function ArticleVisionFuitesSousVoiture() {
 
         <h2>Quand rouler, quand remorquer</h2>
         <p>
-          Le système donne une recommandation claire a la fin de l&apos;analyse.
+          Le système donne une recommandation claire à la fin de l&apos;analyse.
           Suintement léger : vous pouvez rouler normalement et passer chez
           votre garagiste dans la semaine. Fuite lente : vérifiez le niveau
           avant chaque trajet, réparation sous quinze jours. Fuite modérée :
@@ -120,7 +120,7 @@ export function ArticleVisionFuitesSousVoiture() {
           remplace pas un diagnostic mécanique complet. Elle ne vous dit pas
           quel joint précisément est en cause — il faudra une inspection sur
           pont. Elle ne détecte pas les fuites internes qui ne sortent pas au
-          sol, comme un joint de culasse qui envoie du coolant dans
+          sol, comme un joint de culasse qui envoie du liquide de refroidissement dans
           l&apos;huile. Pour ces cas, le{" "}
           
           scan sonore moteur
@@ -135,7 +135,7 @@ export function ArticleVisionFuitesSousVoiture() {
           voiture sur un sol clair, lisse et sec. Si le sol est foncé, glissez
           un carton blanc A4 sous le véhicule avant de couper le moteur.
           Laissez reposer au moins deux heures, idéalement toute la nuit. Le
-          matin, accroupissez-vous a un mètre de distance, cadrez la tache
+          matin, accroupissez-vous à un mètre de distance, cadrez la tache
           avec un repérage au sol visible (une pièce de monnaie, une clé) pour
           l&apos;échelle. Lancez le scan. En trois secondes, vous savez ce
           qui fuit. Faites la photo de la même façon la semaine suivante
@@ -143,14 +143,14 @@ export function ArticleVisionFuitesSousVoiture() {
           distinguer un suintement stable d&apos;une fuite qui s&apos;aggrave.
         </p>
 
-        <h2>A combiner avec le checkup mensuel</h2>
+        <h2>À combiner avec le checkup mensuel</h2>
         <p>
           La détection de fuites est la première étape d&apos;un{" "}
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             checkup visuel en cinq points
           </Link>{" "}
           que vous pouvez faire en cinq minutes chaque mois. Les autres
-          points : usure des pneus, plaquettes a travers les rayons de jante,
+          points : usure des pneus, plaquettes à travers les rayons de jante,
           niveaux sous le capot, éclairage extérieur. Si vous avez en plus
           un dongle OBD2 connecte, pensez aussi au{" "}
           <Link href="/codes/p0420">code P0420</Link> qui accompagne

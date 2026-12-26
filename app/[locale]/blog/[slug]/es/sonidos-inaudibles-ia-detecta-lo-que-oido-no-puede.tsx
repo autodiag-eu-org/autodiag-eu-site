@@ -6,22 +6,22 @@ export function ArticleESSonidosInaudibles() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Mi teléfono puede realmente captar los ultrasonidos?",
-      a: "Si, en parte. La mayoría de smartphones modernos usan micrófonos MEMS con respuesta lineal hasta 20-22&nbsp;kHz, y una respuesta reducida pero explotable hasta 24&nbsp;kHz. Más allá, la respuesta cae. Para el diagnóstico motor, este rango es ampliamente suficiente: la práctica totalidad de las firmas de avería estan entre 50&nbsp;Hz y 16&nbsp;kHz.",
+      a: "Sí, en parte. La mayoría de smartphones modernos usan micrófonos MEMS con respuesta lineal hasta 20-22&nbsp;kHz, y una respuesta reducida pero explotable hasta 24&nbsp;kHz. Más allá, la respuesta cae. Para el diagnóstico motor, este rango es ampliamente suficiente: la práctica totalidad de las firmas de avería están entre 50&nbsp;Hz y 16&nbsp;kHz.",
     },
     {
       q: "&iquest;El oído humano oye realmente hasta 20&nbsp;kHz?",
-      a: "En teoría si, en la juventud. En la práctica, el límite cae unos 1&nbsp;kHz por década a partir de los 20 anos. A los 50, muchas personas ya no superan los 13&nbsp;kHz. Peor aun, la sensibilidad cae mucho antes del umbral: una frecuencia a 10&nbsp;kHz ya es 20&nbsp;dB menos audible que una a 1&nbsp;kHz.",
+      a: "En teoría si, en la juventud. En la práctica, el límite cae unos 1&nbsp;kHz por década a partir de los 20 años. A los 50, muchas personas ya no superan los 13&nbsp;kHz. Peor aún, la sensibilidad cae mucho antes del umbral: una frecuencia a 10&nbsp;kHz ya es 20&nbsp;dB menos audible que una a 1&nbsp;kHz.",
     },
     {
-      q: "&iquest;Por que hablar de infrasonidos para un motor?",
+      q: "&iquest;Por qué hablar de infrasonidos para un motor?",
       a: "Las grandes masas en rotación &mdash; cigueenal, volante motor, embrague &mdash; producen vibraciones de muy baja frecuencia, a veces por debajo de 20&nbsp;Hz. Estos infrasonidos son imposibles de oír pero un micrófono los capta. Un desequilibrio de cigueenal puede aparecer a 12-15&nbsp;Hz, una zona totalmente sorda para el oído.",
     },
     {
       q: "&iquest;Un micrófono externo es más preciso que el del teléfono?",
-      a: "Un micrófono de medida calibrado es más fiel, si, pero el micrófono del smartphone moderno basta para el diagnóstico. Lo que cuenta es que la respuesta sea repetible de una medida a otra. La IA no necesita precisión absoluta, necesita coherencia para comparar sus escaneos en el tiempo.",
+      a: "Un micrófono de medida calibrado es más fiel, sí, pero el micrófono del smartphone moderno basta para el diagnóstico. Lo que cuenta es que la respuesta sea repetible de una medida a otra. La IA no necesita precisión absoluta, necesita coherencia para comparar sus escaneos en el tiempo.",
     },
     {
-      q: "&iquest;Por que algunas averías me suenan igual?",
+      q: "&iquest;Por qué algunas averías me suenan igual?",
       a: "Porque su oído suaviza las diferencias. No descompone un ruido en frecuencias, percibe una textura global. Dos sonidos muy diferentes espectralmente pueden parecerle idénticos. El clasificador SVM, en cambio, trabaja en un espacio de 56 dimensiones donde cada frecuencia tiene su peso propio.",
     },
   ];
@@ -38,12 +38,12 @@ export function ArticleESSonidosInaudibles() {
         category="Tecnologia"
       >
         <p>
-          Pruebe una experiencia. Arranque su coche, dejelo al ralenti y
+          Pruebe una experiencia. Arranque su coche, déjelo al ralenti y
           escuche atentamente. Oye el motor, por supuesto, pero
-          &iquest;que percibe realmente? Un ronroneo regular. Un ligero
+          &iquest;qué percibe realmente? Un ronroneo regular. Un ligero
           soplo de escape. Quizás un ventilador que se activa. Nada
-          mas. Sin embargo, un micrófono colocado en el mismo lugar
-          capta mucho más: unas 4000 veces mas información por segundo
+          más. Sin embargo, un micrófono colocado en el mismo lugar
+          capta mucho más: unas 4000 veces más información por segundo
           de la que su cerebro trata conscientemente. Esa diferencia es
           el terreno de caza de la IA.
         </p>
@@ -52,7 +52,7 @@ export function ArticleESSonidosInaudibles() {
         <p>
           Se repite por todas partes que el oído humano oye de 20&nbsp;Hz
           a 20&nbsp;kHz. Técnicamente cierto, pero engañoso. Ese rango
-          solo es valido para un adulto joven sano, en silencio
+          solo es válido para un adulto joven sano, en silencio
           absoluto, con sonidos puros e intensos. En la vida real, la
           sensibilidad auditiva sigue la curva de Fletcher-Munson: muy
           sensible alrededor de 2-4&nbsp;kHz (la frecuencia de la voz),
@@ -79,7 +79,7 @@ export function ArticleESSonidosInaudibles() {
           Un rodamiento de turbo que empieza a marcarse emite un pico
           espectral hacia 14-16&nbsp;kHz, muy fino y muy breve. Su
           oído, en un habitáculo con ventilador, GPS hablando y
-          carretera, nunca lo percibira. El SVM, en cambio, lo
+          carretera, nunca lo percibirá. El SVM, en cambio, lo
           identifica al instante. Otro caso: un pistón que empieza a
           tener juego produce una firma armónica específica hacia
           3&nbsp;kHz con una periodicidad ligada al régimen motor.
@@ -94,29 +94,29 @@ export function ArticleESSonidosInaudibles() {
           oscilación a unos 12-15&nbsp;Hz que hace temblar la palanca
           de cambio pero que usted no identifica como un
           &laquo;ruido&raquo;. El micrófono registra ese componente de
-          baja frecuencia y el clasificador lo aisla en las
+          baja frecuencia y el clasificador lo aísla en las
           características espectrales. Misma lógica para los defectos
           de alineación de transmisión o los soportes de motor
           fatigados.
         </p>
 
-        <h2>&iquest;Por que 56 características?</h2>
+        <h2>&iquest;Por qué 56 características?</h2>
         <p>
-          El pipeline extrae 56 valores numéricos de cada grabacion: 40
+          El pipeline extrae 56 valores numéricos de cada grabación: 40
           coeficientes MFCC que describen el timbre en la escala
-          perceptual Mel, mas 5 características espectrales clásicas
+          perceptual Mel, más 5 características espectrales clásicas
           (centroide, ancho de banda, rolloff, flujo, contraste
-          espectral), mas algunas métricas temporales como la envolvente
+          espectral), más algunas métricas temporales como la envolvente
           de energía o la tasa de paso por cero. Estos 56 números son
           la fotografía matemática del sonido, suficiente para que un
           SVM RBF alcance el 91,3&nbsp;% de precisión en 11 clases.
         </p>
 
-        <h2>Por que su cerebro le enga&ntilde;a</h2>
+        <h2>Por qué su cerebro le enga&ntilde;a</h2>
         <p>
           El cerebro humano hace algo que la IA no hace: ignora lo que
-          juzga poco importante. Es práctico a diario (si no oiria
-          cada prenda rozando su piel) pero catastrofico para el
+          juzga poco importante. Es práctico a diario (si no oiría
+          cada prenda rozando su piel) pero catastrófico para el
           diagnóstico. Su cerebro se acostumbra al ruido de su motor
           en segundos, y al cabo de un mes de agravamiento lento ya ha
           integrado el nuevo sonido como &laquo;normal&raquo;. La IA
@@ -129,7 +129,7 @@ export function ArticleESSonidosInaudibles() {
           Un sonido puede parecerle anodino pero contener una firma
           abrumadora. Es todo el interés del escaneo sonoro: ofrecerle
           un oído que no se cansa, no se acostumbra y compara cada
-          grabacion con un referencial estadístico. Para ir mas lejos,
+          grabación con un referencial estadístico. Para ir más lejos,
           descubra{" "}
           <Link href="/es/blog/comment-fonctionne-svm-technologie-scan-sonore">
             como el SVM trata los datos internamente

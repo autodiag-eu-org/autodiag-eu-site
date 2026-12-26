@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTConsumoExcessivoCombustivel() {
   const faq: FaqItem[] = [
     {
-      q: "A partir de que diferença e anormal um consumo?",
-      a: "Acima de 15&nbsp;% de desvio face ao consumo anunciado (WLTP ou fabricante), ou acima de 20&nbsp;% da sua media habitual, e um sinal. Se o seu carro consome normalmente 6&nbsp;L/100&nbsp;km e passa a 7,5&nbsp;L sem alteração de uso, algo mudou. Variações sazonais explicam 5 a 10&nbsp;%, além disso há que procurar.",
+      q: "A partir de que diferença é anormal um consumo?",
+      a: "Acima de 15&nbsp;% de desvio face ao consumo anunciado (WLTP ou fabricante), ou acima de 20&nbsp;% da sua média habitual, é um sinal. Se o seu carro consome normalmente 6&nbsp;L/100&nbsp;km e passa a 7,5&nbsp;L sem alteração de uso, algo mudou. Variações sazonais explicam 5 a 10&nbsp;%, além disso há que procurar.",
     },
     {
       q: "Qual a causa mais frequente de consumo excessivo?",
-      a: "O sensor MAF (caudalimetro de ar) sujo. Envia um valor enviesado a centralina que compensa enriquecendo a mistura. Limpeza com spray dedicado: 15&nbsp;EUR e 10 minutos. Se não bastar, substituição: 80 a 250&nbsp;EUR. Depois do MAF estão as sondas lambda cansadas e as pressões de combustível fora de gama.",
+      a: "O sensor MAF (caudalímetro de ar) sujo. Envia um valor enviesado a centralina que compensa enriquecendo a mistura. Limpeza com spray dedicado: 15&nbsp;EUR e 10 minutos. Se não bastar, substituição: 80 a 250&nbsp;EUR. Depois do MAF estão as sondas lambda cansadas e as pressões de combustível fora de gama.",
     },
     {
       q: "O estilo de condução conta mesmo?",
@@ -18,11 +18,11 @@ export function ArticlePTConsumoExcessivoCombustivel() {
     },
     {
       q: "Como diagnosticar via OBD2?",
-      a: "Os valores chave: short term fuel trim (STFT) e long term fuel trim (LTFT). Normal entre -5&nbsp;% e +5&nbsp;%. Acima de +10&nbsp;% duradouramente, a centralina enriquece para compensar uma tomada de ar ou um sensor a ler baixo. Acima de +20&nbsp;% e critico. Veja também o valor MAF em g/s a diferentes rotações.",
+      a: "Os valores chave: short term fuel trim (STFT) e long term fuel trim (LTFT). Normal entre -5&nbsp;% e +5&nbsp;%. Acima de +10&nbsp;% duradouramente, a centralina enriquece para compensar uma tomada de ar ou um sensor a ler baixo. Acima de +20&nbsp;% é crítico. Veja também o valor MAF em g/s a diferentes rotações.",
     },
     {
       q: "Uma mudança de óleo pode reduzir o consumo?",
-      a: "Moderadamente, 1 a 3&nbsp;%. Óleo demasiado velho aumenta os atritos internos. Se ultrapassou muito o intervalo, faca-a, ganhara algumas décimas. Não conte com isso para compensar uma derivação grande &mdash; se o consumo deu um salto, procure noutro lado.",
+      a: "Moderadamente, 1 a 3&nbsp;%. Óleo demasiado velho aumenta os atritos internos. Se ultrapassou muito o intervalo, faça-a, ganhará algumas décimas. Não conte com isso para compensar uma derivação grande &mdash; se o consumo deu um salto, procure noutro lado.",
     },
   ];
 
@@ -38,7 +38,7 @@ export function ArticlePTConsumoExcessivoCombustivel() {
         category="Diagnostico"
       >
         <p>
-          Quando o consumo sobe sem razão aparente, raramente e uma
+          Quando o consumo sobe sem razão aparente, raramente é uma
           fatalidade. Em 80&nbsp;% dos casos, um diagnóstico OBD2 metódico
           encontra a causa em menos de uma hora. Este guia da-lhe a
           checklist exata para identificar o culpado, de causas benignas
@@ -61,7 +61,7 @@ export function ArticlePTConsumoExcessivoCombustivel() {
         <h2>O scan OBD2: fuel trims antes de tudo</h2>
         <p>
           Os fuel trims são os indicadores mais falantes. STFT (short
-          term) e a correção instantânea, LTFT (long term) e a media
+          term) é a correção instantânea, LTFT (long term) é a média
           aprendida. Normalmente ambos entre -5&nbsp;% e +5&nbsp;%. Se
           LTFT ultrapassa +10&nbsp;% duradouramente, a centralina
           enriquece. Procure: tomada de ar não medida (tubo, coletor,
@@ -72,16 +72,16 @@ export function ArticlePTConsumoExcessivoCombustivel() {
 
         <h2>MAF e MAP: os sensores de medida de ar</h2>
         <p>
-          O sensor MAF (caudalimetro mássico) ou MAP (pressão de
+          O sensor MAF (caudalímetro mássico) ou MAP (pressão de
           admissão) indica a centralina a quantidade de ar que entra
-          no motor. Se mente, a mistura e falsa. Um MAF sujo subestima o
+          no motor. Se mente, a mistura é falsa. Um MAF sujo subestima o
           caudal, a centralina aplica menos combustível, depois ouve as
           lambdas e corrige enriquecendo. Resultado: LTFT alto, consumo
           em alta. Limpeza com spray dedicado: 15&nbsp;EUR e 10 minutos.
           Um MAF acima de 200000&nbsp;km merece troca mesmo após limpeza.
         </p>
 
-        <h2>Sondas lambda: o rele da regulação</h2>
+        <h2>Sondas lambda: o relé da regulação</h2>
         <p>
           A sonda a montante pilota a regulação da mistura a cada
           segundo. Uma sonda cansada (mais de 150000&nbsp;km) reage
@@ -118,7 +118,7 @@ export function ArticlePTConsumoExcessivoCombustivel() {
 
         <h2>Pneus, travões e trem rodante</h2>
         <p>
-          Uma pinça agarrada que deixa o calco roçar o disco cria
+          Uma pinça agarrada que deixa o calço roçar o disco cria
           resistência permanente &mdash; calor excessivo de um lado,
           desgaste desigual, consumo em alta. Um rolamento muito cansado
           também produz resistência ao rolamento. Pneus de neve deixados
@@ -129,11 +129,11 @@ export function ArticlePTConsumoExcessivoCombustivel() {
           .
         </p>
 
-        <h2>Estilo de condução: o fator numero um</h2>
+        <h2>Estilo de condução: o fator número um</h2>
         <p>
           Antes de procurar uma avaria, interrogue os seus hábitos.
           Mudou de trajeto? De condições? Faz mais trajetos curtos? A
-          eco-condução poupa facilmente 15&nbsp;% no mesmo veiculo.
+          eco-condução poupa facilmente 15&nbsp;% no mesmo veículo.
           Antecipar, levantar o pé a tempo, andar a 110 em vez de 130,
           desligar o motor em paragem prolongada, tudo isso acumulado
           faz uma diferença real.

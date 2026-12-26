@@ -37,7 +37,7 @@ export function ArticleCarDiagnosticAppVsGarageUK() {
         garage is between <strong>&pound;50 and &pound;100</strong>. Franchise
         dealers typically charge more &mdash; <strong>&pound;80 to
         &pound;150</strong> &mdash; and some specialist marques like Porsche,
-        BMW M, or Mercedes AMG can charge upwards of <strong>&pound;150 to
+        BMW M, or Mercedes-AMG can charge upwards of <strong>&pound;150 to
         &pound;200</strong> for a full diagnostic.
       </p>
       <p>

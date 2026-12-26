@@ -10,7 +10,7 @@ export function Article10CodesDefautFrequentsEurope() {
     },
     {
       q: "Ces codes défaut peuvent-ils endommager le moteur ?",
-      a: "La plupart ne sont pas graves à court terme, mais certains le deviennent si on les ignore. Un P0300 (ratés d'allumage) peut détruire le catalyseur en quelques semaines. Un P0171 prolonge peut user prématurément les soupapes. Un P0128 non résolu maintient le moteur à basse température, ce qui augmente l'usure.",
+      a: "La plupart ne sont pas graves à court terme, mais certains le deviennent si on les ignore. Un P0300 (ratés d'allumage) peut détruire le catalyseur en quelques semaines. Un P0171 prolongé peut user prématurément les soupapes. Un P0128 non résolu maintient le moteur à basse température, ce qui augmente l'usure.",
     },
     {
       q: "Combien coûte en moyenne la réparation de ces codes ?",
@@ -18,7 +18,7 @@ export function Article10CodesDefautFrequentsEurope() {
     },
     {
       q: "Puis-je effacer ces codes moi-même avec un dongle ELM327 ?",
-      a: "Oui, un dongle ELM327 compatible OBD2 permet d'effacer les codes défaut. Mais attention : effacer sans réparer est inutile, les codes reviendront. De plus, effacer juste avant un contrôle technique met les moniteurs OBD en état 'non prêts', ce qui est refuse au CT.",
+      a: "Oui, un dongle ELM327 compatible OBD2 permet d'effacer les codes défaut. Mais attention : effacer sans réparer est inutile, les codes reviendront. De plus, effacer juste avant un contrôle technique met les moniteurs OBD en état 'non prêts', ce qui est refusé au CT.",
     },
     {
       q: "Quelle est la différence entre un code générique et un code constructeur ?",
@@ -35,7 +35,7 @@ export function Article10CodesDefautFrequentsEurope() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={11}
-        category="Codes defaut"
+        category="Codes défaut"
       >
         <p>
           Si vous branchez un outil de diagnostic sur une voiture au hasard
@@ -43,7 +43,7 @@ export function Article10CodesDefautFrequentsEurope() {
           cas sur les mêmes dix codes défaut. Ce n&apos;est pas un hasard :
           ces codes correspondent aux pannes les plus courantes d&apos;un
           moteur vieillissant, aux composants d&apos;usure classiques, et
-          aux points faibles partages par la majorité des constructeurs
+          aux points faibles partagés par la majorité des constructeurs
           européens. Les connaître, c&apos;est diagnostiquer votre voiture
           sans même ouvrir l&apos;app. Voici le top 10, dans l&apos;ordre
           de fréquence réelle observée sur le terrain.
@@ -67,19 +67,19 @@ export function Article10CodesDefautFrequentsEurope() {
           atmosphériques et turbo downsizes. Le moteur reçoit trop
           d&apos;air par rapport au carburant. Causes fréquentes : prise
           d&apos;air au collecteur d&apos;admission, capteur MAF encrassé,
-          injecteur qui dose mal, ou pompe a essence fatiguée. Premier
+          injecteur qui dose mal, ou pompe à essence fatiguée. Premier
           geste : nettoyer le MAF (10 euros de produit). Si ça ne suffit
-          pas, chercher la prise d&apos;air avec une machine a fumée.
+          pas, chercher la prise d&apos;air avec une machine à fumée.
         </p>
 
         <h2>3. <Link href="/codes/p0300">P0300</Link> — Ratés d&apos;allumage aléatoires</h2>
         <p>
-          Le plus ressenti : le moteur vibre, il a des a-coups, il broute.
+          Le plus ressenti : le moteur vibre, il a des à-coups, il broute.
           Aléatoire veut dire que le calculateur ne peut pas isoler un
           cylindre précis. Causes : bougies usées (80% des cas sur les
           moteurs essence au-delà de 60 000 km sans changement), bobines
           fatiguées, rampe d&apos;injection sale. Danger : les ratés
-          détruisent le catalyseur. A traiter rapidement.
+          détruisent le catalyseur. À traiter rapidement.
         </p>
 
         <h2>4. <Link href="/codes/p0442">P0442</Link> — Petite fuite EVAP</h2>
@@ -87,7 +87,7 @@ export function Article10CodesDefautFrequentsEurope() {
           Le plus bénin de la liste. Le système EVAP récupéré les vapeurs
           d&apos;essence du réservoir pour les brider dans le moteur. Une
           petite fuite, c&apos;est presque toujours un bouchon de
-          réservoir mal vissé ou un joint de bouchon use. Revisser
+          réservoir mal vissé ou un joint de bouchon usé. Revisser
           correctement et rouler 50 km suffit dans 60% des cas. Sinon,
           remplacer le bouchon (15 à 40 euros).
         </p>
@@ -106,26 +106,26 @@ export function Article10CodesDefautFrequentsEurope() {
         <p>
           Classique sur les diesels européens. La vanne EGR recirculé une
           partie des gaz d&apos;échappement dans l&apos;admission pour
-          réduire les NOx. Avec le temps, elle s&apos;encrassé et ne
+          réduire les NOx. Avec le temps, elle s&apos;encrasse et ne
           s&apos;ouvre plus correctement. Symptômes : perte de puissance,
           fumées noires à l&apos;accélération, voyant moteur. Nettoyage :
           80 à 200 euros. Remplacement complet : 400 à 900 euros.
         </p>
 
-        <h2>7. <Link href="/codes/p0340">P0340</Link> — Capteur arbre a cames</h2>
+        <h2>7. <Link href="/codes/p0340">P0340</Link> — Capteur arbre à cames</h2>
         <p>
-          Le capteur d&apos;arbre a cames informe le calculateur sur la
+          Le capteur d&apos;arbre à cames informe le calculateur sur la
           position du cylindre en phase d&apos;allumage. Un capteur
-          défaillant, c&apos;est des a-coups, des démarrages difficiles,
+          défaillant, c&apos;est des à-coups, des démarrages difficiles,
           parfois des calages au ralenti. Cause classique : corrosion sur
-          le connecteur, fil coupe, ou simplement vieillissement du
-          capteur. Pièce : 30 à 120 euros. Main d&apos;oeuvre : 30 à 90 minutes.
+          le connecteur, fil coupé, ou simplement vieillissement du
+          capteur. Pièce : 30 à 120 euros. Main d&apos;œuvre : 30 à 90 minutes.
         </p>
 
         <h2>8. <Link href="/codes/p0455">P0455</Link> — Grosse fuite EVAP</h2>
         <p>
           Variante plus sérieuse du P0442. Cette fois la fuite est plus
-          importante : bouchon casse, tuyau débranché ou fissure, valve de
+          importante : bouchon cassé, tuyau débranché ou fissuré, valve de
           purge défaillante. Si revisser le bouchon ne résout rien,
           inspectez les durites en caoutchouc dans le compartiment moteur
           et près du réservoir.
@@ -133,7 +133,7 @@ export function Article10CodesDefautFrequentsEurope() {
 
         <h2>9. <Link href="/codes/p0430">P0430</Link> — Efficacité catalyseur banc 2</h2>
         <p>
-          C&apos;est le jumeau du P0420, mais cote banc 2 (sur les moteurs
+          C&apos;est le jumeau du P0420, mais côté banc 2 (sur les moteurs
           V6 ou V8 qui ont deux rangées de cylindres et deux catalyseurs).
           Même logique, même causes, même solutions. Les moteurs Audi,
           Mercedes et Jaguar en sont friands après 180 000 km.
@@ -141,7 +141,7 @@ export function Article10CodesDefautFrequentsEurope() {
 
         <h2>10. <Link href="/codes/p0507">P0507</Link> — Ralenti trop haut</h2>
         <p>
-          Votre voiture tourne a plus de 1 000 tours au ralenti alors
+          Votre voiture tourne à plus de 1 000 tours au ralenti alors
           qu&apos;elle devrait être vers 750-850. Cause fréquente : un boîtier
           papillon encrassé, une prise d&apos;air au collecteur, ou un
           capteur MAF défaillant. Un nettoyage du boîtier papillon (15
@@ -152,13 +152,13 @@ export function Article10CodesDefautFrequentsEurope() {
         <h2>Comment utiliser cette liste ?</h2>
         <p>
           Quand votre voyant moteur s&apos;allumé, branchez un dongle ELM327
-          avec AutoDiag EU et comparez le code affiche à cette liste. Dans
+          avec AutoDiag EU et comparez le code affiché à cette liste. Dans
           80% des cas, vous tomberez sur l&apos;un de ces dix. L&apos;app
           vous donnera aussi les causes probables spécifiques à votre
           véhicule, une estimation du coût dans votre pays, et un niveau
           de gravité (peut-on rouler ou faut-il s&apos;arrêter ?). Vous
           arrivez chez le garagiste en sachant déjà ce qui se passe, ce
-          qui limite énormément le risque de devis gonfle.
+          qui limite énormément le risque de devis gonflé.
         </p>
 
         <h2>En résume</h2>

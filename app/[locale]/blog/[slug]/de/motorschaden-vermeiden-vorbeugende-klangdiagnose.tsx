@@ -53,7 +53,7 @@ export function ArticleDEMotorschadenVermeiden() {
           Eine Pleuelstange bricht nie auf einmal. Sie gibt über hunderte
           Kilometer Zeichen: ein leichtes Klopfen unter Last, dann im
           Leerlauf, dann steigender Ölverbrauch, dann der Bruch. Ein
-          Zahnriemen, der reisst, ist auch keine Überraschung: der Spanner
+          Zahnriemen, der reißt, ist auch keine Überraschung: der Spanner
           gibt Wochen vorher ein spezifisches Geräusch ab, der Riemen
           selbst ändert leicht seine Spektralsignatur, und es reicht das
           richtige Ohr &mdash; oder das richtige Mikrofon &mdash;, um es

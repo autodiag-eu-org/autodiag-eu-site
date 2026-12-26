@@ -152,8 +152,8 @@ export function ArticleCloggedCatalyticConverter() {
           Do your oil changes on time. Replace upstream lambda
           sensors preventively around 90000 miles. Never ignore a
           check engine light for more than a few weeks. Avoid pure
-          short trips if possible — give the engine a proper 30
-          minute run weekly. These four habits alone prevent the
+          short trips if possible — give the engine a proper 30-minute
+          run weekly. These four habits alone prevent the
           vast majority of premature cat failures and save the
           second most expensive part of the exhaust line.
         </p>

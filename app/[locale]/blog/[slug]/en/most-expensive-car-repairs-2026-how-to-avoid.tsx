@@ -50,7 +50,7 @@ export function ArticleMostExpensiveRepairs2026() {
         <p>
           Range: 1300 to 2700 GBP for the turbo alone, up to 4500 GBP
           with collateral damage. When a turbo fails and oil gets into
-          the intake, the engine can runaway and destroy itself in
+          the intake, the engine can run away and destroy itself in
           seconds. Early warning signs: abnormal whistle, blue smoke,
           progressive loss of power. Early detection via sound scan
           (turbo whistle class).

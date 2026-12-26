@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEFahrwerksgeraeusch() {
   const faq: FaqItem[] = [
     {
-      q: "Wie weiss ich, ob es der Stossdämpfer oder das Gummilager ist?",
-      a: "Der Stossdämpfer macht ein dumpfes, tiefes Geräusch mit Nachschwingen nach dem Schlag. Das Gummilager macht ein kurzes, trockenes Klacken ohne Nachschwingen. Der Klang-Scan trennt beide Signaturen über die Analyse der zeitlichen Huellkurve auf 138 Merkmalen.",
+      q: "Wie weiß ich, ob es der Stoßdämpfer oder das Gummilager ist?",
+      a: "Der Stoßdämpfer macht ein dumpfes, tiefes Geräusch mit Nachschwingen nach dem Schlag. Das Gummilager macht ein kurzes, trockenes Klacken ohne Nachschwingen. Der Klang-Scan trennt beide Signaturen über die Analyse der zeitlichen Huellkurve auf 138 Merkmalen.",
     },
     {
       q: "Ist der manuelle Drucktest zuverlässig?",
-      a: "Teilweise. Er erkennt komplett tote Stossdämpfer, verfehlt aber 50&ndash;70&nbsp;% Verschleiss, der dennoch die Hauptursache für Gripverlust auf nasser Strasse ist. Die Klanganalyse beim Fahren ist deutlich empfindlicher.",
+      a: "Teilweise. Er erkennt komplett tote Stoßdämpfer, verfehlt aber 50&ndash;70&nbsp;% Verschleiß, der dennoch die Hauptursache für Gripverlust auf nasser Strasse ist. Die Klanganalyse beim Fahren ist deutlich empfindlicher.",
     },
     {
-      q: "Können verschlissene Stossdämpfer einen Reifenverschleiss verursachen?",
-      a: "Ja, und es ist sogar die erste Stufe des Kaskadeneffekts. Ein ermüdeter Stossdämpfer lässt das Rad springen, der Reifen verschleisst sageartig (Cupping), und der Grip bricht ein. Derselbe verschlissene Reifen verfälscht am Ende die Achsgeometrie, die das Lenkgetriebe ruiniert.",
+      q: "Können verschlissene Stoßdämpfer einen Reifenverschleiß verursachen?",
+      a: "Ja, und es ist sogar die erste Stufe des Kaskadeneffekts. Ein ermüdeter Stoßdämpfer lässt das Rad springen, der Reifen verschleißt sageartig (Cupping), und der Grip bricht ein. Derselbe verschlissene Reifen verfälscht am Ende die Achsgeometrie, die das Lenkgetriebe ruiniert.",
     },
     {
-      q: "Wann muss man Stossdämpfer paarweise tauschen?",
+      q: "Wann muss man Stoßdämpfer paarweise tauschen?",
       a: "Immer pro Achse. Nur eine Seite zu tauschen erzeugt eine Dämpfungs-Unwucht, die das Fahrzeug beim Bremsen neigt. Das reale Budget steigt damit von 180&nbsp;EUR pro Stück auf 350&ndash;450&nbsp;EUR pro Achse.",
     },
     {
-      q: "Wie viele Kilometer hält ein moderner Stossdämpfer?",
-      a: "Zwischen 80.000 und 150.000&nbsp;km, je nach Strassenart und Fahrzeuggewicht. Ein beladener Familien-Kombi verschleisst hintere Stossdämpfer viel schneller als eine Solo-Limousine. Ein jährlicher Scan reicht, um beginnende Ermüdung zu erkennen.",
+      q: "Wie viele Kilometer hält ein moderner Stoßdämpfer?",
+      a: "Zwischen 80.000 und 150.000&nbsp;km, je nach Strassenart und Fahrzeuggewicht. Ein beladener Familien-Kombi verschleißt hintere Stoßdämpfer viel schneller als eine Solo-Limousine. Ein jährlicher Scan reicht, um beginnende Ermüdung zu erkennen.",
     },
   ];
 
@@ -31,15 +31,15 @@ export function ArticleDEFahrwerksgeraeusch() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Fahrwerksgeräusch: wie die KI den ermüdeten Stossdämpfer erkennt"
+        title="Fahrwerksgeräusch: wie die KI den ermüdeten Stoßdämpfer erkennt"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
         category="Diagnose"
       >
         <p>
-          Der Stossdämpfer ist eines der trügerischsten Bauteile Ihres
-          Autos. Er verschleisst so progressiv, dass Sie nichts davon
+          Der Stoßdämpfer ist eines der trügerischsten Bauteile Ihres
+          Autos. Er verschleißt so progressiv, dass Sie nichts davon
           merken. Eines Tages fahren Sie ein Auto, das wie auf Schienen
           hält, ein Jahr später ein Auto, das wie eine Matratze
           federt &mdash; und Sie würden schwören, dass sich nichts
@@ -49,8 +49,8 @@ export function ArticleDEFahrwerksgeraeusch() {
 
         <h2>Warum das Ohr nicht reicht</h2>
         <p>
-          Ein gesunder Stossdämpfer schluckt eine Welle in einer
-          einzigen Bewegung. Ein Stossdämpfer mit 60&nbsp;% Verschleiss
+          Ein gesunder Stoßdämpfer schluckt eine Welle in einer
+          einzigen Bewegung. Ein Stoßdämpfer mit 60&nbsp;% Verschleiß
           lässt ein Nachschwingen von wenigen Millimetern Amplitude
           zu &mdash; für das Ohr nicht wahrnehmbar, aber mit messbarem
           Gripverlust auf nasser Strasse. Die Spektralanalyse des
@@ -69,7 +69,7 @@ export function ArticleDEFahrwerksgeraeusch() {
         </p>
         <p>
           Zweite Familie: das &laquo;Ploppen&raquo; beim Nachschwingen.
-          Stossdämpfer, der Öl verliert, oder verschlissenes inneres
+          Stoßdämpfer, der Öl verliert, oder verschlissenes inneres
           Ventil. Signatur: Impuls gefolgt von einer niederfrequenten
           Resonanz, die 150 bis 300 Millisekunden dauert. Das ist genau
           das, was der SVM am besten erkennt.
@@ -85,7 +85,7 @@ export function ArticleDEFahrwerksgeraeusch() {
         <p>
           Für eine zuverlässige Diagnose suchen Sie eine Strasse mit
           Fahrbahnfugen oder Schwellen, fahren zwischen 30 und
-          60&nbsp;km/h und nehmen dreissig Sekunden auf. Die KI
+          60&nbsp;km/h und nehmen dreißig Sekunden auf. Die KI
           analysiert jedes Audiofenster unabhängig, was ihr erlaubt,
           Geräusche relativ zu den Stössen zu lokalisieren. Ein
           Klacken, das systematisch nach einem Schlag kommt, ist
@@ -95,7 +95,7 @@ export function ArticleDEFahrwerksgeraeusch() {
         <h2>Kaskadeneffekt Reifen &ndash; Geometrie &ndash; Lenkgetriebe</h2>
         <p>
           Hier die Abfolge, die ich am häufigsten in der Werkstatt
-          sehe. Ein Stossdämpfer seit achtzehn Monaten ermüdet. Der
+          sehe. Ein Stoßdämpfer seit achtzehn Monaten ermüdet. Der
           Fahrer merkt nichts. Die Reifen beginnen unregelmässiges
           Cupping zu zeigen. Ein weiteres Jahr, und einer der
           Vorderreifen muss 20.000&nbsp;km früher als geplant getauscht
@@ -104,7 +104,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           durch das Nachschwingen verändert wird. Das Lenkgetriebe
           nimmt in sechs Monaten Spiel auf: 800&nbsp;EUR zusätzlich.
           Endsumme: 1.380&nbsp;EUR statt der ursprünglichen
-          350&nbsp;EUR für Stossdämpfer. Der Klang-Scan schneidet
+          350&nbsp;EUR für Stoßdämpfer. Der Klang-Scan schneidet
           diese Kaskade an der Wurzel ab, indem er den
           Verschleissbeginn erkennt.
         </p>
@@ -128,7 +128,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           Der häufigste Fall: ein Fahrer, der zwei Wochen vor dem TÜV
           scannen lässt und einen &laquo;Fahrwerk&raquo;-Score von
           62&nbsp;% entdeckt. Er lässt prüfen, der vordere linke
-          Stossdämpfer leckt. Reparatur 350&nbsp;EUR, TÜV ohne
+          Stoßdämpfer leckt. Reparatur 350&nbsp;EUR, TÜV ohne
           Probleme bestanden. Wäre er am TÜV-Tag angekommen: sofortige
           Ablehnung, plus Nachprüfung, plus das Risiko, dass auch der
           Reifen zu tauschen ist.
@@ -138,7 +138,7 @@ export function ArticleDEFahrwerksgeraeusch() {
         <p>
           Lesen Sie weiter mit dem Artikel zum{" "}
           <Link href="/de/blog/usure-invisible-composant-fatigue-endommage-autre">
-            unsichtbaren Verschleiss und Kaskadeneffekt
+            unsichtbaren Verschleiß und Kaskadeneffekt
           </Link>
           {" "}und zum{" "}
           <Link href="/de/blog/bruit-roulement-roue-detecter-usure-avant-ct">

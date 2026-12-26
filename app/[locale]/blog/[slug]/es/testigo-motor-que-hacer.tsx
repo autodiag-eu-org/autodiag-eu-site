@@ -5,7 +5,7 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESTestigoMotorQueHacer() {
   const faq: FaqItem[] = [
     {
-      q: "El testigo del motor esta encendido, puedo seguir conduciendo?",
+      q: "El testigo del motor está encendido, puedo seguir conduciendo?",
       a: "Si el testigo es naranja fijo, puedes seguir conduciendo con precaución y hacer un diagnóstico pronto. Si parpadea, conduce despacio hasta un taller: suele indicar fallos de encendido que pueden destruir el catalizador en pocos kilómetros. Si es rojo (temperatura, presión de aceite), detente inmediatamente.",
     },
     {
@@ -14,14 +14,14 @@ export function ArticleESTestigoMotorQueHacer() {
     },
     {
       q: "Borrar el código hace desaparecer el problema?",
-      a: "No. Borrar apaga el testigo temporalmente, pero si la causa no se corrige, el código volvera en 50 a 200 km. Peor aun: justo antes de la ITV, borrar los códigos pone los monitores de preparación en estado 'no listo', lo que el inspector detecta al instante.",
+      a: "No. Borrar apaga el testigo temporalmente, pero si la causa no se corrige, el código volverá en 50 a 200 km. Peor aún: justo antes de la ITV, borrar los códigos pone los monitores de preparación en estado 'no listo', lo que el inspector detecta al instante.",
     },
     {
       q: "El testigo del motor puede apagarse solo?",
-      a: "Si, en algunos casos. Si el problema era puntual (por ejemplo un tapón de deposito mal cerrado con código P0442), el testigo se apaga tras varios ciclos de arranque una vez resuelto. Pero no cuentes con ello: la mayoría de códigos requieren intervención.",
+      a: "Sí, en algunos casos. Si el problema era puntual (por ejemplo un tapón de depósito mal cerrado con código P0442), el testigo se apaga tras varios ciclos de arranque una vez resuelto. Pero no cuentes con ello: la mayoría de códigos requieren intervención.",
     },
     {
-      q: "Cuales son los códigos mas comunes cuando se enciende el testigo?",
+      q: "Cuáles son los códigos más comunes cuando se enciende el testigo?",
       a: "Los más frecuentes en coches europeos son P0420 (eficacia catalizador), P0171 (mezcla pobre), P0300 (fallos de encendido), P0442 (fuga EVAP pequeña) y P0128 (termostato). Juntos, representan cerca del 60 por ciento de los testigos encendidos.",
     },
   ];
@@ -35,7 +35,7 @@ export function ArticleESTestigoMotorQueHacer() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={8}
-        category="Guia practica"
+        category="Guía practica"
       >
         <p>
           Acaba de encenderse en tu salpicadero un pequeño testigo naranja
@@ -56,12 +56,12 @@ export function ArticleESTestigoMotorQueHacer() {
           <strong>Naranja fijo:</strong> es el caso más común. La centralita
           del motor ha detectado una anomalía, pero no es crítica. Puedes
           conducir con normalidad, terminar tu trayecto, volver a casa. Pero
-          en los próximos dias, haz un diagnóstico para entender el problema.
-          Cuanto mas esperes, más caro puede salir.
+          en los próximos días, haz un diagnóstico para entender el problema.
+          Cuanto más esperes, más caro puede salir.
         </p>
         <p>
           <strong>Naranja parpadeante:</strong> la cosa se pone seria. El
-          parpadeo índica casi siempre fallos de encendido importantes. En
+          parpadeo indica casi siempre fallos de encendido importantes. En
           cada fallo, combustible sin quemar llega al escape y
           sobrecalienta el catalizador. En pocas decenas de kilómetros,
           puedes fundir literalmente tu catalizador, convirtiendo una
@@ -81,7 +81,7 @@ export function ArticleESTestigoMotorQueHacer() {
           Un testigo del motor encendido es como una notificación del
           móvil: te dice que hay algo, pero no que. Para saberlo realmente,
           hay que leer los códigos de avería almacenados en la centralita.
-          Estan estandarizados: empiezan por una letra (P para motor, C
+          Están estandarizados: empiezan por una letra (P para motor, C
           para chasis, B para carrocería, U para red) seguida de cuatro
           cifras. Un código P0420 significa siempre lo mismo, ya sea en un
           SEAT, un Peugeot o un Ford.
@@ -98,17 +98,17 @@ export function ArticleESTestigoMotorQueHacer() {
         <h2>3. Identifica la causa probable</h2>
         <p>
           Estos cinco códigos representan el 60 por ciento de los fallos
-          mas comunes en Europa:
+          más comunes en Europa:
         </p>
         <ul>
           <li>
             <Link href="/es/codes/p0420">P0420 &mdash; eficacia catalizador</Link>
-            : muy frecuente en coches de más de 8 anos, ligado a la sonda
+            : muy frecuente en coches de más de 8 años, ligado a la sonda
             lambda o al propio catalizador.
           </li>
           <li>
             <Link href="/es/codes/p0171">P0171 &mdash; mezcla pobre</Link>:
-            a menudo una entrada de aire en el colector o un caudalimetro
+            a menudo una entrada de aire en el colector o un caudalímetro
             sucio.
           </li>
           <li>
@@ -117,7 +117,7 @@ export function ArticleESTestigoMotorQueHacer() {
           </li>
           <li>
             <Link href="/es/codes/p0442">P0442 &mdash; fuga EVAP pequeña</Link>
-            : a menudo solo el tapón del deposito mal cerrado.
+            : a menudo solo el tapón del depósito mal cerrado.
           </li>
           <li>
             <Link href="/es/codes/p0128">P0128 &mdash; termostato</Link>:
@@ -129,22 +129,22 @@ export function ArticleESTestigoMotorQueHacer() {
         <p>
           Antes incluso de leer códigos, comprueba estas cinco cosas que
           pueden apagar un testigo sin herramientas. Primero, aprieta bien
-          el tapón del deposito: un tapón mal cerrado es responsable del 20
+          el tapón del depósito: un tapón mal cerrado es responsable del 20
           por ciento de los testigos encendidos en Europa. Luego verifica
           el nivel de aceite: un nivel bajo puede disparar el testigo.
-          Después el liquido refrigerante. Escucha también ruidos raros al
+          Después el líquido refrigerante. Escucha también ruidos raros al
           ralenti &mdash; un silbido puede indicar entrada de aire, un
           tintineo una bujía defectuosa. Por último, anota si has notado un
-          cambio reciente: perdida de potencia, consumo alto, arranque
+          cambio reciente: pérdida de potencia, consumo alto, arranque
           difícil.
         </p>
 
         <h2>5. Cuando ir al taller?</h2>
         <p>
           Todo lo que afecta a la seguridad (frenos, dirección, airbags) o
-          a sistemas anticontaminacion complejos (catalizador, FAP, válvula
+          a sistemas anticontaminación complejos (catalizador, FAP, válvula
           EGR averiada) merece un profesional. Pero para intervenciones
-          simples &mdash; bujías, caudalimetro sucio, tapón, sensor de
+          simples &mdash; bujías, caudalímetro sucio, tapón, sensor de
           temperatura &mdash; un tutorial de YouTube y un juego de llaves
           bastan. El error clásico es pagar 250 EUR en el taller por una
           intervención de 25 EUR de pieza y 15 minutos de trabajo. AutoDiag
@@ -155,7 +155,7 @@ export function ArticleESTestigoMotorQueHacer() {
         <p>
           La mejor manera de no ver el testigo encendido es el mantenimiento
           preventivo. Respeta los intervalos de cambio de aceite, cambia
-          bujías cada 60&thinsp;000 km, limpia el caudalimetro una vez al
+          bujías cada 60&thinsp;000 km, limpia el caudalímetro una vez al
           año, y sobre todo: usa combustible de calidad. Un diagnóstico
           mensual con AutoDiag EU dura dos minutos y permite detectar
           problemillas antes de que se vuelvan grandes. También te evita
@@ -166,10 +166,10 @@ export function ArticleESTestigoMotorQueHacer() {
         <h2>En resumen</h2>
         <p>
           Un testigo encendido no es una condena. Mira su color, lee el
-          código, identifica la causa y actua en consecuencia. Con AutoDiag
+          código, identifica la causa y actúa en consecuencia. Con AutoDiag
           EU y un adaptador de 20 EUR, tienes un diagnóstico profesional en
           el bolsillo. Ahorras 50 EUR cada visita al taller por una simple
-          lectura, y conduces sabiendo exactamente que pasa bajo el capo.
+          lectura, y conduces sabiendo exactamente qué pasa bajo el capó.
         </p>
       </ArticleLayout>
     </>

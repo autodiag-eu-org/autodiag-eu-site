@@ -6,11 +6,11 @@ export function ArticlePTAvariasMaisCaras2026() {
   const faq: FaqItem[] = [
     {
       q: "Qual a avaria mais cara num carro moderno?",
-      a: "Num térmico, e a rotura de motor após falha de distribuição num motor de interferência: entre 4500 e 9000&nbsp;EUR para uma substituição completa. Num híbrido ou elétrico, e a bateria de alta tensão: de 3500 a 12&nbsp;000&nbsp;EUR sem mão de obra consoante o modelo.",
+      a: "Num térmico, é a rotura de motor após falha de distribuição num motor de interferência: entre 4500 e 9000&nbsp;EUR para uma substituição completa. Num híbrido ou elétrico, é a bateria de alta tensão: de 3500 a 12&nbsp;000&nbsp;EUR sem mão de obra consoante o modelo.",
     },
     {
       q: "Qual a idade mais arriscada para as grandes avarias?",
-      a: "Entre 8 e 14 anos para a maioria das avarias mecânicas pesadas. E o período em que a distribuição chega ao fim em muitos modelos, o turbo começa a fatigar, e as peças de desgaste intermédio acumulam os seus danos.",
+      a: "Entre 8 e 14 anos para a maioria das avarias mecânicas pesadas. É o período em que a distribuição chega ao fim em muitos modelos, o turbo começa a fatigar, e as peças de desgaste intermédio acumulam os seus danos.",
     },
     {
       q: "Podem-se antecipar todas essas avarias?",
@@ -31,14 +31,14 @@ export function ArticlePTAvariasMaisCaras2026() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="pt"
-        title="As avarias mais caras de 2026 e como evita-las"
+        title="As avarias mais caras de 2026 e como evitá-las"
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={11}
-        category="Custos de reparacao"
+        category="Custos de reparação"
       >
         <p>
-          Um carro nunca se avaria quando lhe da jeito. Certas avarias
+          Um carro nunca se avaria quando lhe dá jeito. Certas avarias
           custam mais que um carro usado inteiro, outras parecem
           modestas no orçamento mas explodem uma vez contados os danos
           colaterais. Este ranking das dez avarias mais caras em 2026
@@ -62,7 +62,7 @@ export function ArticlePTAvariasMaisCaras2026() {
           limpeza. O FAP entope quando não se regenera corretamente:
           demasiada cidade, percursos curtos. Uma vez colmatado,
           provoca perda de potência, sobreconsumo e acaba por bloquear
-          o veiculo em modo degradado.
+          o veículo em modo degradado.
         </p>
 
         <h2>3 &mdash; DSG e caixas robotizadas</h2>
@@ -94,7 +94,7 @@ export function ArticlePTAvariasMaisCaras2026() {
         <h2>6 &mdash; Catalisador</h2>
         <p>
           Margem: 800 a 2500&nbsp;EUR. O catalisador raramente morre
-          sozinho: quase sempre e consequência de uma sonda lambda
+          sozinho: quase sempre é consequência de uma sonda lambda
           cansada, de uma mistura rica prolongada ou de um consumo de
           óleo que envenena os metais preciosos.
         </p>
@@ -109,7 +109,7 @@ export function ArticlePTAvariasMaisCaras2026() {
         <h2>8 &mdash; Bateria de alta tensão híbrida</h2>
         <p>
           Margem: 3500 a 12&nbsp;000&nbsp;EUR. A grande inquietação dos
-          compradores de híbrido usado. Vida media excelente em Toyota
+          compradores de híbrido usado. Vida média excelente em Toyota
           Prius, Lexus, Honda.
         </p>
 

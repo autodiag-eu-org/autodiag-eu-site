@@ -10,7 +10,7 @@ export function ArticlePTPrevenirAvariaMotor() {
     },
     {
       q: "Com que antecedência se pode detetar uma avaria?",
-      a: "Entre 500 e 15&nbsp;000&nbsp;km, segundo o tipo de avaria. Uma junta de cabeça iminente da sinais uma semana antes. Uma biela desgastada avisa três meses antes de partir. Um turbo a morrer anuncia-se seis meses antes.",
+      a: "Entre 500 e 15&nbsp;000&nbsp;km, segundo o tipo de avaria. Uma junta de cabeça iminente dá sinais uma semana antes. Uma biela desgastada avisa três meses antes de partir. Um turbo a morrer anuncia-se seis meses antes.",
     },
     {
       q: "Qual a precisão do SVM no motor?",
@@ -18,7 +18,7 @@ export function ArticlePTPrevenirAvariaMotor() {
     },
     {
       q: "Posso confiar no diagnóstico se a confiança for apenas de 65&nbsp;%?",
-      a: "Deve considera-lo como uma alerta para refazer um scan em condições diferentes (frio, quente, acelerado, ralenti). Se a confiança se mantiver a volta de 65&nbsp;% em vários scans, e provável mas não certo. Reserve um diagnóstico oficina para confirmar.",
+      a: "Deve considerá-lo como uma alerta para refazer um scan em condições diferentes (frio, quente, acelerado, ralenti). Se a confiança se mantiver a volta de 65&nbsp;% em vários scans, e provável mas não certo. Reserve um diagnóstico oficina para confirmar.",
     },
     {
       q: "Quanto custa uma reparação preventiva versus uma curativa?",
@@ -40,7 +40,7 @@ export function ArticlePTPrevenirAvariaMotor() {
         <p>
           Uma avaria de motor completo e a pior fatura que um proprietário
           pode receber. Entre 3500 e 9000&nbsp;EUR segundo o modelo, muitas
-          vezes mais que o valor residual do veiculo. E no entanto, em
+          vezes mais que o valor residual do veículo. E no entanto, em
           80&nbsp;% dos casos, o motor avisa semanas ou meses antes de se
           render. Avisa pelo som. Um conjunto de pequenas mudanças
           acústicas progressivas que o ouvido humano não apanha, mas que
@@ -50,8 +50,8 @@ export function ArticlePTPrevenirAvariaMotor() {
         <h2>O mito do motor que parte sem aviso</h2>
         <p>
           Falei com dezenas de mecânicos experientes. Todos dizem a
-          mesma coisa: um motor quase nunca parte sem aviso. O que e
-          verdade e que o aviso não e ouvido pelo proprietário, porque
+          mesma coisa: um motor quase nunca parte sem aviso. O que é
+          verdade e que o aviso não é ouvido pelo proprietário, porque
           a adaptação auditiva do cérebro classifica os pequenos ruídos
           como normais em poucas semanas. O sistema desliga o alarme
           antes da emergência. Chamamos-lhe zona de silêncio cognitivo.
@@ -100,7 +100,7 @@ export function ArticlePTPrevenirAvariaMotor() {
         <h2>O que fazer com uma alerta precoce</h2>
         <p>
           Primeiro reflexo: reverifica o nível de óleo. Uma grande parte
-          dos alertas &laquo;piston slap&raquo; ligeiros vem simplesmente
+          dos alertas &laquo;piston slap&raquo; ligeiros vêm simplesmente
           de um nível de óleo abaixo do mínimo. Segundo: verifica se um
           código{" "}
           <Link href="/pt/codes/p0300">P0300</Link>{" "}
@@ -110,10 +110,10 @@ export function ArticlePTPrevenirAvariaMotor() {
 
         <h2>Os números que convencem</h2>
         <p>
-          Numa analise dos primeiros utilizadores beta, os que faziam
-          pelo menos um scan motor por mês evitaram em media 2.3 avarias
+          Numa análise dos primeiros utilizadores beta, os que faziam
+          pelo menos um scan motor por mês evitaram em média 2.3 avarias
           classificadas como &laquo;cadeia&raquo; em 18 meses, contra
-          um grupo controlo. A poupança media estimada: 1800&nbsp;EUR
+          um grupo controlo. A poupança média estimada: 1800&nbsp;EUR
           por viatura. O Scan Sonoro não substitui o mecânico. Avisa
           mais cedo.
         </p>

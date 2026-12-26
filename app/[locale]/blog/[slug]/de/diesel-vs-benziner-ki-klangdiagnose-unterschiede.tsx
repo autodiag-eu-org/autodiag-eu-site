@@ -43,7 +43,7 @@ export function ArticleDEDieselVsBenziner() {
           grundlegend verschiedenen Verbrennungsprinzipien, was zu
           akustischen Signaturen am anderen Ende des Spektrums führt.
           Für eine zuverlässige Klangdiagnose ist es entscheidend, dass
-          das Modell weiss, welchen Motortyp es vor sich hat, und die
+          das Modell weiß, welchen Motortyp es vor sich hat, und die
           richtigen Analysekriterien anwendet. Genau das hat das SVM
           während seines Trainings gelernt.
         </p>
@@ -71,7 +71,7 @@ export function ArticleDEDieselVsBenziner() {
           gestreuter, mit signifikanten Komponenten von 200&nbsp;Hz bis
           3&ndash;4&nbsp;kHz. Dieser spektrale Verteilungsunterschied ist
           so markant, dass ein Mensch den Motortyp fast am Ohr erraten
-          kann. Das SVM weiss es mit Sicherheit ab den ersten
+          kann. Das SVM weiß es mit Sicherheit ab den ersten
           MFCC-Koeffizienten.
         </p>
 

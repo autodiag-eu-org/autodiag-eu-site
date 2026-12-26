@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleCourroieDistributionSon() {
   const faq: FaqItem[] = [
     {
-      q: "A combien de kilomètres faut-il changer la courroie de distribution ?",
+      q: "À combien de kilomètres faut-il changer la courroie de distribution ?",
       a: "Cela dépend du modèle : entre 60 000 et 180 000 km selon le constructeur, ou 5 à 10 ans selon la durée. Vérifiez le carnet d&apos;entretien de votre véhicule. Certains moteurs récents ont des chaînes au lieu de courroies, qui ont une durée de vie supérieure mais qui peuvent aussi faillir — et qui, elles aussi, ont une signature sonore.",
     },
     {
-      q: "Qu&apos;est-ce qu&apos;un moteur a interférences ?",
-      a: "Un moteur ou les soupapes et les pistons peuvent se rencontrer si la distribution glisse ou casse. La majorité des moteurs modernes sont a interférences. Sur ces moteurs, une courroie qui saute plie les soupapes et parfois endommagé les pistons, ce qui fait passer la facture de 450 euros (remplacement courroie) à 2000-8000 euros (réfection culasse ou échange moteur).",
+      q: "Qu&apos;est-ce qu&apos;un moteur à interférences ?",
+      a: "Un moteur ou les soupapes et les pistons peuvent se rencontrer si la distribution glisse ou casse. La majorité des moteurs modernes sont à interférences. Sur ces moteurs, une courroie qui saute plie les soupapes et parfois endommagé les pistons, ce qui fait passer la facture de 450 euros (remplacement courroie) à 2000-8000 euros (réfection culasse ou échange moteur).",
     },
     {
       q: "Le scan sonore peut-il vraiment détecter une distribution en fin de vie ?",
@@ -18,11 +18,11 @@ export function ArticleCourroieDistributionSon() {
     },
     {
       q: "Quels sont les bruits d&apos;alerte d&apos;une distribution fatiguée ?",
-      a: "Un gémissement léger présent à froid, un cliquetis rapide à moyen régime, un léger sifflement régulier qui varie avec le régime. Ces bruits sont souvent masques par le reste du moteur, raison pour laquelle l&apos;oreille humaine les rate. Le scan sonore, lui, isole leur signature spectrale spécifique.",
+      a: "Un gémissement léger présent à froid, un cliquetis rapide à moyen régime, un léger sifflement régulier qui varie avec le régime. Ces bruits sont souvent masqués par le reste du moteur, raison pour laquelle l&apos;oreille humaine les rate. Le scan sonore, lui, isole leur signature spectrale spécifique.",
     },
     {
       q: "Quelle est la différence entre un bruit de courroie d&apos;accessoires et un bruit de distribution ?",
-      a: "La courroie d&apos;accessoires (alternateur, clim, direction assistée) émet des bruits plus aigus, plus varies, et plus audibles par l&apos;oreille. La courroie de distribution est cachée derrière un carter et émet des sons étouffés, plus graves, qui se mélangent au bruit général du moteur. Le SVM les sépare grâce aux 40 coefficients MFCC.",
+      a: "La courroie d&apos;accessoires (alternateur, clim, direction assistée) émet des bruits plus aigus, plus variés, et plus audibles par l&apos;oreille. La courroie de distribution est cachée derrière un carter et émet des sons étouffés, plus graves, qui se mélangent au bruit général du moteur. Le SVM les sépare grâce aux 40 coefficients MFCC.",
     },
   ];
 
@@ -35,18 +35,18 @@ export function ArticleCourroieDistributionSon() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevention"
+        category="Prévention"
       >
         <p>
           Si vous deviez ne retenir qu&apos;un seul avantage du scan sonore,
           ce serait celui-la : détecter une courroie de distribution en fin
           de vie avant qu&apos;elle ne saute. Parce que quand une courroie
-          saute sur un moteur a interférences — et la plupart des moteurs
+          saute sur un moteur à interférences — et la plupart des moteurs
           modernes le sont — la facture part de 2000 euros et grimpe très
           vite vers 5000, 6000, voire 8000 euros selon le nombre de soupapes
-          touchées et l&apos;état des pistons. A cote de ça, un changement
-          préventif coûte entre 400 et 900 euros. Le rapport est de un a
-          huit dans le meilleur des cas, de un a vingt dans le pire.
+          touchées et l&apos;état des pistons. À côté de ça, un changement
+          préventif coûte entre 400 et 900 euros. Le rapport est de un à
+          huit dans le meilleur des cas, de un à vingt dans le pire.
         </p>
 
         <h2>Pourquoi la distribution lâche sans prévenir (pour les humains)</h2>
@@ -58,14 +58,14 @@ export function ArticleCourroieDistributionSon() {
           Pour une oreille humaine, impossible d&apos;isoler le bruit
           spécifique de la distribution. C&apos;est pour ça qu&apos;une
           casse paraîtra toujours &quot;soudaine&quot;. En réalité, elle ne
-          l&apos;est pas : les signes étaient la, dans le spectre, depuis
+          l&apos;est pas : les signes étaient là, dans le spectre, depuis
           des semaines.
         </p>
 
         <h2>La signature spectrale d&apos;une distribution qui fatigue</h2>
         <p>
           Une courroie neuve a une signature propre : peu de bruit propre,
-          harmoniques stables, pas de pics parasites. A mesure qu&apos;elle
+          harmoniques stables, pas de pics parasites. À mesure qu&apos;elle
           s&apos;use, plusieurs choses arrivent. Le tendeur, qui compense
           l&apos;élongation de la courroie, travaille de plus en plus, ce
           qui produit un pic spectral vers 4-6 kHz. Les dents de la courroie
@@ -94,7 +94,7 @@ export function ArticleCourroieDistributionSon() {
         <p>
           Soyons clairs : le scan sonore ne remplace pas une inspection
           visuelle de la courroie. Il détecte une dérive, pas l&apos;état
-          réel de la courroie à l&apos;oeil. Si votre carnet d&apos;entretien
+          réel de la courroie à l&apos;œil. Si votre carnet d&apos;entretien
           dit qu&apos;il est temps de changer la distribution, changez-la,
           même si le scan sonore est calme. Le scan est un outil
           complémentaire, pas un substitut. Son intérêt, c&apos;est de vous
@@ -112,8 +112,8 @@ export function ArticleCourroieDistributionSon() {
           faible sur certains modèles, utilisation en ville intensive avec
           beaucoup de démarrages à froid, surchauffe moteur même ponctuelle,
           ou tout simplement un remplacement précédent mal fait avec des
-          pièces bon marche. Si votre véhicule a subi un de ces événements,
-          un scan mensuel est particulièrement recommande.
+          pièces bon marché. Si votre véhicule a subi un de ces événements,
+          un scan mensuel est particulièrement recommandé.
         </p>
 
         <h2>La fusion OBD2 + sonore</h2>
@@ -122,9 +122,9 @@ export function ArticleCourroieDistributionSon() {
           Un code{" "}
           <Link href="/codes/p0011">P0011</Link>{" "}
           (distribution variable d&apos;admission avancée) peut indiquer une
-          courroie qui a saut de dent. Un code{" "}
+          courroie qui a sauté d'une dent. Un code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
-          de ratées d&apos;allumage généralisées peut résulter du même
+          de ratés d&apos;allumage généralisées peut résulter du même
           problème. La couche 5 du pipeline fusionne ces informations :
           quand un de ces codes est présent ET qu&apos;un belt noise est
           détecté au-dessus de 40%, le système élevé la priorité du
@@ -134,21 +134,21 @@ export function ArticleCourroieDistributionSon() {
 
         <h2>Le coût d&apos;une détection manquée</h2>
         <p>
-          Sur les moteurs a interférences les plus courants en Europe —
+          Sur les moteurs à interférences les plus courants en Europe —
           Renault 1.5 dCi, Peugeot 1.6 HDi, VW 1.6 TDI, Fiat 1.3 MultiJet,
           BMW N47 — la casse de distribution coûte régulièrement entre
           2500 et 5000 euros. Sur des moteurs premium ou V6, on peut
-          dépasser 8000 euros. A comparer aux 450-900 euros d&apos;un
+          dépasser 8000 euros. À comparer aux 450-900 euros d&apos;un
           remplacement préventif. Même si votre scan sonore ne vous
           prévient qu&apos;une seule fois dans la vie du véhicule, il sera
-          largement rentabilise. Pour aller plus loin, lisez notre article
+          largement rentabilisé. Pour aller plus loin, lisez notre article
           sur{" "}
           <Link href="/blog/prevenir-casse-moteur-diagnostic-sonore-preventif">
             le diagnostic sonore préventif
           </Link>{" "}
           et sur la{" "}
           <Link href="/blog/11-pannes-detectables-analyse-sonore-moteur">
-            liste complete des 11 pannes détectables
+            liste complète des 11 pannes détectables
           </Link>
           .
         </p>

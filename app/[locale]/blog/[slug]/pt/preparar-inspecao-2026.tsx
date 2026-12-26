@@ -6,23 +6,23 @@ export function ArticlePTPrepararInspecao2026() {
   const faq: FaqItem[] = [
     {
       q: "De quanto em quanto tempo tenho de fazer a IPO em Portugal?",
-      a: "Carros novos fazem a primeira IPO aos 4 anos. Depois a cada 2 anos até aos 8 anos, e anualmente a partir dos 8 anos. Veículos comerciais e táxis tem intervalos mais curtos. O prazo esta indicado no ultimo certificado de inspeção.",
+      a: "Carros novos fazem a primeira IPO aos 4 anos. Depois a cada 2 anos até aos 8 anos, e anualmente a partir dos 8 anos. Veículos comerciais e táxis têm intervalos mais curtos. O prazo está indicado no último certificado de inspeção.",
     },
     {
       q: "Quanto custa a IPO em Portugal em 2026?",
-      a: "A tarifa básica ligeiros custa entre 30 e 40 EUR em 2026. Uma reinspecao nos 30 dias seguintes custa entre 10 e 20 EUR. Centros no norte costumam ser mais baratos que em Lisboa.",
+      a: "A tarifa básica ligeiros custa entre 30 e 40 EUR em 2026. Uma reinspeção nos 30 dias seguintes custa entre 10 e 20 EUR. Centros no norte costumam ser mais baratos que em Lisboa.",
     },
     {
       q: "O que acontece se a luz do motor estiver acesa na IPO?",
-      a: "Desde 2018, uma luz MIL (avaria do motor) acesa e causa de reprovação direta. O inspetor lê também os códigos guardados. Apagar os códigos mesmo antes não funciona: os monitores de prontidão ficam incompletos e o inspetor deteta.",
+      a: "Desde 2018, uma luz MIL (avaria do motor) acesa é causa de reprovação direta. O inspetor lê também os códigos guardados. Apagar os códigos mesmo antes não funciona: os monitores de prontidão ficam incompletos e o inspetor deteta.",
     },
     {
-      q: "Quanto tempo tenho para a reinspecao?",
-      a: "Tem 30 dias para reapresentar o veiculo após uma reprovação. Ultrapassado esse prazo, e preciso fazer uma IPO completa nova a tarifa cheia. Com reprovação grave só pode circular para ir a oficina ou a IPO.",
+      q: "Quanto tempo tenho para a reinspeção?",
+      a: "Tem 30 dias para reapresentar o veículo após uma reprovação. Ultrapassado esse prazo, é preciso fazer uma IPO completa nova a tarifa cheia. Com reprovação grave só pode circular para ir à oficina ou a IPO.",
     },
     {
       q: "Pode o AutoDiag EU substituir a IPO oficial?",
-      a: "Não, a IPO tem de ser feita num centro autorizado IMT. O AutoDiag EU e uma ferramenta de preparação: leitura de códigos, dados em tempo real, scan de áudio do motor. Assim evita surpresas desagradáveis no centro de inspeções.",
+      a: "Não, a IPO tem de ser feita num centro autorizado IMT. O AutoDiag EU é uma ferramenta de preparação: leitura de códigos, dados em tempo real, scan de áudio do motor. Assim evita surpresas desagradáveis no centro de inspeções.",
     },
   ];
 
@@ -40,7 +40,7 @@ export function ArticlePTPrepararInspecao2026() {
         <p>
           A cada 1 ou 2 anos chega o momento da IPO &mdash; a inspeção
           periódica obrigatória. Em Portugal, cerca de 18 por cento dos
-          veículos são reprovados na primeira tentativa. A boa noticia:
+          veículos são reprovados na primeira tentativa. A boa notícia:
           metade dessas reprovações poderia ser evitada com uma
           preparação estruturada. Aqui está a checklist atualizada para
           2026, adaptada aos pontos críticos nos centros portugueses.
@@ -48,10 +48,10 @@ export function ArticlePTPrepararInspecao2026() {
 
         <h2>A IPO em Portugal em 2026</h2>
         <p>
-          A IPO e regulada pelo IMT e realizada em centros credenciados.
+          A IPO é regulada pelo IMT e realizada em centros credenciados.
           As tarifas básicas para veículos ligeiros rondam 30 a 40 EUR em
           2026. Os defeitos são classificados em tipo 1 (menores), tipo 2
-          (graves, reinspecao em 30 dias) e tipo 3 (muito graves,
+          (graves, reinspeção em 30 dias) e tipo 3 (muito graves,
           proibição de circulação). As principais causas de reprovação em
           Portugal são a iluminação, os gases de escape e os travões.
         </p>
@@ -88,19 +88,19 @@ export function ArticlePTPrepararInspecao2026() {
           frequentes de reprovação. O banco de rolos mede a eficácia de
           travagem (mínimo 50 por cento para o travão de serviço).
           Verifique: pastilhas (indicador de desgaste), discos (sulcos
-          visíveis), liquido dos travões (DOT4 a cada 2 anos). Na
-          suspensão: rotulas gastas, bielas danificadas, amortecedores
+          visíveis), líquido dos travões (DOT4 a cada 2 anos). Na
+          suspensão: rótulas gastas, bielas danificadas, amortecedores
           com fugas. Preços 2026 Portugal: pastilhas 70 a 130 EUR por
           eixo, amortecedores 140 a 320 EUR o par.
         </p>
 
         <h2>Passo 4: Iluminação e visibilidade</h2>
         <p>
-          Causa numero 1 de reprovações em Portugal (cerca de 23 por
+          Causa número 1 de reprovações em Portugal (cerca de 23 por
           cento). Verifique cada luz: médios, máximos, presença,
-          travagem, piscas, marcha-atrás, nevoeiro, matricula. A regulação
-          dos faróis e critica. Com xénon ou LED, o corretor automático
-          tem de funcionar. Limpa para-brisas em bom estado, fissuras no
+          travagem, piscas, marcha-atrás, nevoeiro, matrícula. A regulação
+          dos faróis é crítica. Com xénon ou LED, o corretor automático
+          tem de funcionar. Limpa-para-brisas em bom estado, fissuras no
           para-brisas maiores que 10 mm na zona do condutor = reprovação.
         </p>
 
@@ -110,7 +110,7 @@ export function ArticlePTPrepararInspecao2026() {
           2 mm. Desgaste desigual indica problemas de direção ou
           amortecimento. Deformações ou cortes na parede lateral =
           reprovação direta. Na carroçaria, a corrosão em elementos
-          estruturais (longarinas, bases do chassis) e perigosa sobretudo
+          estruturais (longarinas, bases do chassis) é perigosa sobretudo
           em veículos com mais de 10 anos.
         </p>
 
@@ -124,29 +124,28 @@ export function ArticlePTPrepararInspecao2026() {
             <strong>3 semanas antes:</strong> reparações na oficina.
           </li>
           <li>
-            <strong>2 semanas antes:</strong> iluminação, limpa
-            para-brisas, profundidade dos pneus.
+            <strong>2 semanas antes:</strong> iluminação, limpa-para-brisas, profundidade dos pneus.
           </li>
           <li>
-            <strong>1 semana antes:</strong> níveis (travões, liquido de
+            <strong>1 semana antes:</strong> níveis (travões, líquido de
             refrigeração, lava-para-brisas, óleo). Segundo scan OBD para
             confirmar.
           </li>
           <li>
             <strong>No dia do agendamento:</strong> 30 minutos de
-            autoestrada, veiculo limpo, documentos do carro e ultimo
+            autoestrada, veículo limpo, documentos do carro e último
             relatório de IPO.
           </li>
         </ul>
 
-        <h2>Conclusao</h2>
+        <h2>Conclusão</h2>
         <p>
           A IPO não precisa de ser uma fonte de stress. Começando 4
           semanas antes com um scan OBD, resolvendo os códigos mais
-          comuns, forcando a regeneração do DPF e verificando a
-          iluminação, passa a IPO 2026 a primeira. O AutoDiag EU e a sua
+          comuns, forçando a regeneração do DPF e verificando a
+          iluminação, passa a IPO 2026 a primeira. O AutoDiag EU é a sua
           ferramenta gratuita de preparação &mdash; não substitui a IPO,
-          mas e a melhor forma de evitar reinspecoes dispendiosas.
+          mas é a melhor forma de evitar reinspecoes dispendiosas.
         </p>
       </ArticleLayout>
     </>

@@ -6,7 +6,7 @@ export function ArticleDieselVsEssenceSon() {
   const faq: FaqItem[] = [
     {
       q: "Mon diesel est bruyant au ralenti, est-ce normal ?",
-      a: "Oui, jusqu&apos;à un certain point. Les diesels produisent naturellement un claquement caractéristique du à la combustion par compression, surtout à froid. Ce bruit est plus marque sur les injections directes communes rail modernes. Il devient anormal quand il augmente, quand il prend une tonalité métallique plus aiguë, ou quand il persiste même après chauffe complete.",
+      a: "Oui, jusqu&apos;à un certain point. Les diesels produisent naturellement un claquement caractéristique dû à la combustion par compression, surtout à froid. Ce bruit est plus marqué sur les injections directes communes rail modernes. Il devient anormal quand il augmente, quand il prend une tonalité métallique plus aiguë, ou quand il persiste même après chauffe complete.",
     },
     {
       q: "L&apos;IA fait-elle la différence entre un bruit normal de diesel et une panne ?",
@@ -53,10 +53,10 @@ export function ArticleDieselVsEssenceSon() {
         <p>
           Un moteur essence allumé son mélange avec une étincelle, dans
           un espace fermi ou l&apos;air et le carburant sont déjà
-          melanges. La combustion est relativement progressive, ce qui
+          mélangés. La combustion est relativement progressive, ce qui
           donne un bruit lisse avec une composante mécanique dominante.
           Un diesel, au contraire, injecte le carburant dans de
-          l&apos;air très fortement comprime (14:1 à 22:1 contre 8:1 à
+          l&apos;air très fortement comprimé (14:1 à 22:1 contre 8:1 à
           11:1 pour l&apos;essence). L&apos;auto-inflammation du
           carburant produit un pic de pression rapide, quasi-explosif, qui
           génère un bruit de combustion très marque. C&apos;est ce qui
@@ -107,12 +107,12 @@ export function ArticleDieselVsEssenceSon() {
         <h2>Les pannes qui ne touchent qu&apos;un type de moteur</h2>
         <p>
           Certaines pannes sont exclusives à un type. Le claquement
-          d&apos;injecteur common rail est spécifique au diesel et a
-          certains moteurs a injection directe essence récents. La
+          d&apos;injecteur common rail est spécifique au diesel et à
+          certains moteurs à injection directe essence récents. La
           détonation (preignition) est quasi exclusivement essence. Le
           ratage turbo par encrassement FAP est diesel. Le phénomène de
-          LSPI (low-speed preignition) est spécifique a certains moteurs
-          essence turbocompresses a injection directe. Notre modèle
+          LSPI (low-speed preignition) est spécifique à certains moteurs
+          essence turbocompressés à injection directe. Notre modèle
           connaît ces spécificités et adapte les seuils selon le
           contexte déclaré par l&apos;utilisateur.
         </p>
@@ -122,7 +122,7 @@ export function ArticleDieselVsEssenceSon() {
           Un même code n&apos;a pas toujours la même implication en
           diesel et en essence. Le code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
-          de ratées d&apos;allumage existe sur diesel mais indique
+          de ratés d&apos;allumage existe sur diesel mais indique
           plutôt un problème d&apos;injection ou de compression, pas de
           bougies. Le code{" "}
           <Link href="/codes/p0420">P0420</Link>{" "}
@@ -137,7 +137,7 @@ export function ArticleDieselVsEssenceSon() {
           Sur le jeu de test, la précision moyenne du modèle est de
           91.3%. Détaillée par type de moteur, elle est d&apos;environ
           92% sur essence et 90% sur diesel. L&apos;écart est léger et
-          s&apos;expliqué par la difficulté intrinsèque a détecter des
+          s&apos;explique par la difficulté intrinsèque à détecter des
           anomalies sur un moteur déjà bruyant. On compense cette
           difficulté en collectant progressivement plus de données
           diesel avec des labels fins. Pour aller plus loin,

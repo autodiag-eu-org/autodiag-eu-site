@@ -5,6 +5,8 @@ import DTCSearch from "@/components/codes/DTCSearch";
 import DTCFilters from "@/components/codes/DTCFilters";
 import DTCCard from "@/components/codes/DTCCard";
 import type { DTCCode } from "@/lib/dtc";
+import { getLocalised, getLocalisedArray } from "@/lib/dtc";
+import { UI, uiLang } from "@/lib/ui-text";
 
 interface DTCEncyclopediaClientProps {
   initialCodes: DTCCode[];
@@ -14,7 +16,7 @@ interface DTCEncyclopediaClientProps {
 function DTCEncyclopediaContent({ initialCodes, locale = "fr" }: DTCEncyclopediaClientProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("tous");
-  const isEn = locale !== "fr";
+  const lang = uiLang(locale);
 
   const handleSearch = useCallback((query: string) => {
     setSearchQuery(query);
@@ -34,25 +36,17 @@ function DTCEncyclopediaContent({ initialCodes, locale = "fr" }: DTCEncyclopedia
     }
 
     if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase().trim();
-      codes = codes.filter((dtc) => {
-        const matchesCode = dtc.code.toLowerCase().includes(q);
-        const matchesNameFr = dtc.name.fr.toLowerCase().includes(q);
-        const matchesNameEn = dtc.name.en?.toLowerCase().includes(q);
-        const matchesDescFr = dtc.description.fr.toLowerCase().includes(q);
-        const matchesDescEn = dtc.description.en?.toLowerCase().includes(q);
-        const matchesSymptomsFr = dtc.symptoms.fr.some((s) =>
-          s.toLowerCase().includes(q)
-        );
-        const matchesSymptomsEn = dtc.symptoms.en?.some((s) =>
-          s.toLowerCase().includes(q)
-        );
-        return matchesCode || matchesNameFr || matchesNameEn || matchesDescFr || matchesDescEn || matchesSymptomsFr || matchesSymptomsEn;
-      });
+      // Recherche dans la langue du visiteur, sans tenir compte des accents
+      const plain = (x: string) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      const q = plain(searchQuery.trim());
+      codes = codes.filter((dtc) =>
+        [dtc.code, getLocalised(dtc.name, locale), getLocalised(dtc.description, locale), ...getLocalisedArray(dtc.symptoms, locale)]
+          .some((x) => plain(x).includes(q))
+      );
     }
 
     return codes;
-  }, [initialCodes, searchQuery, activeCategory]);
+  }, [initialCodes, searchQuery, activeCategory, locale]);
 
   return (
     <>
@@ -71,14 +65,10 @@ function DTCEncyclopediaContent({ initialCodes, locale = "fr" }: DTCEncyclopedia
       {filteredCodes.length === 0 ? (
         <div className="py-16 text-center">
           <p className="text-lg text-secondary">
-            {isEn
-              ? "No codes match your search."
-              : "Aucun code ne correspond a votre recherche."}
+            {UI.noCode[lang]}
           </p>
           <p className="mt-2 text-sm text-secondary/70">
-            {isEn
-              ? "Try another term or change the category."
-              : "Essayez un autre terme ou changez de categorie."}
+            {UI.noCodeHint[lang]}
           </p>
         </div>
       ) : (

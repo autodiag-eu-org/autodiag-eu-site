@@ -54,7 +54,7 @@ export function ArticleP0420CatalyticConverterCost() {
           the exhaust: one upstream of the catalyst, one downstream. The
           ECU compares the two signals. When they start to look too
           similar, it concludes the catalyst isn&apos;t &quot;working&quot;
-          anymore. But here&apos;s the catch: the code doesn&apos;t tell
+          any more. But here&apos;s the catch: the code doesn&apos;t tell
           you the exact cause. It might be the catalyst itself, but more
           often it&apos;s a tired downstream oxygen sensor, or an exhaust
           leak upstream that&apos;s throwing off the reading.

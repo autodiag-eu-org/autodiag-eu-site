@@ -5,7 +5,7 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESPrevenirRoturaMotor() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Con que frecuencia hay que hacer un escaneo sonoro preventivo?",
+      q: "&iquest;Con qué frecuencia hay que hacer un escaneo sonoro preventivo?",
       a: "Una vez al mes basta para un uso diario. Eso establece una línea base y detecta las derivas. Si haces muchos kilómetros (más de 30&nbsp;000 al año), pasa a dos veces al mes. Antes de un viaje largo o de las vacaciones, escanea sistemáticamente.",
     },
     {
@@ -22,7 +22,7 @@ export function ArticleESPrevenirRoturaMotor() {
     },
     {
       q: "&iquest;El diagnóstico preventivo sustituye a las revisiones?",
-      a: "No, las completa. Las revisiones oficiales siguen siendo obligatorias para el cambio de aceite, filtros, liquido de frenos, correas. El escaneo sonoro te alerta entre dos revisiones sobre las derivas que el fabricante solo verifica cada 20 o 30&nbsp;000&nbsp;km.",
+      a: "No, las completa. Las revisiones oficiales siguen siendo obligatorias para el cambio de aceite, filtros, líquido de frenos, correas. El escaneo sonoro te alerta entre dos revisiones sobre las derivas que el fabricante solo verifica cada 20 o 30&nbsp;000&nbsp;km.",
     },
   ];
 
@@ -38,20 +38,20 @@ export function ArticleESPrevenirRoturaMotor() {
         category="Prevencion"
       >
         <p>
-          Un dato que mereceria mas atención: el 70&nbsp;% de las roturas
+          Un dato que merecería más atención: el 70&nbsp;% de las roturas
           de motor en Europa ocurren en motores que, tres meses antes, ya
-          daban senales detectables. Rodamiento que empieza a marcar,
-          juego de distribución que se acentua, inyector que pierde junta,
+          daban señales detectables. Rodamiento que empieza a marcar,
+          juego de distribución que se acentúa, inyector que pierde junta,
           turbo cuyo eje coge holgura. Derivas menores, invisibles para el
           conductor, pero perfectamente legibles para un micrófono y un
           algoritmo bien entrenado. El diagnóstico preventivo por sonido
-          es exactamente eso: atrapar esas senales antes de que cuesten
+          es exactamente eso: atrapar esas señales antes de que cuesten
           caras.
         </p>
 
-        <h2>Por que las averías caras son todas previsibles</h2>
+        <h2>Por qué las averías caras son todas previsibles</h2>
         <p>
-          Una biela nunca se rompe de golpe. Da senales durante cientos de
+          Una biela nunca se rompe de golpe. Da señales durante cientos de
           kilómetros: un ligero golpeteo bajo carga, luego un golpeteo al
           ralenti, luego un consumo de aceite creciente, luego la rotura.
           Una correa de distribución que salta tampoco es sorpresa: el
@@ -70,21 +70,21 @@ export function ArticleESPrevenirRoturaMotor() {
           cascada de raíz.
         </p>
 
-        <h2>Las averías mas rentables de coger pronto</h2>
+        <h2>Las averías más rentables de coger pronto</h2>
         <p>
           Según nuestro análisis de clientes, aquí el ranking por retorno
-          de inversión. Primero: la correa de distribución. Deteccion
+          de inversión. Primero: la correa de distribución. Detección
           temprana 450&nbsp;EUR, rotura tardía hasta 8000&nbsp;EUR en
           motor de interferencia. Ratio 1 a 17. Segundo: el rodamiento de
-          biela. Deteccion 800&nbsp;EUR, rotura 4500&nbsp;EUR. Tercero: el
-          turbo. Deteccion 700&nbsp;EUR, rotura 2200&nbsp;EUR mas daños
-          anexos. Cuarto: los inyectores. Deteccion 200&nbsp;EUR, cambio
+          biela. Detección 800&nbsp;EUR, rotura 4500&nbsp;EUR. Tercero: el
+          turbo. Detección 700&nbsp;EUR, rotura 2200&nbsp;EUR más daños
+          anexos. Cuarto: los inyectores. Detección 200&nbsp;EUR, cambio
           completo hasta 2000&nbsp;EUR.
         </p>
 
         <h2>Como montar un seguimiento mensual</h2>
         <p>
-          El método mas simple es hacer un escaneo el primer sábado de
+          El método más simple es hacer un escaneo el primer sábado de
           cada mes, siempre en las mismas condiciones: motor caliente
           tras 10 minutos de ruta, ventanillas cerradas, ventilación
           apagada, teléfono sobre el capot en el mismo sitio. La app
@@ -94,10 +94,10 @@ export function ArticleESPrevenirRoturaMotor() {
 
         <h2>Cuando el escaneo detecta algo</h2>
         <p>
-          Cuando una predicción supera el 60&nbsp;%, actua. Haz un segundo
+          Cuando una predicción supera el 60&nbsp;%, actúa. Haz un segundo
           escaneo 48 horas después para confirmar. Si la confianza se
           mantiene, pasa por taller o, si la reparación es sencilla, hazla
-          tu mismo. Entre 30 y 60&nbsp;%, vigila. Bajo 30&nbsp;%, el
+          tú mismo. Entre 30 y 60&nbsp;%, vigila. Bajo 30&nbsp;%, el
           sistema es prudente pero no es aleatorio: algo ligero ha
           aparecido, tomanota.
         </p>

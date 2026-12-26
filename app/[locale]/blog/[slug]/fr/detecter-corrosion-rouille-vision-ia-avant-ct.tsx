@@ -14,11 +14,11 @@ export function ArticleCorrosionVisionIA() {
     },
     {
       q: "Mon véhicule de 15 ans va-t-il forcement refuser le CT ?",
-      a: "Non, beaucoup de vehicules de 15 à 20 ans passent sans souci si la corrosion est surveillée. Le problème arrive quand elle a été ignorée. Un contrôle Vision IA tous les six mois détecte la propagation tôt et permet un traitement à 80 ou 150 euros au lieu d&apos;une réparation de caisse à 600 ou 1200 euros.",
+      a: "Non, beaucoup de véhicules de 15 à 20 ans passent sans souci si la corrosion est surveillée. Le problème arrive quand elle a été ignorée. Un contrôle Vision IA tous les six mois détecte la propagation tôt et permet un traitement à 80 ou 150 euros au lieu d&apos;une réparation de caisse à 600 ou 1200 euros.",
     },
     {
       q: "La peinture qui bulle est-elle toujours signe de rouille active ?",
-      a: "Dans 95% des cas, oui. Une bulle de peinture signifie qu&apos;en dessous, un point de rouille gonfle et soulève la couche. La Vision IA détecte ces bulles même très petites, parfois invisibles à l&apos;oeil nu, en analysant les variations de teinte et de reflet sur la surface peinte.",
+      a: "Dans 95% des cas, oui. Une bulle de peinture signifie qu&apos;en dessous, un point de rouille gonfle et soulève la couche. La Vision IA détecte ces bulles même très petites, parfois invisibles à l&apos;œil nu, en analysant les variations de teinte et de reflet sur la surface peinte.",
     },
     {
       q: "Puis-je traiter moi-même la corrosion détectée ?",
@@ -35,10 +35,10 @@ export function ArticleCorrosionVisionIA() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevention"
+        category="Prévention"
       >
         <p>
-          La rouille est le tueur silencieux des vehicules européens. En
+          La rouille est le tueur silencieux des véhicules européens. En
           France, en Allemagne, en Belgique ou en Suisse, l&apos;hiver et le
           sel de déneigement travaillent vos soubassements pendant que vous
           roulez. Un point de rouille de la taille d&apos;une pièce de deux
@@ -56,15 +56,15 @@ export function ArticleCorrosionVisionIA() {
           vous doublez la surface touchée. En dix-huit mois, vous passez de
           la rouille de surface (traitable à 80 euros de produits) à la
           rouille structurelle (soudure et découpé, 400 à 1500 euros). Le
-          jour ou vous le voyez à l&apos;oeil nu en fermant le coffre, il
+          jour où vous le voyez à l&apos;œil nu en fermant le coffre, il
           est déjà tard. La Vision IA voit les tout premiers points, quand
-          ils mesurent encore quelques millimetres.
+          ils mesurent encore quelques millimètres.
         </p>
 
         <h2>Le triangle rouille</h2>
         <p>
           Toutes les voitures ne rouillent pas aux mêmes endroits. Mais
-          neuf vehicules sur dix ont les mêmes zones sensibles. Les bas de
+          neuf véhicules sur dix ont les mêmes zones sensibles. Les bas de
           caisse, d&apos;abord, ou le sel projeté par les roues stagne.
           Les passages de roue arrière, ou l&apos;humidité reste piégée
           derrière les garnitures plastiques. Les soubassements entre les
@@ -85,8 +85,8 @@ export function ArticleCorrosionVisionIA() {
           carrossier pour 150 à 300 euros. Niveau 3, perforation imminente :
           la tôle est amincie, la pièce perd de sa rigidité, intervention
           sous trois mois obligatoire, 400 à 800 euros. Niveau 4,
-          perforation avéré ou structurelle : le contrôle technique refusera,
-          intervention immédiate, 600 à 1500 euros selon la zone. A chaque
+          perforation avérée ou structurelle : le contrôle technique refusera,
+          intervention immédiate, 600 à 1500 euros selon la zone. À chaque
           niveau, une recommandation claire, pas de zone grise.
         </p>
 
@@ -96,12 +96,12 @@ export function ArticleCorrosionVisionIA() {
           soigneux qui lave sa voiture tous les mois. En la photographiant
           sous le train arrière pour un checkup de routine, la Vision IA
           détecte un niveau 2 sur l&apos;un des points de fixation de la
-          barre Panhard. L&apos;oeil nu ne voyait rien, juste une tache
+          barre Panhard. L&apos;œil nu ne voyait rien, juste une tache
           marron au milieu d&apos;un noir sale. Le carrossier confirme,
           traite la zone pour 180 euros. Six mois plus tard, même zone, même
-          photo : niveau 1, stabilise. Coût évite : environ 700 euros de
-          remplacement de barre si la pièce avait cède en cours de
-          roulage. L&apos;investissement est rentabilise des la première
+          photo : niveau 1, stabilisé. Coût évité : environ 700 euros de
+          remplacement de barre si la pièce avait cédé en cours de
+          roulage. L&apos;investissement est rentabilisé dès la première
           détection.
         </p>
 
@@ -113,7 +113,7 @@ export function ArticleCorrosionVisionIA() {
           quand une zone progresse d&apos;un niveau. Cette progression est
           bien plus informative qu&apos;un état instantané : une corrosion
           niveau 1 stable depuis trois ans n&apos;est pas urgente. Une
-          corrosion niveau 1 qui est passée a niveau 2 en six mois est une
+          corrosion niveau 1 qui est passée à niveau 2 en six mois est une
           alerte. Le temps est une donnée d&apos;entrée dans le diagnostic.
         </p>
 
@@ -123,8 +123,8 @@ export function ArticleCorrosionVisionIA() {
           <Link href="/blog/preparer-ct-2026">
             contrôle technique 2026
           </Link>
-          , le contrôleur dispose d&apos;une grillé précise. Les défauts
-          majeurs lies à la corrosion sont : corrosion perforante sur une
+          , le contrôleur dispose d&apos;une grille précise. Les défauts
+          majeurs liés à la corrosion sont : corrosion perforante sur une
           zone structurelle, corrosion sur une canalisation de frein ou une
           fixation de suspension, perforation d&apos;un longeron ou d&apos;une
           traverse. En anticipant ces points deux mois à l&apos;avance avec
@@ -146,7 +146,7 @@ export function ArticleCorrosionVisionIA() {
           <Link href="/blog/checkup-visuel-ia-5-points-vehicule-sain">
             checkup visuel en cinq points
           </Link>{" "}
-          et un scan OBD2 mensuel, vous tenez votre véhicule a distance
+          et un scan OBD2 mensuel, vous tenez votre véhicule à distance
           totale de la casse imprévue.
         </p>
       </ArticleLayoutV2>

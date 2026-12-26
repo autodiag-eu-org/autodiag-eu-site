@@ -6,11 +6,11 @@ export function ArticlePTAutodiagVsTradicionais() {
   const faq: FaqItem[] = [
     {
       q: "A AutoDiag EU substitui um scanner profissional?",
-      a: "Para diagnóstico corrente, sim. Para reprogramação de centralina, codificação de um novo componente em BMW ou Mercedes ou adaptação de uma DSG, continua a ser precisa uma ferramenta de oficina. O que cobrimos e a enorme zona cinzenta entre o proprietário que não sabe nada e o mecânico que factura uma hora de diagnóstico.",
+      a: "Para diagnóstico corrente, sim. Para reprogramação de centralina, codificação de um novo componente em BMW ou Mercedes ou adaptação de uma DSG, continua a ser precisa uma ferramenta de oficina. O que cobrimos e a enorme zona cinzenta entre o proprietário que não sabe nada e o mecânico que fatura uma hora de diagnóstico.",
     },
     {
-      q: "O Torque Pro e mais barato, porque escolher a AutoDiag EU?",
-      a: "O Torque Pro e excelente para ler códigos e mostrar PIDs, e não o denegrimos. A diferença e que o Torque Pro SO faz OBD2. Sem scan sonoro, sem visão IA, sem checkup visual. Para um utilizador que só quer ler um código, o Torque Pro cumpre. Para um diagnóstico completo faltam-lhe as outras duas camadas.",
+      q: "O Torque Pro é mais barato, porque escolher a AutoDiag EU?",
+      a: "O Torque Pro é excelente para ler códigos e mostrar PIDs, e não o denegrimos. A diferença e que o Torque Pro SO faz OBD2. Sem scan sonoro, sem visão IA, sem checkup visual. Para um utilizador que só quer ler um código, o Torque Pro cumpre. Para um diagnóstico completo faltam-lhe as outras duas camadas.",
     },
     {
       q: "O que um Bosch KTS ou Launch X431 faz melhor?",
@@ -18,11 +18,11 @@ export function ArticlePTAutodiagVsTradicionais() {
     },
     {
       q: "O Car Scanner e o EOBD Facile são comparáveis?",
-      a: "O Car Scanner e muito completo em OBD2, com bases fabricante alargadas. O EOBD Facile e historicamente forte em carros franceses. Nenhum oferece analise sonora baseada em SVM treinado ou visão IA. Continuam a ser leitores OBD2 avançados.",
+      a: "O Car Scanner é muito completo em OBD2, com bases fabricante alargadas. O EOBD Facile e historicamente forte em carros franceses. Nenhum oferece análise sonora baseada em SVM treinado ou visão IA. Continuam a ser leitores OBD2 avançados.",
     },
     {
       q: "Posso usar a AutoDiag EU E outra ferramenta ao mesmo tempo?",
-      a: "Sim, até e recomendado. Muitos dos nossos utilizadores mantém Torque Pro ou Car Scanner para funções especificas e usam a AutoDiag EU para o scan sonoro e a visão IA. Completam-se.",
+      a: "Sim, até e recomendado. Muitos dos nossos utilizadores mantém Torque Pro ou Car Scanner para funções específicas e usam a AutoDiag EU para o scan sonoro e a visão IA. Completam-se.",
     },
   ];
 
@@ -39,10 +39,10 @@ export function ArticlePTAutodiagVsTradicionais() {
       >
         <p>
           Quando se lança uma nova ferramenta de diagnóstico, a tentação
-          e grande de bater em tudo o que existe. Não e a nossa
+          e grande de bater em tudo o que existe. Não é a nossa
           abordagem. Respeitamos as ferramentas tradicionais, usamos
           algumas diariamente, e acreditamos que cada uma tem o seu
-          domínio de excelência. Esta comparação e portanto factual:
+          domínio de excelência. Esta comparação é portanto factual:
           onde cada ferramenta brilha, onde encontra os seus limites, e
           qual o lugar da AutoDiag EU nesse ecossistema.
         </p>
@@ -53,9 +53,9 @@ export function ArticlePTAutodiagVsTradicionais() {
           15&nbsp;EUR e uma app de 4&nbsp;EUR, milhões de proprietários
           descobriram que podiam ler os códigos eles próprios. A sua
           interface configurável, os PIDs custom e os plugins tornaram-no
-          num padrão de facto. O que não faz: nenhuma analise sonora,
+          num padrão de facto. O que não faz: nenhuma análise sonora,
           nenhuma visão IA, nenhum checkup visual, nenhuma
-          interpretação inteligente de dados. E um leitor, não um
+          interpretação inteligente de dados. É um leitor, não um
           diagnosticador. Para ler{" "}
           <Link href="/pt/codes/p0420">um código P0420</Link> o Torque
           Pro basta. Para perceber se o seu turbo fatiga antes de o
@@ -64,7 +64,7 @@ export function ArticlePTAutodiagVsTradicionais() {
 
         <h2>Car Scanner: a extensão potente</h2>
         <p>
-          O Car Scanner vai mais longe com bases especificas do
+          O Car Scanner vai mais longe com bases específicas do
           fabricante (VAG, BMW, Nissan) e PIDs avançados. Provavelmente
           a melhor ferramenta OBD2 de consumo atual. O seu percurso
           continua o mesmo: ler, mostrar, apagar. Sem microfone, sem
@@ -95,9 +95,9 @@ export function ArticlePTAutodiagVsTradicionais() {
         <p>
           Abordamos o problema ao contrário. Em vez de partir da
           centralina e tentar ligar tudo, partimos do proprietário que
-          tem uma pergunta: o meu carro esta bem? Essa pergunta não tem
+          tem uma pergunta: o meu carro está bem? Essa pergunta não tem
           uma única resposta em OBD2, precisa de três fontes: o código
-          eventual, o ruído que faz, o que se vê ao olhar. Construimos
+          eventual, o ruído que faz, o que se vê ao olhar. Construímos
           as três camadas em paralelo e fundimo-las. Para o detalhe ver{" "}
           <Link href="/pt/blog/triplo-diagnostico-som-visao-obd2-completam-se">
             o triplo diagnóstico combinando som, visão e OBD2
@@ -131,13 +131,13 @@ export function ArticlePTAutodiagVsTradicionais() {
           inspeção.
         </p>
 
-        <h2>A ferramenta não e o dono</h2>
+        <h2>A ferramenta não é o dono</h2>
         <p>
           Nenhuma ferramenta substitui o senso comum. Um carro que
           fumega azul, um ruído metálico surdo ao ralenti, uma luz de
           óleo a piscar, são avisos a levar a sério seja qual for a
           ferramenta que usa. O que tentamos e dar a cada um a
-          capacidade de por o bom diagnóstico sem depender de um
+          capacidade de pôr o bom diagnóstico sem depender de um
           orçamento profissional que pode subir depressa.
         </p>
       </ArticleLayoutV2>

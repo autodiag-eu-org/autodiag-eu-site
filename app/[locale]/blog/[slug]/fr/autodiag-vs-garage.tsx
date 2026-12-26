@@ -7,7 +7,7 @@ export function ArticleAutodiagVsGarage() {
       date="2026-02-20"
       author="AutoDiag EU"
       readingTime={8}
-      category="Economies"
+      category="Économies"
     >
       <p>
         Soyons francs : personne n&apos;aime dépenser de l&apos;argent chez le
@@ -63,7 +63,7 @@ export function ArticleAutodiagVsGarage() {
       <p>
         La Suisse est le pays le plus cher pour le diagnostic automobile. Un
         simple passage au garage peut facilement coûter 200 CHF avant même
-        qu&apos;une clé a molette ne soit sortie de la boîte a outils.
+        qu&apos;une clé à molette ne soit sortie de la boîte à outils.
       </p>
 
       <h3>Espagne et Portugal</h3>
@@ -78,9 +78,9 @@ export function ArticleAutodiagVsGarage() {
 
       <h2>Ce que propose AutoDiag EU</h2>
 
-      <h3>La version gratuite — déjà très complete</h3>
+      <h3>La version gratuite — déjà très complète</h3>
       <p>
-        Avec la version gratuite d&apos;AutoDiag EU, vous avez accès a :
+        Avec la version gratuite d&apos;AutoDiag EU, vous avez accès à :
       </p>
       <ul>
         <li>Lecture illimitée des codes défaut — pas de limite, lisez autant de codes que vous voulez</li>
@@ -92,14 +92,14 @@ export function ArticleAutodiagVsGarage() {
         <li>Historique sur 7 jours</li>
       </ul>
       <p>
-        Coût : 0 euro. Plus un dongle ELM327 BLE a environ 25 euros (achat
-        unique, vous le gardez a vie). Total de l&apos;investissement la
+        Coût : 0 euro. Plus un dongle ELM327 BLE à environ 25 euros (achat
+        unique, vous le gardez à vie). Total de l&apos;investissement la
         première année : 25 euros.
       </p>
 
       <h3>La version Premium — 49 CHF par an</h3>
       <p>
-        Pour les passionnes ou ceux qui veulent tout, le Premium débloque :
+        Pour les passionnés ou ceux qui veulent tout, le Premium débloque :
       </p>
       <ul>
         <li>Scans audio illimités (moteur + habitacle)</li>
@@ -108,7 +108,7 @@ export function ArticleAutodiagVsGarage() {
         <li>Devis et estimation des coûts de réparation</li>
         <li>Pre-contrôle technique pour 5 pays</li>
         <li>Export PDF des rapports de diagnostic</li>
-        <li>Drive Test sans dongle (accelerometre + gyroscope)</li>
+        <li>Drive Test sans dongle (accéléromètre + gyroscope)</li>
         <li>Questions illimitées à l&apos;IA mécanicien</li>
         <li>Historique illimité</li>
       </ul>
@@ -132,34 +132,34 @@ export function ArticleAutodiagVsGarage() {
       </p>
       <p>
         Avec AutoDiag EU, Marie lit le code elle-même en 30 secondes.
-        L&apos;app lui explique que P0420 peut aussi être cause par une sonde
+        L&apos;app lui explique que P0420 peut aussi être causé par une sonde
         lambda défaillante (coût : 80 à 150 euros) et lui conseille de
         vérifier les données de la sonde en temps réel. Elle regarde les
         données live, constate que la sonde arrière ne réagit presque plus,
         et fait remplacer uniquement la sonde pour 120 euros.
       </p>
       <p>
-        <strong>Économie : 1 080 euros</strong> (le garage aurait change le
-        catalyseur inutilement). Plus les 60 euros de diagnostic non payes.
-        Total économise : 1 140 euros.
+        <strong>Économie : 1 080 euros</strong> (le garage aurait changé le
+        catalyseur inutilement). Plus les 60 euros de diagnostic non payé.
+        Total économisé : 1 140 euros.
       </p>
 
       <h3>Scénario 2 — La préparation au contrôle technique</h3>
       <p>
         Thomas, en Suisse avec une VW Golf VII de 2015, doit passer le MFK.
-        S&apos;il va au garage pour un pre-diagnostic, ça lui coûte 150 CHF.
+        S&apos;il va au garage pour un pré-diagnostic, ça lui coûte 150 CHF.
         Et s&apos;il rate le MFK, la contre-visite est un stress supplémentaire.
       </p>
       <p>
         Avec AutoDiag EU Premium, Thomas fait un scan complet 3 semaines
         avant le MFK. L&apos;app détecte un code P0401 (débit EGR insuffisant)
-        et des moniteurs de readiness pas encore valides. Thomas fait nettoyer
+        et des moniteurs de readiness pas encore validés. Thomas fait nettoyer
         la vanne EGR (80 CHF chez un petit garage), roule 100 km pour valider
         les moniteurs, et passe le MFK du premier coup.
       </p>
       <p>
-        <strong>Économie : 150 CHF</strong> de pre-diagnostic garage + stress
-        évite. En comptant le Premium à 49 CHF/an, il est déjà gagnant des
+        <strong>Économie : 150 CHF</strong> de pré-diagnostic garage + stress
+        évité. En comptant le Premium à 49 CHF/an, il est déjà gagnant dès
         la première utilisation.
       </p>
 
@@ -180,7 +180,7 @@ export function ArticleAutodiagVsGarage() {
       </p>
       <p>
         <strong>Économie : 180 euros</strong> de diagnostic BMW + 300 euros
-        de galet non nécessaire = 480 euros économises.
+        de galet non nécessaire = 480 euros économisés.
       </p>
 
       <h2>Le calcul annuel</h2>
@@ -210,7 +210,7 @@ export function ArticleAutodiagVsGarage() {
         <li>Suisse : 285 à 335 CHF/an</li>
       </ul>
       <p>
-        Et ça, c&apos;est sans compter les diagnostics evites grâce à la
+        Et ça, c&apos;est sans compter les diagnostics évités grâce à la
         surveillance continue. Quand vous surveillez régulièrement votre
         voiture, vous détectez les problèmes tôt, quand ils sont encore peu
         coûteux à réparer. Un capteur de température à 40 euros aujourd&apos;hui
@@ -233,7 +233,7 @@ export function ArticleAutodiagVsGarage() {
         <li>
           <strong>Problèmes de sécurité</strong> : freins, direction, airbags,
           suspension — tout ce qui touche directement à votre sécurité doit
-          être réparé par un professionnel qualifie.
+          être réparé par un professionnel qualifié.
         </li>
         <li>
           <strong>Garantie constructeur</strong> : si votre voiture est sous
@@ -256,7 +256,7 @@ export function ArticleAutodiagVsGarage() {
       <h2>La comparaison avec les autres apps</h2>
       <p>
         AutoDiag EU n&apos;est pas la seule app de diagnostic OBD2 sur le
-        marche. Mais voici ce qui nous différencie :
+        marché. Mais voici ce qui nous différencie :
       </p>
       <ul>
         <li>
@@ -267,7 +267,7 @@ export function ArticleAutodiagVsGarage() {
         <li>
           <strong>Car Scanner</strong> : gratuit en version de base, mais
           le premium est à 39,99 euros/an et il n&apos;offre pas de diagnostic
-          audio ni de pre-contrôle technique.
+          audio ni de pré-contrôle technique.
         </li>
         <li>
           <strong>OBDeleven</strong> : très bien pour le groupe VAG
@@ -277,8 +277,8 @@ export function ArticleAutodiagVsGarage() {
       </ul>
       <p>
         AutoDiag EU : 49 CHF/an Premium (ou gratuit), dongle standard à 25
-        euros, scan audio IA unique sur le marche, pre-CT 5 pays, IA
-        mécanicien personnalisée, 677 vehicules européens supportes. Le
+        euros, scan audio IA unique sur le marché, pré-CT 5 pays, IA
+        mécanicien personnalisée, 677 véhicules européens supportés. Le
         meilleur rapport qualité/prix, et des fonctionnalités qu&apos;aucun
         concurrent ne propose.
       </p>
@@ -292,8 +292,8 @@ export function ArticleAutodiagVsGarage() {
       <ul>
         <li>Un catalyseur détruit : 800 à 2 500 euros</li>
         <li>Un turbo grillé : 1 500 à 3 500 euros</li>
-        <li>Un joint de culasse claque : 1 500 à 3 000 euros</li>
-        <li>Un FAP obstrue au point de devoir être remplace : 1 000 à 2 500 euros</li>
+        <li>Un joint de culasse claqué : 1 500 à 3 000 euros</li>
+        <li>Un FAP obstrué au point de devoir être remplacé : 1 000 à 2 500 euros</li>
         <li>Un moteur à refaire : 3 000 à 8 000 euros</li>
       </ul>
       <p>

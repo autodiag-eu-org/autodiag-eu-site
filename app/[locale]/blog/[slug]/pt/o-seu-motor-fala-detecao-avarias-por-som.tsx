@@ -9,12 +9,12 @@ export function ArticlePTMotorFala() {
       a: "Um microfone de smartphone capta frequências muito mais amplas do que o ouvido humano. O ouvido para por volta dos 20&nbsp;kHz e perde sensibilidade a partir dos 15&nbsp;kHz, enquanto um microfone de telemóvel moderno mantém-se linear até aos 22&nbsp;kHz e capta também baixas frequências subtis. O nosso modelo SVM treinado sobre 3963 gravações analisa essas bandas que o seu ouvido não processa.",
     },
     {
-      q: "Qual e a taxa de acerto do Scan Sonoro da AutoDiag EU?",
-      a: "O modelo SVM atinge 91.3&nbsp;% de precisão em teste, sobre 11&nbsp;classes de avarias diferentes. Esta precisão calcula-se sobre um conjunto de teste independente. Na pratica, quando a confiança mostrada ultrapassa os 80&nbsp;%, o diagnóstico e fiável.",
+      q: "Qual é a taxa de acerto do Scan Sonoro da AutoDiag EU?",
+      a: "O modelo SVM atinge 91.3&nbsp;% de precisão em teste, sobre 11&nbsp;classes de avarias diferentes. Esta precisão calcula-se sobre um conjunto de teste independente. Na prática, quando a confiança mostrada ultrapassa os 80&nbsp;%, o diagnóstico e fiável.",
     },
     {
-      q: "E preciso um dongle OBD2 para usar o Scan Sonoro?",
-      a: "Não, funciona sem dongle. Usa apenas o microfone do telemóvel. No entanto, se tiver um dongle ELM327 ligado, o sistema funde os dados OBD2 com a analise áudio para um diagnóstico ainda mais preciso. E a camada 5 da nossa pipeline.",
+      q: "É preciso um dongle OBD2 para usar o Scan Sonoro?",
+      a: "Não, funciona sem dongle. Usa apenas o microfone do telemóvel. No entanto, se tiver um dongle ELM327 ligado, o sistema funde os dados OBD2 com a análise áudio para um diagnóstico ainda mais preciso. E a camada 5 da nossa pipeline.",
     },
     {
       q: "Que tipos de avarias deteta?",
@@ -68,7 +68,7 @@ export function ArticlePTMotorFala() {
         <p>
           Para treinar o modelo recolhemos 3963 ficheiros áudio
           etiquetados: air leak, knock, bearing noise, belt noise,
-          tick, injector noise, exhaust leak, normal engine e varias
+          tick, injector noise, exhaust leak, normal engine e várias
           outras categorias. Cada gravação foi ouvida por um humano
           para confirmar a etiqueta, depois transformada em 56
           características numéricas: 40 coeficientes MFCC
@@ -88,7 +88,7 @@ export function ArticlePTMotorFala() {
           (alguns milhares de exemplos) onde um CNN precisa de
           dezenas de milhares. Segundo, e muito mais rápido de
           treinar e inferir: uma predição demora 30&nbsp;milissegundos
-          num servidor padrão. Por ultimo, as suas decisões são
+          num servidor padrão. Por último, as suas decisões são
           interpretáveis: pode-se remontar as frequências que
           dispararam a classificação.
         </p>
@@ -115,24 +115,24 @@ export function ArticlePTMotorFala() {
           snapshot. Grava vários segundos de motor, a diferentes
           regimes se possível, e extrai o padrão dominante. Um
           batimento que ocorre duas vezes por volta a 2000&nbsp;rpm
-          mas desaparece a 3500&nbsp;rpm não e um defeito de
+          mas desaparece a 3500&nbsp;rpm não é um defeito de
           rolamento &mdash; e provavelmente uma folga de
-          distribuição. Um assobio continuo que sobe com o regime e
-          um turbo. Um sopro ritmado no tempo de escape e uma fuga
+          distribuição. Um assobio contínuo que sobe com o regime e
+          um turbo. Um sopro ritmado no tempo de escape é uma fuga
           de coletor. O SVM aprende estes padrões temporais graças
           aos MFCC.
         </p>
 
         <h2>Ouvir para prevenir</h2>
         <p>
-          O interesse principal do Scan Sonoro não e constatar uma
+          O interesse principal do Scan Sonoro não é constatar uma
           avaria &mdash; uma luz ou um ruído evidente chegam. E
           detetar o desgaste ANTES de se tornar rotura. Um rolamento
           que começa a marcar vê-se desde 5&nbsp;% de desgaste
           anormal no espectro, muito antes de ouvir algo. Scaneando
           o seu motor uma vez por mês, repete a medida e vê a
           evolução. Se a confiança &laquo;bearing noise&raquo; passa
-          de 15 para 60&nbsp;% em três meses, esta claro: algo
+          de 15 para 60&nbsp;% em três meses, está claro: algo
           piora. Intervém a 150&nbsp;EUR de reparação em vez de
           2000&nbsp;EUR de rotura motor.
         </p>
@@ -142,9 +142,9 @@ export function ArticlePTMotorFala() {
           Se quer entender em detalhe que avarias deteta o sistema,
           leia o nosso artigo:{" "}
           <Link href="/pt/blog/11-avarias-motor-detetaveis-analise-sonora">
-            11 avarias detetáveis por analise sonora
+            11 avarias detetáveis por análise sonora
           </Link>
-          . Para a parte cientifica &mdash; frequências, filtros,
+          . Para a parte científica &mdash; frequências, filtros,
           matemática &mdash; vá a{" "}
           <Link href="/pt/blog/sons-inaudiveis-ia-deteta-o-que-ouvido-nao-consegue">
             os sons que o ouvido humano perde
@@ -152,7 +152,7 @@ export function ArticlePTMotorFala() {
           . E se vê um código{" "}
           <Link href="/pt/codes/p0300">P0300</Link>, o Scan Sonoro
           dir-lhe-a qual cilindro fatiga realmente &mdash; informação
-          que o OBD2 sozinho nem sempre da.
+          que o OBD2 sozinho nem sempre dá.
         </p>
       </ArticleLayoutV2>
     </>

@@ -6,19 +6,19 @@ export function ArticleESGolpeteoDireccion() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Un golpeteo de dirección es peligroso?",
-      a: "Si, potencialmente. Una rótula que cede en movimiento líbera la rueda de su eje de giro y vuelve incontrolable el vehículo. Es uno de los pocos fallos que pueden provocar un accidente inmediato sin previo aviso.",
+      a: "Sí, potencialmente. Una rótula que cede en movimiento líbera la rueda de su eje de giro y vuelve incontrolable el vehículo. Es uno de los pocos fallos que pueden provocar un accidente inmediato sin previo aviso.",
     },
     {
       q: "&iquest;Como distinguir junta homocinetica, rótula y cremallera de oído?",
-      a: "Junta homocinetica: clic-clic-clic rápido al girar a tope a baja velocidad (aparcamiento). Rótula: &laquo;toc&raquo; seco al pasar un bache o al frenar. Cremalleta: golpeteo mate en el volante en línea recta sobre carretera bacheada. Las tres tienen firmas espectrales bien diferenciadas que la IA aisla con 138 características.",
+      a: "Junta homocinetica: clic-clic-clic rápido al girar a tope a baja velocidad (aparcamiento). Rótula: &laquo;toc&raquo; seco al pasar un bache o al frenar. Cremalleta: golpeteo mate en el volante en línea recta sobre carretera bacheada. Las tres tienen firmas espectrales bien diferenciadas que la IA aísla con 138 características.",
     },
     {
-      q: "&iquest;Puedo conducir unos dias con una rótula que golpea?",
-      a: "Hay que evitarlo. Una rótula anunciadora puede durar dos meses o ceder mañana, no hay modo fiable de saberlo. La reparación cuesta 90 a 180 euros, el accidente potencial cuesta infinitamente mas.",
+      q: "&iquest;Puedo conducir unos días con una rótula que golpea?",
+      a: "Hay que evitarlo. Una rótula anunciadora puede durar dos meses o ceder mañana, no hay modo fiable de saberlo. La reparación cuesta 90 a 180 euros, el accidente potencial cuesta infinitamente más.",
     },
     {
       q: "&iquest;Se puede reparar una cremallera o hay que sustituirla?",
-      a: "En la mayoría de modelos europeos modernos es un intercambio estandar. Solo algunos vehículos de colección o industriales conservan cremalleras desmontables. Presupuesto típico: 600 a 1200 euros montada.",
+      a: "En la mayoría de modelos europeos modernos es un intercambio estándar. Solo algunos vehículos de colección o industriales conservan cremalleras desmontables. Presupuesto típico: 600 a 1200 euros montada.",
     },
     {
       q: "&iquest;Funciona el Escaneo Sonoro girando el volante parado?",
@@ -39,7 +39,7 @@ export function ArticleESGolpeteoDireccion() {
       >
         <p>
           De todos los ruidos que un coche puede producir, los que vienen
-          de la dirección son los que me tomo mas en serio. No porque
+          de la dirección son los que me tomo más en serio. No porque
           sean los más frecuentes, sino porque anuncian piezas que, al
           ceder, hacen incontrolable el vehículo. Veamos como identificar
           con precisión la fuente gracias al Escaneo Sonoro y a un poco
@@ -68,27 +68,27 @@ export function ArticleESGolpeteoDireccion() {
           volante, como un pequeño tope que pasa. La firma espectral es
           un impulso muy corto, de banda ancha, con un pico hacia
           600-1200 Hz. El SVM de habitáculo la reconoce como clase
-          &laquo;dirección&raquo; con confianza tipicamente alta cuando
-          la pieza esta realmente gastada.
+          &laquo;dirección&raquo; con confianza típicamente alta cuando
+          la pieza está realmente gastada.
         </p>
 
         <h2>La cremallera que toma juego</h2>
         <p>
-          Mas sutil, la cremallera desgasta su engranaje interno.
+          Más sutil, la cremallera desgasta su engranaje interno.
           Síntomas: ligera vibración en el volante a 80-90 km/h en
           carretera bacheada, golpeteo mate al girar de golpe, y a veces
           un pequeño juego perceptible al mover el volante de derecha a
           izquierda con el motor apagado. La cremallera toma su juego
           progresivamente a lo largo de decenas de miles de kilómetros, y
           es exactamente la situación en la que la adaptación auditiva
-          del conductor hace mas daño: no se da cuenta hasta que el juego
+          del conductor hace más daño: no se da cuenta hasta que el juego
           se vuelve enorme.
         </p>
 
         <h2>El efecto cascada del sistema de dirección</h2>
         <p>
-          Una junta homocinetica gastada acaba rompiendose: el coche no
-          rueda, grúa 150 euros, transmisión 700 euros, mas
+          Una junta homocinetica gastada acaba rompiéndose: el coche no
+          rueda, grúa 150 euros, transmisión 700 euros, más
           eventualmente un silemblock de caja deformado por el impacto,
           sume 200 euros. Una rótula desgastada fuerza a la cremallera a
           compensar el juego, lo que desgasta más rápido su piñón: seis
@@ -107,7 +107,7 @@ export function ArticleESGolpeteoDireccion() {
           en carretera ligeramente bacheada con dos o tres maniobras de
           aparcamiento: detecta las rótulas. Finalmente treinta segundos
           en línea recta a 90 km/h en carretera variada: detecta la
-          cremallera y los rodamientos de columna. Una sola grabacion
+          cremallera y los rodamientos de columna. Una sola grabación
           continua basta.
         </p>
 
@@ -115,15 +115,15 @@ export function ArticleESGolpeteoDireccion() {
         <p>
           El modelo SVM de 7 clases, muestreado a 16 kHz, es capaz de
           separar las tres fuentes en el 75&nbsp;% de los casos. Cuando
-          la confianza &laquo;dirección&raquo; sale al 70&nbsp;% o mas,
-          hay que actuar. Cuando esta al 30-50&nbsp;%, vigilar en el
+          la confianza &laquo;dirección&raquo; sale al 70&nbsp;% o más,
+          hay que actuar. Cuando está al 30-50&nbsp;%, vigilar en el
           siguiente escaneo. Lo más útil sigue siendo la comparación
           longitudinal: si la confianza sube de un mes a otro, es la
           señal de alarma objetiva que su oído, habituado al ruido, no
-          le dara jamás.
+          le dará jamás.
         </p>
 
-        <h2>Para ir mas lejos</h2>
+        <h2>Para ir más lejos</h2>
         <p>
           Lea también nuestro artículo sobre el{" "}
           <Link href="/es/blog/bruit-suspension-ia-identifie-amortisseur">

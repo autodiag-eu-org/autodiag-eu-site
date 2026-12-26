@@ -10,19 +10,19 @@ export function ArticleESTestigoAceite() {
     },
     {
       q: "&iquest;Cuanto tiempo puedo rodar con el testigo rojo encendido?",
-      a: "Cero minutos. Cada segundo de rotación sin presión de aceite destruye los cojinetes, la culata y los pistones. El motor puede romperse en menos de 30 segundos en caso de rotura total del circuito. Apaga inmediatamente, deja enfriar, comprueba el nivel y si esta bien, llama a la grúa.",
+      a: "Cero minutos. Cada segundo de rotación sin presión de aceite destruye los cojinetes, la culata y los pistones. El motor puede romperse en menos de 30 segundos en caso de rotura total del circuito. Apaga inmediatamente, deja enfriar, comprueba el nivel y si está bien, llama a la grúa.",
     },
     {
-      q: "&iquest;Que pasa si el nivel esta bien pero el testigo sigue encendido?",
-      a: "Es una situación grave. Significa que el circuito no presuriza: bomba de aceite fallando, colador obstruido, válvula reguladora agarrotada o presión real anormal. También puede ser el sensor defectuoso. No corras el riesgo de circular para comprobar &mdash; llama a la grúa y diagnóstica. Reparar una bomba cuesta 200 a 600&nbsp;EUR, reparar un motor roto cuesta 10 a 30 veces mas.",
+      q: "&iquest;Que pasa si el nivel está bien pero el testigo sigue encendido?",
+      a: "Es una situación grave. Significa que el circuito no presuriza: bomba de aceite fallando, colador obstruido, válvula reguladora agarrotada o presión real anormal. También puede ser el sensor defectuoso. No corras el riesgo de circular para comprobar &mdash; llama a la grúa y diagnóstica. Reparar una bomba cuesta 200 a 600&nbsp;EUR, reparar un motor roto cuesta 10 a 30 veces más.",
     },
     {
-      q: "&iquest;Con que frecuencia revisar el nivel de aceite?",
-      a: "Una vez al mes como mínimo, una vez por semana si el coche consume. Motor frío, en llano, esperar 5 minutos tras apagar para que el aceite baje. El nivel debe estar entre min y max. Una diferencia mayor de 1 litro entre dos controles mensuales es anormal.",
+      q: "&iquest;Con qué frecuencia revisar el nivel de aceite?",
+      a: "Una vez al mes como mínimo, una vez por semana si el coche consume. Motor frío, en llano, esperar 5 minutos tras apagar para que el aceite baje. El nivel debe estar entre min y máx. Una diferencia mayor de 1 litro entre dos controles mensuales es anormal.",
     },
     {
       q: "&iquest;Se puede poner un aceite diferente en emergencia?",
-      a: "Si, mejor un aceite algo distinto que nada. Respeta si puedes la viscosidad (por ejemplo 5W30 preferible) pero no bloquees la situación por una marca. Tras ese relleno de emergencia, haz un cambio completo a la siguiente intervención.",
+      a: "Sí, mejor un aceite algo distinto que nada. Respeta si puedes la viscosidad (por ejemplo 5W30 preferible) pero no bloquees la situación por una marca. Tras ese relleno de emergencia, haz un cambio completo a la siguiente intervención.",
     },
   ];
 
@@ -41,7 +41,7 @@ export function ArticleESTestigoAceite() {
           El testigo de aceite es el único testigo en el que la reacción
           correcta depende enteramente de su color. Confundir el rojo y
           el naranja puede costar entre 5000 y 15&nbsp;000&nbsp;EUR de
-          reparación, o incluso la perdida total del motor. Esta guía te
+          reparación, o incluso la pérdida total del motor. Esta guía te
           enseña a distinguirlos en dos segundos y a reaccionar
           correctamente en cada caso.
         </p>
@@ -64,9 +64,9 @@ export function ArticleESTestigoAceite() {
           Paso 1: poner intermitente, detenerse al arcén con seguridad.
           Paso 2: apagar el motor inmediatamente. Paso 3: dejar enfriar 5
           a 10 minutos. Paso 4: comprobar el nivel con la varilla. Paso
-          5: si el nivel esta bajo el mínimo, añadir aceite hasta el
+          5: si el nivel está bajo el mínimo, añadir aceite hasta el
           máximo y rearrancar brevemente para ver si el testigo se apaga.
-          Si si, circula prudentemente al taller. Si no, o si el nivel ya
+          Si sí, circula prudentemente al taller. Si no, o si el nivel ya
           estaba bien, llama a la grúa.
         </p>
 
@@ -74,7 +74,7 @@ export function ArticleESTestigoAceite() {
         <p>
           El testigo naranja, a menudo con texto OIL CHANGE o SERVICE, es
           un simple aviso de cambio de aceite basado en kilometraje o
-          tiempo. No índica ningún problema mecánico. Puedes seguir
+          tiempo. No indica ningún problema mecánico. Puedes seguir
           rodando con normalidad y reservar cita en las semanas
           siguientes. El cambio de aceite cuesta en general entre 60 y
           150&nbsp;EUR para un coche corriente.
@@ -84,9 +84,9 @@ export function ArticleESTestigoAceite() {
         <p>
           Nivel muy bajo: la consecuencia más frecuente, a menudo por
           consumo progresivo desatendido. Bomba de aceite cansada: 200 a
-          600&nbsp;EUR de sustitución. Colador obstruido por depositos o
+          600&nbsp;EUR de sustitución. Colador obstruido por depósitos o
           calamina. Sensor de presión defectuoso: 40 a 150&nbsp;EUR, el
-          escenario mas tranquilizador. Válvula reguladora agarrotada:
+          escenario más tranquilizador. Válvula reguladora agarrotada:
           150 a 400&nbsp;EUR.
         </p>
 
@@ -96,13 +96,13 @@ export function ArticleESTestigoAceite() {
           minutos: rayado de cilindros. Tras 5 minutos: rotura de biela
           probable. Los daños son irreversibles. Lo que era una bomba de
           400&nbsp;EUR se convierte en un motor de 5000&nbsp;EUR mínimo,
-          a veces mas.
+          a veces más.
         </p>
 
         <h2>El consumo de aceite, señal previa</h2>
         <p>
           Un coche que consume más de medio litro a los 1000&nbsp;km te
-          esta diciendo algo. Causas frecuentes: segmentos de pistón
+          está diciendo algo. Causas frecuentes: segmentos de pistón
           gastados, retenes de válvula, turbo que pierde a la admisión,
           junta de culata naciente.
         </p>
@@ -111,8 +111,8 @@ export function ArticleESTestigoAceite() {
         <p>
           Respeta los intervalos de cambio del fabricante. Usa un aceite
           conforme a las especificaciones (ACEA, API, aprobaciones del
-          fabricante). Revisa el nivel al menos una vez al mes, mas en
-          viaje largo. Guarda un bidon en el maletero. Ver también{" "}
+          fabricante). Revisa el nivel al menos una vez al mes, más en
+          viaje largo. Guarda un bidón en el maletero. Ver también{" "}
           
             testigo de motor encendido: que hacer
           
@@ -124,14 +124,14 @@ export function ArticleESTestigoAceite() {
           Muchos coches encienden todos los testigos 2 segundos al
           arrancar para probar bombillas. El testigo de aceite rojo se
           apaga en cuanto el motor gira. Si sigue encendido más de 3
-          segundos después del arranque, tratalo como un testigo activo.
+          segundos después del arranque, trátalo como un testigo activo.
         </p>
 
         <h2>El reflejo que salva</h2>
         <p>
           Color rojo = parada inmediata. Color naranja = cita en la
           semana. Si solo has de recordar una cosa de este artículo, esta
-          es. Esta regla ha salvado mas motores que cualquier tecnología
+          es. Esta regla ha salvado más motores que cualquier tecnología
           de diagnóstico.
         </p>
       </ArticleLayoutV2>

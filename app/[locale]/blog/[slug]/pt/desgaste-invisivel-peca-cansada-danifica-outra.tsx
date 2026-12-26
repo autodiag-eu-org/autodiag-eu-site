@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTDesgasteInvisivel() {
   const faq: FaqItem[] = [
     {
-      q: "O que e o efeito cascata em mecânica?",
+      q: "O que é o efeito cascata em mecânica?",
       a: "E o fenómeno pelo qual uma peça gasta mas ainda funcional acaba por destruir outras a sua volta. Um apoio de motor cansado vibra, a vibração fissura o escape, a fuga engana a sonda lambda, e o motor anda mal. Uma peça de 80&nbsp;EUR torna-se uma fatura de 1200&nbsp;EUR.",
     },
     {
       q: "Como o scan sonoro deteta um desgaste ainda invisível?",
-      a: "Porque as peças que começam a fadigar mudam a sua assinatura acústica muito antes de partirem. Um aumento de 5&nbsp;% numa zona espectral especifica, impercetível ao ouvido, chega para que o SVM mude a sua classificação.",
+      a: "Porque as peças que começam a fadigar mudam a sua assinatura acústica muito antes de partirem. Um aumento de 5&nbsp;% numa zona espectral específica, impercetível ao ouvido, chega para que o SVM mude a sua classificação.",
     },
     {
       q: "E realmente necessário um scan mensal?",
@@ -50,7 +50,7 @@ export function ArticlePTDesgasteInvisivel() {
         <h2>O exemplo do apoio de motor</h2>
         <p>
           Um caso concreto. Um apoio de motor em borracha e metal tem uma
-          vida media de 120&nbsp;000 a 180&nbsp;000&nbsp;km. Quando
+          vida média de 120&nbsp;000 a 180&nbsp;000&nbsp;km. Quando
           começa a fissurar, deixa o bloco mover-se alguns milímetros a
           mais. Nesse estádio, nenhum sintoma para o condutor, apenas
           uma vibração muito ligeira ao ralenti. No entanto, essa
@@ -70,7 +70,7 @@ export function ArticlePTDesgasteInvisivel() {
         <h2>Porque o scan sonoro corta a cascata</h2>
         <p>
           Um apoio de motor que começa a ceder produz um ruído muito
-          especifico: um &laquo;floc&raquo; surdo ao mudar de mudança e
+          específico: um &laquo;floc&raquo; surdo ao mudar de mudança e
           uma vibração modulada pelo regime em torno dos 25-40&nbsp;Hz ao
           ralenti. Essas assinaturas aparecem muito antes de o escape
           fissurar. O Scan Sonoro capta-as entre as suas 138
@@ -86,8 +86,8 @@ export function ArticlePTDesgasteInvisivel() {
           a geometria, geometria que arruína a cremalheira. Orçamento
           inicial 180&nbsp;EUR, orçamento cascata 1400&nbsp;EUR.
           Segundo: pastilha de travão que gasta o disco, disco deformado
-          que aquece a pinça, pinça gripada que aquece o liquido,
-          liquido degradado que ataca o cilindro mestre. Orçamento
+          que aquece a pinça, pinça gripada que aquece o líquido,
+          líquido degradado que ataca o cilindro mestre. Orçamento
           inicial 60&nbsp;EUR, cascata 900&nbsp;EUR. Terceiro: fole de
           junta homocinetica rasgado que deixa entrar água e pó, tripode
           gasto, transmissão partida, silent bloc de caixa danificado.
@@ -120,9 +120,9 @@ export function ArticlePTDesgasteInvisivel() {
         <p>
           Quando a luz de motor se acende, o OBD2 da-lhe um código
           sintoma. Um P0420 diz &laquo;catalisador ineficiente&raquo;,
-          mas não POR QUE. O scan sonoro procura a causa raiz: apoio de
+          mas não POR QUÊ. O scan sonoro procura a causa raiz: apoio de
           motor, fuga de ar, correia que patina, injector sujo. A
-          combinação OBD2 mais áudio da a imagem completa.
+          combinação OBD2 mais áudio dá a imagem completa.
         </p>
 
         <h2>Para aprofundar</h2>

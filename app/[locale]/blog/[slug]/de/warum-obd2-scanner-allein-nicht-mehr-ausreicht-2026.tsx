@@ -62,9 +62,9 @@ export function ArticleDEOBD2Unzureichend2026() {
 
         <h2>Was OBD2 nicht sieht</h2>
         <p>
-          Das Steuergerät ist blind für alles, was mechanisch ausserhalb
+          Das Steuergerät ist blind für alles, was mechanisch außerhalb
           seines Sensorumfangs passiert. Ein Radlager, das beginnt zu
-          pfeifen, ein Fahrwerk, das leckt, ein Stossdämpfer, der seine
+          pfeifen, ein Fahrwerk, das leckt, ein Stoßdämpfer, der seine
           Stickstoffladung verliert, eine laute Servolenkung, ein
           rutschender Keilriemen, ein Getriebe, das beim Auskuppeln
           schleift, quietschende Beläge: Keines dieser Signale erreicht

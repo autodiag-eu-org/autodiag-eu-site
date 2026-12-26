@@ -1,53 +1,24 @@
 "use client";
 
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import ShareButton from "@/components/shared/ShareButton";
 
-import frData from "@/data/ct/fr.json";
-import deData from "@/data/ct/de.json";
-import chData from "@/data/ct/ch.json";
-import esData from "@/data/ct/es.json";
-import ptData from "@/data/ct/pt.json";
+import checklist from "@/data/ct/checklist.json";
+import { browserIsSwiss, countryForLocale, uiLang } from "@/lib/ui-text";
 import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 
 /* ──────────────── Types ──────────────── */
 
-interface CTPoint {
-  id: string;
-  name: string;
-  description: string;
-  obd2Checkable: boolean;
-}
-
-interface CTData {
-  country: string;
-  name: string;
-  authority: string;
-  frequency: string;
-  points: CTPoint[];
-}
-
 type CheckStatus = "unchecked" | "ok" | "warning" | "problem";
-
-interface CountryOption {
-  code: string;
-  flag: string;
-  i18nKey: string;
-  shortLabel: string;
-  data: CTData;
-}
 
 /* ──────────────── Constants ──────────────── */
 
-const COUNTRIES: CountryOption[] = [
-  { code: "FR", flag: "\uD83C\uDDEB\uD83C\uDDF7", i18nKey: "france", shortLabel: "CT", data: frData as CTData },
-  { code: "DE", flag: "\uD83C\uDDE9\uD83C\uDDEA", i18nKey: "germany", shortLabel: "TUeV", data: deData as CTData },
-  { code: "CH", flag: "\uD83C\uDDE8\uD83C\uDDED", i18nKey: "switzerland", shortLabel: "MFK", data: chData as CTData },
-  { code: "ES", flag: "\uD83C\uDDEA\uD83C\uDDF8", i18nKey: "spain", shortLabel: "ITV", data: esData as CTData },
-  { code: "PT", flag: "\uD83C\uDDF5\uD83C\uDDF9", i18nKey: "portugal", shortLabel: "IPO", data: ptData as CTData },
-];
+const COUNTRIES = checklist.countries;
+const KEYS: Record<string, string> = {
+  FR: "france", DE: "germany", CH: "switzerland", ES: "spain", PT: "portugal", GB: "greatBritain",
+};
 
 const STATUS_CYCLE: CheckStatus[] = ["unchecked", "ok", "warning", "problem"];
 
@@ -106,8 +77,10 @@ const STATUS_KEY_MAP: Record<CheckStatus, string> = {
 
 export default function CTChecklist() {
   const locale = useLocale();
+  const lang = uiLang(locale);
   const t = useTranslations('technicalControl');
-  const [selectedCountry, setSelectedCountry] = useState<string>("FR");
+  const [selectedCountry, setSelectedCountry] = useState<string>(countryForLocale(locale).toUpperCase());
+  useEffect(() => { if (browserIsSwiss()) setSelectedCountry("CH"); }, []);
   const [statuses, setStatuses] = useState<Record<string, Record<string, CheckStatus>>>({});
 
   const country = useMemo(
@@ -115,7 +88,7 @@ export default function CTChecklist() {
     [selectedCountry]
   );
 
-  const points = country.data.points;
+  const points = checklist.points;
 
   const getStatus = useCallback(
     (pointId: string): CheckStatus => statuses[selectedCountry]?.[pointId] ?? "unchecked",
@@ -164,7 +137,7 @@ export default function CTChecklist() {
   /* ── Share text ── */
   const shareText = useMemo(() => {
     const lines = [
-      `${t('shareTitle')} — ${country.data.name}`,
+      `${t('shareTitle')} — ${country.name[lang]}`,
       `${counts.ok} ${t('ok')} / ${counts.warning} ${t('toCheck')} / ${counts.problem} ${t('problems')}`,
       t('pointsChecked', { checked: counts.checked, total: counts.total }),
     ];
@@ -172,7 +145,7 @@ export default function CTChecklist() {
       lines.push(t('shareReady'));
     }
     return lines.join("\n");
-  }, [t, country, counts, allChecked, hasProblems]);
+  }, [t, lang, country, counts, allChecked, hasProblems]);
 
   return (
     <div className="space-y-8">
@@ -189,11 +162,11 @@ export default function CTChecklist() {
                 : "border border-border bg-glass text-secondary hover:border-cyan/30 hover:text-white"
             }`}
           >
-            <span className="text-xl" role="img" aria-label={t(c.i18nKey)}>
+            <span className="text-xl" role="img" aria-label={t(KEYS[c.code])}>
               {c.flag}
             </span>
-            <span className="hidden sm:inline">{t(c.i18nKey)}</span>
-            <span className="sm:hidden">{c.shortLabel}</span>
+            <span className="hidden sm:inline">{t(KEYS[c.code])}</span>
+            <span className="sm:hidden">{c.short}</span>
           </button>
         ))}
       </div>
@@ -206,12 +179,12 @@ export default function CTChecklist() {
         transition={{ duration: 0.3 }}
         className="rounded-2xl border border-border bg-glass p-5 backdrop-blur-md"
       >
-        <h3 className="text-lg font-bold">{country.data.name}</h3>
+        <h3 className="text-lg font-bold">{country.name[lang]}</h3>
         <p className="mt-1 text-sm text-secondary">
-          <span className="font-medium text-white">{t('authority')} :</span> {country.data.authority}
+          <span className="font-medium text-white">{t('authority')}{lang === 'fr' ? ' :' : ':'}</span> {country.authority[lang]}
         </p>
         <p className="text-sm text-secondary">
-          <span className="font-medium text-white">{t('frequencyLabel')} :</span> {country.data.frequency}
+          <span className="font-medium text-white">{t('frequencyLabel')}{lang === 'fr' ? ' :' : ':'}</span> {country.frequency[lang]}
         </p>
       </motion.div>
 
@@ -260,7 +233,7 @@ export default function CTChecklist() {
                   <StatusIcon status={status} />
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <h4 className="font-semibold">{point.name}</h4>
+                      <h4 className="font-semibold">{point.name[lang]}</h4>
                       {point.obd2Checkable && (
                         <span className="inline-flex items-center gap-1 rounded-full border border-cyan/30 bg-cyan/10 px-2 py-0.5 text-[11px] font-medium text-cyan">
                           <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -271,7 +244,7 @@ export default function CTChecklist() {
                       )}
                     </div>
                     <p className="mt-1 text-sm leading-relaxed text-secondary">
-                      {point.description}
+                      {point.description[lang]}
                     </p>
                     <span className="mt-2 inline-block text-xs font-medium text-secondary/70 group-hover:text-secondary">
                       {t('clickToChange', { status: t(STATUS_KEY_MAP[status]) })}

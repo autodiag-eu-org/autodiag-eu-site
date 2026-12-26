@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo";
+import { LegalText } from "@/components/legal/LegalText";
+import { legalContent } from "@/content/legal";
 
 interface CGVPageProps {
   params: Promise<{ locale: string }>;
@@ -9,7 +11,10 @@ export async function generateMetadata({
   params,
 }: CGVPageProps): Promise<Metadata> {
   const { locale } = await params;
-  const isEn = locale !== "fr";
+  const own = legalContent("cgv", locale);
+  if (own)
+    return generatePageMetadata({ title: own.metaTitle, description: own.description, locale, path: "cgv" });
+  const isEn = locale === "en";
   return generatePageMetadata({
     title: isEn
       ? "Terms and Conditions"
@@ -24,9 +29,10 @@ export async function generateMetadata({
 
 export default async function CGVPage({ params }: CGVPageProps) {
   const { locale } = await params;
-  const isEn = locale !== "fr";
+  const own = legalContent("cgv", locale);
+  if (own) return <LegalText content={own} />;
 
-  if (isEn) {
+  if (locale === "en") {
     return (
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <h1 className="mb-8 text-3xl font-bold sm:text-4xl">
@@ -401,7 +407,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
             5. Facturation et paiement
           </h2>
           <p>
-            La facturation est geree exclusivement par{" "}
+            La facturation est gérée exclusivement par{" "}
             <strong className="text-white">Google Play Billing</strong>.
             L&apos;Éditeur n&apos;a pas accès à vos informations de paiement
             (carte bancaire, compte Google Pay). Le paiement est débité via
@@ -458,11 +464,11 @@ export default async function CGVPage({ params }: CGVPageProps) {
                 Dans les 48 heures suivant l&apos;achat :
               </strong>{" "}
               remboursement automatique via Google Play, sans justification
-              necessaire
+              nécessaire
             </li>
             <li>
               <strong className="text-white">Après 48 heures :</strong>{" "}
-              remboursement sur demande motivee aupres de notre service client
+              remboursement sur demande motivée auprès de notre service client
               a{" "}
               <a
                 href="mailto:info@autodiag-eu.com"
@@ -480,9 +486,9 @@ export default async function CGVPage({ params }: CGVPageProps) {
             9. Droit de rétractation (UE)
           </h2>
           <p>
-            Conformement a la directive europeenne 2011/83/UE relative aux
-            droits des consommateurs, les Utilisateurs residents de l&apos;Union
-            europeenne disposent d&apos;un droit de retractation de{" "}
+            Conformément a la directive européenne 2011/83/UE relative aux
+            droits des consommateurs, les Utilisateurs résidents de l&apos;Union
+            européenne disposent d&apos;un droit de rétractation de{" "}
             <strong className="text-white">14 jours</strong> à compter de la
             date de souscription de l&apos;abonnement.
           </p>
@@ -494,10 +500,10 @@ export default async function CGVPage({ params }: CGVPageProps) {
             >
               info@autodiag-eu.com
             </a>{" "}
-            en indiquant clairement votre volonte de vous retracter, accompagne
+            en indiquant clairement votre volonté de vous rétracter, accompagne
             de votre identifiant Google Play ou de l&apos;email associe a
             votre compte. Le remboursement sera effectue dans les 14 jours
-            suivant la reception de votre demande.
+            suivant la réception de votre demande.
           </p>
         </section>
 
@@ -548,9 +554,9 @@ export default async function CGVPage({ params }: CGVPageProps) {
             13. Droit applicable et juridiction
           </h2>
           <p>
-            Les presentes CGV sont soumises au droit suisse. Tout litige
-            relatif a l&apos;interpretation ou a l&apos;execution des presentes
-            CGV sera soumis a la competence exclusive des{" "}
+            Les présentes CGV sont soumises au droit suisse. Tout litige
+            relatif a l&apos;interprétation ou a l&apos;exécution des présentes
+            CGV sera soumis a la compétence exclusive des{" "}
             <strong className="text-white">
               tribunaux du Canton du Jura, Suisse
             </strong>
@@ -563,7 +569,7 @@ export default async function CGVPage({ params }: CGVPageProps) {
         <section>
           <h2 className="mb-4 text-xl font-semibold text-white">Contact</h2>
           <p>
-            Pour toute question relative aux presentes conditions generales de
+            Pour toute question relative aux présentes conditions générales de
             vente, contactez-nous a{" "}
             <a
               href="mailto:info@autodiag-eu.com"

@@ -14,7 +14,7 @@ export function ArticlePTOBD2Compreender() {
         Se tem um carro fabricado depois de 2001, ele já fala uma linguagem
         digital chamada OBD2. Mas a maioria dos condutores nunca ouviu falar
         deste sistema &mdash; apesar de ser uma das ferramentas mais úteis
-        para compreender a saúde do veiculo. Neste artigo, explicamos tudo
+        para compreender a saúde do veículo. Neste artigo, explicamos tudo
         o que precisa de saber sobre o OBD2 em linguagem simples, sem jargão
         técnico desnecessário.
       </p>
@@ -39,11 +39,11 @@ export function ArticlePTOBD2Compreender() {
 
       <h2>O que faz a centralina (ECU)?</h2>
       <p>
-        A centralina elétrica do motor (ECU &mdash; Engine Control Unit) e
+        A centralina elétrica do motor (ECU &mdash; Engine Control Unit) é
         o cérebro do seu carro. Recebe informações de dezenas de sensores em
-        tempo real: temperatura do liquido de arrefecimento, posição do
+        tempo real: temperatura do líquido de arrefecimento, posição do
         acelerador, massa de ar aspirada, pressão no coletor de admissão,
-        velocidade do veiculo, rotações do motor (RPM), sinal das sondas
+        velocidade do veículo, rotações do motor (RPM), sinal das sondas
         lambda, e muitos mais. Com base nestes dados, a ECU ajusta
         continuamente a injeção de combustível, o avanço da ignição e o
         funcionamento de sistemas auxiliares como o EGR (recirculacao de
@@ -52,7 +52,7 @@ export function ArticlePTOBD2Compreender() {
       <p>
         Quando um sensor envia um valor fora do intervalo esperado, a ECU
         regista um código de erro (DTC) e, dependendo da gravidade, acende
-        a luz de avaria no painel. E precisamente estes códigos que o OBD2
+        a luz de avaria no painel. É precisamente estes códigos que o OBD2
         permite ler.
       </p>
 
@@ -61,9 +61,9 @@ export function ArticlePTOBD2Compreender() {
         PID significa Parameter ID &mdash; são os identificadores dos dados
         que a centralina pode partilhar em tempo real. Por exemplo, o PID
         0x0C corresponde as rotações do motor (RPM), o PID 0x0D a velocidade
-        do veiculo e o PID 0x05 a temperatura do liquido de arrefecimento.
+        do veículo e o PID 0x05 a temperatura do líquido de arrefecimento.
         Existem centenas de PIDs definidos no padrão SAE J1979, mas cada
-        veiculo suporta apenas um subconjunto. O AutoDiag EU deteta
+        veículo suporta apenas um subconjunto. O AutoDiag EU deteta
         automaticamente quais os PIDs suportados pelo seu carro e apresenta
         apenas os dados relevantes.
       </p>
@@ -72,17 +72,17 @@ export function ArticlePTOBD2Compreender() {
       <p>
         O conector OBD2 pode comunicar através de cinco protocolos diferentes.
         O seu carro usa apenas um deles, e a ferramenta de diagnóstico tem
-        de deteta-lo automaticamente:
+        de detetá-lo automaticamente:
       </p>
       <ul>
         <li>
           <strong>ISO 9141-2</strong> &mdash; Usado em veículos europeus mais
           antigos, especialmente Volkswagen, Audi, BMW e Mercedes dos anos
-          90 e inicio dos 2000.
+          90 e início dos 2000.
         </li>
         <li>
           <strong>ISO 14230 (KWP2000)</strong> &mdash; Evolução do ISO 9141,
-          comum em veículos europeus e asiáticos do inicio dos anos 2000.
+          comum em veículos europeus e asiáticos do início dos anos 2000.
         </li>
         <li>
           <strong>SAE J1850 PWM</strong> &mdash; Usado principalmente pela
@@ -94,8 +94,8 @@ export function ArticlePTOBD2Compreender() {
         </li>
         <li>
           <strong>ISO 15765 (CAN)</strong> &mdash; O protocolo moderno,
-          obrigatório em todos os veículos vendidos na UE desde 2008. E o
-          mais rápido e fiável, e e o que a grande maioria dos carros
+          obrigatório em todos os veículos vendidos na UE desde 2008. É o
+          mais rápido e fiável, e é o que a grande maioria dos carros
           atuais utiliza.
         </li>
       </ul>
@@ -104,17 +104,17 @@ export function ArticlePTOBD2Compreender() {
       <p>
         Para aceder aos dados OBD2, precisa de um dongle &mdash; um pequeno
         dispositivo que se liga a ficha OBD2 do carro e comunica com o seu
-        telemóvel via Bluetooth. O mais popular e o <strong>ELM327</strong>,
+        telemóvel via Bluetooth. O mais popular é o <strong>ELM327</strong>,
         um chip que funciona como tradutor entre os protocolos OBD2 e o
         Bluetooth. Existem dezenas de versões no mercado, mas nem todas são
         iguais. Recomendamos o <strong>Vgate iCar Pro</strong> (cerca de
-        25&euro;), que usa Bluetooth Low Energy (BLE) e e compatível com
+        25&euro;), que usa Bluetooth Low Energy (BLE) e é compatível com
         a maioria dos veículos europeus.
       </p>
       <p>
         Atenção aos dongles muito baratos (5&euro;&ndash;10&euro;): muitos
         usam chips clonados que não suportam todos os protocolos e podem
-        dar leituras erradas. Um bom dongle e um investimento que dura
+        dar leituras erradas. Um bom dongle é um investimento que dura
         anos e funciona em qualquer carro.
       </p>
 
@@ -127,10 +127,10 @@ export function ArticlePTOBD2Compreender() {
         <li>Ver dados em tempo real (RPM, temperatura, velocidade, etc.)</li>
         <li>Verificar o estado do sistema de emissões antes da IPO</li>
         <li>Monitorizar o desempenho do motor ao longo do tempo</li>
-        <li>Identificar problemas antes de irem a oficina</li>
+        <li>Identificar problemas antes de irem à oficina</li>
       </ul>
       <p>
-        O que o OBD2 padrão <strong>nao</strong> faz:
+        O que o OBD2 padrão <strong>não</strong> faz:
       </p>
       <ul>
         <li>Aceder a sistemas específicos do fabricante (airbags, ABS avançado, caixa automática) &mdash; para isso são necessários protocolos proprietários</li>
@@ -138,16 +138,16 @@ export function ArticlePTOBD2Compreender() {
         <li>Substituir um diagnóstico completo na oficina com equipamento profissional</li>
       </ul>
 
-      <h2>Porque e que isto interessa ao condutor comum?</h2>
+      <h2>Porque é que isto interessa ao condutor comum?</h2>
       <p>
         Imagine que a luz de avaria se acende a um domingo a noite. Sem um
         leitor OBD2, só tem duas opções: ignorar e esperar que não seja
         grave, ou ligar para o reboque. Com o AutoDiag EU, pode saber em
-        dois minutos se e um problema critico (parar imediatamente) ou algo
+        dois minutos se é um problema crítico (parar imediatamente) ou algo
         menor (pode esperar até segunda-feira). Pode também preparar a sua
         IPO sem surpresas, monitorizar o carro após uma reparação para
         confirmar que o problema foi resolvido, ou simplesmente compreender
-        melhor o veiculo que conduz todos os dias.
+        melhor o veículo que conduz todos os dias.
       </p>
       <p>
         O OBD2 não transforma ninguém em mecânico. Mas transforma qualquer

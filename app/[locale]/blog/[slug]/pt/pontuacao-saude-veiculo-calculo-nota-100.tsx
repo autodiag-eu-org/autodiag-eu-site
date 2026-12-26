@@ -6,7 +6,7 @@ export function ArticlePTPontuacaoSaudeVeiculo() {
   const faq: FaqItem[] = [
     {
       q: "Como e calculada a pontuação?",
-      a: "Parte-se de 100 pontos. Cada anomalia detetada retira um numero de pontos conforme a sua gravidade, fonte e confiança associada. Um código OBD2 critico retira entre 15 e 25 pontos. Uma assinatura sonora anormal com mais de 80&nbsp;% de confiança retira entre 8 e 15 pontos. Um elemento visual como uma fuga maior retira entre 10 e 20 pontos. A pontuação final esta limitada a 100 e nunca e negativa.",
+      a: "Parte-se de 100 pontos. Cada anomalia detetada retira um número de pontos conforme a sua gravidade, fonte e confiança associada. Um código OBD2 crítico retira entre 15 e 25 pontos. Uma assinatura sonora anormal com mais de 80&nbsp;% de confiança retira entre 8 e 15 pontos. Um elemento visual como uma fuga maior retira entre 10 e 20 pontos. A pontuação final está limitada a 100 e nunca é negativa.",
     },
     {
       q: "Que nota corresponde a que saúde?",
@@ -22,7 +22,7 @@ export function ArticlePTPontuacaoSaudeVeiculo() {
     },
     {
       q: "A pontuação substitui uma IPO?",
-      a: "Não, complementa-a. A IPO continua a ser a referência legal e não queremos substitui-lá. A pontuação saúde e um indicador pedagógico que o ajuda a preparar o carro antes da IPO e a evitar surpresas no dia.",
+      a: "Não, complementa-a. A IPO continua a ser a referência legal e não queremos substitui-lá. A pontuação saúde é um indicador pedagógico que o ajuda a preparar o carro antes da IPO e a evitar surpresas no dia.",
     },
   ];
 
@@ -31,22 +31,22 @@ export function ArticlePTPontuacaoSaudeVeiculo() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="pt"
-        title="Pontuação de saúde do veiculo: como calculamos a sua nota sobre 100"
+        title="Pontuação de saúde do veículo: como calculamos a sua nota sobre 100"
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={9}
         category="Tecnologia"
       >
         <p>
-          Um numero único que resume a saúde do seu carro e um velho
+          Um número único que resume a saúde do seu carro e um velho
           sonho. As tentativas existem há anos, por vezes simplificadas
-          ao extremo (numero de códigos por coeficiente) ou tão
+          ao extremo (número de códigos por coeficiente) ou tão
           complexas que se tornam opacas. A pontuação AutoDiag EU foi
           pensada para ser robusta, compreensível e verificável. Eis
           como funciona.
         </p>
 
-        <h2>Principio de base: 100 pontos a partida</h2>
+        <h2>Princípio de base: 100 pontos a partida</h2>
         <p>
           Um carro perfeitamente saudável tem 100 pontos. Não pode
           ganhar nenhum, só perder. Cada scan calcula o total de
@@ -63,12 +63,12 @@ export function ArticlePTPontuacaoSaudeVeiculo() {
           códigos classificam-se em quatro níveis:
         </p>
         <p>
-          Critico (20 a 25): falhas de ignição múltiplas, temperatura
+          Crítico (20 a 25): falhas de ignição múltiplas, temperatura
           motor fora de gama, pressão de óleo baixa. Alto (12 a 18):
           lambda cansada, mistura rica ou pobre prolongada, EGR
           bloqueada. Médio (6 a 12): catalisador no limite, sensor ABS,
           airbag. Baixo (2 a 5): defeitos informativos, luzes
-          secundarias. Exemplo: o{" "}
+          secundárias. Exemplo: o{" "}
           <Link href="/pt/codes/p0420">código P0420</Link>, classificado
           médio.
         </p>
@@ -116,16 +116,16 @@ export function ArticlePTPontuacaoSaudeVeiculo() {
         <h2>Interpretação honesta dos intervalos</h2>
         <p>
           Uma nota de 88 num carro de 10 anos e excelente. 88 num
-          carro novo e correta mas não perfeita. O numero lê-se em
-          contexto. A app mostra também o delta face a nota media de
+          carro novo e correta mas não perfeita. O número lê-se em
+          contexto. A app mostra também o delta face à nota média de
           carros da mesma idade e motorização. Um Clio 4 de 2016 com
-          82 pontos está na media e não deve preocupar. O mesmo com
+          82 pontos está na média e não deve preocupar. O mesmo com
           55 pontos exige atenção imediata.
         </p>
 
         <h2>A tendência conta mais que o valor</h2>
         <p>
-          O que mais nos interessa não e a nota de hoje, e a derivada
+          O que mais nos interessa não é a nota de hoje, e a derivada
           no tempo. Se o seu carro perde 15 pontos em dois meses, algo
           se passa. Se fica estável em 78 há um ano, e equilíbrio.
           Cada scan leva marca temporal e você vê a curva. Como o
@@ -133,10 +133,10 @@ export function ArticlePTPontuacaoSaudeVeiculo() {
           uma medida pontual diz pouco, uma série diz tudo.
         </p>
 
-        <h2>Não e uma nota de oficina</h2>
+        <h2>Não é uma nota de oficina</h2>
         <p>
-          Esta nota não e um veredicto de IPO nem uma opinião de
-          mecânico. E um indicador pedagógico que o ajuda a entender o
+          Esta nota não é um veredicto de IPO nem uma opinião de
+          mecânico. É um indicador pedagógico que o ajuda a entender o
           estado do seu carro e a tomar decisões informadas. Quando a
           nota desce, sabe onde olhar. Quando sobe após reparação, tem
           prova de que a intervenção serviu. Uma ferramenta, não um

@@ -14,15 +14,15 @@ export function ArticleAutoDiagVsTraditionnels() {
     },
     {
       q: "Qu&apos;est-ce qu&apos;un Bosch KTS ou Launch X431 fait mieux ?",
-      a: "Ils lisent les calculateurs de confort, ABS, airbag, et surtout ils programment. Ils accèdent a des protocoles constructeurs propriétaires que l&apos;OBD2 standard n&apos;expose pas. Pour un garage indépendant qui travaille sur beaucoup de marques, c&apos;est irremplaçable. Pour un propriétaire qui veut comprendre l&apos;état de sa voiture, c&apos;est du surdimensionne.",
+      a: "Ils lisent les calculateurs de confort, ABS, airbag, et surtout ils programment. Ils accèdent à des protocoles constructeurs propriétaires que l&apos;OBD2 standard n&apos;expose pas. Pour un garage indépendant qui travaille sur beaucoup de marques, c&apos;est irremplaçable. Pour un propriétaire qui veut comprendre l&apos;état de sa voiture, c&apos;est du surdimensionné.",
     },
     {
       q: "Car Scanner et EOBD Facile sont-ils comparables ?",
-      a: "Car Scanner est très complet cote OBD2, avec des bases constructeur étendues. EOBD Facile est historiquement fort sur les voitures françaises. Ni l&apos;un ni l&apos;autre ne propose d&apos;analyse sonore basée sur un SVM entraîné ni de Vision IA. Ils restent des lecteurs OBD2 avancer, ce n&apos;est pas le même produit.",
+      a: "Car Scanner est très complet côté OBD2, avec des bases constructeur étendues. EOBD Facile est historiquement fort sur les voitures françaises. Ni l&apos;un ni l&apos;autre ne propose d&apos;analyse sonore basée sur un SVM entraîné ni de Vision IA. Ils restent des lecteurs OBD2 avancer, ce n&apos;est pas le même produit.",
     },
     {
       q: "Puis-je utiliser AutoDiag EU ET un autre outil en même temps ?",
-      a: "Oui, et c&apos;est même recommande. Beaucoup de nos utilisateurs gardent Torque Pro ou Car Scanner pour certaines fonctions spécifiques et utilisent AutoDiag EU pour le scan sonore et la Vision IA. Les outils ne se marchent pas dessus, ils se complètent.",
+      a: "Oui, et c&apos;est même recommandé. Beaucoup de nos utilisateurs gardent Torque Pro ou Car Scanner pour certaines fonctions spécifiques et utilisent AutoDiag EU pour le scan sonore et la Vision IA. Les outils ne se marchent pas dessus, ils se complètent.",
     },
   ];
 
@@ -47,10 +47,10 @@ export function ArticleAutoDiagVsTraditionnels() {
           quelle est la place d&apos;AutoDiag EU dans cet écosystème.
         </p>
 
-        <h2>Torque Pro : le classique qui a démocratise l&apos;OBD2</h2>
+        <h2>Torque Pro : le classique qui a démocratisé l&apos;OBD2</h2>
         <p>
-          Torque Pro a ouvert la porte. Avec un dongle ELM327 a 15 euros et
-          une application a 4 euros, des millions de propriétaires ont
+          Torque Pro a ouvert la porte. Avec un dongle ELM327 à 15 euros et
+          une application à 4 euros, des millions de propriétaires ont
           découvert qu&apos;ils pouvaient lire les codes défauts eux-mêmes.
           Son interface configurable, ses PIDs custom et ses plugins en ont
           fait un standard de fait. Ce qu&apos;il ne fait pas : aucune
@@ -65,7 +65,7 @@ export function ArticleAutoDiagVsTraditionnels() {
         <h2>Car Scanner : l&apos;extension puissante</h2>
         <p>
           Car Scanner pousse plus loin avec des bases spécifiques
-          constructeur (VAG, BMW, Nissan, etc.) et des PIDs avances.
+          constructeur (VAG, BMW, Nissan, etc.) et des PIDs avancés.
           C&apos;est probablement le meilleur outil OBD2 grand public
           actuel. Son parcours reste le même : lire, afficher, effacer.
           Aucun micro, aucune caméra, aucun croisement multi-sources.
@@ -89,7 +89,7 @@ export function ArticleAutoDiagVsTraditionnels() {
           test d&apos;actionneur sur l&apos;ABS. Ils sont indispensables
           dans un garage qui travaille sur toutes marques. Pour un
           propriétaire de voiture unique, ils sont hors de portée et
-          surdimensionnes. Et surtout, eux non plus ne font ni scan sonore
+          surdimensionnés. Et surtout, eux non plus ne font ni scan sonore
           ni Vision IA. Ce n&apos;est tout simplement pas leur job.
         </p>
 
@@ -125,7 +125,7 @@ export function ArticleAutoDiagVsTraditionnels() {
         <h2>Quel outil pour quel profil</h2>
         <p>
           Vous êtes propriétaire et vous voulez juste comprendre un voyant :
-          AutoDiag EU gratuit suffit. Vous êtes passionne et vous aimez
+          AutoDiag EU gratuit suffit. Vous êtes passionné et vous aimez
           configurer des PIDs : ajoutez Torque Pro ou Car Scanner. Vous êtes
           mécanicien professionnel multi-marques : gardez votre Launch X431
           et complétez avec AutoDiag EU pour les pannes mécaniques
@@ -140,7 +140,7 @@ export function ArticleAutoDiagVsTraditionnels() {
           bruit métallique sourd au ralenti, un voyant huile qui clignote,
           ce sont des alertes qu&apos;il faut prendre au sérieux quel que
           soit l&apos;outil que vous utilisez. Ce que nous essayons de
-          faire, c&apos;est de donner a chacun la capacité de poser le bon
+          faire, c&apos;est de donner à chacun la capacité de poser le bon
           diagnostic sans dépendre d&apos;un devis professionnel qui peut
           vite grimper. Pour un exemple concret d&apos;économies, voir{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">

@@ -6,7 +6,7 @@ export function ArticlePT11AvariasSonoras() {
   const faq: FaqItem[] = [
     {
       q: "Porque 11 classes e não mais?",
-      a: "Porque e o numero de classes para as quais temos dados etiquetados suficientes (mínimo 250 gravações por classe) para treinar um modelo SVM fiável. Abaixo desse limiar, o risco de falsos positivos torna-se demasiado alto. Adicionamos uma classe sempre que o dataset atinge o mínimo.",
+      a: "Porque é o número de classes para as quais temos dados etiquetados suficientes (mínimo 250 gravações por classe) para treinar um modelo SVM fiável. Abaixo desse limiar, o risco de falsos positivos torna-se demasiado alto. Adicionamos uma classe sempre que o dataset atinge o mínimo.",
     },
     {
       q: "O scan pode confundir duas avarias?",
@@ -14,7 +14,7 @@ export function ArticlePT11AvariasSonoras() {
     },
     {
       q: "Qual a avaria mais fácil de detetar?",
-      a: "As fugas de ar de admissão (air leak) tem a melhor precisão, cerca de 96&nbsp;%. O assobio agudo e continuo e muito distinto dos outros sons do motor. Ao contrário, as falhas de ignição (misfire) são mais difíceis a 87&nbsp;% porque por vezes confundem-se com um ralenti irregular normal em motor diesel.",
+      a: "As fugas de ar de admissão (air leak) tem a melhor precisão, cerca de 96&nbsp;%. O assobio agudo e contínuo é muito distinto dos outros sons do motor. Ao contrário, as falhas de ignição (misfire) são mais difíceis a 87&nbsp;% porque por vezes confundem-se com um ralenti irregular normal em motor diesel.",
     },
     {
       q: "Quanto custa ignorar um ruído suspeito?",
@@ -31,7 +31,7 @@ export function ArticlePT11AvariasSonoras() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="pt"
-        title="11 avarias de motor detetáveis por analise sonora IA"
+        title="11 avarias de motor detetáveis por análise sonora IA"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={10}
@@ -50,7 +50,7 @@ export function ArticlePT11AvariasSonoras() {
         <h2>1. Batida motor (knock)</h2>
         <p>
           Um som metálico, frequentemente descrito como &laquo;berlindes
-          numa caixa&raquo;, que aparece sob carga ou na reaceleracao.
+          numa caixa&raquo;, que aparece sob carga ou na reaceleração.
           Causa comum: auto-ignição devido a carburante de ma
           qualidade ou sensor de knock defeituoso, por vezes
           desgaste de chumaceira. Custo: de 40&nbsp;EUR (troca de
@@ -71,7 +71,7 @@ export function ArticlePT11AvariasSonoras() {
 
         <h2>3. Fuga de ar de admissão (air leak)</h2>
         <p>
-          Um assobio agudo, continuo, frequentemente mais forte ao
+          Um assobio agudo, contínuo, frequentemente mais forte ao
           ralenti do que em alto regime. Uma manga de admissão
           rachada, uma junta de coletor fatigada, uma tomada de ar
           no corpo da borboleta. Frequentemente correlacionado com
@@ -106,7 +106,7 @@ export function ArticlePT11AvariasSonoras() {
           Um chiado, frequentemente a frio ou com humidade. Correia
           de acessórios vitrificada, tensor fatigado, roldana
           encravada. Custo: 30 a 250&nbsp;EUR. Importante: uma
-          correia de acessórios que se parte não e dramático, mas
+          correia de acessórios que se parte não é dramático, mas
           a correia de distribuição merece a sua própria categoria
           (ver classe 11).
         </p>
@@ -141,10 +141,10 @@ export function ArticlePT11AvariasSonoras() {
 
         <h2>10. Motor saudável (normal engine)</h2>
         <p>
-          Não e uma avaria, mas e uma classe essencial: evita
+          Não é uma avaria, mas é uma classe essencial: evita
           falsos positivos. Quando o scan sai &laquo;normal
           engine&raquo; com mais de 80&nbsp;% de confiança, sabe que
-          nada visível está a derivar. E um boletim de saúde, não
+          nada visível está a derivar. É um boletim de saúde, não
           um diagnóstico.
         </p>
 
@@ -169,7 +169,7 @@ export function ArticlePT11AvariasSonoras() {
           mecânicas encontradas em clientela em motores de menos de
           15 anos. A precisão global do modelo e de 91.3&nbsp;%.
           Quando vê uma predição acima dos 80&nbsp;%, aja rápido.
-          Entre 60 e 80&nbsp;%, faca um segundo scan dentro da
+          Entre 60 e 80&nbsp;%, faça um segundo scan dentro da
           semana para confirmar. Abaixo de 60&nbsp;%, o sistema
           mantém-se prudente e mostra &laquo;indicativo&raquo;. Para
           entender em profundidade como funciona a deteção, leia{" "}

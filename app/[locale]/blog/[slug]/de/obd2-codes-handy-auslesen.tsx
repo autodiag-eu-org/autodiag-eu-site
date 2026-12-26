@@ -40,7 +40,7 @@ export function ArticleDEOBD2CodesHandy() {
         <p>
           Eine Fehlercodediagnose in der Werkstatt kostet in Deutschland
           zwischen 30 und 80 EUR, beim Vertragshändler bis zu 120 EUR. Das
-          absurde daran: der Mechaniker verbindet einen Adapter, liest die
+          Absurde daran: der Mechaniker verbindet einen Adapter, liest die
           Codes und stellt Ihnen die Rechnung. Mit 20 EUR für einen
           ELM327-Adapter und einer kostenlosen App wie AutoDiag EU erledigen
           Sie dieselbe Arbeit selbst &mdash; in unter 60 Sekunden. Hier ist

@@ -5,7 +5,7 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePTTurboAAssobiar() {
   const faq: FaqItem[] = [
     {
-      q: "Um ligeiro assobio de turbo e normal?",
+      q: "Um ligeiro assobio de turbo é normal?",
       a: "Sim, todos os turbos fazem um ligeiro assobio agudo em aceleração. E o compressor a rodar a muito alta velocidade (até 200&nbsp;000&nbsp;rpm). Enquanto esse assobio for discreto, regular e subir proporcionalmente ao regime motor, e saudável. Torna-se suspeito quando se amplifica, se modifica ou aparece em regimes inabituais.",
     },
     {
@@ -13,12 +13,12 @@ export function ArticlePTTurboAAssobiar() {
       a: "Sim, a luz de motor só acende quando a unidade de comando deteta um defeito através dos seus sensores de pressão ou posição de wastegate. Uma folga de veio mecânica não produz forçosamente um código OBD2, e contudo pode levar a destruição do turbo e ao envio de óleo para a admissão. O scan sonoro deteta este tipo de avaria antes do OBD2.",
     },
     {
-      q: "Qual e o custo de uma substituição do turbo?",
+      q: "Qual é o custo de uma substituição do turbo?",
       a: "Muito variável. Um turbo de troca padrão custa entre 400 e 1200&nbsp;euros só a peça. A mão de obra acrescenta 300 a 800&nbsp;euros consoante a acessibilidade. Nalguns motores premium, a fatura total ultrapassa os 2500&nbsp;euros. Detetado a tempo, um turbo pode por vezes ser reparado por 400-700&nbsp;euros, divisão por 3 ou 4.",
     },
     {
       q: "Porque faz o turbo mais barulho a frio?",
-      a: "Porque o óleo esta mais viscoso a frio e as tolerâncias mecânicas são diferentes. Um ligeiro ruído ao arrancar que desaparece em 30&nbsp;segundos e normal. Um ruído persistente a frio que diminui mas permanece a quente indica um inicio de problema. Um ruído que se agrava a quente e muito preocupante.",
+      a: "Porque o óleo está mais viscoso a frio e as tolerâncias mecânicas são diferentes. Um ligeiro ruído ao arrancar que desaparece em 30&nbsp;segundos e normal. Um ruído persistente a frio que diminui mas permanece a quente indica um início de problema. Um ruído que se agrava a quente e muito preocupante.",
     },
     {
       q: "O scan sonoro distingue entre um wastegate que bate e uma folga de veio?",
@@ -65,7 +65,7 @@ export function ArticlePTTurboAAssobiar() {
         <p>
           Causa 1: uma fuga na canalização de ar entre o turbo e a
           admissão. Tubagem rachada, abraçadeira solta, intercooler
-          fissurado. O assobio torna-se continuo e presente mesmo a
+          fissurado. O assobio torna-se contínuo e presente mesmo a
           carga parcial. Causa 2: uma folga de veio no turbo. O eixo
           que leva turbina e compressor ganha folga nas suas
           chumaceiras, o que modifica a assinatura e acrescenta uma
@@ -78,7 +78,7 @@ export function ArticlePTTurboAAssobiar() {
 
         <h2>Como a IA distingue estes quatro casos</h2>
         <p>
-          Cada causa produz uma impressão espectral especifica. Uma
+          Cada causa produz uma impressão espectral específica. Uma
           fuga a jusante do turbo faz subir a energia na banda
           3-6&nbsp;kHz com um ruído constante. Uma folga de veio
           acrescenta uma oscilação de baixa frequência a 30-80&nbsp;Hz
@@ -86,7 +86,7 @@ export function ArticlePTTurboAAssobiar() {
           breves e repetitivos a 500-1500&nbsp;Hz. Uma restrição de
           admissão desloca todo o espectro para os agudos. Estes
           quatro padrões são aprendidos pelo SVM a partir do conjunto
-          de treino (3963 gravações no total, incluindo varias centenas
+          de treino (3963 gravações no total, incluindo várias centenas
           de turbos em diversos estados).
         </p>
 
@@ -121,9 +121,9 @@ export function ArticlePTTurboAAssobiar() {
           Se ouvir uma mudança no som do seu turbo, lance um scan
           sonoro com o motor quente, primeiro ao ralenti e depois
           mantendo 2500&nbsp;rpm durante alguns segundos (com total
-          segurança, veiculo parado, travão de mão puxado, ponto
+          segurança, veículo parado, travão de mão puxado, ponto
           morto). Se a previsão turbo whistle passar dos 60&nbsp;%,
-          verifique o óleo e o nível. Se passar dos 80&nbsp;%, vá a
+          verifique o óleo e o nível. Se passar dos 80&nbsp;%, vá à
           oficina rapidamente. Não force o motor entretanto: cada
           aceleração agrava a folga de veio se for essa a causa. Para
           compreender todas as classes detetadas, leia{" "}

@@ -3,7 +3,7 @@ import { ArticleLayout } from "../_shared/ArticleLayout";
 export function ArticlePreparerControleTechnique() {
   return (
     <ArticleLayout
-      title="Préparer son contrôle technique : la checklist complete"
+      title="Préparer son contrôle technique : la checklist complète"
       date="2026-03-10"
       author="AutoDiag EU"
       readingTime={9}
@@ -11,7 +11,7 @@ export function ArticlePreparerControleTechnique() {
     >
       <p>
         Le contrôle technique, c&apos;est un peu le jour de l&apos;examen pour
-        votre voiture. En France, en Allemagne ou en Suisse, les regles ne
+        votre voiture. En France, en Allemagne ou en Suisse, les règles ne
         sont pas exactement les mêmes, mais l&apos;idée est la même : vérifier
         que votre véhicule est en bon état et qu&apos;il ne représente pas un
         danger sur la route. Et comme pour un examen, mieux vaut se préparer.
@@ -39,17 +39,17 @@ export function ArticlePreparerControleTechnique() {
         contre-visite (environ 15 à 30 euros).
       </p>
 
-      <h3>Allemagne — TUV (Hauptuntersuchung / HU)</h3>
+      <h3>Allemagne — TÜV (Hauptuntersuchung / HU)</h3>
       <p>
-        Les Allemands sont réputés pour leur rigueur, et le TUV ne fait pas
+        Les Allemands sont réputés pour leur rigueur, et le TÜV ne fait pas
         exception. Contrôle tous les 2 ans également, mais les critères sont
         souvent plus stricts qu&apos;en France, surtout sur l&apos;usure des
         composants. Le contrôle inclut systématiquement une mesure des
         émissions (AU — Abgasuntersuchung). Le coût est d&apos;environ 100 à
-        150 euros selon le véhicule et l&apos;organisme (TUV, DEKRA, GTU ou
-        KUS). Un point important : en Allemagne, si votre TUV est expire de
+        150 euros selon le véhicule et l&apos;organisme (TÜV, DEKRA, GTU ou
+        KUS). Un point important : en Allemagne, si votre TÜV est expiré de
         plus de 2 mois, vous risquez une amende. Et si un policier vous
-        contrôle avec un TUV expire, ça peut aller jusqu&apos;à 60 euros
+        contrôle avec un TÜV expiré, ça peut aller jusqu&apos;à 60 euros
         d&apos;amende et un point au registre de Flensburg.
       </p>
 
@@ -57,19 +57,19 @@ export function ArticlePreparerControleTechnique() {
       <p>
         Le contrôle suisse a ses particularités. Le premier contrôle a lieu
         après 4 ans, puis le deuxième après 3 ans, et ensuite tous les 2
-        ans. Il est effectue par les services cantonaux des automobiles, pas
-        par des centres prives. Le coût varie de 40 à 80 CHF selon les
+        ans. Il est effectué par les services cantonaux des automobiles, pas
+        par des centres privés. Le coût varie de 40 à 80 CHF selon les
         cantons. La Suisse est particulièrement attentive aux émissions, aux
         freins et à l&apos;état général du véhicule. Un avantage : le
         contrôleur vous explique souvent en détail ce qui ne va pas, c&apos;est
         plus pédagogique qu&apos;en France.
       </p>
 
-      <h2>La checklist complete — point par point</h2>
+      <h2>La checklist complète — point par point</h2>
 
       <h3>1. L&apos;éclairage — la première chose vérifiée</h3>
       <p>
-        C&apos;est souvent le premier point contrôle et l&apos;un des motifs
+        C&apos;est souvent le premier point contrôlé et l&apos;un des motifs
         les plus fréquents de refus. Faites le tour de votre voiture avec
         quelqu&apos;un qui appuie sur les commandes pendant que vous vérifiez
         de l&apos;extérieur :
@@ -78,7 +78,7 @@ export function ArticlePreparerControleTechnique() {
         <li>Feux de croisement (les deux fonctionnent ?)</li>
         <li>Feux de route</li>
         <li>Feux de position avant et arrière</li>
-        <li>Clignotants avant, arrière, et latéraux (si equipe)</li>
+        <li>Clignotants avant, arrière, et latéraux (si équipe)</li>
         <li>Feux stop (les trois, y compris le troisième feu stop)</li>
         <li>Feux de recul</li>
         <li>Feux de brouillard arrière (obligatoire en France)</li>
@@ -110,7 +110,7 @@ export function ArticlePreparerControleTechnique() {
         <li>
           Niveau de liquide de frein (entre min et max, pas de couleur noire)
         </li>
-        <li>Frein a main (doit immobiliser le véhicule sur la pente du banc)</li>
+        <li>Frein à main (doit immobiliser le véhicule sur la pente du banc)</li>
         <li>
           Équilibrage gauche/droite (les deux roues d&apos;un même essieu
           doivent freiner de façon égale, écart max 30% environ)
@@ -130,7 +130,7 @@ export function ArticlePreparerControleTechnique() {
       </p>
       <ul>
         <li>
-          Diesel : opacité des fumées. Si votre filtre a particules (FAP) est
+          Diesel : opacité des fumées. Si votre filtre à particules (FAP) est
           encrassé, ça peut dépasser les seuils. Faites une régénération FAP
           avant le CT : roulez 20 minutes à 3 000 tours/min sur autoroute.
         </li>
@@ -150,11 +150,11 @@ export function ArticlePreparerControleTechnique() {
         vous le dit clairement.
       </p>
 
-      <h3>4. Les pneus — souvent sous-estimes</h3>
+      <h3>4. Les pneus — souvent sous-estimés</h3>
       <ul>
         <li>
           Profondeur de sculpture : minimum légal 1,6 mm, mais à 3 mm votre
-          distance de freinage augmente déjà de 20% sur sol mouille
+          distance de freinage augmente déjà de 20% sur sol mouillé
         </li>
         <li>Pas de hernie, pas de coupure visible sur les flancs</li>
         <li>Les 4 pneus du même type (pas de mélange radial/diagonal)</li>
@@ -175,9 +175,9 @@ export function ArticlePreparerControleTechnique() {
         <li>
           Amortisseurs fonctionnels (faites le test : appuyez fort sur un
           coin de la voiture et relâchez — si elle rebondit plus d&apos;une
-          fois, les amortisseurs sont fatigues)
+          fois, les amortisseurs sont fatigués)
         </li>
-        <li>Soufflets de direction assistes intacts</li>
+        <li>Soufflets de direction assistée intacts</li>
         <li>Pas de fuite de liquide de direction</li>
       </ul>
 
@@ -186,7 +186,7 @@ export function ArticlePreparerControleTechnique() {
         <li>Pare-brise sans impact dans le champ de vision du conducteur</li>
         <li>Essuie-glaces en bon état (pas de traces, bon contact)</li>
         <li>Lave-glace fonctionnel (réservoir rempli)</li>
-        <li>Rétroviseurs intacts et bien fixes</li>
+        <li>Rétroviseurs intacts et bien fixés</li>
       </ul>
 
       <h3>7. La structure et la carrosserie</h3>
@@ -220,7 +220,7 @@ export function ArticlePreparerControleTechnique() {
         </li>
         <li>
           <strong>Les moniteurs de readiness</strong> : le calculateur doit
-          avoir termine ses auto-tests. Si vous venez d&apos;effacer les
+          avoir terminé ses auto-tests. Si vous venez d&apos;effacer les
           codes, les moniteurs ne sont &laquo; pas prêts &raquo; et le
           contrôleur le voit. Il faut rouler environ 50 à 100 km en conditions
           variées (ville + route + autoroute) pour que tous les moniteurs
@@ -231,7 +231,7 @@ export function ArticlePreparerControleTechnique() {
         Avec AutoDiag EU, vous pouvez vérifier tout ça avant d&apos;aller au
         centre de contrôle. L&apos;app vous montre les codes actifs, les
         moniteurs de readiness, et vous dit clairement si votre voiture est
-        prete ou pas. Pas de mauvaise surprise le jour J.
+        prête ou pas. Pas de mauvaise surprise le jour J.
       </p>
 
       <h2>Le calendrier idéal de préparation</h2>
@@ -271,7 +271,7 @@ export function ArticlePreparerControleTechnique() {
         <li><strong>Éclairage défaillant</strong> — 22% des refus. C&apos;est bête, c&apos;est facile à réparer, et pourtant c&apos;est la première cause.</li>
         <li><strong>Émissions polluantes excessives</strong> — 18% des refus. Surtout les diesel anciens.</li>
         <li><strong>Freinage insuffisant</strong> — 15% des refus. Plaquettes usées ou déséquilibre.</li>
-        <li><strong>Visibilite</strong> — 12% des refus. Pare-brise fissure, essuie-glaces morts.</li>
+        <li><strong>Visibilité</strong> — 12% des refus. Pare-brise fissure, essuie-glaces morts.</li>
         <li><strong>Suspension / direction</strong> — 10% des refus. Jeu dans la direction, amortisseurs fatigues.</li>
       </ul>
 
@@ -280,7 +280,7 @@ export function ArticlePreparerControleTechnique() {
         Le contrôle technique n&apos;est pas un piège — c&apos;est une
         vérification de sécurité. En vous préparant correctement, vous
         maximisez vos chances de passer du premier coup et vous évitez les
-        mauvaises surprises (et les depenses inutiles). Un scan OBD2 avant le
+        mauvaises surprises (et les dépensés inutiles). Un scan OBD2 avant le
         CT, c&apos;est comme réviser avant un examen : ça ne garantit pas le
         résultat, mais ça met toutes les chances de votre cote.
       </p>

@@ -5,24 +5,24 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESFugaColorRevela() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Por que los liquidos del coche tienen colores diferentes?",
-      a: "Cada liquido tiene función específica y química adaptada, lo que da coloraciones naturales o añadidas. El aceite motor se pone marrón por oxidación, el refrigerante se colorea a propósito para ser identificable y detectar fugas, el liquido de frenos es casi transparente para mantenerse químicamente neutro. Son índices valiosos para el diagnóstico.",
+      q: "&iquest;Por qué los líquidos del coche tienen colores diferentes?",
+      a: "Cada líquido tiene función específica y química adaptada, lo que da coloraciones naturales o añadidas. El aceite motor se pone marrón por oxidación, el refrigerante se colorea a propósito para ser identificable y detectar fugas, el líquido de frenos es casi transparente para mantenerse químicamente neutro. Son índices valiosos para el diagnóstico.",
     },
     {
       q: "&iquest;Una fuga rojo cereza siempre es de transmisión automática?",
-      a: "Casi siempre. La transmisión automática usa ATF (Automatic Transmission Fluid) rojo cereza cuando es nuevo. La dirección asistida a veces comparte ese color pero mas ámbar. La posición bajo el vehículo decide: caja&nbsp;= centro, dirección&nbsp;= cerca de la cremallera.",
+      a: "Casi siempre. La transmisión automática usa ATF (Automatic Transmission Fluid) rojo cereza cuando es nuevo. La dirección asistida a veces comparte ese color pero más ámbar. La posición bajo el vehículo decide: caja&nbsp;= centro, dirección&nbsp;= cerca de la cremallera.",
     },
     {
       q: "Mi refrigerante se vuelve marrón, &iquest;es grave?",
-      a: "Si. Un refrigerante que tira a marrón esta contaminado por depositos de óxido interno (radiador, bloque motor) o mezclado con aceite si una junta de culata empieza a ceder. En todo caso es una alerta: purgar rápido e inspección profunda.",
+      a: "Sí. Un refrigerante que tira a marrón está contaminado por depósitos de óxido interno (radiador, bloque motor) o mezclado con aceite si una junta de culata empieza a ceder. En todo caso es una alerta: purgar rápido e inspección profunda.",
     },
     {
-      q: "&iquest;El liquido de frenos transparente puede estar igualmente mal?",
-      a: "Si, totalmente. El liquido de frenos nuevo es transparente a amarillo paja, pero absorbe humedad con el tiempo y se oscurece progresivamente. Un liquido marrón oscuro ha perdido sus propiedades y debe cambiarse, aunque no haya fuga visible.",
+      q: "&iquest;El líquido de frenos transparente puede estar igualmente mal?",
+      a: "Sí, totalmente. El líquido de frenos nuevo es transparente a amarillo paja, pero absorbe humedad con el tiempo y se oscurece progresivamente. Un líquido marrón oscuro ha perdido sus propiedades y debe cambiarse, aunque no haya fuga visible.",
     },
     {
-      q: "&iquest;El limpiaparabrisas azul puede confundirse con otro liquido?",
-      a: "Raramente. El azul franco del limpiaparabrisas es muy distintivo. Algunos anticongelantes son también azules pero mas oscuros y densos. En caso de duda, la posición de la mancha decide: una fuga de limpiaparabrisas esta cerca del deposito delantero o bajo el maletero (modelos con surtidores traseros).",
+      q: "&iquest;El limpiaparabrisas azul puede confundirse con otro líquido?",
+      a: "Raramente. El azul franco del limpiaparabrisas es muy distintivo. Algunos anticongelantes son también azules pero más oscuros y densos. En caso de duda, la posición de la mancha decide: una fuga de limpiaparabrisas está cerca del depósito delantero o bajo el maletero (modelos con surtidores traseros).",
     },
   ];
 
@@ -31,26 +31,26 @@ export function ArticleESFugaColorRevela() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="es"
-        title="Fuga de aceite, liquido de frenos o refrigerante: el color revela la avería"
+        title="Fuga de aceite, líquido de frenos o refrigerante: el color revela la avería"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
         category="Diagnostico visual"
       >
         <p>
-          Cada liquido en tu coche tiene su historia química. Esas
+          Cada líquido en tu coche tiene su historia química. Esas
           historias se leen en el color, la textura y el olor. Un buen
           mecánico identifica una fuga en tres segundos solo con mirar
           la mancha. La Visión IA de AutoDiag&nbsp;EU ha aprendido el
-          mismo lenguaje, estudiando miles de imagenes anotadas. En
-          este artículo te muestro el catálogo completo, por que cada
-          liquido tiene ese color y lo que una fuga te dice realmente
+          mismo lenguaje, estudiando miles de imágenes anotadas. En
+          este artículo te muestro el catálogo completo, por qué cada
+          líquido tiene ese color y lo que una fuga te dice realmente
           sobre la salud de tu vehículo.
         </p>
 
         <h2>El aceite motor: la memoria del tiempo</h2>
         <p>
-          Recién sacado del bidon, el aceite motor es dorado, casi ámbar,
+          Recién sacado del bidón, el aceite motor es dorado, casi ámbar,
           con transparencia marcada. Tras mil kilómetros en el motor
           empieza a oscurecer: residuos de combustión, partículas de
           carbono, rastros de desgaste metálico le dan poco a poco ese
@@ -64,11 +64,11 @@ export function ArticleESFugaColorRevela() {
 
         <h2>El refrigerante: el camaleón coloreado</h2>
         <p>
-          Las formulaciones varian según constructor y edad. Los viejos
-          IAT son verdes flúor, aun usados en viejos Peugeot o Citroen.
+          Las formulaciones varían según constructor y edad. Los viejos
+          IAT son verdes flúor, aún usados en viejos Peugeot o Citroen.
           Los OAT son naranja o rosa: G12+ rosa de Volkswagen, Dex-Cool
           naranja de General Motors. Los HOAT mezclan ambos: amarillo o
-          turquesa. Cada color senala una química diferente, y mezclar
+          turquesa. Cada color señala una química diferente, y mezclar
           dos familias causa gelificacion que destruye el circuito. La
           Visión IA reconoce el color, identifica el grupo y te avisa si
           hay incoherencia con tu modelo. La fluidez es baja (casi como
@@ -76,19 +76,19 @@ export function ArticleESFugaColorRevela() {
           motor o bajo el radiador.
         </p>
 
-        <h2>El liquido de frenos: el transparente mortal</h2>
+        <h2>El líquido de frenos: el transparente mortal</h2>
         <p>
-          Una fuga de liquido de frenos es la única que ordena parada
+          Una fuga de líquido de frenos es la única que ordena parada
           inmediata del vehículo. Nuevo, es transparente a amarillo
           paja, muy fluido, olor algo químico. Usado, se oscurece hacia
           marrón porque absorbe humedad (es higroscópico, es su
-          función). Una fuga esta cerca de una rueda (bombín o pinza),
+          función). Una fuga está cerca de una rueda (bombín o pinza),
           bajo el cilindro maestro en el vano motor, o a lo largo de una
-          canalización. El riesgo: perdida de presión del circuito y
-          perdida progresiva de frenado. Coste: de 40&nbsp;EUR por una
+          canalización. El riesgo: pérdida de presión del circuito y
+          pérdida progresiva de frenado. Coste: de 40&nbsp;EUR por una
           simple purga a 300&nbsp;EUR por una pinza entera. La Visión IA
           detecta el tono casi transparente y lo clasifica como alerta
-          crítica automáticamente. Si identifica liquido de frenos, la
+          crítica automáticamente. Si identifica líquido de frenos, la
           recomendación es siempre: no rodar, remolque.
         </p>
 
@@ -111,8 +111,8 @@ export function ArticleESFugaColorRevela() {
         <h2>La dirección asistida: el rojo ámbar discreto</h2>
         <p>
           Algunos vehículos (BMW, Mercedes, Renault antiguos) usan
-          dirección asistida hidráulica con fluido rojo ámbar. Mas claro
-          que el ATF, mas denso que el liquido de frenos. Una fuga esta
+          dirección asistida hidráulica con fluido rojo ámbar. Más claro
+          que el ATF, más denso que el líquido de frenos. Una fuga está
           bajo la cremallera o cerca de la bomba. Notas la fuga en el
           volante: dirección pesada, chirrido al girar a tope. Coste:
           120 a 280&nbsp;EUR por una junta, 400 a 900&nbsp;EUR por una
@@ -124,7 +124,7 @@ export function ArticleESFugaColorRevela() {
         <p>
           El limpiaparabrisas es azul claro o rosa según temporada, muy
           fluido, olor cítrico o alcohólico. Inofensivo salvo para tu
-          bolsillo si el deposito golpea algo. El AdBlue, en diesel
+          bolsillo si el depósito golpea algo. El AdBlue, en diésel
           Euro 6, es transparente pero deja rastros blancos al secar
           (es urea). Una fuga de AdBlue provoca el{" "}
           <Link href="/es/codes/p0300">
@@ -138,22 +138,22 @@ export function ArticleESFugaColorRevela() {
 
         <h2>El protocolo de la duda</h2>
         <p>
-          Cuando dudas entre dos liquidos, la Visión IA usa un árbol de
+          Cuando dudas entre dos líquidos, la Visión IA usa un árbol de
           decisión. Primera pregunta: &iquest;color dominante?
           Marrón-negro&nbsp;= aceite casi seguro. Rojo&nbsp;= ATF o
           dirección. Verde/naranja/rosa&nbsp;= refrigerante casi seguro.
           Transparente&nbsp;= frenos o limpiaparabrisas. Segunda
-          pregunta: &iquest;donde esta la mancha bajo el vehículo?
+          pregunta: &iquest;dónde está la mancha bajo el vehículo?
           Centro&nbsp;= caja o dirección. Bloque&nbsp;= motor.
           Rueda&nbsp;= frenos. Delante abajo&nbsp;= radiador. Tercera
-          pregunta: &iquest;cuanto lleva parado? Ese dato calcula el
+          pregunta: &iquest;cuánto lleva parado? Ese dato calcula el
           caudal. Las tres respuestas convergen en un diagnóstico con
           índice de confianza. Por encima del 85&nbsp;% la IA afirma.
           Entre 60 y 85&nbsp;% propone dos hipótesis y pide precisar
           (olor, textura). Por debajo del 60&nbsp;% te orienta
           directamente al taller. Para completar, lee también{" "}
           <Link href="/es/blog/vision-ia-detectar-fugas-bajo-coche-movil">
-            deteccion de fugas bajo el coche
+            detección de fugas bajo el coche
           </Link>
           .
         </p>

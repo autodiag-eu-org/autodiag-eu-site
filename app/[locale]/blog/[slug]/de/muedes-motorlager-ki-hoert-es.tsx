@@ -13,8 +13,8 @@ export function ArticleDEMotorlagerMuede() {
       a: "Die Pleuel- und Kurbelwellenlagerschalen (am schwerwiegendsten), die Nockenwellenlager, die Wasserpumpenlager, die Ölpumpenlager und in bestimmten Fällen die Turboladerlager. Jedes hat eine andere Klangsignatur, lokalisiert an einer spezifischen Frequenz.",
     },
     {
-      q: "Kann niedriger Ölstand Lagergeräusche ohne echten Verschleiss verursachen?",
-      a: "Ja. Ein unzureichender Ölstand entzieht den Lagerschalen ihren Schmierfilm und erzeugt metallische Geräusche ähnlich beginnenden Verschleisses. Erste Prüfung vor jeder Diagnose: der Pegel. Verschwindet das Geräusch nach Nachfüllen, haben Sie eine Katastrophe vermieden. Sonst ist der Verschleiss real.",
+      q: "Kann niedriger Ölstand Lagergeräusche ohne echten Verschleiß verursachen?",
+      a: "Ja. Ein unzureichender Ölstand entzieht den Lagerschalen ihren Schmierfilm und erzeugt metallische Geräusche ähnlich beginnenden Verschleisses. Erste Prüfung vor jeder Diagnose: der Pegel. Verschwindet das Geräusch nach Nachfüllen, haben Sie eine Katastrophe vermieden. Sonst ist der Verschleiß real.",
     },
     {
       q: "Ab welchem Kilometerstand ermüden Lagerschalen?",
@@ -22,7 +22,7 @@ export function ArticleDEMotorlagerMuede() {
     },
     {
       q: "Warum erkennt der Scan ein Lager, bevor ich es höre?",
-      a: "Weil der Verschleiss zuerst einen schmalen, schwachen Spektralpeak in einer Bande erzeugt, die Ihr Ohr schlecht verarbeitet (50&ndash;300&nbsp;Hz oder 8&ndash;14&nbsp;kHz je nach Lagertyp). Der auf 3963 Aufnahmen trainierte Klassifizierer erkennt diesen Peak, bevor er stark genug wird, um bewusst wahrgenommen zu werden.",
+      a: "Weil der Verschleiß zuerst einen schmalen, schwachen Spektralpeak in einer Bande erzeugt, die Ihr Ohr schlecht verarbeitet (50&ndash;300&nbsp;Hz oder 8&ndash;14&nbsp;kHz je nach Lagertyp). Der auf 3963 Aufnahmen trainierte Klassifizierer erkennt diesen Peak, bevor er stark genug wird, um bewusst wahrgenommen zu werden.",
     },
   ];
 
@@ -44,7 +44,7 @@ export function ArticleDEMotorlagerMuede() {
           Nockenwellenlager festfrisst, ist das keine Unannehmlichkeit,
           es ist ein Kaskadenschaden. Glücklicherweise kommt keine
           dieser Pannen ohne Vorwarnung. Alle produzieren, ab den ersten
-          hundert Kilometern Verschleiss, eine subtile, aber perfekt
+          hundert Kilometern Verschleiß, eine subtile, aber perfekt
           identifizierbare Klangsignatur &mdash; sofern man das richtige
           Werkzeug hat, sie zu hören.
         </p>
@@ -53,7 +53,7 @@ export function ArticleDEMotorlagerMuede() {
         <p>
           Ein gesundes Lager dreht sich nahezu geräuschlos. Ein
           Ölfilm weniger Mikrometer trennt die beweglichen Flächen,
-          und solange dieser Film da ist, ist der Verschleiss null.
+          und solange dieser Film da ist, ist der Verschleiß null.
           Sobald der Film dünner wird &mdash; zu altes Öl, zu
           niedriger Pegel, kurze Überhitzung &mdash; berühren die
           Oberflächenrauheiten. Diese Kontakte erzeugen schnelle

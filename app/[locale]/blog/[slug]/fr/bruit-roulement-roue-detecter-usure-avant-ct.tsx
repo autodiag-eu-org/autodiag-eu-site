@@ -10,15 +10,15 @@ export function ArticleRoulementRoue() {
     },
     {
       q: "Le roulement est-il un point de refus au CT ?",
-      a: "Oui, depuis 2019 en France. Un jeu de roulement excessif ou un bruit anormal audible au banc a rouleaux entraîné une contre-visite. Même chose en TUV en Allemagne et en MOT au Royaume-Uni.",
+      a: "Oui, depuis 2019 en France. Un jeu de roulement excessif ou un bruit anormal audible au banc à rouleaux entraîné une contre-visite. Même chose en TÜV en Allemagne et en MOT au Royaume-Uni.",
     },
     {
-      q: "Combien coûte un roulement remplace ?",
-      a: "Entre 180 et 450 euros par roue, selon le véhicule et le type (roulement intégré au moyeu ou sépare). Sur certaines allemandes, il faut aussi recoder l&apos;ABS, ce qui ajoute 30 à 60 euros de main d&apos;oeuvre.",
+      q: "Combien coûte un roulement remplacé ?",
+      a: "Entre 180 et 450 euros par roue, selon le véhicule et le type (roulement intégré au moyeu ou sépare). Sur certaines allemandes, il faut aussi recoder l&apos;ABS, ce qui ajoute 30 à 60 euros de main d&apos;œuvre.",
     },
     {
       q: "Puis-je continuer à rouler avec un roulement qui gronde ?",
-      a: "Quelques centaines de kilomètres sans risque immédiat si le bruit est léger. Au-delà, la bague de roulement chauffe, le jeu augmente, et à terme la roue peut prendre un angle anormal. A ce stade-la, l&apos;accident est possible.",
+      a: "Quelques centaines de kilomètres sans risque immédiat si le bruit est léger. Au-delà, la bague de roulement chauffe, le jeu augmente, et à terme la roue peut prendre un angle anormal. À ce stade-là, l&apos;accident est possible.",
     },
     {
       q: "Le scan détecte-t-il un roulement qui commence ?",
@@ -35,7 +35,7 @@ export function ArticleRoulementRoue() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevention"
+        category="Prévention"
       >
         <p>
           Le roulement de roue est l&apos;une des pièces les plus
@@ -51,20 +51,20 @@ export function ArticleRoulementRoue() {
 
         <h2>Physique du roulement fatigue</h2>
         <p>
-          Un roulement a billes ou a rouleaux en bon état tourne en
+          Un roulement à billes ou à rouleaux en bon état tourne en
           silence presque total. Ce qu&apos;on appelle le
           &quot;grondement&quot; apparaît quand les surfaces de contact
           commencent à marquer : la graisse se dégrade, les pistes
           internes présentent des micro-écailles, et chaque rotation
-          génère un choc acoustique module par la vitesse. La fréquence
-          fondamentale se situe entre 100 et 300 Hz à 80 km/h, avec des
+          génère un choc acoustique modulé par la vitesse. La fréquence
+          fondamentale se situé entre 100 et 300 Hz à 80 km/h, avec des
           harmoniques jusqu&apos;à 2 kHz. C&apos;est dans cette zone que
           le SVM est le plus précis.
         </p>
 
         <h2>La signature qui trahit</h2>
         <p>
-          Trois caractéristiques identifient a coup sur un roulement : le
+          Trois caractéristiques identifient à coup sûr un roulement : le
           bruit augmente avec la vitesse (proportionnel), il module avec
           la charge latérale (virage léger), et il disparaît quand vous
           décollerez légèrement la roue en décélérant. Si les trois
@@ -79,10 +79,10 @@ export function ArticleRoulementRoue() {
         <p>
           Depuis la refonte du contrôle technique français en 2019, les
           points de vérification suspension et train roulant sont plus
-          stricts. Un jeu de roulement mesure au comparateur entraîné un
+          stricts. Un jeu de roulement mesuré au comparateur entraîné un
           défaut majeur avec contre-visite obligatoire. Comptez 78 euros
           pour la contre-visite en plus de la réparation. Même logique au
-          TUV allemand, au MFK suisse, à l&apos;ITV espagnol et à
+          TÜV allemand, au MFK suisse, à l&apos;ITV espagnol et à
           l&apos;IPO portugais. Détecter le roulement deux semaines avant
           la visite permet de réparer sans pression et de passer du
           premier coup.
@@ -104,12 +104,12 @@ export function ArticleRoulementRoue() {
         <p>
           Pour une détection fiable, il faut rouler. Un scan à
           l&apos;arrêt ne capte presque rien de la signature. Le bon
-          protocole : trente secondes sur route plate a vitesse stable
+          protocole : trente secondes sur route plate à vitesse stable
           entre 70 et 90 km/h, avec deux légers changements de voie pour
           tester la modulation par charge latérale. Évitez les routes
           très bosselées qui noient la signature dans les bruits de
           suspension. Le SVM donnera une confiance &quot;roulement&quot;
-          entre 0 et 100%. Au-delà de 60%, vous savez quel cote vérifier
+          entre 0 et 100%. Au-delà de 60%, vous savez quel côté vérifier
           en priorité.
         </p>
 

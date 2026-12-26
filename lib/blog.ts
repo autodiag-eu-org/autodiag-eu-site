@@ -20,7 +20,7 @@ export const blogPosts: BlogPost[] = [
     slug: "preparer-controle-technique-diesel-2026-guide",
     title: "Préparer le contrôle technique diesel 2026 : guide complet",
     description:
-      "Seuils opacimetrie, FAP, AdBlue, fuites échappement : checklist complete en 14 jours pour éviter la contre-visite diesel en 2026. Coûts réparation inclus.",
+      "Seuils d'opacimétrie, FAP, AdBlue, fuites d'échappement : checklist complète en 14 jours pour éviter la contre-visite diesel en 2026. Coûts de réparation inclus.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -31,18 +31,18 @@ export const blogPosts: BlogPost[] = [
     slug: "pannes-les-plus-cheres-2026-comment-eviter",
     title: "Les pannes automobiles les plus chères en 2026 et comment les éviter",
     description:
-      "Top 10 des pannes à 4 chiffres : turbo, FAP, DSG, EGR, distribution, catalyseur, joint culasse, batterie HV, ABS, clim. Fourchettes de prix et prévention.",
+      "Top 10 des pannes à 4 chiffres : turbo, FAP, DSG, EGR, distribution, catalyseur, joint de culasse, batterie HV, ABS, clim. Fourchettes de prix et prévention.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 11,
-    category: "Coûts réparation",
+    category: "Coûts de réparation",
     locale: "fr",
   },
   {
     slug: "acheter-voiture-occasion-verifications-essentielles",
     title: "Acheter une voiture d'occasion : les vérifications essentielles en 2026",
     description:
-      "Checklist complete : historique VIN, inspection visuelle, scan OBD2, scan sonore, essai routier. 30 minutes qui évitent 80% des mauvaises affaires.",
+      "Checklist complète : historique VIN, inspection visuelle, scan OBD2, scan sonore, essai routier. 30 minutes qui évitent 80% des mauvaises affaires.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 11,
@@ -53,7 +53,7 @@ export const blogPosts: BlogPost[] = [
     slug: "voyant-esp-allume-causes-cout-reparation",
     title: "Voyant ESP allumé : causes, diagnostic et coût de réparation",
     description:
-      "Capteur vitesse roue, angle volant, lacet, contacteur stop, bloc hydraulique : les 5 causes d'un voyant ESP avec fourchettes de prix et codes OBD2.",
+      "Capteurs de vitesse de roue, d'angle du volant et de lacet, contacteur stop, bloc hydraulique : les 5 causes d'un voyant ESP avec fourchettes de prix et codes OBD2.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -75,7 +75,7 @@ export const blogPosts: BlogPost[] = [
     slug: "consommation-excessive-carburant-causes-obd2",
     title: "Consommation excessive de carburant : causes et diagnostic OBD2",
     description:
-      "Fuel trims, MAF, lambda, injecteurs, EGR, FAP, style de conduite : checklist complete pour identifier la cause d'une surconsommation en moins d'une heure.",
+      "Fuel trims, MAF, lambda, injecteurs, EGR, FAP, style de conduite : checklist complète pour identifier la cause d'une surconsommation en moins d'une heure.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -163,18 +163,18 @@ export const blogPosts: BlogPost[] = [
     slug: "diagnostic-preventif-economiser-milliers-euros",
     title: "Diagnostic préventif : comment économiser plusieurs milliers d'euros par an",
     description:
-      "5 cas réels chiffres : lambda, distribution, turbo, amortisseurs, injecteurs. Bilan annuel concret : 760 euros depenses, 3650 euros économises, marge 2890 euros.",
+      "5 cas réels chiffrés : lambda, distribution, turbo, amortisseurs, injecteurs. Bilan annuel concret : 760 euros dépensés, 3650 euros économisés, soit 2890 euros de gain.",
     date: "2026-04-14",
     author: "AutoDiag EU",
     readingTime: 10,
-    category: "Economies",
+    category: "Économies",
     locale: "fr",
   },
   {
     slug: "vision-ia-detecter-fuites-sous-voiture-telephone",
     title: "Vision IA : détecter les fuites sous votre voiture avec un téléphone",
     description:
-      "Photographiez une tache au sol, la Vision IA identifie le liquide (huile, coolant, frein, ATF), mesure la gravité et vous dit si vous pouvez rouler ou non.",
+      "Photographiez une tache au sol, la Vision IA identifie le liquide (huile, refroidissement, frein, boîte automatique), mesure la gravité et vous dit si vous pouvez rouler ou non.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -211,7 +211,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Prevention",
+    category: "Prévention",
     locale: "fr",
   },
   {
@@ -222,14 +222,14 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 8,
-    category: "Prevention",
+    category: "Prévention",
     locale: "fr",
   },
   {
     slug: "fuite-huile-liquide-frein-coolant-couleur-revele-panne",
-    title: "Fuite d'huile, de liquide de frein ou de coolant : la couleur révèle la panne",
+    title: "Fuite d'huile, de liquide de frein ou de refroidissement : la couleur révèle la panne",
     description:
-      "Catalogue chromatique complet des liquides auto : huile brune, coolant vert/rose/orange, frein transparent, ATF rouge. Chaque couleur, chaque panne.",
+      "Catalogue chromatique complet des liquides auto : huile brune, refroidissement vert, rose ou orange, frein transparent, boîte automatique rouge. Chaque couleur, chaque panne.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -240,7 +240,7 @@ export const blogPosts: BlogPost[] = [
     slug: "scanner-vin-decoder-historique-complet-voiture",
     title: "Scanner le VIN : décoder l'historique complet d'une voiture",
     description:
-      "OCR VIN 17 caractères : constructeur, année, motorisation, historique kilométrique, rappels constructeur, entretien. Détecter un compteur trafique en 3 secondes.",
+      "OCR VIN 17 caractères : constructeur, année, motorisation, historique kilométrique, rappels constructeur, entretien. Détecter un compteur trafiqué en 3 secondes.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -251,7 +251,7 @@ export const blogPosts: BlogPost[] = [
     slug: "usure-plaquettes-disques-vision-ia-detecte",
     title: "Usure des plaquettes et disques : ce que la Vision IA détecte à travers les rayons",
     description:
-      "Mesure d'épaisseur de plaquette à travers les rayons, détection de disque scored, bleuissement et vitrification. Anticiper le changement pour 300 à 600 euros économises.",
+      "Mesure d'épaisseur de plaquette à travers les rayons, détection de disque rayé, bleuissement et vitrification. Anticiper le changement pour 300 à 600 euros économisés.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -282,7 +282,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "bruit-suspension-ia-identifie-amortisseur",
-    title: "Bruit de suspension : comment l'IA identifie l'amortisseur fatigue",
+    title: "Bruit de suspension : comment l'IA identifie l'amortisseur fatigué",
     description:
       "Claquement, rebond, grincement : l'IA sépare les 3 familles de bruits de suspension. Détection précoce d'amortisseur pour éviter la cascade pneu-géométrie-crémaillère.",
     date: "2026-04-12",
@@ -306,11 +306,11 @@ export const blogPosts: BlogPost[] = [
     slug: "bruit-roulement-roue-detecter-usure-avant-ct",
     title: "Bruit de roulement de roue : détecter l'usure avant le CT",
     description:
-      "Grondement qui monte avec la vitesse, modulation en virage : les signes d'un roulement fatigue. Protocole de scan et détection préventive deux semaines avant le contrôle technique.",
+      "Grondement qui monte avec la vitesse, modulation en virage : les signes d'un roulement fatigué. Protocole de scan et détection préventive deux semaines avant le contrôle technique.",
     date: "2026-04-12",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Prevention",
+    category: "Prévention",
     locale: "fr",
   },
   {
@@ -332,18 +332,18 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-12",
     author: "AutoDiag EU",
     readingTime: 10,
-    category: "Prevention",
+    category: "Prévention",
     locale: "fr",
   },
   {
     slug: "controle-preventif-son-eviter-facture-cascade",
     title: "Contrôle préventif sonore : éviter la facture en cascade avant le CT",
     description:
-      "Protocole complet de scan sonore deux semaines avant le CT, TUV, MOT, ITV ou IPO. 5 enregistrements cibles, grillé d'interprétation et économie moyenne de 150 euros par cycle.",
+      "Protocole complet de scan sonore deux semaines avant le CT, le TÜV, le MOT, ITV ou IPO. 5 enregistrements cibles, grille d'interprétation et économie moyenne de 150 euros par cycle.",
     date: "2026-04-12",
     author: "AutoDiag EU",
     readingTime: 10,
-    category: "Prevention",
+    category: "Prévention",
     locale: "fr",
   },
   {
@@ -398,7 +398,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-11",
     author: "AutoDiag EU",
     readingTime: 10,
-    category: "Prevention",
+    category: "Prévention",
     locale: "fr",
   },
   {
@@ -409,14 +409,14 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-11",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Prevention",
+    category: "Prévention",
     locale: "fr",
   },
   {
     slug: "roulement-moteur-fatigue-ia-entend",
     title: "Roulement moteur fatigue : ce que l'IA entend avant vous",
     description:
-      "Coussinets de bielle, vilebrequin, arbre a cames : signatures spectrales et détection précoce. La différence entre 500 et 5000 euros de réparation.",
+      "Coussinets de bielle, vilebrequin, arbre à cames : signatures spectrales et détection précoce. La différence entre 500 et 5000 euros de réparation.",
     date: "2026-04-11",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -458,13 +458,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "cout-reparation-catalyseur-p0420",
-    title: "Combien coûte une réparation catalyseur P0420 ?",
+    title: "Combien coûte la réparation d'un catalyseur (P0420) ?",
     description:
-      "Grillé de prix réelle 2026 pour la réparation d'un code P0420 : sonde lambda, catalyseur adaptable, constructeur, main d'oeuvre et pièges à éviter.",
+      "Grille de prix réelle 2026 pour la réparation d'un code P0420 : sonde lambda, catalyseur adaptable, constructeur, main-d'œuvre et pièges à éviter.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Coûts réparation",
+    category: "Coûts de réparation",
     locale: "fr",
   },
   {
@@ -482,7 +482,7 @@ export const blogPosts: BlogPost[] = [
     slug: "10-codes-defaut-frequents-europe",
     title: "Les 10 codes défaut OBD2 les plus fréquents en Europe",
     description:
-      "Top 10 des codes défaut OBD2 rencontres en Europe : P0420, P0171, P0300 et 7 autres. Causes, coûts de réparation et solutions concrètes.",
+      "Top 10 des codes défaut OBD2 rencontrés en Europe : P0420, P0171, P0300 et 7 autres. Causes, coûts de réparation et solutions concrètes.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 11,
@@ -493,7 +493,7 @@ export const blogPosts: BlogPost[] = [
     slug: "preparer-controle-technique-2026",
     title: "Préparer son contrôle technique 2026 : guide complet",
     description:
-      "Checklist 2026 pour réussir votre contrôle technique du premier coup : pre-diagnostic OBD, émissions diesel, freinage, éclairage et contre-visites.",
+      "Checklist 2026 pour réussir votre contrôle technique du premier coup : prédiagnostic OBD, émissions diesel, freinage, éclairage et contre-visites.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -504,7 +504,7 @@ export const blogPosts: BlogPost[] = [
     slug: "voyant-moteur-allume-que-faire",
     title: "Voyant moteur allumé : que faire ?",
     description:
-      "Guide complet pour réagir face à un voyant moteur allumé : couleurs, codes défaut, réflexes immédiats et cas ou aller au garage.",
+      "Guide complet pour réagir face à un voyant moteur allumé : couleurs, codes défaut, réflexes immédiats et cas où aller au garage.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 8,
@@ -524,9 +524,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "preparer-controle-technique",
-    title: "Préparer son contrôle technique : la checklist complete",
+    title: "Préparer son contrôle technique : la checklist complète",
     description:
-      "Checklist complete pour préparer votre CT, TUV ou MFK. Éclairage, freinage, émissions, pneus et plus encore.",
+      "Checklist complète pour préparer votre CT, TÜV ou MFK. Éclairage, freinage, émissions, pneus et plus encore.",
     date: "2026-03-10",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -548,7 +548,7 @@ export const blogPosts: BlogPost[] = [
     slug: "obd2-comprendre-en-5-minutes",
     title: "OBD2 : tout comprendre en 5 minutes",
     description:
-      "L'OBD2 explique simplement : histoire, fonctionnement, protocoles, dongles ELM327 et ce que vous pouvez faire avec.",
+      "L'OBD2 expliqué simplement : histoire, fonctionnement, protocoles, dongles ELM327 et ce que vous pouvez faire avec.",
     date: "2026-02-28",
     author: "AutoDiag EU",
     readingTime: 6,
@@ -563,7 +563,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-02-20",
     author: "AutoDiag EU",
     readingTime: 8,
-    category: "Economies",
+    category: "Économies",
     locale: "fr",
   },
   /* ---- EN articles ---- */
@@ -615,7 +615,7 @@ export const blogPosts: BlogPost[] = [
     slug: "oil-warning-light-keep-driving-or-stop",
     title: "Oil warning light: keep driving or stop immediately?",
     description:
-      "Red vs amber: the only warning light where colour decides between a 80 GBP service and a 6000 GBP rebuild. The 5-step emergency procedure.",
+      "Red vs amber: the only warning light where colour decides between an 80 GBP service and a 6000 GBP rebuild. The 5-step emergency procedure.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -890,7 +890,7 @@ export const blogPosts: BlogPost[] = [
     slug: "preventive-sound-check-avoid-cascade-repair-bill",
     title: "Preventive sound check: avoiding the cascade repair bill before the MOT",
     description:
-      "Complete sound scan protocol two weeks before MOT, CT, TUV, ITV or IPO. 5 targeted recordings, interpretation grid and average 120-pound savings per cycle.",
+      "Complete sound scan protocol two weeks before MOT, CT, TÜV, ITV or IPO. 5 targeted recordings, interpretation grid and average 120-pound savings per cycle.",
     date: "2026-04-12",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -1122,7 +1122,7 @@ export const blogPosts: BlogPost[] = [
     slug: "motorkontrollleuchte-leuchtet-was-tun",
     title: "Motorkontrollleuchte leuchtet — was tun?",
     description:
-      "Schritt-für-Schritt Anleitung bei leuchtender Motorkontrollleuchte: Farben, Fehlercodes, Sofortmassnahmen und wann Sie in die Werkstatt müssen.",
+      "Schritt-für-Schritt-Anleitung bei leuchtender Motorkontrollleuchte: Farben, Fehlercodes, Sofortmaßnahmen und wann Sie in die Werkstatt müssen.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 8,
@@ -1137,7 +1137,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 10,
-    category: "TUeV-Ratgeber",
+    category: "TÜV-Ratgeber",
     locale: "de",
   },
   {
@@ -1166,7 +1166,7 @@ export const blogPosts: BlogPost[] = [
     slug: "katalysator-reparatur-kosten-p0420",
     title: "Katalysator-Reparatur P0420: Was kostet es wirklich?",
     description:
-      "Echte Preistabelle 2026 für eine P0420-Reparatur in Deutschland: Lambdasonde, Nachruest-Katalysator, Original, Arbeitszeit und Fallen beim Kostenvoranschlag.",
+      "Echte Preistabelle 2026 für eine P0420-Reparatur in Deutschland: Lambdasonde, Nachrüst-Katalysator, Original, Arbeitszeit und Fallen beim Kostenvoranschlag.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -1186,9 +1186,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "tuv-vorbereitung-checkliste",
-    title: "TUV-Vorbereitung: Die vollständige Checkliste",
+    title: "TÜV-Vorbereitung: Die vollständige Checkliste",
     description:
-      "Vollständige Checkliste zur Vorbereitung auf die Hauptuntersuchung (HU/TUV). Beleuchtung, Bremsen, Abgase, Reifen und mehr.",
+      "Vollständige Checkliste zur Vorbereitung auf die Hauptuntersuchung (HU/TÜV). Beleuchtung, Bremsen, Abgase, Reifen und mehr.",
     date: "2026-03-10",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -1197,9 +1197,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "5-motorgerausche-nicht-ignorieren",
-    title: "Die 5 Motorgerausche, die Sie nicht ignorieren sollten",
+    title: "Die 5 Motorgeräusche, die Sie nicht ignorieren sollten",
     description:
-      "Klappern, Brummen, Pfeifen, Klopfen, Schleifen: Erfahren Sie, was jedes Motorgerausch bedeutet und wann Sie handeln müssen.",
+      "Klappern, Brummen, Pfeifen, Klopfen, Schleifen: Erfahren Sie, was jedes Motorgeräusch bedeutet und wann Sie handeln müssen.",
     date: "2026-03-05",
     author: "AutoDiag EU",
     readingTime: 7,
@@ -1219,7 +1219,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "autodiag-vs-werkstatt-ersparnisse",
-    title: "AutoDiag EU vs Werkstatt: Wie viel sparen Sie wirklich?",
+    title: "AutoDiag EU oder Werkstatt: Wie viel sparen Sie wirklich?",
     description:
       "Detaillierter Kostenvergleich zwischen AutoDiag EU und Werkstattdiagnose in Deutschland, Frankreich und der Schweiz.",
     date: "2026-02-20",
@@ -1231,9 +1231,9 @@ export const blogPosts: BlogPost[] = [
   /* ---- ES articles ---- */
   {
     slug: "testigo-motor-encendido-que-hacer",
-    title: "Testigo del motor encendido: \u00bfque hacer?",
+    title: "Testigo del motor encendido: ¿qué hacer?",
     description:
-      "Guía paso a paso ante el testigo del motor encendido: colores, códigos de avería, reflejos inmediatos y cuando ir al taller.",
+      "Guía paso a paso ante el testigo del motor encendido: colores, códigos de avería, reflejos inmediatos y cuándo ir al taller.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 8,
@@ -1244,7 +1244,7 @@ export const blogPosts: BlogPost[] = [
     slug: "preparar-itv-2026",
     title: "Preparar la ITV 2026: guía completa",
     description:
-      "Checklist 2026 para pasar la ITV a la primera: pre-diagnóstico OBD, emisiones diesel, frenado, iluminación y contra-inspecciones.",
+      "Lista 2026 para pasar la ITV a la primera: prediagnóstico OBD, emisiones diésel, frenos, iluminación y segundas inspecciones.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -1253,18 +1253,18 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "10-codigos-averia-frecuentes-europa",
-    title: "Los 10 códigos de avería OBD2 mas frecuentes en Europa",
+    title: "Los 10 códigos de avería OBD2 más frecuentes en Europa",
     description:
-      "Top 10 de códigos de avería OBD2 en coches europeos: P0420, P0171, P0300 y 7 mas. Causas, costes de reparación y soluciones concretas.",
+      "Top 10 de códigos de avería OBD2 en coches europeos: P0420, P0171, P0300 y 7 más. Causas, costes de reparación y soluciones concretas.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 11,
-    category: "Códigos avería",
+    category: "Códigos de avería",
     locale: "es",
   },
   {
     slug: "leer-codigos-obd2-con-movil",
-    title: "Como leer códigos OBD2 con tu móvil",
+    title: "Cómo leer códigos OBD2 con tu móvil",
     description:
       "Tutorial completo para leer los códigos de avería OBD2 de tu coche con un smartphone y un adaptador ELM327 de 25 euros. Paso a paso.",
     date: "2026-04-10",
@@ -1275,18 +1275,18 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "coste-reparacion-catalizador-p0420",
-    title: "\u00bfCuanto cuesta reparar un catalizador P0420?",
+    title: "¿Cuánto cuesta reparar un catalizador (P0420)?",
     description:
-      "Tabla de precios real 2026 para reparar un código P0420 en España: sonda lambda, catalizador adaptable, original, mano de obra y trampas a evitar.",
+      "Tabla de precios real 2026 para reparar un código P0420 en España: sonda lambda, catalizador de recambio, original, mano de obra y trampas que evitar.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Costes reparación",
+    category: "Costes de reparación",
     locale: "es",
   },
   {
     slug: "como-leer-codigos-fallo-obd2",
-    title: "Como leer un código de fallo OBD2 — guía completa",
+    title: "Cómo leer un código de fallo OBD2 — guía completa",
     description:
       "Aprende a leer y entender los códigos de fallo OBD2 de tu coche. P, C, B, U: te lo explicamos todo de forma sencilla.",
     date: "2026-03-15",
@@ -1310,18 +1310,18 @@ export const blogPosts: BlogPost[] = [
     slug: "5-ruidos-motor-no-ignorar",
     title: "Los 5 ruidos del motor que no debes ignorar",
     description:
-      "Traqueteo, zumbido, silbido, golpeteo, chirrido: descubre lo que cada ruido del motor significa y cuando actuar.",
+      "Traqueteo, zumbido, silbido, golpeteo, chirrido: descubre lo que cada ruido del motor significa y cuándo actuar.",
     date: "2026-03-05",
     author: "AutoDiag EU",
     readingTime: 7,
-    category: "Diagnostico",
+    category: "Diagnóstico",
     locale: "es",
   },
   {
     slug: "obd2-entender-en-5-minutos",
     title: "OBD2: todo lo que necesitas saber en 5 minutos",
     description:
-      "El OBD2 explicado de forma sencilla: historia, funcionamiento, protocolos, dongles ELM327 y lo que puedes hacer con el.",
+      "El OBD2 explicado de forma sencilla: historia, funcionamiento, protocolos, dongles ELM327 y lo que puedes hacer con él.",
     date: "2026-02-28",
     author: "AutoDiag EU",
     readingTime: 6,
@@ -1330,7 +1330,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "autodiag-vs-taller-ahorros",
-    title: "AutoDiag EU vs taller: ¿cuanto ahorras realmente?",
+    title: "AutoDiag EU o taller: ¿cuánto ahorras realmente?",
     description:
       "Comparación detallada de costes de diagnóstico entre AutoDiag EU y talleres en España, Francia y Alemania.",
     date: "2026-02-20",
@@ -1344,18 +1344,18 @@ export const blogPosts: BlogPost[] = [
     slug: "luz-motor-acesa-o-que-fazer",
     title: "Luz do motor acesa: o que fazer?",
     description:
-      "Guia passo a passo para a luz do motor acesa: cores, códigos de erro, reflexos imediatos e quando levar a oficina.",
+      "Guia passo a passo para a luz do motor acesa: cores, códigos de erro, reflexos imediatos e quando ir à oficina.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 8,
-    category: "Guia pratico",
+    category: "Guia prático",
     locale: "pt",
   },
   {
     slug: "preparar-inspecao-2026",
     title: "Preparar a inspeção 2026: guia completo",
     description:
-      "Checklist 2026 para passar a IPO a primeira: pré-diagnóstico OBD, emissões diesel, travagem, iluminação e reinspeccoes.",
+      "Checklist 2026 para passar a IPO à primeira: pré-diagnóstico OBD, emissões a gasóleo, travões, iluminação e reinspeções.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -1370,7 +1370,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 11,
-    category: "Códigos erro",
+    category: "Códigos de erro",
     locale: "pt",
   },
   {
@@ -1386,13 +1386,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "custo-reparacao-catalisador-p0420",
-    title: "Custo de reparação catalisador P0420",
+    title: "Quanto custa reparar um catalisador (P0420)?",
     description:
-      "Tabela de preços real 2026 para reparar um código P0420 em Portugal: sonda lambda, catalisador adaptável, original, mão-de-obra e armadilhas a evitar.",
+      "Tabela de preços real 2026 para reparar um código P0420 em Portugal: sonda lambda, catalisador de substituição, original, mão de obra e armadilhas a evitar.",
     date: "2026-04-10",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Custos reparação",
+    category: "Custos de reparação",
     locale: "pt",
   },
   {
@@ -1414,7 +1414,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-03-10",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Guia pratico",
+    category: "Guia prático",
     locale: "pt",
   },
   {
@@ -1425,12 +1425,12 @@ export const blogPosts: BlogPost[] = [
     date: "2026-03-05",
     author: "AutoDiag EU",
     readingTime: 7,
-    category: "Diagnostico",
+    category: "Diagnóstico",
     locale: "pt",
   },
   {
     slug: "obd2-compreender-em-5-minutos",
-    title: "OBD2: tudo o que precisa saber em 5 minutos",
+    title: "OBD2: tudo o que precisa de saber em 5 minutos",
     description:
       "O OBD2 explicado de forma simples: história, funcionamento, protocolos, dongles ELM327 e o que pode fazer com ele.",
     date: "2026-02-28",
@@ -1441,13 +1441,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "autodiag-vs-oficina-poupancas",
-    title: "AutoDiag EU vs oficina: quanto poupa realmente?",
+    title: "AutoDiag EU ou oficina: quanto poupa realmente?",
     description:
-      "Comparação detalhada de custos de diagnóstico entre AutoDiag EU e oficinas em Portugal, Franca e Alemanha.",
+      "Comparação detalhada de custos de diagnóstico entre AutoDiag EU e oficinas em Portugal, França e Alemanha.",
     date: "2026-02-20",
     author: "AutoDiag EU",
     readingTime: 8,
-    category: "Poupancas",
+    category: "Poupanças",
     locale: "pt",
   },
 ];

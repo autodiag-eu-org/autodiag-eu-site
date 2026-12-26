@@ -54,12 +54,12 @@ export function ArticleDETUVVorbereitung2026() {
           Abgasuntersuchung (AU) in die HU integriert. Die Kosten liegen 2026
           zwischen 80 und 150 EUR. Achtung: ab zwei Monaten Überziehung wird
           eine erweiterte HU fällig (Aufpreis ca. 20 Prozent), ab acht
-          Monaten drohen Punkte in Flensburg und 60 EUR Bussgeld.
+          Monaten drohen Punkte in Flensburg und 60 EUR Bußgeld.
         </p>
 
         <h2>Schritt 1: OBD-Vorscan &mdash; der wichtigste Test</h2>
         <p>
-          Vier Wochen vor dem Termin: Schliessen Sie einen ELM327-Adapter an
+          Vier Wochen vor dem Termin: Schließen Sie einen ELM327-Adapter an
           die OBD2-Buchse an und starten Sie AutoDiag EU. Prüfen Sie drei
           Dinge: aktive Fehlercodes, Readiness-Monitore und Lambdawerte. Jeder
           Code muss VOR dem Termin behoben werden &mdash; nicht gelöscht.
@@ -91,8 +91,8 @@ export function ArticleDETUVVorbereitung2026() {
           bremse. Prüfen Sie: Bremsbeläge (Verschleissanzeiger), Scheiben
           auf Rillen, Bremsflüssigkeit (DOT4 alle 2 Jahre wechseln). Beim
           Fahrwerk achten Sie auf ausgeschlagene Spurstangenköpfe, defekte
-          Koppelstangen und ölfeuchte Stossdämpfer. Kosten in Deutschland
-          2026: Bremsbeläge 90 bis 160 EUR pro Achse, Stossdämpfer 180 bis
+          Koppelstangen und ölfeuchte Stoßdämpfer. Kosten in Deutschland
+          2026: Bremsbeläge 90 bis 160 EUR pro Achse, Stoßdämpfer 180 bis
           400 EUR pro Paar.
         </p>
 
@@ -104,18 +104,18 @@ export function ArticleDETUVVorbereitung2026() {
           Blinker-, Rückfahr-, Nebelschluss- und Kennzeichenleuchte. Bei
           Xenon- oder LED-Scheinwerfern muss die Leuchtweitenregulierung
           funktionieren. Wischerblätter gehören im Herbst sowieso getauscht.
-          Risse in der Windschutzscheibe grösser als 10 mm im Sichtfeld des
+          Risse in der Windschutzscheibe größer als 10 mm im Sichtfeld des
           Fahrers = erheblicher Mangel.
         </p>
 
         <h2>Schritt 5: Reifen und Karosserie</h2>
         <p>
           Mindestprofil 1,6 mm gesetzlich, aber der Prüfer empfiehlt 3 mm bei
-          Sommer- und 4 mm bei Winterreifen. Ungleichmässiger Verschleiss
+          Sommer- und 4 mm bei Winterreifen. Ungleichmäßiger Verschleiß
           deutet auf Fahrwerks- oder Spurprobleme hin &mdash; beheben lassen.
           Beulen oder Risse in der Seitenwand = sofortiger Tausch. Bei der
           Karosserie ist Rost an tragenden Teilen (Schweller, Längsträger,
-          Radaufnahmen) die grösste Gefahr, besonders bei Fahrzeugen ab 10
+          Radaufnahmen) die größte Gefahr, besonders bei Fahrzeugen ab 10
           Jahren.
         </p>
 

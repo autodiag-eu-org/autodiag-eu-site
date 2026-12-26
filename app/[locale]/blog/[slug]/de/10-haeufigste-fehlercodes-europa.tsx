@@ -103,7 +103,7 @@ export function ArticleDE10HaeufigsteFehlercodes() {
           Der Motor wird nicht warm genug. Meistens ein blockiert offener
           Thermostat (Ersatzteil 25 bis 80 EUR, Einbau 80 bis 150 EUR).
           Manchmal auch ein defekter Kühlmitteltemperaturgeber. Dieser Code
-          führt ausserdem zu erhöhtem Verbrauch.
+          führt außerdem zu erhöhtem Verbrauch.
         </p>
 
         <h2>6. P0113 &mdash; Ansauglufttemperatur-Sensor</h2>
@@ -120,9 +120,9 @@ export function ArticleDE10HaeufigsteFehlercodes() {
           viel Kurzstreckenverkehr.
         </p>
 
-        <h2>8. P0455 &mdash; EVAP grosses Leck</h2>
+        <h2>8. P0455 &mdash; EVAP großes Leck</h2>
         <p>
-          Wie P0442, aber grösser. Tankdeckel defekt, geplatzter
+          Wie P0442, aber größer. Tankdeckel defekt, geplatzter
           EVAP-Schlauch oder gerissener Aktivkohlebehälter. Kosten 30 bis
           300 EUR je nach Ursache.
         </p>

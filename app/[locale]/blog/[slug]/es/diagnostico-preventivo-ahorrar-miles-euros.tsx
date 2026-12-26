@@ -6,19 +6,19 @@ export function ArticleESDiagnosticoPreventivo() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Cuanto se puede ahorrar realmente con un diagnóstico preventivo?",
-      a: "En un uso normal con un coche de más de cinco anos, se observan fácilmente entre 800 y 2500&nbsp;EUR de ahorro al año. Procede de averías detectadas antes de romper (rodamientos, distribución, lambda) y de piezas cambiadas en el buen momento. El ahorro no viene de una sola pieza grande sino de la acumulación de pequeñas decisiones a tiempo.",
+      a: "En un uso normal con un coche de más de cinco años, se observan fácilmente entre 800 y 2500&nbsp;EUR de ahorro al año. Procede de averías detectadas antes de romper (rodamientos, distribución, lambda) y de piezas cambiadas en el buen momento. El ahorro no viene de una sola pieza grande sino de la acumulación de pequeñas decisiones a tiempo.",
     },
     {
       q: "&iquest;Es útil un Escaneo Sonoro mensual?",
-      a: "Si. La mayoría de los desgastes mecánicos evolucionan durante semanas o meses. Un escaneo mensual muestra la curva y no solo la foto. Una confianza que pasa del 15&nbsp;% al 60&nbsp;% en bearing noise en tres meses es una señal clara imposible de detectar con un solo escaneo.",
+      a: "Sí. La mayoría de los desgastes mecánicos evolucionan durante semanas o meses. Un escaneo mensual muestra la curva y no solo la foto. Una confianza que pasa del 15&nbsp;% al 60&nbsp;% en bearing noise en tres meses es una señal clara imposible de detectar con un solo escaneo.",
     },
     {
-      q: "&iquest;Que averías son mas rentables de prevenir?",
+      q: "&iquest;Que averías son más rentables de prevenir?",
       a: "En orden: rotura motor por distribución olvidada (hasta 5000&nbsp;EUR de ahorro), catalizador destruido por lambda cansada (1500 a 2500&nbsp;EUR), turbo roto por falta de aceite (1500 a 3000&nbsp;EUR), caja de cambios quemada por embrague que pátina demasiado (2000 a 4500&nbsp;EUR), y neumáticos destruidos por defecto de alineación o amortiguador (300 a 800&nbsp;EUR).",
     },
     {
       q: "&iquest;Como priorizar con varias alertas?",
-      a: "Use la puntuación de salud: trate primero lo que mas pesa. Un código OBD2 crítico va antes que una anomalía sonora al 55&nbsp;% de confianza. Una fuga visual activa va antes que una corrosión superficial ligera. La puntuación da la jerarquía de un vistazo.",
+      a: "Use la puntuación de salud: trate primero lo que más pesa. Un código OBD2 crítico va antes que una anomalía sonora al 55&nbsp;% de confianza. Una fuga visual activa va antes que una corrosión superficial ligera. La puntuación da la jerarquía de un vistazo.",
     },
     {
       q: "&iquest;Hay que repararlo todo de inmediato?",
@@ -40,7 +40,7 @@ export function ArticleESDiagnosticoPreventivo() {
         <p>
           A nadie le gusta pagar una reparación no prevista. Un
           presupuesto de 1800&nbsp;EUR un viernes por la tarde es el
-          momento en que uno se pregunta por que no vio venir nada. La
+          momento en que uno se pregunta por qué no vio venir nada. La
           mayoría de las veces, esas grandes facturas no son fatales.
           Son pequeñas averías dejadas sin tratar hasta que rompen otra
           cosa. El diagnóstico preventivo tiene un solo objetivo: cortar
@@ -66,13 +66,13 @@ export function ArticleESDiagnosticoPreventivo() {
         <h2>Caso 1: la sonda lambda cansada</h2>
         <p>
           Una lambda aguas arriba tiene una vida típica de
-          150000&nbsp;km. Al fatigarse, envia valores sesgados a la
+          150000&nbsp;km. Al fatigarse, envía valores sesgados a la
           centralita que compensa enriqueciendo la mezcla. Consumo al
           alza, catalizador sobreexigido, luego un{" "}
           <Link href="/es/codes/p0420">P0420</Link> cuando el
-          catalizador esta atacado. Reparar la lambda a tiempo: 80 a
+          catalizador está atacado. Reparar la lambda a tiempo: 80 a
           150&nbsp;EUR. Reparar lambda + catalizador: 1200 a
-          2000&nbsp;EUR. La deteccion preventiva ve la deriva mucho
+          2000&nbsp;EUR. La detección preventiva ve la deriva mucho
           antes del umbral de código.
         </p>
 
@@ -90,10 +90,10 @@ export function ArticleESDiagnosticoPreventivo() {
         <h2>Caso 3: el turbo y sus charcos</h2>
         <p>
           Un turbo que empieza a gotear aceite por el rodamiento de eje
-          acaba sin lubricación y se agarrota. La deteccion visual de
-          una traza de aceite en el manguito de admisión mas un silbido
+          acaba sin lubricación y se agarrota. La detección visual de
+          una traza de aceite en el manguito de admisión más un silbido
           anormal permite intervenir por 400 a 800&nbsp;EUR. Un turbo
-          fundido: 1500 a 3000&nbsp;EUR, mas daños por aceite tragado
+          fundido: 1500 a 3000&nbsp;EUR, más daños por aceite tragado
           si llega lejos.
         </p>
 
@@ -101,28 +101,28 @@ export function ArticleESDiagnosticoPreventivo() {
         <p>
           Un amortiguador que fuga deja progresivamente de amortiguar.
           El neumático rebota, el desgaste se hace desigual, los discos
-          calientan mas, el tren rodante envejece más rápido. Un par de
+          calientan más, el tren rodante envejece más rápido. Un par de
           amortiguadores: 300 a 500&nbsp;EUR. No cambiarlos: un par de
-          neumáticos al año a 400&nbsp;EUR mas desgaste acelerado. El
-          análisis acelerometro del Drive Test mide el coeficiente zeta
+          neumáticos al año a 400&nbsp;EUR más desgaste acelerado. El
+          análisis acelerómetro del Drive Test mide el coeficiente zeta
           sin desmontar.
         </p>
 
-        <h2>Caso 5: inyectores diesel obturados</h2>
+        <h2>Caso 5: inyectores diésel obturados</h2>
         <p>
-          Un inyector que gotea envia mas carburante del previsto al
+          Un inyector que gotea envía más carburante del previsto al
           cilindro. Síntoma: consumo anormal, humos negros, misfire
-          ocasional. Dejado demasiado tiempo, dana el pistón o el FAP.
+          ocasional. Dejado demasiado tiempo, daña el pistón o el FAP.
           Limpiar o cambiar a tiempo: 150 a 400&nbsp;EUR. Reparar los
-          daños: 1500&nbsp;EUR y mas. La fusión Escaneo Sonoro (clase
+          daños: 1500&nbsp;EUR y más. La fusión Escaneo Sonoro (clase
           injector noise) + OBD2 (fuel trims anormales) da una
-          deteccion precoz fiable.
+          detección precoz fiable.
         </p>
 
         <h2>El balance anual de un propietario atento</h2>
         <p>
-          Ejemplo cifrado en un coche de 9 anos, 130000&nbsp;km.
-          Durante el año, la app detecto: una deriva lambda (reparada
+          Ejemplo cifrado en un coche de 9 años, 130000&nbsp;km.
+          Durante el año, la app detectó: una deriva lambda (reparada
           por 110&nbsp;EUR, 1000&nbsp;EUR ahorrados en el catalizador),
           un rodamiento naciente (180&nbsp;EUR, 600&nbsp;EUR ahorrados
           en disco y neumático), inicio de fuga turbo (400&nbsp;EUR de
@@ -149,9 +149,9 @@ export function ArticleESDiagnosticoPreventivo() {
         <h2>El verdadero lujo es la tranquilidad</h2>
         <p>
           Más allá de las cifras, el diagnóstico preventivo aporta
-          algo difícil de monetizar: sabe en que estado esta su coche.
+          algo difícil de monetizar: sabe en qué estado está su coche.
           Sin dudas, sin angustia, sin sorpresas de presupuesto. Se va
-          de fin de semana sabiendo que todo esta OK. Vende su coche
+          de fin de semana sabiendo que todo está OK. Vende su coche
           con historial claro y puntuación reciente. Eso también tiene
           valor.
         </p>

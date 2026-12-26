@@ -1,3 +1,6 @@
+import { useLocale } from "next-intl";
+import { UI, uiLang } from "@/lib/ui-text";
+
 interface BreadcrumbItem {
   label: string;
   href: string;
@@ -8,6 +11,7 @@ interface BreadcrumbsProps {
 }
 
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
+  const lang = uiLang(useLocale());
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -15,7 +19,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
       "@type": "ListItem",
       position: index + 1,
       name: item.label,
-      item: `https://autodiag-eu.com${item.href}`,
+      item: `https://www.autodiag-eu.com${item.href}`,
     })),
   };
 
@@ -25,7 +29,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <nav aria-label="Fil d'Ariane" className="mb-6">
+      <nav aria-label={UI.breadcrumbs[lang]} className="mb-6">
         <ol className="flex flex-wrap items-center gap-1.5 text-sm text-secondary">
           {items.map((item, index) => {
             const isLast = index === items.length - 1;

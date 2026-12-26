@@ -97,7 +97,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
           oil trace on the intake hose visually, combined with an
           abnormal whistle, allows you to act for 350 to 700 GBP
           (reseal or cartridge exchange). A turbo that actually gave
-          up: 1400 to 2800 GBP, plus the damage of oil being ingested
+          up: 1400 to 2800 GBP, plus the damage from oil being ingested
           by the engine if it goes too far.
         </p>
 

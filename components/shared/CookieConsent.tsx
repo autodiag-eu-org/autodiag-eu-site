@@ -1,7 +1,8 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { UI, uiLang } from '@/lib/ui-text';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const STORAGE_KEY = 'cookie-consent';
@@ -31,6 +32,7 @@ function loadGA4Script(gaId: string): void {
 
 export default function CookieConsent() {
   const t = useTranslations('cookie');
+  const lang = uiLang(useLocale());
   const [showBanner, setShowBanner] = useState(false);
 
   useEffect(() => {
@@ -82,7 +84,7 @@ export default function CookieConsent() {
       {showBanner && (
         <motion.div
           role="dialog"
-          aria-label="Consentement aux cookies"
+          aria-label={UI.cookies[lang]}
           aria-describedby="cookie-consent-message"
           initial={{ y: 100, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}

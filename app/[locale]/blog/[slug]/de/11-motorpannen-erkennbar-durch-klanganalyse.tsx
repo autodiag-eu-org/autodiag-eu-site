@@ -18,7 +18,7 @@ export function ArticleDE11PannenKlang() {
     },
     {
       q: "Was kostet das Ignorieren eines verdächtigen Geräuschs?",
-      a: "Es hängt von der Panne ab. Ein Zahnriemen, der bei einem Motor mit Ventilüberschneidung reisst, kostet 2000 bis 8000&nbsp;EUR Reparatur. Ein ausfallendes Kurbelwellenlager zerstört den gesamten Motor, oft über 4000&nbsp;EUR. Ein ignoriertes Turbopfeifen kann 1500&nbsp;EUR Ersatz kosten.",
+      a: "Es hängt von der Panne ab. Ein Zahnriemen, der bei einem Motor mit Ventilüberschneidung reißt, kostet 2000 bis 8000&nbsp;EUR Reparatur. Ein ausfallendes Kurbelwellenlager zerstört den gesamten Motor, oft über 4000&nbsp;EUR. Ein ignoriertes Turbopfeifen kann 1500&nbsp;EUR Ersatz kosten.",
     },
     {
       q: "Motor kalt oder warm für den Scan?",
@@ -109,7 +109,7 @@ export function ArticleDE11PannenKlang() {
 
         <h2>7. Ticken (tick)</h2>
         <p>
-          Ein schnelles, regelmässiges Tippen, mit der Drehzahl
+          Ein schnelles, regelmäßiges Tippen, mit der Drehzahl
           ausgerichtet. Oft die Hydrostössel (niedriger Ölstand, zu
           altes Öl) oder ein verkrusteter Injektor. Kosten: Ein Ölwechsel
           mit Qualitätsöl reicht in 60&nbsp;% der Fälle. Sonst

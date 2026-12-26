@@ -10,7 +10,7 @@ export function ArticleDEDreifachdiagnose() {
     },
     {
       q: "Was ist eine typische Panne, die eine einzelne Technologie verpasst?",
-      a: "Ein Kurbelwellenlager, das ermüdet: OBD2 sieht nichts, weil kein Code ausgelöst wird, die Vision-KI kommt nicht an das Ölwannenbauteil, aber der Klang-Scan erkennt die akustische Signatur von 5&nbsp;% anormalem Verschleiss. Umgekehrt hört man eine Bremsflüssigkeitsleckage am Hauptzylinder nicht, sieht sie aber sofort.",
+      a: "Ein Kurbelwellenlager, das ermüdet: OBD2 sieht nichts, weil kein Code ausgelöst wird, die Vision-KI kommt nicht an das Ölwannenbauteil, aber der Klang-Scan erkennt die akustische Signatur von 5&nbsp;% anormalem Verschleiß. Umgekehrt hört man eine Bremsflüssigkeitsleckage am Hauptzylinder nicht, sieht sie aber sofort.",
     },
     {
       q: "Brauche ich zwingend einen OBD2-Dongle?",
@@ -59,7 +59,7 @@ export function ArticleDEDreifachdiagnose() {
         <p>
           Aber OBD2 hat einen grossen Mangel: Es sieht nur, was das
           Steuergerät sieht. Ein verschlissenes Radlager, ein rutschender
-          Riemen, ein undichter Stossdämpfer lösen keinen Code aus. Die
+          Riemen, ein undichter Stoßdämpfer lösen keinen Code aus. Die
           Sensoren konzentrieren sich auf Verbrennung und Abgasreinigung.
           Alles andere ist für sie unsichtbar.
         </p>
@@ -77,7 +77,7 @@ export function ArticleDEDreifachdiagnose() {
         </p>
         <p>
           Der Klang-Scan füllt den blinden Fleck des OBD2: Er hört den
-          mechanischen Verschleiss, bevor das Steuergerät den geringsten
+          mechanischen Verschleiß, bevor das Steuergerät den geringsten
           Code auslöst. Zur SVM-Methode siehe{" "}
           <Link href="/de/blog/comment-fonctionne-svm-technologie-scan-sonore">
             wie unsere SVM-Technologie funktioniert

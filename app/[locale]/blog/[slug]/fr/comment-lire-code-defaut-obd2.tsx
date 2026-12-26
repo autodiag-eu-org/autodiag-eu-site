@@ -13,9 +13,9 @@ export function ArticleCommentLireCodeDefautOBD2() {
         Vous avez un voyant moteur allumé sur votre tableau de bord ? Pas de
         panique. Ce petit témoin orange — parfois en forme de moteur, parfois
         juste un point d&apos;exclamation — vous dit simplement que votre
-        voiture a détecte quelque chose d&apos;anormal. Et pour savoir
+        voiture a détecté quelque chose d&apos;anormal. Et pour savoir
         exactement quoi, il faut lire les <strong>codes défaut OBD2</strong>.
-        On va tout vous expliquer, comme si on était à cote de vous dans le
+        On va tout vous expliquer, comme si on était à côté de vous dans le
         garage.
       </p>
 
@@ -24,7 +24,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         OBD2, ça veut dire <em>On-Board Diagnostics, version 2</em>. C&apos;est
         un système standardise qui est présent dans toutes les voitures
         vendues en Europe depuis 2001 (et aux États-Unis depuis 1996). En
-        gros, votre voiture a un petit ordinateur a bord — le calculateur, ou
+        gros, votre voiture a un petit ordinateur à bord — le calculateur, ou
         ECU — qui surveille en permanence le moteur, la transmission, les
         émissions, et plein d&apos;autres trucs. Quand quelque chose ne va pas,
         il enregistre un <strong>code défaut</strong>, aussi appelé DTC
@@ -37,18 +37,18 @@ export function ArticleCommentLireCodeDefautOBD2() {
         correspond à un problème précis.
       </p>
 
-      <h2>Ou se trouve la prise OBD2 ?</h2>
+      <h2>Où se trouve la prise OBD2 ?</h2>
       <p>
-        La prise OBD2 est un connecteur 16 broches, généralement situe sous
-        le tableau de bord, cote conducteur. Sur la plupart des vehicules
+        La prise OBD2 est un connecteur 16 broches, généralement situé sous
+        le tableau de bord, côté conducteur. Sur la plupart des véhicules
         européens, vous la trouverez :
       </p>
       <ul>
         <li>Sous le volant, à gauche de la colonne de direction</li>
         <li>Parfois derrière un petit cache en plastique</li>
         <li>
-          Sur certains vehicules allemands (BMW, Mercedes), elle peut être
-          dans la console centrale ou la boîte a gants
+          Sur certains véhicules allemands (BMW, Mercedes), elle peut être
+          dans la console centrale ou la boîte à gants
         </li>
         <li>
           Sur les Renault et Peugeot, souvent juste au-dessus de la pédale
@@ -58,14 +58,14 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <p>
         Astuce : si vous ne la trouvez pas, cherchez
         &laquo; emplacement prise OBD2 &raquo; suivi du modèle de votre
-        voiture. Mais dans 90% des cas, c&apos;est sous le volant, a porte de
+        voiture. Mais dans 90% des cas, c&apos;est sous le volant, à portée de
         main.
       </p>
 
-      <h2>Comment sont structures les codes défaut ?</h2>
+      <h2>Comment sont structurés les codes défaut ?</h2>
       <p>
         Chaque code OBD2 suit la même logique. Prenons un exemple : <strong>
-        P0420</strong>. Ce code est compose de 5 caractères qui ont chacun
+        P0420</strong>. Ce code est composé de 5 caractères qui ont chacun
         une signification précise :
       </p>
 
@@ -108,14 +108,14 @@ export function ArticleCommentLireCodeDefautOBD2() {
         <li>
           <strong>1</strong> — Code constructeur (spécifique). Le
           constructeur a défini ce code pour un problème propre à ses
-          vehicules. Par exemple, P1135 chez Toyota n&apos;a pas la même
+          véhicules. Par exemple, P1135 chez Toyota n&apos;a pas la même
           signification que P1135 chez Ford.
         </li>
       </ul>
 
       <h3>Le troisième caractère — le sous-système</h3>
       <p>
-        Ce chiffre précise quel sous-système est concerne. Pour les codes P
+        Ce chiffre précise quel sous-système est concerné. Pour les codes P
         (moteur) : 1 et 2 = dosage carburant/air, 3 = allumage, 4 =
         émissions, 5 = vitesse/ralenti, 6 = circuits du calculateur, 7 et 8 =
         transmission. Pour les codes B, C et U, les sous-systèmes varient.
@@ -129,7 +129,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         problème mais avec un seuil de warmup différent.
       </p>
 
-      <h2>3 codes défaut courants decryptes</h2>
+      <h2>3 codes défaut courants décryptés</h2>
 
       <h3>P0420 — Efficacité du catalyseur sous le seuil</h3>
       <p>
@@ -148,7 +148,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <h3>P0171 — Mélange trop pauvre (banc 1)</h3>
       <p>
         Votre moteur reçoit trop d&apos;air par rapport au carburant. En
-        pratique, ça se traduit souvent par des a-coups au ralenti, un moteur
+        pratique, ça se traduit souvent par des à-coups au ralenti, un moteur
         qui hésite à l&apos;accélération, ou une consommation anormale. Les
         causes les plus fréquentes : une prise d&apos;air au niveau du
         collecteur d&apos;admission (un joint qui vieillit, un tuyau de
@@ -157,7 +157,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         votre voiture a plus de 100 000 km, nettoyez le capteur MAF avec un
         nettoyant spécifique (environ 10 euros en magasin auto). Ça résout le
         problème dans 30% des cas. Sinon, il faudra chercher la prise
-        d&apos;air — un mécanicien utilisera une machine a fumée pour la
+        d&apos;air — un mécanicien utilisera une machine à fumée pour la
         détecter.
       </p>
 
@@ -166,7 +166,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         Celui-la, vous le sentez : le moteur vibre, il a des ratés, il
         &laquo; broute &raquo; comme on dit. Le calculateur détecte que la
         combustion ne se fait pas correctement, mais il n&apos;arrive pas à
-        isoler un cylindre précis (contrairement a P0301 qui pointe le
+        isoler un cylindre précis (contrairement à P0301 qui pointe le
         cylindre 1, P0302 le cylindre 2, etc.). Les causes : bougies usées
         (premier truc à vérifier, surtout si elles n&apos;ont pas été changées
         depuis 60 000 km), bobines d&apos;allumage fatiguées, ou un problème
@@ -182,7 +182,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         un passage au garage (entre 30 et 100 euros juste pour la lecture),
         soit l&apos;achat d&apos;une valise de diagnostic (de 50 a plus de
         2 000 euros pour les modèles pro). Et dans les deux cas, vous recevez
-        un code brut — P0420 — sans forcement comprendre ce que ça veut dire
+        un code brut — P0420 — sans forcément comprendre ce que ça veut dire
         pour votre voiture spécifique.
       </p>
       <p>
@@ -225,7 +225,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         </li>
         <li>
           <strong>Voyant rouge</strong> : stop. Température, pression
-          d&apos;huile, direction assistée — arrêtez-vous des que possible.
+          d&apos;huile, direction assistée — arrêtez-vous dès que possible.
         </li>
       </ul>
       <p>
@@ -240,7 +240,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <p>
         Première erreur classique : effacer les codes sans réparer le
         problème. Oui, ça éteint le voyant. Pendant 50 km. Et après il
-        revient, parce que le problème est toujours la. Pire : si vous
+        revient, parce que le problème est toujours là. Pire : si vous
         effacez juste avant le contrôle technique, le calculateur signalera
         &laquo; moniteurs non prêts &raquo; et le contrôleur le verra
         immédiatement.
@@ -253,8 +253,8 @@ export function ArticleCommentLireCodeDefautOBD2() {
         seul.
       </p>
       <p>
-        Troisième erreur : acheter des pièces avant d&apos;avoir diagnostique
-        correctement. Un code P0420 ne veut pas forcement dire
+        Troisième erreur : acheter des pièces avant d&apos;avoir diagnostiqué
+        correctement. Un code P0420 ne veut pas forcément dire
         &laquo; catalyseur à changer &raquo;. Ça peut être la sonde lambda
         (beaucoup moins cher). C&apos;est pour ça que le diagnostic complet
         — codes + données en temps réel + analyse audio — est tellement

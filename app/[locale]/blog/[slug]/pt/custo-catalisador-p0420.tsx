@@ -10,7 +10,7 @@ export function ArticlePTCustoCatalisadorP0420() {
     },
     {
       q: "Tem de se substituir o catalisador imediatamente se aparecer P0420?",
-      a: "Não necessariamente. Em cerca de 40 por cento dos casos, a sonda lambda posterior e a verdadeira causa. Custa 70 a 150 EUR. Só depois de a substituir e de voltar a diagnosticar deve considerar trocar o catalisador.",
+      a: "Não necessariamente. Em cerca de 40 por cento dos casos, a sonda lambda posterior é a verdadeira causa. Custa 70 a 150 EUR. Só depois de a substituir e de voltar a diagnosticar deve considerar trocar o catalisador.",
     },
     {
       q: "Quanto custa um catalisador adaptável em Portugal?",
@@ -18,11 +18,11 @@ export function ArticlePTCustoCatalisadorP0420() {
     },
     {
       q: "Vale a pena um catalisador original?",
-      a: "Os originais são mais caros (700 a 1500 EUR gama media, até 2500 EUR premium) mas duram mais e cumprem sempre a norma. Recomendado em carros jovens com garantia; em veículos com mais de 10 anos compensa normalmente um adaptável.",
+      a: "Os originais são mais caros (700 a 1500 EUR gama média, até 2500 EUR premium) mas duram mais e cumprem sempre a norma. Recomendado em carros jovens com garantia; em veículos com mais de 10 anos compensa normalmente um adaptável.",
     },
     {
       q: "Posso retirar o catalisador para poupar?",
-      a: "Não. Conduzir sem catalisador e ilegal em Portugal. Reprovação direta na IPO, coima até 500 EUR e possível retenção do veiculo. Além disso os controlos de emissões são cada vez mais rigorosos.",
+      a: "Não. Conduzir sem catalisador é ilegal em Portugal. Reprovação direta na IPO, coima até 500 EUR e possível retenção do veículo. Além disso os controlos de emissões são cada vez mais rigorosos.",
     },
   ];
 
@@ -35,10 +35,10 @@ export function ArticlePTCustoCatalisadorP0420() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={9}
-        category="Custos reparacao"
+        category="Custos reparação"
       >
         <p>
-          O código <Link href="/pt/codes/p0420">P0420</Link> e o código
+          O código <Link href="/pt/codes/p0420">P0420</Link> é o código
           OBD2 mais comum em carros europeus com mais de 8 anos. Quando
           aparece, chega muitas vezes a preocupação: vai ser preciso
           trocar o catalisador? Custa 2000 EUR? Resposta curta: não
@@ -54,7 +54,7 @@ export function ArticlePTCustoCatalisadorP0420() {
           semelhantes aos da primeira, significa que o catalisador quase
           não converte poluentes. A centralina guarda P0420 e acende a
           luz do motor. Importante: o código não diz o que está avariado,
-          apenas que a eficiência e baixa.
+          apenas que a eficiência é baixa.
         </p>
 
         <h2>As 5 causas possíveis</h2>
@@ -83,7 +83,7 @@ export function ArticlePTCustoCatalisadorP0420() {
         <h3>3. Catalisador fatigado (25 por cento)</h3>
         <p>
           Após 180&thinsp;000 a 250&thinsp;000 km o catalisador perde
-          eficácia. A estrutura cerâmica esta saturada.{" "}
+          eficácia. A estrutura cerâmica está saturada.{" "}
           <strong>Custo com catalisador adaptável: 320 a 700 EUR
           completo.</strong>{" "}
           Com original: 850 a 1800 EUR completo. Verifique sempre a
@@ -138,8 +138,8 @@ export function ArticlePTCustoCatalisadorP0420() {
         <h2>3 armadilhas a evitar</h2>
         <ol>
           <li>
-            <strong>&laquo;E preciso trocar o catalisador&raquo;:</strong>{" "}
-            sem testar antes as sondas lambda e pouco sério. Exija um
+            <strong>&laquo;É preciso trocar o catalisador&raquo;:</strong>{" "}
+            sem testar antes as sondas lambda é pouco sério. Exija um
             teste de dados em tempo real com o AutoDiag EU ou um scanner
             de oficina.
           </li>
@@ -157,21 +157,21 @@ export function ArticlePTCustoCatalisadorP0420() {
 
         <h2>Quando fazer por si próprio?</h2>
         <p>
-          <strong>Substituir a sonda lambda</strong> e possível com
-          alguma pratica: chave especial (22 mm) 10 EUR, desbloqueador 5
+          <strong>Substituir a sonda lambda</strong> é possível com
+          alguma prática: chave especial (22 mm) 10 EUR, desbloqueador 5
           EUR, sonda 40 a 100 EUR. Total abaixo de 130 EUR. Trocar o
-          próprio catalisador e mais difícil pelos parafusos do coletor
-          e pelas juntas, mas e viável com experiência.
+          próprio catalisador é mais difícil pelos parafusos do coletor
+          e pelas juntas, mas é viável com experiência.
         </p>
 
-        <h2>Conclusao</h2>
+        <h2>Conclusão</h2>
         <p>
-          P0420 não e uma sentença para a sua carteira. Em 55 por cento
-          dos casos e apenas uma sonda lambda &mdash; reparação abaixo
+          P0420 não é uma sentença para a sua carteira. Em 55 por cento
+          dos casos é apenas uma sonda lambda &mdash; reparação abaixo
           de 230 EUR. Só se as sondas estiverem bem deve considerar o
           catalisador. Com o AutoDiag EU e um adaptador de 25 EUR
           verifica os valores lambda por si próprio e chega a oficina
-          bem informado. Poupança media face a uma troca de catalisador
+          bem informado. Poupança média face a uma troca de catalisador
           as cegas: 320 a 650 EUR.
         </p>
       </ArticleLayout>

@@ -6,11 +6,11 @@ export function ArticleESChequeo5Puntos() {
   const faq: FaqItem[] = [
     {
       q: "&iquest;Cuanto tarda el chequeo visual en cinco puntos?",
-      a: "Cinco minutos si sigues el protocolo, diez si empiezas. La app te guía punto por punto, reconoce cada toma y confirma cuando la imagen es utilizable. Es menos de lo que tardas en llenar el deposito.",
+      a: "Cinco minutos si sigues el protocolo, diez si empiezas. La app te guía punto por punto, reconoce cada toma y confirma cuando la imagen es utilizable. Es menos de lo que tardas en llenar el depósito.",
     },
     {
-      q: "&iquest;Con que frecuencia debo hacerlo?",
-      a: "Una vez al mes para uso diario. Cada quince dias si ruedas mucho o el vehículo tiene más de doce anos. Antes de un viaje largo es la rutina mas rentable que puedes hacer &mdash; cinco minutos para detectar un problema que te habria costado el viaje.",
+      q: "&iquest;Con qué frecuencia debo hacerlo?",
+      a: "Una vez al mes para uso diario. Cada quince días si ruedas mucho o el vehículo tiene más de doce años. Antes de un viaje largo es la rutina más rentable que puedes hacer &mdash; cinco minutos para detectar un problema que te habría costado el viaje.",
     },
     {
       q: "&iquest;Necesito material especial?",
@@ -18,11 +18,11 @@ export function ArticleESChequeo5Puntos() {
     },
     {
       q: "&iquest;Que hace la app con mis fotos?",
-      a: "Se analizan en el servidor, el resultado vuelve como diagnóstico y las imagenes se borran en 48&nbsp;horas salvo que autorices su conservación para mejorar el modelo. Solo conservas el informe, no las fotos.",
+      a: "Se analizan en el servidor, el resultado vuelve como diagnóstico y las imágenes se borran en 48&nbsp;horas salvo que autorices su conservación para mejorar el modelo. Solo conservas el informe, no las fotos.",
     },
     {
       q: "&iquest;El chequeo detecta todo?",
-      a: "Detecta lo visible desde fuera. Para averías electrónicas o problemas internos del motor hay que combinar con escaneo OBD2 o Escaneo Sonoro. Las tres tecnologías se completan y cubren juntas mas del 90&nbsp;% de las averías comunes.",
+      a: "Detecta lo visible desde fuera. Para averías electrónicas o problemas internos del motor hay que combinar con escaneo OBD2 o Escaneo Sonoro. Las tres tecnologías se completan y cubren juntas más del 90&nbsp;% de las averías comunes.",
     },
   ];
 
@@ -43,22 +43,22 @@ export function ArticleESChequeo5Puntos() {
           reparación anticipada cuesta cuatro veces menos de media que
           una de urgencia. El problema es que la mayoría no sabe donde
           mirar ni cuando. El chequeo visual en cinco puntos es la rutina
-          que hemos disenado exactamente para eso: cinco minutos, cinco
+          que hemos diseñado exactamente para eso: cinco minutos, cinco
           zonas, un móvil y la Visión IA haciendo el trabajo de experto.
         </p>
 
         <h2>Punto 1: el suelo bajo el coche</h2>
         <p>
           Aparca sobre suelo claro y seco, espera al menos dos horas.
-          Agachate a un metro y fotografía la zona bajo el bloque motor.
+          Agáchate a un metro y fotografía la zona bajo el bloque motor.
           Luego otra bajo la caja de cambios. La IA busca tres cosas: una
           mancha visible, una diferencia con tomas anteriores, un color
           inusual. Si no aparece nada, pasas al punto&nbsp;2 en diez
-          segundos. Si aparece algo, tienes el detalle completo: liquido
+          segundos. Si aparece algo, tienes el detalle completo: líquido
           probable, gravedad, acción recomendada. Esta etapa se trata en
           profundidad en el artículo{" "}
           <Link href="/es/blog/vision-ia-detectar-fugas-bajo-coche-movil">
-            deteccion de fugas con Visión IA
+            detección de fugas con Visión IA
           </Link>
           .
         </p>
@@ -68,7 +68,7 @@ export function ArticleESChequeo5Puntos() {
           Una foto por neumático, perpendicular a la banda de rodadura.
           El modelo mide la profundidad residual en los surcos, detecta
           patrones anormales (centro, hombros, bordes, cupping), compara
-          con el historial y te alerta si uno se desvia. Esta etapa es la
+          con el historial y te alerta si uno se desvía. Esta etapa es la
           que se paga más rápido: un neumático mal inflado detectado a
           tiempo te evita doscientos euros de cambio prematuro. Método
           detallado en el artículo dedicado al{" "}
@@ -95,13 +95,13 @@ export function ArticleESChequeo5Puntos() {
           .
         </p>
 
-        <h2>Punto 4: bajo el capo</h2>
+        <h2>Punto 4: bajo el capó</h2>
         <p>
-          Abre el capo. Cuatro fotos: el tapón de aceite con la varilla
+          Abre el capó. Cuatro fotos: el tapón de aceite con la varilla
           sacada para verificar nivel, el vaso de expansión del
-          refrigerante, el deposito de liquido de frenos y una vista
+          refrigerante, el depósito de líquido de frenos y una vista
           general de las correas visibles. La IA mide niveles por la
-          posición del liquido en los depositos translúcidos, detecta
+          posición del líquido en los depósitos translúcidos, detecta
           microfisuras nacientes en correas auxiliares, ve rastro de
           rezume en un manguito. Si tu refrigerante paso de verde franco
           a marrón óxido, es firma de contaminación a vigilar. Si tu
@@ -113,10 +113,10 @@ export function ArticleESChequeo5Puntos() {
         <p>
           Pide a alguien que encienda sucesivamente luces de cruce, de
           carretera, intermitentes y luces de freno. Para los frenos
-          basta un pie en el pedal si estas solo. Una foto de frente, una
+          basta un pie en el pedal si estás solo. Una foto de frente, una
           de tres cuartos, una del trasero. La IA cuenta las fuentes
-          luminosas activas, detecta una bombilla fundida, senala
-          asimetría de potencia (un faro mas amarillo que otro&nbsp;=
+          luminosas activas, detecta una bombilla fundida, señala
+          asimetría de potencia (un faro más amarillo que otro&nbsp;=
           bombilla en fin de vida). Una bombilla fundida es motivo de
           rechazo en ITV, y es lo más fácil de arreglar antes del día.
         </p>
@@ -129,7 +129,7 @@ export function ArticleESChequeo5Puntos() {
           archiva en el historial de tu vehículo. Mes a mes ves las
           curvas: profundidad del neumático que baja, grosor de pastilla
           que disminuye, niveles que oscilan. El día que una curva entra
-          en zona anormal, estas avisado antes incluso de percibir nada.
+          en zona anormal, estás avisado antes incluso de percibir nada.
         </p>
 
         <h2>La combinación que cubre el 90&nbsp;%</h2>
@@ -144,7 +144,7 @@ export function ArticleESChequeo5Puntos() {
           <Link href="/es/codes/p0171">
             código P0171 y códigos de mezcla pobre
           </Link>
-          ). Juntas cubren mas del 90&nbsp;% de las averías comunes de
+          ). Juntas cubren más del 90&nbsp;% de las averías comunes de
           los vehículos europeos en fase precoz, donde la reparación
           sigue siendo asequible. Cinco minutos al mes en lo visual,
           tres en lo sonoro, dos en lo electrónico. Diez minutos

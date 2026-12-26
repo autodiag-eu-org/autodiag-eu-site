@@ -6,7 +6,7 @@ export function ArticleCommentFonctionneSVM() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qu&apos;un SVM en termes simples ?",
-      a: "Un SVM (Support Vector Machine, machine a vecteurs de support) est un algorithme de classification qui cherche à tracer des frontières optimales entre plusieurs catégories dans un espace de grande dimension. Imaginez 3963 points disperses dans un espace à 56 dimensions : le SVM trouve les surfaces qui séparent au mieux les 11 groupes de pannes. Un nouveau son est classe en regardant de quel cote des surfaces il tombe.",
+      a: "Un SVM (Support Vector Machine, machine à vecteurs de support) est un algorithme de classification qui cherche à tracer des frontières optimales entre plusieurs catégories dans un espace de grande dimension. Imaginez 3963 points dispersés dans un espace à 56 dimensions : le SVM trouve les surfaces qui séparent au mieux les 11 groupes de pannes. Un nouveau son est classé en regardant de quel côté des surfaces il tombe.",
     },
     {
       q: "Pourquoi 56 caractéristiques précisément ?",
@@ -22,7 +22,7 @@ export function ArticleCommentFonctionneSVM() {
     },
     {
       q: "Comment est géré l&apos;équilibre entre les 11 classes ?",
-      a: "Le jeu de données n&apos;est pas parfaitement équilibre : certaines classes ont plus d&apos;exemples que d&apos;autres (air leak à 1005, normal engine à 269). Nous utilisons un pondération par classe pendant l&apos;entraînement pour compenser ce déséquilibre, ce qui évite que le modèle favorise les classes majoritaires au détriment des minoritaires.",
+      a: "Le jeu de données n&apos;est pas parfaitement équilibré : certaines classes ont plus d&apos;exemples que d&apos;autres (air leak à 1005, normal engine à 269). Nous utilisons une pondération par classe pendant l&apos;entraînement pour compenser ce déséquilibre, ce qui évite que le modèle favorise les classes majoritaires au détriment des minoritaires.",
     },
   ];
 
@@ -92,7 +92,7 @@ export function ArticleCommentFonctionneSVM() {
 
         <h2>Couche 4 : classification par SVM</h2>
         <p>
-          Le vecteur de 56 valeurs est passe au classifieur SVM. Le
+          Le vecteur de 56 valeurs est passé au classifieur SVM. Le
           modèle a été entraîné sur 3963 enregistrements étiquetés, avec
           une répartition approximative de 80% pour l&apos;entraînement
           et 20% pour le test. Le kernel RBF projette les données dans
@@ -108,7 +108,7 @@ export function ArticleCommentFonctionneSVM() {
           Si un dongle OBD2 est connecté au moment du scan, le système
           récupéré les codes défaut actifs et les données live (régime,
           charge, température, tensions de sondes). Ces informations sont
-          croisées avec la prédiction audio par un système de regles
+          croisées avec la prédiction audio par un système de règles
           expertes : un code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
           renforce une prédiction misfire, un{" "}
@@ -135,20 +135,20 @@ export function ArticleCommentFonctionneSVM() {
 
         <h2>Couche 7 : affichage et seuils</h2>
         <p>
-          La dernière couche, cote frontend, applique les seuils de
+          La dernière couche, côté frontend, applique les seuils de
           confiance pour déterminer la couleur et le ton du message. Au
           moins 80% de confiance : vert, diagnostic fiable, action
           recommandée. Entre 60 et 79% : orange, à surveiller, second
-          scan conseille. Entre 30 et 59% : jaune clair, résultat
+          scan conseillé. Entre 30 et 59% : jaune clair, résultat
           indicatif. En dessous de 30% : gris, non concluant, vous
           pouvez relancer le scan dans de meilleures conditions. Ces
-          seuils ont été calibres sur des données réelles pour équilibrer
+          seuils ont été calibrés sur des données réelles pour équilibrer
           sensibilité et spécificité.
         </p>
 
         <h2>Pourquoi ce choix d&apos;architecture</h2>
         <p>
-          On aurait pu partir sur un CNN deep learning, a la mode depuis
+          On aurait pu partir sur un CNN deep learning, à la mode depuis
           dix ans. On ne l&apos;a pas fait pour trois raisons : la taille
           de notre dataset (3963 est confortable pour un SVM, juste
           pour un CNN), la contrainte de latence (30 ms pour le SVM,
@@ -157,7 +157,7 @@ export function ArticleCommentFonctionneSVM() {
           influentes avec un SVM, c&apos;est plus difficile avec un
           réseau profond). Le SVM est un choix pragmatique, pas une
           limitation. Quand notre dataset atteindra 15 000 échantillons,
-          nous passerons probablement a un modèle hybride CNN + SVM,
+          nous passerons probablement à un modèle hybride CNN + SVM,
           mais l&apos;architecture en 7 couches restera. Pour aller plus
           loin, lisez{" "}
           <Link href="/blog/sons-inaudibles-ia-detecte-ce-que-oreille-ne-peut-pas">

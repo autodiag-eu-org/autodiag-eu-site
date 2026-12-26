@@ -5,16 +5,16 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleES11AveriasSonoras() {
   const faq: FaqItem[] = [
     {
-      q: "&iquest;Por que 11 clases y no mas?",
-      a: "Porque es el número de clases para las que tenemos suficientes datos etiquetados (mínimo 250 grabaciones por clase) para entrenar un modelo SVM fiable. Por debajo de ese umbral, el riesgo de falsos positivos es muy alto. Anadimos una clase cada vez que el dataset alcanza el mínimo.",
+      q: "&iquest;Por qué 11 clases y no más?",
+      a: "Porque es el número de clases para las que tenemos suficientes datos etiquetados (mínimo 250 grabaciones por clase) para entrenar un modelo SVM fiable. Por debajo de ese umbral, el riesgo de falsos positivos es muy alto. Añadimos una clase cada vez que el dataset alcanza el mínimo.",
     },
     {
       q: "&iquest;El escaneo puede confundir dos averías?",
-      a: "Si, es el límite natural de cualquier clasificador. Un ruido de rodamiento de baja frecuencia puede confundirse con juego de biela en un 8&nbsp;% de los casos. Por eso el sistema muestra siempre una confianza: por debajo del 60&nbsp;%, el resultado se marca &laquo;a vigilar&raquo; y se recomienda un segundo escaneo.",
+      a: "Sí, es el límite natural de cualquier clasificador. Un ruido de rodamiento de baja frecuencia puede confundirse con juego de biela en un 8&nbsp;% de los casos. Por eso el sistema muestra siempre una confianza: por debajo del 60&nbsp;%, el resultado se marca &laquo;a vigilar&raquo; y se recomienda un segundo escaneo.",
     },
     {
-      q: "&iquest;Cual es la avería mas fácil de detectar?",
-      a: "Las fugas de aire de admisión (air leak) tienen la mejor precisión, en torno al 96&nbsp;%. El silbido agudo y continuo es muy distinto de los otros sonidos del motor. Al contrario, los fallos de encendido (misfire) son mas dificiles con 87&nbsp;% porque a veces se confunden con un ralenti irregular normal en motor diesel.",
+      q: "&iquest;Cuál es la avería más fácil de detectar?",
+      a: "Las fugas de aire de admisión (air leak) tienen la mejor precisión, en torno al 96&nbsp;%. El silbido agudo y continuo es muy distinto de los otros sonidos del motor. Al contrario, los fallos de encendido (misfire) son más difíciles con 87&nbsp;% porque a veces se confunden con un ralenti irregular normal en motor diésel.",
     },
     {
       q: "&iquest;Cuanto cuesta ignorar un ruido sospechoso?",
@@ -22,7 +22,7 @@ export function ArticleES11AveriasSonoras() {
     },
     {
       q: "&iquest;Motor frío o caliente para el escaneo?",
-      a: "Ambos son utiles pero responden a preguntas distintas. En frío detectas juegos mecánicos y ruidos de arranque. En caliente a temperatura normal detectas fugas de aceite, desgastes de rodamiento calientes y estado del turbo. Ideal: hacer los dos y comparar.",
+      a: "Ambos son útiles pero responden a preguntas distintas. En frío detectas juegos mecánicos y ruidos de arranque. En caliente a temperatura normal detectas fugas de aceite, desgastes de rodamiento calientes y estado del turbo. Ideal: hacer los dos y comparar.",
     },
   ];
 
@@ -41,7 +41,7 @@ export function ArticleES11AveriasSonoras() {
           Aquí tienes la lista completa de las 11 clases de averías que
           el Escaneo Sonoro AutoDiag EU sabe reconocer hoy. Cada una se
           ha entrenado sobre cientos de grabaciones reales, etiquetadas
-          a mano, cubriendo motores gasolina, diesel, GLP, híbridos y
+          a mano, cubriendo motores gasolina, diésel, GLP, híbridos y
           turboalimentados. Para cada avería: la firma sonora, el riesgo
           si la ignoras y una horquilla realista de coste de reparación
           en Europa.
@@ -50,7 +50,7 @@ export function ArticleES11AveriasSonoras() {
         <h2>1. Golpeteo motor (knock)</h2>
         <p>
           Un sonido metálico, descrito a menudo como &laquo;bolas en una
-          caja&raquo;, que aparece bajo carga o en la reaceleracion.
+          caja&raquo;, que aparece bajo carga o en la reaceleración.
           Causa común: auto-encendido por carburante de mala calidad o
           sensor de picado defectuoso, a veces desgaste de cojinete.
           Coste: desde 40&nbsp;EUR (cambio de bujías) hasta 3500&nbsp;EUR
@@ -61,16 +61,16 @@ export function ArticleES11AveriasSonoras() {
         <h2>2. Ruido de rodamiento (bearing noise)</h2>
         <p>
           Un retumbo sordo, a baja frecuencia (50-200&nbsp;Hz), que
-          varia con el régimen. Índica un rodamiento de biela, cigueenal
+          varía con el régimen. Indica un rodamiento de biela, cigueenal
           o árbol de levas fatigado. Coste: si se detecta pronto, 300 a
           800&nbsp;EUR de cojinetes. Si se ignora, rotura motor
           completa, 3500 a 6000&nbsp;EUR. Es la avería donde la
-          deteccion precoz mas rentabilidad aporta.
+          detección precoz más rentabilidad aporta.
         </p>
 
         <h2>3. Fuga de aire de admisión (air leak)</h2>
         <p>
-          Un silbido agudo, continuo, a menudo mas fuerte al ralenti que
+          Un silbido agudo, continuo, a menudo más fuerte al ralenti que
           a alto régimen. Un manguito de admisión fisurado, una junta
           de colector fatigada, una toma de aire en el cuerpo de
           mariposa. A menudo correlado con un código{" "}
@@ -81,7 +81,7 @@ export function ArticleES11AveriasSonoras() {
 
         <h2>4. Fuga de escape (exhaust leak)</h2>
         <p>
-          Un soplo ritmado sobre el tiempo de explosión, a menudo mas
+          Un soplo ritmado sobre el tiempo de explosión, a menudo más
           fuerte en frío. Junta de colector, fisura de flexible, brida
           suelta después del catalizador. Impacto directo sobre la
           depuración y a menudo sobre el código{" "}
@@ -119,7 +119,7 @@ export function ArticleES11AveriasSonoras() {
         <h2>8. Ruido de inyector (injector noise)</h2>
         <p>
           Un claqueo seco y rápido, concentrado arriba del motor,
-          presente en diesel common rail y gasolina de inyección
+          presente en diésel common rail y gasolina de inyección
           directa. Inyector gripado, muelle fatigado, retorno de
           inyector con fuga. Coste: 80&nbsp;EUR (limpieza) a
           2000&nbsp;EUR (juego completo en algunos motores premium).
@@ -138,15 +138,15 @@ export function ArticleES11AveriasSonoras() {
         <p>
           No es una avería, pero es una clase esencial: evita los falsos
           positivos. Cuando el escaneo sale &laquo;normal engine&raquo;
-          con mas del 80&nbsp;% de confianza, sabes que nada visible
-          esta derivando. Es un boletín de salud, no un diagnóstico.
+          con más del 80&nbsp;% de confianza, sabes que nada visible
+          está derivando. Es un boletín de salud, no un diagnóstico.
         </p>
 
         <h2>11. Ruido de distribución / correa dentada</h2>
         <p>
-          Un ruido diferente de las correas de accesorios: mas sordo, a
+          Un ruido diferente de las correas de accesorios: más sordo, a
           menudo enmascarado por el resto del motor, visible sobre todo
-          para la IA que aisla la firma espectral. Tensor de
+          para la IA que aísla la firma espectral. Tensor de
           distribución fatigado, correa que empieza a saltar dientes,
           rodillo de reenvío gripado. Es la avería más cara de ignorar
           en motor de interferencia: 2000 a 8000&nbsp;EUR si se rompe.
@@ -161,12 +161,12 @@ export function ArticleES11AveriasSonoras() {
         <p>
           Estas 11 clases cubren alrededor del 85&nbsp;% de las averías
           mecánicas encontradas en clientela sobre motores de menos de
-          15 anos. La precisión global del modelo es del 91.3&nbsp;%.
-          Cuando ves una predicción por encima del 80&nbsp;%, actua
+          15 años. La precisión global del modelo es del 91.3&nbsp;%.
+          Cuando ves una predicción por encima del 80&nbsp;%, actúa
           rápido. Entre 60 y 80&nbsp;%, haz un segundo escaneo en la
           semana para confirmar. Por debajo del 60&nbsp;%, el sistema
           se mantiene prudente y muestra &laquo;indicativo&raquo;. Para
-          entender en profundidad como funciona la deteccion, lee{" "}
+          entender en profundidad como funciona la detección, lee{" "}
           <Link href="/es/blog/como-funciona-svm-tecnologia-escaneo-sonoro">
             la tecnología detrás del Escaneo Sonoro
           </Link>

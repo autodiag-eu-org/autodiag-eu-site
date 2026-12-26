@@ -71,7 +71,7 @@ export function ArticleGrincementFreins() {
           Deuxièmement, la vitrification. Les plaquettes chauffent trop (en
           descente de col, en trafic charge), une fine couche de résine se
           vitrifie et le coefficient de friction chute. Le grincement
-          devient constant, même au léger appui. A ce stade, il faut
+          devient constant, même au léger appui. À ce stade, il faut
           changer les plaquettes ET surfacer les disques.
         </p>
         <p>
@@ -87,16 +87,16 @@ export function ArticleGrincementFreins() {
           biais, le disque chauffe asymetriquement, et le grincement
           apparaît avec un déporté du véhicule au freinage. C&apos;est le
           cas le plus coûteux car un étrier neuf coûte entre 120 et 400
-          euros pose.
+          euros posé.
         </p>
 
         <h2>L&apos;effet cascade des freins negliges</h2>
         <p>
-          Un grincement ignore trois mois, c&apos;est généralement un
+          Un grincement ignoré trois mois, c&apos;est généralement un
           disque perdu. Les 60 euros d&apos;un jeu de plaquettes neuves
           deviennent 220 euros avec les disques. Pire : si l&apos;étrier
           surchauffe, le piston gonfle, le joint lâche, et la réparation
-          passe à 500 euros par cote. Un grincement ignore un an, c&apos;est
+          passe à 500 euros par côté. Un grincement ignoré un an, c&apos;est
           parfois la cloche de tambour arrière à changer, 300 euros
           supplémentaires. L&apos;effet cascade bien connu des mécaniciens
           transforme une réparation à 80 euros en facture à 900.
@@ -108,7 +108,7 @@ export function ArticleGrincementFreins() {
           avec 138 caractéristiques extraites en temps réel. Il atteint
           75.05% de précision, ce qui veut dire que sur dix scans, sept a
           huit diagnostics sont corrects au premier coup. Mieux : il
-          compare votre scan d&apos;aujourd&apos;hui a ceux des mois
+          compare votre scan d&apos;aujourd&apos;hui à ceux des mois
           précédents. Si la confiance &quot;frein&quot; passe de 15% en
           janvier à 55% en mars, c&apos;est un signal objectif
           d&apos;aggravation, peu importe que votre oreille se soit
@@ -118,8 +118,8 @@ export function ArticleGrincementFreins() {
         <h2>Le protocole de scan efficace</h2>
         <p>
           Pour un diagnostic frein fiable, ne scannez pas au ralenti.
-          Lancez l&apos;app, roulez sur une route a faible circulation,
-          faites trois freinages doux entre 60 et 30 km/h espaces de cinq
+          Lancez l&apos;app, roulez sur une route à faible circulation,
+          faites trois freinages doux entre 60 et 30 km/h espacés de cinq
           secondes, puis un freinage plus appuyé. L&apos;enregistrement
           capture la signature en conditions réelles, avec la vibration
           mécanique mais sans les bruits parasites du ralenti.
@@ -138,7 +138,7 @@ export function ArticleGrincementFreins() {
           </Link>
           . Cote moteur, si un code{" "}
           <Link href="/codes/p0171">P0171</Link>{" "}
-          apparaît en même temps que le grincement, pensez a vérifier
+          apparaît en même temps que le grincement, pensez à vérifier
           l&apos;assistance de frein : un problème de dépression peut
           fausser l&apos;appui et user prématurément un côté.
         </p>

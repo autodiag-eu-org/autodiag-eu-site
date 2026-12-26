@@ -22,7 +22,7 @@ export function ArticleDELenkungsklopfen() {
     },
     {
       q: "Funktioniert der Klang-Scan, wenn man das Lenkrad im Stand dreht?",
-      a: "Ja, um verschlissene Antriebswellen zu erkennen, weniger gut für Traggelenke, die dynamische Belastung brauchen. Das beste Protokoll ist gemischt: zehn Sekunden im Stand bei voll eingeschlagenem Lenkrad, dann dreissig Sekunden Fahrt auf abwechslungsreicher Strasse.",
+      a: "Ja, um verschlissene Antriebswellen zu erkennen, weniger gut für Traggelenke, die dynamische Belastung brauchen. Das beste Protokoll ist gemischt: zehn Sekunden im Stand bei voll eingeschlagenem Lenkrad, dann dreißig Sekunden Fahrt auf abwechslungsreicher Strasse.",
     },
   ];
 
@@ -49,7 +49,7 @@ export function ArticleDELenkungsklopfen() {
         <h2>Die Antriebswelle</h2>
         <p>
           Wenn Sie ein schnelles &laquo;Klick-Klick-Klick&raquo; hören,
-          wenn Sie in einem Parkhaus voll einschlagen, ist ein
+          wenn Sie in einem Parkhaus voll einschlagen, ist eine
           Achsmanschette gerissen. Das Fett ist ausgelaufen, Wasser und
           Staub sind eingedrungen, die Kugeln des Tripoden verschleissen
           und erzeugen dieses Ratschengeräusch. Anfangs ist es kein
@@ -103,9 +103,9 @@ export function ArticleDELenkungsklopfen() {
           Für einen effektiven Scan empfehle ich eine dreiteilige
           Sequenz. Zuerst drei volle Lenkradumdrehungen im Stand bei
           laufendem Motor: erkennt Antriebswellen und Federbeinlager.
-          Dann dreissig Sekunden Fahrt bei niedriger Geschwindigkeit auf
+          Dann dreißig Sekunden Fahrt bei niedriger Geschwindigkeit auf
           leicht holpriger Strasse mit zwei oder drei Einparkmanövern:
-          erkennt die Traggelenke. Schliesslich dreissig Sekunden
+          erkennt die Traggelenke. Schließlich dreißig Sekunden
           Geradeaus bei 90&nbsp;km/h auf abwechslungsreicher Strasse:
           erkennt Lenkgetriebe und Lenksäulenlager. Eine einzige
           zusammenhängende Aufnahme reicht.

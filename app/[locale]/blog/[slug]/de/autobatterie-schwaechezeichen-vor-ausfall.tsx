@@ -64,7 +64,7 @@ export function ArticleDEAutobatterieSchwaeche() {
           bei minus 18. Wenn Ihr Motor im Winter langsamer dreht als im
           Sommer, ist das das erste Signal. Ein längerer Start morgens
           als nachmittags ist ebenfalls typisch. Das charakteristische
-          Geräusch: der Anlasser kämpft statt frank zu singen.
+          Geräusch: der Anlasser quält sich, statt frei durchzudrehen.
         </p>
 
         <h2>Zeichen 2: Start/Stopp verweigert</h2>
@@ -115,7 +115,7 @@ export function ArticleDEAutobatterieSchwaeche() {
 
         <h2>Generator: der zweite Verdächtige</h2>
         <p>
-          Eine Batterie, die nicht lädt, kann einen müde Generator
+          Eine Batterie, die nicht lädt, kann einen müden Generator
           verbergen. Motor im Leerlauf, Spannung an den Polen muss
           zwischen 13,8 und 14,4&nbsp;V liegen. Niedriger: Ladung
           unzureichend. Höher (über 15&nbsp;V): verrückter Regler, der

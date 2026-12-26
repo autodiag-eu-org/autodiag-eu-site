@@ -5,16 +5,16 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleControlePreventifSon() {
   const faq: FaqItem[] = [
     {
-      q: "A quel moment dois-je scanner avant le contrôle technique ?",
+      q: "À quel moment dois-je scanner avant le contrôle technique ?",
       a: "Idéalement deux semaines avant la date du CT. Ça vous laisse le temps d&apos;aller chez le garagiste, commander une pièce si besoin, et refaire le scan pour vérifier la réparation. Plus tard, vous êtes pris par le temps et force d&apos;accepter un devis en urgence.",
     },
     {
       q: "Quels pays ce protocole couvre-t-il ?",
-      a: "France (CT), Royaume-Uni (MOT), Allemagne (TUV), Espagne (ITV), Portugal (IPO), Suisse (MFK). Les points de contrôle varient mais les pièces mécaniques fondamentales sont identiques et le scan sonore fonctionne partout.",
+      a: "France (CT), Royaume-Uni (MOT), Allemagne (TÜV), Espagne (ITV), Portugal (IPO), Suisse (MFK). Les points de contrôle varient mais les pièces mécaniques fondamentales sont identiques et le scan sonore fonctionne partout.",
     },
     {
       q: "Combien coûte une contre-visite en moyenne ?",
-      a: "Entre 35 et 90 euros selon le pays et le centre. A cela s&apos;ajoutent les 150 a 400 euros de réparation d&apos;urgence (tarifs plus eleves quand on a 48h pour repasser). Un scan préventif a zéro euro évite cette double dose.",
+      a: "Entre 35 et 90 euros selon le pays et le centre. À cela s&apos;ajoutent les 150 à 400 euros de réparation d&apos;urgence (tarifs plus élevés quand on a 48h pour repasser). Un scan préventif à zéro euro évite cette double dose.",
     },
     {
       q: "Le scan détecte-t-il les points de refus électriques ?",
@@ -35,7 +35,7 @@ export function ArticleControlePreventifSon() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevention"
+        category="Prévention"
       >
         <p>
           Le contrôle technique est souvent vécu comme une loterie. On
@@ -44,7 +44,7 @@ export function ArticleControlePreventifSon() {
           payer et une réparation d&apos;urgence souvent plus chère que
           si on avait eu le temps de comparer. Pourtant, avec un scan
           sonore bien fait deux semaines avant, la quasi-totalité des
-          mauvaises surprises disparaissent. Voici la méthode complete.
+          mauvaises surprises disparaissent. Voici la méthode complète.
         </p>
 
         <h2>Pourquoi deux semaines avant ?</h2>
@@ -72,7 +72,7 @@ export function ArticleControlePreventifSon() {
           sifflements aérodynamiques. Deuxième scan : trente secondes
           sur une route bosselée entre 40 et 60 km/h. Objectif :
           suspensions, silentblocs, biellettes. Troisième scan : dix
-          secondes de manoeuvres en parking avec volant a fond.
+          secondes de manœuvres en parking avec volant à fond.
           Objectif : cardans, rotules de direction, pompe hydraulique
           d&apos;assistance. Quatrième scan : trois freinages doux
           successifs entre 60 et 30 km/h. Objectif : plaquettes,
@@ -90,7 +90,7 @@ export function ArticleControlePreventifSon() {
           voir si ça monte. Entre 55 et 75%, vérifier : demander au
           mécanicien de regarder ce point spécifique. Au-delà de 75%,
           agir maintenant : la pièce est probablement déjà en défaut
-          significatif. Cette grillé est calibrée pour minimiser les
+          significatif. Cette grille est calibrée pour minimiser les
           faux positifs et maximiser la détection précoce sans créer
           d&apos;anxiété inutile.
         </p>
@@ -104,14 +104,14 @@ export function ArticleControlePreventifSon() {
           évitez une contre-visite et faites votre réparation
           tranquillement, vous économisez environ 100 à 150 euros par
           cycle CT. Sur la durée de vie d&apos;une voiture (dix CT en
-          moyenne), c&apos;est 1 000 à 1 500 euros non depenses. Juste
+          moyenne), c&apos;est 1 000 à 1 500 euros non dépensés. Juste
           en prévention.
         </p>
 
         <h2>Les pays et leurs spécificités</h2>
         <p>
           En France, le CT vérifié 133 points dont suspension, freinage,
-          direction, émissions. En Allemagne, le TUV est plus stricte
+          direction, émissions. En Allemagne, le TÜV est plus stricte
           sur la corrosion et le châssis. Au Royaume-Uni, le MOT est
           particulièrement attentif aux émissions et à l&apos;éclairage.
           En Espagne et au Portugal, l&apos;ITV et l&apos;IPO suivent
@@ -121,22 +121,22 @@ export function ArticleControlePreventifSon() {
           électriques et d&apos;émissions complémentaires varie.
         </p>
 
-        <h2>Le cas concret d&apos;un scan qui a sauve un CT</h2>
+        <h2>Le cas concret d&apos;un scan qui a sauvé un CT</h2>
         <p>
           Laissez-moi vous raconter un exemple typique. Un utilisateur
           bêta passe son scan dix jours avant le CT. Classe
           &quot;direction&quot; à 68%. Il consulte son mécanicien
-          habituel, qui confirme qu&apos;une rotule de direction a du
+          habituel, qui confirme qu&apos;une rotule de direction à du
           jeu. Réparation : 130 euros, pièce commandée et installée le
           lendemain. Le jour du CT, tout passe, zéro point. Sans le
           scan, deux scénarios possibles : soit le CT détecte la rotule
           et il repart en urgence pour réparer dans la semaine
           (facture 180 euros + contre-visite 45 euros), soit le CT ne
           la détecte pas et la rotule casse trois mois plus tard en
-          rond-point (accident évite de justesse, franchise et
-          réparation complete du train avant, 1 500 euros et plus).
+          rond-point (accident évité de justesse, franchise et
+          réparation complète du train avant, 1 500 euros et plus).
           Trente euros d&apos;installation d&apos;app, cinquante euros
-          économises au meilleur cas, mille euros evites au pire.
+          économisés au meilleur cas, mille euros évités au pire.
         </p>
 
         <h2>Pour aller plus loin</h2>
@@ -157,7 +157,7 @@ export function ArticleControlePreventifSon() {
           . Et si un code{" "}
           <Link href="/codes/p0300">P0300</Link>{" "}
           apparaît pendant votre préparation, traitez-le en priorité :
-          les ratées d&apos;allumage sont un motif de refus immédiat
+          les ratés d&apos;allumage sont un motif de refus immédiat
           dans la plupart des pays européens.
         </p>
       </ArticleLayoutV2>

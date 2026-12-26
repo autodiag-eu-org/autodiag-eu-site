@@ -33,7 +33,7 @@ export function ArticleDEOBD2Verstehen() {
         einheitliches Protokoll-Set, ein gemeinsamer Basis-Codekatalog. In
         Europa wurde der Standard als <strong>EOBD</strong> (European OBD)
         übernommen: 2001 für Benziner, 2004 für Dieselfahrzeuge. Heute
-        hat praktisch jedes Auto auf Europas Strassen eine OBD2-Buchse.
+        hat praktisch jedes Auto auf Europas Straßen eine OBD2-Buchse.
       </p>
 
       <h2>Was steckt technisch dahinter?</h2>
@@ -128,7 +128,7 @@ export function ArticleDEOBD2Verstehen() {
         Leerlauf?
       </p>
 
-      <h3>Praeventivdiagnose</h3>
+      <h3>Präventivdiagnose</h3>
       <p>
         OBD2 warnt nicht erst bei einem Defekt &mdash; es zeigt Tendenzen.
         Wenn die Lambdawerte schleichend abdriften oder die

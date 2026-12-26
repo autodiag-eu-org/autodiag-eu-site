@@ -9,8 +9,8 @@ export function ArticlePTLuzESP() {
       a: "Sim, mas sem as assistências eletrónicas de estabilidade. A travagem clássica e as assistências básicas continuam a funcionar. Reduza a velocidade, evite manobras bruscas e repare rapidamente. Em condições húmidas, com gelo ou em curva apertada, a ausência de ESP aumenta significativamente o risco de perda de controlo.",
     },
     {
-      q: "Qual e a diferença entre ESP e ABS?",
-      a: "O ABS impede o bloqueio das rodas ao travar. O ESP (controlo de trajetória) corrige uma perda de trajetória travando seletivamente uma ou varias rodas e reduzindo o binário do motor. ESP e ABS partilham alguns sensores (velocidade de roda), pelo que uma avaria comum pode acender ambas as luzes. O ESP usa além disso um sensor de guinada e um sensor de ângulo do volante.",
+      q: "Qual é a diferença entre ESP e ABS?",
+      a: "O ABS impede o bloqueio das rodas ao travar. O ESP (controlo de trajetória) corrige uma perda de trajetória travando seletivamente uma ou várias rodas e reduzindo o binário do motor. ESP e ABS partilham alguns sensores (velocidade de roda), pelo que uma avaria comum pode acender ambas as luzes. O ESP usa além disso um sensor de guinada e um sensor de ângulo do volante.",
     },
     {
       q: "Quanto custa uma reparação do ESP?",
@@ -18,11 +18,11 @@ export function ArticlePTLuzESP() {
     },
     {
       q: "A luz ESP pode acender sem avaria real?",
-      a: "Sim, em alguns casos benignos. Uma bateria fraca pode desencadear um defeito transitório. Uma desmontagem recente de pneu pode desadaptar temporariamente um sensor de velocidade. Uma desativação manual através do botão ESP OFF acende uma luz diferente. Uma reaprendizagem do sensor de ângulo do volante após substituir uma rotula pode ser necessária.",
+      a: "Sim, em alguns casos benignos. Uma bateria fraca pode desencadear um defeito transitório. Uma desmontagem recente de pneu pode desadaptar temporariamente um sensor de velocidade. Uma desativação manual através do botão ESP OFF acende uma luz diferente. Uma reaprendizagem do sensor de ângulo do volante após substituir uma rótula pode ser necessária.",
     },
     {
       q: "Que códigos OBD2 acompanham tipicamente uma luz ESP?",
-      a: "Os códigos C0035 a C0050 para os sensores de velocidade de roda, C0196 para o sensor de ângulo do volante, C0265 para o bloco hidráulico ESP, C0710 para o sensor de guinada. Um scan OBD2 com acesso aos módulos de chassis (não só motor) e necessário para os ler &mdash; nem todos os scanners de consumo o permitem.",
+      a: "Os códigos C0035 a C0050 para os sensores de velocidade de roda, C0196 para o sensor de ângulo do volante, C0265 para o bloco hidráulico ESP, C0710 para o sensor de guinada. Um scan OBD2 com acesso aos módulos de chassis (não só motor) é necessário para os ler &mdash; nem todos os scanners de consumo o permitem.",
     },
   ];
 
@@ -40,27 +40,27 @@ export function ArticlePTLuzESP() {
         <p>
           A luz ESP, esse pequeno triângulo ou carro a derrapar no seu
           tablier, preocupa com razão. Sinaliza que a estabilidade
-          eletrónica esta desativada, parcial ou totalmente. Ao
+          eletrónica está desativada, parcial ou totalmente. Ao
           contrário da luz de motor que pode ficar acesa meses sem
           drama, a luz ESP deve ser tratada rapidamente: afeta
-          diretamente a segurança ativa do veiculo.
+          diretamente a segurança ativa do veículo.
         </p>
 
-        <h2>O que e realmente o ESP</h2>
+        <h2>O que é realmente o ESP</h2>
         <p>
-          ESP significa Electronic Stability Program. E um sistema que
+          ESP significa Electronic Stability Program. É um sistema que
           compara permanentemente a trajetória pretendida pelo condutor
           (ângulo do volante, aceleração do pedal) com a trajetória
           real (sensor de guinada, velocidades de roda). Em caso de
-          desvio, trava seletivamente uma ou varias rodas e reduz o
-          binário do motor para devolver o veiculo a trajetória. E
+          desvio, trava seletivamente uma ou várias rodas e reduz o
+          binário do motor para devolver o veículo a trajetória. É
           obrigatório em todos os carros novos vendidos na Europa desde
           2014.
         </p>
 
         <h2>Causa 1: sensor de velocidade de roda</h2>
         <p>
-          E a causa mais frequente, cerca de 40&nbsp;% dos casos. O
+          É a causa mais frequente, cerca de 40&nbsp;% dos casos. O
           sensor lê um alvo dentado no cubo. Suja-se com depósitos de
           travão, parte por impacto ou simplesmente envelhece. A
           substituição custa 80 a 200 euros a peça, mais 60 a 120 euros
@@ -70,7 +70,7 @@ export function ArticlePTLuzESP() {
 
         <h2>Causa 2: sensor de ângulo do volante desadaptado</h2>
         <p>
-          Após uma troca de rotula, um alinhamento mal feito ou um
+          Após uma troca de rótula, um alinhamento mal feito ou um
           impacto, o sensor de ângulo do volante pode perder o seu
           zero. O ESP deteta a incoerência e desativa-se por segurança.
           A solução: uma reaprendizagem na oficina com uma ferramenta
@@ -78,7 +78,7 @@ export function ArticlePTLuzESP() {
           avariado, substituição entre 150 e 400 euros.
         </p>
 
-        <h2>Causa 3: sensor de guinada e acelerometro</h2>
+        <h2>Causa 3: sensor de guinada e acelerómetro</h2>
         <p>
           Situado sob o banco ou na consola central, este sensor mede
           as rotações em torno do eixo vertical e as acelerações
@@ -98,8 +98,8 @@ export function ArticlePTLuzESP() {
 
         <h2>Causa 5: bloco hidráulico ESP</h2>
         <p>
-          O bloco hidráulico ESP contem as electrovalvulas que travam
-          seletivamente cada roda. Quando avaria, e a reparação mais
+          O bloco hidráulico ESP contém as electrovalvulas que travam
+          seletivamente cada roda. Quando avaria, é a reparação mais
           cara: 600 a 1800 euros a peça mais 150 a 300 euros de mão de
           obra e codificação. As reparações eletrónicas especializadas
           (cerca de 400 euros) são uma alternativa viável em alguns
@@ -110,9 +110,9 @@ export function ArticlePTLuzESP() {
         <p>
           Ao contrário dos códigos de motor, os códigos de chassis
           começam por C. Não são acessíveis a todos os scanners de
-          consumo. E preciso uma ferramenta que dialogue com o módulo
+          consumo. É preciso uma ferramenta que dialogue com o módulo
           ABS ESP no CAN bus do chassis. Uma vez identificado o código,
-          a causa e quase sempre clara. Veja{" "}
+          a causa é quase sempre clara. Veja{" "}
           
             como ler códigos OBD2 com um telemóvel
           
@@ -122,10 +122,10 @@ export function ArticlePTLuzESP() {
         <h2>Como evitar o problema</h2>
         <p>
           Primeira regra: nunca lavar com karcher em jato direto os
-          sensores de roda, pode arranca-los ou fazer subir água ao
+          sensores de roda, pode arrancá-los ou fazer subir água ao
           conetor. Segunda regra: uma manutenção seria das pastilhas e
           discos evita a sujidade dos sensores por limalha. Terceira
-          regra: um controlo visual regular dos feixes sob o veiculo
+          regra: um controlo visual regular dos feixes sob o veículo
           deteta roedores e atritos prematuros. Veja{" "}
           
             o checkup visual em 5 pontos

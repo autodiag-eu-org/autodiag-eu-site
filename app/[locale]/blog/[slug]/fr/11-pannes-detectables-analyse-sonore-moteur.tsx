@@ -10,19 +10,19 @@ export function Article11PannesSonores() {
     },
     {
       q: "Le scan peut-il confondre deux pannes ?",
-      a: "Oui, c&apos;est la limite naturelle de tout classifieur. Un bruit de roulement à basse fréquence peut être confondu avec un jeu de bielle dans 8% des cas. C&apos;est pour ça que le système affiche toujours une confiance : sous 60%, le résultat est marque &quot;à surveiller&quot; et l&apos;on recommande un second scan.",
+      a: "Oui, c&apos;est la limite naturelle de tout classifieur. Un bruit de roulement à basse fréquence peut être confondu avec un jeu de bielle dans 8% des cas. C&apos;est pour ça que le système affiche toujours une confiance : sous 60%, le résultat est marqué &quot;à surveiller&quot; et l&apos;on recommande un second scan.",
     },
     {
       q: "Quelle est la panne la plus facile à détecter ?",
-      a: "Les fuites d&apos;air d&apos;admission (air leak) ont la meilleure précision, autour de 96%. Le sifflement aigu et continu est très distinct des autres sons moteur. A l&apos;oppose, les ratées d&apos;allumage (misfire) sont plus difficiles à 87% car elles se confondent parfois avec un ralenti irrégulier normal sur moteur diesel.",
+      a: "Les fuites d&apos;air d&apos;admission (air leak) ont la meilleure précision, autour de 96%. Le sifflement aigu et continu est très distinct des autres sons moteur. À l&apos;opposé, les ratés d&apos;allumage (misfire) sont plus difficiles à 87% car elles se confondent parfois avec un ralenti irrégulier normal sur moteur diesel.",
     },
     {
       q: "Combien coûte ignorer un bruit suspect ?",
-      a: "Tout dépend de la panne. Une courroie de distribution qui casse sur un moteur a interférences coûte entre 2000 et 8000 euros de réparation. Un roulement de vilebrequin qui lâche détruit le moteur complet, souvent au-delà de 4000 euros. Un sifflement turbo ignore peut coûter 1500 euros de remplacement.",
+      a: "Tout dépend de la panne. Une courroie de distribution qui casse sur un moteur à interférences coûte entre 2000 et 8000 euros de réparation. Un roulement de vilebrequin qui lâche détruit le moteur complet, souvent au-delà de 4000 euros. Un sifflement turbo ignoré peut coûter 1500 euros de remplacement.",
     },
     {
       q: "Faut-il un moteur froid ou chaud pour le scan ?",
-      a: "Les deux sont utiles mais répondent a des questions différentes. Moteur froid, vous détectez les jeux mécaniques et les bruits de démarrage. Moteur chaud à température normale, vous détectez les fuites d&apos;huile, les usures de roulement chauds, et l&apos;état du turbo. Idéal : faire les deux et comparer.",
+      a: "Les deux sont utiles mais répondent à des questions différentes. Moteur froid, vous détectez les jeux mécaniques et les bruits de démarrage. Moteur chaud à température normale, vous détectez les fuites d&apos;huile, les usures de roulement chauds, et l&apos;état du turbo. Idéal : faire les deux et comparer.",
     },
   ];
 
@@ -38,7 +38,7 @@ export function Article11PannesSonores() {
         category="Diagnostic"
       >
         <p>
-          Voici la liste complete des 11 classes de pannes que le scan sonore
+          Voici la liste complète des 11 classes de pannes que le scan sonore
           AutoDiag EU est aujourd&apos;hui capable de reconnaître. Chacune a
           été entraînée sur plusieurs centaines d&apos;enregistrements réels,
           étiquetés à la main, couvrant des moteurs essence, diesel, GPL,
@@ -50,8 +50,8 @@ export function Article11PannesSonores() {
         <h2>1. Claquement moteur (knock)</h2>
         <p>
           Un son métallique, souvent décrit comme &quot;billes dans une
-          boîte&quot;, qui apparaît sous charge ou à la reaccleration. Cause
-          fréquente : auto-allumage du à un carburant de mauvaise qualité ou
+          boîte&quot;, qui apparaît sous charge ou à la réaccélération. Cause
+          fréquente : auto-allumage dû à un carburant de mauvaise qualité ou
           une sonde cliquetis défaillante, parfois usure de coussinet. Coût :
           de 40 euros (changement bougies) à 3500 euros (réfection bas moteur).
           Le scan distingue un claquement léger (avertissement) d&apos;un
@@ -62,18 +62,18 @@ export function Article11PannesSonores() {
         <p>
           Un grondement sourd, à basse fréquence (50-200 Hz), qui varie avec le
           régime moteur. Indique un roulement de bielle, de vilebrequin ou
-          d&apos;arbre a cames fatigue. Coût : si détecte tôt, 300 à 800 euros
-          de coussinets. Si ignore, casse moteur complete, 3500 à 6000 euros.
+          d&apos;arbre à cames fatigué. Coût : si détecte tôt, 300 à 800 euros
+          de coussinets. Si ignoré, casse moteur complet, 3500 à 6000 euros.
           C&apos;est la panne ou la détection précoce rapporte le plus gros
           retour sur investissement.
         </p>
 
         <h2>3. Fuite d&apos;air d&apos;admission (air leak)</h2>
         <p>
-          Un sifflement aigu, continu, souvent plus fort au ralenti qu&apos;a
+          Un sifflement aigu, continu, souvent plus fort au ralenti qu&apos;à
           haut régime. Une durite d&apos;admission fendue, un joint de
-          collecteur fatigue, une prise d&apos;air sur le boîtier papillon.
-          Souvent corrélé a un code{" "}
+          collecteur fatigué, une prise d&apos;air sur le boîtier papillon.
+          Souvent corrélé à un code{" "}
           <Link href="/codes/p0171">P0171 — mélange pauvre</Link>. Coût : 15
           à 200 euros si vous le détectez tôt, contre 400 à 800 euros si la
           sonde lambda finit par morfler.
@@ -81,7 +81,7 @@ export function Article11PannesSonores() {
 
         <h2>4. Fuite d&apos;échappement (exhaust leak)</h2>
         <p>
-          Un souffle rythme sur le temps d&apos;explosion, souvent plus fort a
+          Un souffle rythmé sur le temps d&apos;explosion, souvent plus fort à
           froid. Joint de collecteur, fissure de flexible, bride relâchée
           après le catalyseur. Impact direct sur la dépollution et souvent sur
           le code{" "}
@@ -94,7 +94,7 @@ export function Article11PannesSonores() {
           Un sifflement aigu qui monte avec la charge, différent du simple
           bruit de compresseur normal. Peut indiquer un jeu d&apos;axe, une
           fuite sur la canalisation d&apos;air, ou un wastegate qui vibre.
-          Coût : 200 à 1800 euros selon la panne. A ne jamais ignorer : un
+          Coût : 200 à 1800 euros selon la panne. À ne jamais ignorer : un
           turbo qui lâche peut envoyer de l&apos;huile dans l&apos;admission
           et détruire le moteur.
         </p>
@@ -110,7 +110,7 @@ export function Article11PannesSonores() {
 
         <h2>7. Cliquetis (tick)</h2>
         <p>
-          Un tapping rapide et régulier, aligne sur le régime moteur. Souvent
+          Un tapping rapide et régulier, aligné sur le régime moteur. Souvent
           les poussoirs hydrauliques (niveau d&apos;huile bas, huile trop
           vieille) ou un injecteur encrassé. Coût : une vidange avec huile de
           bonne qualité suffit dans 60% des cas. Sinon, nettoyage injecteurs
@@ -119,9 +119,9 @@ export function Article11PannesSonores() {
 
         <h2>8. Bruit d&apos;injecteur (injector noise)</h2>
         <p>
-          Un claquement sec et rapide, concentre en haut du moteur, présent
+          Un claquement sec et rapide, concentré en haut du moteur, présent
           sur les diesels common rail et les injections directes essence.
-          Injecteur grippe, ressort fatigue, retour d&apos;injecteur fuyant.
+          Injecteur grippé, ressort fatigué, retour d&apos;injecteur fuyant.
           Coût : 80 euros (nettoyage) à 2000 euros (jeu complet sur certains
           moteurs premium).
         </p>
@@ -149,9 +149,9 @@ export function Article11PannesSonores() {
           Un bruit différent des courroies d&apos;accessoires : plus sourd,
           souvent masqué par le reste du moteur, visible surtout par
           l&apos;IA qui isole la signature spectrale. Tendeur de distribution
-          fatigue, courroie qui commence a saut de dent, galet de renvoi
-          grippe. C&apos;est la panne la plus chère a ignorer sur un moteur a
-          interférences : 2000 a 8000 euros si elle casse. A lire
+          fatigue, courroie qui commence à saut de dent, galet de renvoi
+          grippé. C&apos;est la panne la plus chère à ignorer sur un moteur à
+          interférences : 2000 à 8000 euros si elle casse. À lire
           impérativement :{" "}
           <Link href="/blog/courroie-distribution-usee-detecter-par-son">
             détecter une courroie de distribution usée par le son

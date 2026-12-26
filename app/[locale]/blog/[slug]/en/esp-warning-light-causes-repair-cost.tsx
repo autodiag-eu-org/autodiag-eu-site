@@ -53,7 +53,7 @@ export function ArticleESPWarningLight() {
           throttle input) with the actual trajectory (yaw sensor,
           wheel speeds). When there is a mismatch, it selectively
           brakes one or several wheels and cuts engine torque to
-          bring the vehicle back on line. It has been mandatory on
+          bring the vehicle back on course. It has been mandatory on
           all new cars sold in Europe since 2014.
         </p>
 

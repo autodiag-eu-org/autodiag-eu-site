@@ -14,10 +14,10 @@ export function ArticleVoyantHuileAllume() {
     },
     {
       q: "Que se passe-t-il si le niveau d&apos;huile est bon mais le voyant reste allumé ?",
-      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurisé plus : pompe a huile défaillante, crépine bouchée, clapet régulateur grippe, ou pression réelle anormale. Le capteur peut aussi être défectueux (chance). Ne prenez pas le risque de rouler pour vérifier — faites remorquer et diagnostiquer. Réparer une pompe coûte 200 à 600 euros, réparer un moteur casse coûte 10 à 30 fois plus.",
+      a: "C&apos;est une situation grave. Cela signifie que le circuit ne pressurise plus : pompe à huile défaillante, crépine bouchée, clapet régulateur grippe, ou pression réelle anormale. Le capteur peut aussi être défectueux (chance). Ne prenez pas le risque de rouler pour vérifier — faites remorquer et diagnostiquer. Réparer une pompe coûte 200 à 600 euros, réparer un moteur casse coûte 10 à 30 fois plus.",
     },
     {
-      q: "A quelle fréquence faut-il vérifier le niveau d&apos;huile ?",
+      q: "À quelle fréquence faut-il vérifier le niveau d&apos;huile ?",
       a: "Une fois par mois minimum, une fois par semaine si la voiture consomme. Moteur froid, sur terrain plat, attendre 5 minutes après l&apos;arrêt pour que l&apos;huile redescende. Le niveau doit être entre le min et le max de la jauge. Un écart plus grand que 1 litre entre deux vérifications mensuelles est anormal et mérite un diagnostic.",
     },
     {
@@ -54,7 +54,7 @@ export function ArticleVoyantHuileAllume() {
           moteur. Cela peut venir d&apos;un niveau trop bas, d&apos;une
           pompe défaillante, d&apos;une crépine obstruée, ou d&apos;un
           capteur défectueux. Dans les trois premiers cas, chaque seconde
-          compte. Les coussinets de vilebrequin et d&apos;arbre a cames
+          compte. Les coussinets de vilebrequin et d&apos;arbre à cames
           fonctionnent sur un film d&apos;huile d&apos;une dizaine de
           microns. Sans ce film, le métal frotte sur le métal et les
           pièces se détruisent en quelques dizaines de secondes.
@@ -74,8 +74,8 @@ export function ArticleVoyantHuileAllume() {
 
         <h2>Voyant orange : pas d&apos;urgence, juste un rappel</h2>
         <p>
-          Le voyant orange, souvent accompagne du texte OIL CHANGE ou
-          SERVICE, est un simple rappel de vidange base sur le
+          Le voyant orange, souvent accompagné du texte OIL CHANGE ou
+          SERVICE, est un simple rappel de vidange basé sur le
           kilométrage ou la durée. Il n&apos;indique absolument aucun
           problème mécanique. Vous pouvez continuer à rouler normalement
           et prendre rendez-vous chez votre garage ou centre-auto dans
@@ -86,9 +86,9 @@ export function ArticleVoyantHuileAllume() {
         <h2>Causes typiques d&apos;un voyant rouge</h2>
         <p>
           Niveau d&apos;huile très bas : la conséquence la plus fréquente,
-          souvent due à une consommation progressive négligée. Pompe a
+          souvent due à une consommation progressive négligée. Pompe à
           huile fatiguée : 200 à 600 euros de remplacement. Crépine
-          bouchée par des dépôts ou du calamine : souvent liée à une
+          bouchée par des dépôts ou de la calamine : souvent liée à une
           huile trop vieille ou un moteur en souffrance. Capteur de
           pression défectueux : 40 à 150 euros, le plus rassurant des
           scénarios. Clapet régulateur grippe : 150 à 400 euros.
@@ -140,7 +140,7 @@ export function ArticleVoyantHuileAllume() {
         <p>
           Beaucoup de voitures allument tous les voyants 2 secondes au
           démarrage pour tester les ampoules. Le voyant huile rouge
-          s&apos;éteint des que le moteur tourne. S&apos;il reste allumé
+          s&apos;éteint dès que le moteur tourne. S&apos;il reste allumé
           plus de 3 secondes après le démarrage, traitez ça comme un
           voyant actif et appliquez la procédure d&apos;urgence. Ne pas
           hésiter, ne pas attendre, ne pas rouler pour tester.
@@ -150,7 +150,7 @@ export function ArticleVoyantHuileAllume() {
         <p>
           Couleur rouge = stop immédiat. Couleur orange = rendez-vous
           dans la semaine. Si vous devez retenir une seule chose de cet
-          article, c&apos;est celle-la. Cette règle a sauve plus de
+          article, c&apos;est celle-la. Cette règle a sauvé plus de
           moteurs que n&apos;importe quelle technologie de diagnostic.
         </p>
       </ArticleLayoutV2>

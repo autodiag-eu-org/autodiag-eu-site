@@ -22,7 +22,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
     },
     {
       q: "Kann ich mit leichtem Klopfen fahren?",
-      a: "Bis zur Werkstatt ja, sanft, ohne hohe Drehzahlen. Nicht darüber hinaus. Jeder Kilometer mit mechanischem Klopfen verschlimmert den Verschleiss exponentiell.",
+      a: "Bis zur Werkstatt ja, sanft, ohne hohe Drehzahlen. Nicht darüber hinaus. Jeder Kilometer mit mechanischem Klopfen verschlimmert den Verschleiß exponentiell.",
     },
   ];
 
@@ -57,7 +57,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
           Zündung oder defekten Klopfsensor (Code{" "}
           <Link href="/de/codes/p0325">P0325</Link>
           ). Zweite Familie: mechanisches Klopfen, oder Kolbenkippen. Ein
-          dumpferer Ton, vor allem kalt, durch zu grosses Spiel zwischen
+          dumpferer Ton, vor allem kalt, durch zu großes Spiel zwischen
           Kolben und Laufbüchse. Dritte Familie: Pleuelklopfen, das
           schlimmste. Ein rhythmisches Hämmern, das verschlissene
           Pleuellager anzeigt.
@@ -68,7 +68,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
           Das menschliche Ohr hat drei grosse Schwächen für diese
           Diagnose. Es misst die Periode nicht präzise (zweimal pro
           Umdrehung oder einmal, für Sie ist es dasselbe tack tack). Es
-          trennt die Frequenzen nicht. Schliesslich gewöhnt es sich
+          trennt die Frequenzen nicht. Schließlich gewöhnt es sich
           schnell: nach drei Minuten klassifiziert Ihr Gehirn das
           Geräusch als &laquo;Hintergrund&raquo;. Der SVM hat keinen
           dieser Nachteile: er misst präzise, trennt die Bänder in den
@@ -117,7 +117,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
         <p>
           Ein klopfender Motor bleibt nicht in diesem Zustand. Das
           mechanische Spiel wächst, Metallpartikel verunreinigen das Öl,
-          das verunreinigte Öl verschleisst die anderen Lager, und in
+          das verunreinigte Öl verschleißt die anderen Lager, und in
           sechs Monaten wird aus einer 500&nbsp;EUR-Reparatur ein
           Motortausch komplett. Darum bestehen wir so sehr auf
           Früherkennung. Ein monatlicher Klang-Scan liefert eine

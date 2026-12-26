@@ -18,11 +18,11 @@ export function ArticleSifflementVentilation() {
     },
     {
       q: "Le scan habitacle détecte-t-il une fuite de clim ?",
-      a: "Indirectement. Une fuite de clim se traduit par un compresseur qui s&apos;enclenche plus souvent (bruit répète) et parfois par un sifflement du detendeur en sous-charge. Le SVM ne classe pas directement une fuite mais signale l&apos;anomalie de signature.",
+      a: "Indirectement. Une fuite de clim se traduit par un compresseur qui s&apos;enclenche plus souvent (bruit répète) et parfois par un sifflement du détendeur en sous-charge. Le SVM ne classe pas directement une fuite mais signale l&apos;anomalie de signature.",
     },
     {
       q: "Un sifflement constant peut-il venir d&apos;ailleurs que la clim ?",
-      a: "Oui : un joint de porte défaillant qui siffle à 110 km/h, une prise d&apos;air moteur qui remonte par le tablier, ou un rétroviseur mal ajuste. L&apos;IA fait la différence grâce à la zone spectrale : 2-4 kHz pour les joints, 6-10 kHz pour la ventilation.",
+      a: "Oui : un joint de porte défaillant qui siffle à 110 km/h, une prise d&apos;air moteur qui remonte par le tablier, ou un rétroviseur mal ajusté. L&apos;IA fait la différence grâce à la zone spectrale : 2-4 kHz pour les joints, 6-10 kHz pour la ventilation.",
     },
   ];
 
@@ -43,20 +43,20 @@ export function ArticleSifflementVentilation() {
           d&apos;appréciation : ce sont souvent les premiers signaux
           faibles d&apos;un système de climatisation qui commence à
           fatiguer, et le passage d&apos;un problème à 20 euros (filtre)
-          à un problème à 900 euros (compresseur) se joue sur trois a
+          à un problème à 900 euros (compresseur) se joue sur trois à
           six mois. Le Scan Sonore habitacle capte ces signaux très tôt.
         </p>
 
         <h2>La soufflante et son roulement</h2>
         <p>
           Le moteur de ventilation est un petit moteur électrique avec
-          un roulement a billes interne. Quand il commence à fatiguer,
-          il émet un sifflement module par la vitesse de rotation :
-          faible a vitesse 1, fort a vitesse 4. C&apos;est très
-          caractéristique. Sur le plan spectral, le roulement fatigue
+          un roulement à billes interne. Quand il commence à fatiguer,
+          il émet un sifflement modulé par la vitesse de rotation :
+          faible à vitesse 1, fort à vitesse 4. C&apos;est très
+          caractéristique. Sur le plan spectral, le roulement fatigué
           ajoute des harmoniques vers 2-5 kHz qui n&apos;existent pas
           sur un moteur sain. Le SVM habitacle reconnaît cette
-          signature dans sa classe &quot;ventilation&quot; et la
+          signature dans sa classe &quot;ventilation&quot; et là
           sépare des autres bruits.
         </p>
 
@@ -77,7 +77,7 @@ export function ArticleSifflementVentilation() {
           Un claquement ou un grincement répétitif quand vous changez la
           direction d&apos;air (pieds, visage, pare-brise) indique un
           moteur de volet fatigue ou une came plastique cassée. Sur
-          beaucoup de vehicules, le problème devient invisible dans le
+          beaucoup de véhicules, le problème devient invisible dans le
           tableau de bord et vous ne pouvez plus diriger l&apos;air. Le
           remplacement coûte entre 200 et 600 euros selon
           l&apos;accessibilité. Détecte à l&apos;étape &quot;claquement
@@ -92,7 +92,7 @@ export function ArticleSifflementVentilation() {
           embrayage magnétique use. Un ronronnement rauque continu
           indique les roulements internes du compresseur qui
           s&apos;essoufflent. Un sifflement aigu pendant la régulation
-          indique souvent un detendeur bouché. Les trois signatures ont
+          indique souvent un détendeur bouché. Les trois signatures ont
           des zones spectrales bien distinctes que l&apos;analyse 138
           caractéristiques isole. Budget : 120 euros pour un embrayage,
           400 à 900 euros pour un compresseur complet.
@@ -106,7 +106,7 @@ export function ArticleSifflementVentilation() {
           fait tourner plus le compresseur, qui chauffe encore plus. En
           six mois vous passez d&apos;un sifflement à une recharge de
           gaz ET un remplacement de compresseur ET un désinfectant à
-          cause des moisissures dans l&apos;evaporateur. Facture totale
+          cause des moisissures dans l&apos;évaporateur. Facture totale
           de l&apos;inaction : 1 100 euros. Facture d&apos;une
           intervention au premier signe : 180 euros.
         </p>
@@ -115,10 +115,10 @@ export function ArticleSifflementVentilation() {
         <p>
           La classe &quot;ventilation&quot; de notre modèle habitacle
           est l&apos;une des plus precises car ses bruits sont très
-          caractéristiques et peu melanges avec le reste. Sur notre jeu
+          caractéristiques et peu mélangés avec le reste. Sur notre jeu
           de test, elle dépasse les 80% de précision individuelle
           (tandis que la précision globale 7 classes est de 75.05%).
-          C&apos;est une classe ou vous pouvez faire confiance au
+          C&apos;est une classe où vous pouvez faire confiance au
           diagnostic même avec une seule mesure.
         </p>
 
@@ -132,11 +132,11 @@ export function ArticleSifflementVentilation() {
           <Link href="/blog/controle-preventif-son-eviter-facture-cascade">
             scan préventif avant facture en cascade
           </Link>
-          . Si votre sifflement est accompagne d&apos;un code{" "}
+          . Si votre sifflement est accompagné d&apos;un code{" "}
           <Link href="/codes/p0128">P0128</Link>{" "}
           (température moteur basse), c&apos;est possiblement le
           thermostat qui garde le circuit trop froid, forçant la
-          ventilation a tourner plus fort pour compenser au
+          ventilation à tourner plus fort pour compenser au
           dégivrage.
         </p>
       </ArticleLayoutV2>

@@ -5,8 +5,8 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticlePreventionCasseMoteur() {
   const faq: FaqItem[] = [
     {
-      q: "A quelle fréquence faut-il faire un scan sonore préventif ?",
-      a: "Une fois par mois suffit largement pour un usage quotidien. Cela permet d&apos;établir une ligne de base et de détecter les derives. Si vous faites beaucoup de kilomètres (plus de 30 000 par an), passez a deux fois par mois. Avant un long trajet ou un départ en vacances, faites systématiquement un scan.",
+      q: "À quelle fréquence faut-il faire un scan sonore préventif ?",
+      a: "Une fois par mois suffit largement pour un usage quotidien. Cela permet d&apos;établir une ligne de base et de détecter les dérivés. Si vous faites beaucoup de kilomètres (plus de 30 000 par an), passez à deux fois par mois. Avant un long trajet ou un départ en vacances, faites systématiquement un scan.",
     },
     {
       q: "Un scan au ralenti suffit-il ?",
@@ -14,15 +14,15 @@ export function ArticlePreventionCasseMoteur() {
     },
     {
       q: "Combien d&apos;argent un scan préventif fait-il économiser en moyenne ?",
-      a: "Très variable. Sur 100 conducteurs suivis pendant un an, les économies médianes sont d&apos;environ 340 euros grâce a des réparations intervenues tôt. Pour ceux qui ont attrape un gros problème (roulement, turbo, distribution) avant la casse, l&apos;économie dépassé 2000 euros. Pour les autres, c&apos;est la tranquillité d&apos;esprit qui compte.",
+      a: "Très variable. Sur 100 conducteurs suivis pendant un an, les économies médianes sont d&apos;environ 340 euros grâce à des réparations intervenues tôt. Pour ceux qui ont attrapé un gros problème (roulement, turbo, distribution) avant la casse, l&apos;économie dépassé 2000 euros. Pour les autres, c&apos;est la tranquillité d&apos;esprit qui compte.",
     },
     {
       q: "L&apos;IA peut-elle me dire combien de temps il me reste avant la panne ?",
-      a: "Pas directement, mais elle vous donne une tendance. Si vous scannez une fois par mois, vous voyez si une prédiction s&apos;aggrave. Un bruit de roulement qui passe de 20% à 55% en trois mois est un signal clair : vous avez probablement quelques semaines a quelques mois avant la casse. Le modèle SVM actuel ne fait pas de prédiction temporelle, mais l&apos;historique vous en donne une.",
+      a: "Pas directement, mais elle vous donne une tendance. Si vous scannez une fois par mois, vous voyez si une prédiction s&apos;aggrave. Un bruit de roulement qui passe de 20% à 55% en trois mois est un signal clair : vous avez probablement quelques semaines à quelques mois avant la casse. Le modèle SVM actuel ne fait pas de prédiction temporelle, mais l&apos;historique vous en donne une.",
     },
     {
       q: "Le diagnostic préventif remplace-t-il les révisions ?",
-      a: "Non, il les complete. Les révisions officielles restent obligatoires pour le suivi vidange, filtres, liquide de frein, courroies. Le scan sonore vous alerte entre deux révisions sur les derives que le constructeur ne vérifie que tous les 20 000 ou 30 000 km.",
+      a: "Non, il les complète. Les révisions officielles restent obligatoires pour le suivi vidange, filtres, liquide de frein, courroies. Le scan sonore vous alerte entre deux révisions sur les dérivés que le constructeur ne vérifie que tous les 20 000 ou 30 000 km.",
     },
   ];
 
@@ -35,7 +35,7 @@ export function ArticlePreventionCasseMoteur() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevention"
+        category="Prévention"
       >
         <p>
           Voici un chiffre qui mériterait plus d&apos;attention : 70% des
@@ -43,7 +43,7 @@ export function ArticlePreventionCasseMoteur() {
           plus tôt, donnaient déjà des signes détectables. Roulement qui
           commence à marquer, jeu de distribution qui s&apos;accentue,
           injecteur qui perd son joint, turbo dont l&apos;axe prend du jeu.
-          Des derives mineures, invisibles pour le conducteur, mais
+          Des dérivés mineures, invisibles pour le conducteur, mais
           parfaitement lisibles pour un micro et un algorithme bien entraîné.
           Le diagnostic préventif par le son, c&apos;est exactement ça :
           attraper ces signaux avant qu&apos;ils ne coûtent cher.
@@ -67,8 +67,8 @@ export function ArticlePreventionCasseMoteur() {
           Le problème des pannes moteur, c&apos;est qu&apos;elles sont
           rarement isolées. Un roulement de vilebrequin qui commence à user
           produit des particules métalliques dans l&apos;huile. Ces
-          particules, charriées par la pompe a huile, usent tous les autres
-          coussinets, les paliers d&apos;arbre a cames, le turbo si vous en
+          particules, charriées par la pompe à huile, usent tous les autres
+          coussinets, les paliers d&apos;arbre à cames, le turbo si vous en
           avez un. En trois mois, une réparation à 500 euros devient un
           moteur complet à refaire pour 4500 euros. Le scan préventif coupe
           cette cascade à la racine en détectant le roulement initial avant
@@ -80,7 +80,7 @@ export function ArticlePreventionCasseMoteur() {
           Sur la base de notre analyse clientèle, voici le classement par
           retour sur investissement. Premier : la courroie de distribution.
           Détection précoce 450 euros, casse tardive jusqu&apos;à 8000 euros
-          sur moteur a interférences. Ratio 1 à 17. Deuxième : le roulement
+          sur moteur à interférences. Ratio 1 à 17. Deuxième : le roulement
           de bielle. Détection 800 euros, casse 4500 euros. Ratio 1 à 5.
           Troisième : le turbo. Détection 700 euros, casse 2200 euros plus
           les dégâts annexes sur l&apos;admission. Ratio 1 à 4. Quatrième :
@@ -118,7 +118,7 @@ export function ArticlePreventionCasseMoteur() {
           Un scan isole ne vaut pas grand-chose. Un historique de douze
           scans mensuels vaut de l&apos;or. C&apos;est la courbe de
           confidence qui parle : si elle reste stable, tout va bien, même si
-          les valeurs absolues ne sont pas a zéro. Si elle grimpe, vous
+          les valeurs absolues ne sont pas à zéro. Si elle grimpe, vous
           avez une dérive. Cette logique d&apos;évolution est plus fiable
           qu&apos;une valeur absolue et c&apos;est pour ça que le scan
           préventif prend tout son sens quand on le fait régulièrement.
@@ -130,13 +130,13 @@ export function ArticlePreventionCasseMoteur() {
           pannes électroniques (calculateur défaillant, capteur mort) ne
           laissent pas de signature audio. Les pannes hydrauliques
           (circuit de freinage, direction assistée) non plus. Pour ces
-          cas-la, l&apos;OBD2 et les vérifications visuelles restent
+          cas-là, l&apos;OBD2 et les vérifications visuelles restent
           indispensables. Le scan sonore couvre les pannes mécaniques et
           acoustiques, ce qui représente environ 40% du total des
           interventions mais la majorité des plus chères. Pour
           approfondir, lisez{" "}
           <Link href="/blog/roulement-moteur-fatigue-ia-entend">
-            comment détecter un roulement fatigue par le son
+            comment détecter un roulement fatigué par le son
           </Link>{" "}
           ou{" "}
           <Link href="/blog/courroie-distribution-usee-detecter-par-son">
@@ -144,7 +144,7 @@ export function ArticlePreventionCasseMoteur() {
           </Link>
           . Si vous voyez un code{" "}
           <Link href="/codes/p0128">P0128</Link>{" "}
-          (thermostat), notez que le scan sonore détecte aussi les derives
+          (thermostat), notez que le scan sonore détecte aussi les dérivés
           thermiques via la signature du ventilateur.
         </p>
       </ArticleLayoutV2>

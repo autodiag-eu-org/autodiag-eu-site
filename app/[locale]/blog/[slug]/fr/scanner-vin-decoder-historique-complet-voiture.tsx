@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleScannerVIN() {
   const faq: FaqItem[] = [
     {
-      q: "Qu&apos;est-ce qu&apos;un VIN et ou le trouver ?",
+      q: "Qu&apos;est-ce qu&apos;un VIN et où le trouver ?",
       a: "Le VIN (Vehicle Identification Number) est un numéro unique de 17 caractères grave sur chaque véhicule depuis 1981. On le trouve grave au bas du pare-brise cote conducteur, sur l&apos;encadrement de portière conducteur, sous le capot sur une plaque constructeur, et sur la carte grise en case E. La Vision IA lit directement les 17 caractères en photographiant la plaque ou la grave.",
     },
     {
       q: "Que contient exactement le VIN ?",
-      a: "Le VIN se décompose en trois sections : WMI (3 caractères, identifie le constructeur et le pays), VDS (6 caractères, décrit le modèle, type de carrosserie et motorisation), VIS (8 caractères, inclut année modèle, usine d&apos;assemblage et numéro de série). Chaque caractère a une signification précise et ne peut pas être invente au hasard.",
+      a: "Le VIN se décompose en trois sections : WMI (3 caractères, identifie le constructeur et le pays), VDS (6 caractères, décrit le modèle, type de carrosserie et motorisation), VIS (8 caractères, inclut année modèle, usine d&apos;assemblage et numéro de série). Chaque caractère à une signification précise et ne peut pas être inventé au hasard.",
     },
     {
       q: "Un scan VIN donne-t-il l&apos;historique complet du véhicule ?",
@@ -18,11 +18,11 @@ export function ArticleScannerVIN() {
     },
     {
       q: "Pourquoi le VIN est-il plus fiable que la plaque pour un achat ?",
-      a: "Parce que la plaque peut être remplacée, changée, falsifiée. Le VIN est grave dans le métal, il suit le véhicule pour toute sa vie. Un véhicule dont le VIN ne correspond pas à la carte grise est probablement vole ou trafique. C&apos;est le numéro de sécurité de la voiture.",
+      a: "Parce que la plaque peut être remplacée, changée, falsifiée. Le VIN est grave dans le métal, il suit le véhicule pour toute sa vie. Un véhicule dont le VIN ne correspond pas à la carte grise est probablement volé ou trafique. C&apos;est le numéro de sécurité de la voiture.",
     },
     {
       q: "Y a-t-il des risques de confidentialité à scanner un VIN ?",
-      a: "Pour votre propre véhicule, aucun. Pour un véhicule que vous voulez acheter, vous êtes dans votre droit de consulter son historique — le vendeur est même tenu de vous communiquer certaines informations en Europe. AutoDiag EU ne stocke pas les VIN scannes dans un profil lie à votre identité.",
+      a: "Pour votre propre véhicule, aucun. Pour un véhicule que vous voulez acheter, vous êtes dans votre droit de consulter son historique — le vendeur est même tenu de vous communiquer certaines informations en Europe. AutoDiag EU ne stocke pas les VIN scannés dans un profil lie à votre identité.",
     },
   ];
 
@@ -68,7 +68,7 @@ export function ArticleScannerVIN() {
 
         <h2>Ce que l&apos;OCR Vision IA capte</h2>
         <p>
-          Le VIN est grave ou appose a plusieurs endroits sur une voiture.
+          Le VIN est grave ou appose à plusieurs endroits sur une voiture.
           Le plus accessible est la partie basse du pare-brise cote
           conducteur, visible de l&apos;extérieur à travers la vitre. La
           gravure est petite, réfléchissante, parfois masquée par une
@@ -77,38 +77,38 @@ export function ArticleScannerVIN() {
           caractères avec une tolérance sur les confusions classiques (zéro
           contre lettre O, un contre lettre I). Elle peut aussi lire le
           VIN sur la plaque constructeur sous le capot, ou même sur une
-          photo de la carte grise — utile pour scanner a distance avant
+          photo de la carte grise — utile pour scanner à distance avant
           de déplacer.
         </p>
 
         <h2>L&apos;achat d&apos;occasion qui change de nature</h2>
         <p>
           Scénario typique : vous répondez à une annonce pour une Audi A4
-          Avant 2.0 TDI de 2016, 145 000 km annonces. Le vendeur a des
+          Avant 2.0 TDI de 2016, 145 000 km annoncés. Le vendeur a des
           factures d&apos;entretien, la voiture parait propre, tout semble
           bon. Vous scannez le VIN avec votre téléphone. La réponse arrive
           en trois secondes : l&apos;année modèle est bien 2016, mais le
-          kilométrage moyen enregistre au dernier CT (il y a 14 mois)
-          était de 168 000 km. Conclusion : le compteur a été rembobine
+          kilométrage moyen enregistré au dernier CT (il y a 14 mois)
+          était de 168 000 km. Conclusion : le compteur a été rembobiné
           de 23 000 km. Vous partez. Cette fraude est la plus courante du
-          marche de l&apos;occasion et la Vision IA la détecte en trois
+          marché de l&apos;occasion et la Vision IA la détecte en trois
           secondes. Sur cinquante achats, la moyenne des retours terrains
-          indique qu&apos;un a deux vehicules présentent ce type
+          indique qu&apos;un à deux véhicules présentent ce type
           d&apos;incohérence.
         </p>
 
-        <h2>Les rappels constructeurs oublies</h2>
+        <h2>Les rappels constructeurs oubliés</h2>
         <p>
           Chaque constructeur émet régulièrement des campagnes de rappel
-          pour des défauts identifies après la commercialisation. Airbag
+          pour des défauts identifiés après la commercialisation. Airbag
           Takata, vanne EGR, pompe haute pression, module antiblocage,
           injecteurs, la liste est longue. Le propriétaire est censé
           recevoir un courrier, mais avec les changements d&apos;adresse,
           les ventes successives et les courriers perdus, beaucoup de
-          vehicules roulent encore avec des défauts non corrigés. Le scan
+          véhicules roulent encore avec des défauts non corrigés. Le scan
           VIN interroge les bases constructeurs et vous affiche la liste
           des rappels applicables à ce véhicule précis, avec leur statut
-          (traite ou non). Si un rappel est toujours ouvert, vous pouvez
+          (traité ou non). Si un rappel est toujours ouvert, vous pouvez
           exiger sa prise en charge gratuite chez un concessionnaire avant
           l&apos;achat.
         </p>
@@ -122,7 +122,7 @@ export function ArticleScannerVIN() {
           niveau de finition, l&apos;année de production exacte. Le VIN
           transmet cette info précise au vendeur qui retrouve la bonne
           référence du premier coup. Fini les allers-retours chez le
-          parts dealer, finies les erreurs a 30 euros de frais de retour.
+          vendeur de pièces, finies les erreurs à 30 euros de frais de retour.
           Pour l&apos;entretien régulier, voyez aussi l&apos;article sur
           le{" "}
           
@@ -135,7 +135,7 @@ export function ArticleScannerVIN() {
         <p>
           Quand vous demandez un devis d&apos;assurance, les compagnies
           demandent parfois uniquement l&apos;immatriculation, parfois le
-          VIN complet. Les devis bases sur VIN sont plus précis parce
+          VIN complet. Les devis basés sur VIN sont plus précis parce
           qu&apos;ils tiennent compte du modèle exact, du niveau
           d&apos;équipement, et des éventuelles modifications déclarées.
           Un scan VIN avant de faire jouer la concurrence entre assureurs
@@ -153,8 +153,8 @@ export function ArticleScannerVIN() {
           toujours remontées. La profondeur d&apos;historique dépend du
           pays : la France, l&apos;Allemagne et la Belgique ont des bases
           CT solides, d&apos;autres pays sont plus lacunaires. Cote
-          confidentialité, AutoDiag EU n&apos;associe pas le VIN scanne
-          a votre compte personnel, et les requêtes sont purgées au bout
+          confidentialité, AutoDiag EU n&apos;associe pas le VIN scanné
+          à votre compte personnel, et les requêtes sont purgées au bout
           de sept jours. Vous consultez, vous décidez, vous oubliez. Pour
           compléter avec une vérification électronique, passez par un
           scan OBD2 qui révèle les codes en mémoire comme le{" "}
