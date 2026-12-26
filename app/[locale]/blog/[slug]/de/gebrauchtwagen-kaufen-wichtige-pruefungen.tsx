@@ -89,7 +89,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
           Reifen erzählen die Geometrie und den Verschleiß. Verschleiß
           Mitte: chronischer Überdruck. Verschleiß an den Schultern:
           Unterdruck oder defekter Stoßdämpfer. Schräger Verschleiß
-          (Cupping): Fahrwerk oder Achsvermessung. Gleichmässiger
+          (Cupping): Fahrwerk oder Achsvermessung. Gleichmäßiger
           Verschleiß mit weniger als 3&nbsp;mm Profil: Reifen zum Wechseln,
           Verhandlungsfaktor. Prüfen Sie auch die Herstellungsdaten (DOT):
           Reifen über 6 Jahre verhärten und verlieren Grip, selbst mit
@@ -141,7 +141,7 @@ export function ArticleDEGebrauchtwagenKaufen() {
         <p>
           Wenn die Inspektion Mängel zeigt, verhandeln Sie mit Zahlen:
           Reparaturkostenvoranschlag, Instandsetzungskosten, Wertminderung.
-          Ein seriouser Verkäufer akzeptiert eine dokumentierte
+          Ein seriöser Verkäufer akzeptiert eine dokumentierte
           Verhandlung. Ein Verkäufer, der sich bei einem Kostenvoranschlag
           von 400&nbsp;EUR aufregt, ist wahrscheinlich selbst überrascht
           von dem, was Sie gefunden haben. Gehen Sie notfalls &mdash; es

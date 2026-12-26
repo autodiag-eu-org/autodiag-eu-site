@@ -6,11 +6,11 @@ export function ArticleDieselVsEssenceSon() {
   const faq: FaqItem[] = [
     {
       q: "Mon diesel est bruyant au ralenti, est-ce normal ?",
-      a: "Oui, jusqu&apos;à un certain point. Les diesels produisent naturellement un claquement caractéristique dû à la combustion par compression, surtout à froid. Ce bruit est plus marqué sur les injections directes communes rail modernes. Il devient anormal quand il augmente, quand il prend une tonalité métallique plus aiguë, ou quand il persiste même après chauffe complete.",
+      a: "Oui, jusqu&apos;à un certain point. Les diesels produisent naturellement un claquement caractéristique dû à la combustion par compression, surtout à froid. Ce bruit est plus marqué sur les injections directes communes rail modernes. Il devient anormal quand il augmente, quand il prend une tonalité métallique plus aiguë, ou quand il persiste même après chauffe complète.",
     },
     {
       q: "L&apos;IA fait-elle la différence entre un bruit normal de diesel et une panne ?",
-      a: "Oui, c&apos;est précisément pour ça qu&apos;on a inclus plusieurs centaines d&apos;enregistrements diesel dans le jeu d&apos;entraînement. Le modèle apprend que ce claquement base est la norme pour un diesel sain et ne le classe pas comme knock. Il réagit uniquement aux écarts par rapport à cette norme.",
+      a: "Oui, c&apos;est précisément pour ça qu&apos;on a inclus plusieurs centaines d&apos;enregistrements diesel dans le jeu d&apos;entraînement. Le modèle apprend que ce claquement de base est la norme pour un diesel sain et ne le classe pas comme knock. Il réagit uniquement aux écarts par rapport à cette norme.",
     },
     {
       q: "Un moteur essence très silencieux peut-il cacher une panne ?",
@@ -51,7 +51,7 @@ export function ArticleDieselVsEssenceSon() {
 
         <h2>Deux principes de combustion, deux signatures</h2>
         <p>
-          Un moteur essence allumé son mélange avec une étincelle, dans
+          Un moteur essence allume son mélange avec une étincelle, dans
           un espace fermi ou l&apos;air et le carburant sont déjà
           mélangés. La combustion est relativement progressive, ce qui
           donne un bruit lisse avec une composante mécanique dominante.
@@ -59,7 +59,7 @@ export function ArticleDieselVsEssenceSon() {
           l&apos;air très fortement comprimé (14:1 à 22:1 contre 8:1 à
           11:1 pour l&apos;essence). L&apos;auto-inflammation du
           carburant produit un pic de pression rapide, quasi-explosif, qui
-          génère un bruit de combustion très marque. C&apos;est ce qui
+          génère un bruit de combustion très marqué. C&apos;est ce qui
           donne au diesel son caractère &quot;claquant&quot; typique.
         </p>
 

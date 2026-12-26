@@ -35,7 +35,7 @@ export function ArticleESDiagnosticoFuturoBolsillo() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={9}
-        category="Tecnologia"
+        category="Tecnología"
       >
         <p>
           Hace diez años, diagnosticar un coche requería una maleta pro de
@@ -56,7 +56,7 @@ export function ArticleESDiagnosticoFuturoBolsillo() {
           resolución capaz de analizar el color de un fluido o la
           geometría de un neumático. Un acelerómetro de tres ejes que
           muestrea a 200&nbsp;Hz y mide los recorridos de suspensión. Un
-          GPS que da la velocidad real con precisión submetrica. Un
+          GPS que da la velocidad real con precisión submétrica. Un
           giroscopio que captura rotaciones. Y por supuesto procesador y
           conectividad para enviar todo a un servidor de análisis.
         </p>
@@ -110,7 +110,7 @@ export function ArticleESDiagnosticoFuturoBolsillo() {
           bancos específicos. Un Virtual Dyno calcula la potencia real a
           partir de aceleración, peso y arrastre aerodinámico, usando
           GPS y acelerómetro como referencia. El análisis de
-          amortiguadores se hace rodando sobre un badeno a velocidad
+          amortiguadores se hace rodando sobre un badén a velocidad
           constante: la oscilación medida por el sensor da el
           coeficiente de amortiguamiento zeta. El patinaje del embrague
           se detecta por correlación entre velocidad real GPS y régimen

@@ -14,7 +14,7 @@ export function ArticleESSonidosInaudibles() {
     },
     {
       q: "¿Por qué hablar de infrasonidos para un motor?",
-      a: "Las grandes masas en rotación &mdash; cigueenal, volante motor, embrague &mdash; producen vibraciones de muy baja frecuencia, a veces por debajo de 20&nbsp;Hz. Estos infrasonidos son imposibles de oír pero un micrófono los capta. Un desequilibrio de cigueenal puede aparecer a 12-15&nbsp;Hz, una zona totalmente sorda para el oído.",
+      a: "Las grandes masas en rotación &mdash; cigüeñal, volante motor, embrague &mdash; producen vibraciones de muy baja frecuencia, a veces por debajo de 20&nbsp;Hz. Estos infrasonidos son imposibles de oír pero un micrófono los capta. Un desequilibrio de cigüeñal puede aparecer a 12-15&nbsp;Hz, una zona totalmente sorda para el oído.",
     },
     {
       q: "¿Un micrófono externo es más preciso que el del teléfono?",
@@ -35,7 +35,7 @@ export function ArticleESSonidosInaudibles() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Tecnologia"
+        category="Tecnología"
       >
         <p>
           Pruebe una experiencia. Arranque su coche, déjelo al ralentí y

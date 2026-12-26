@@ -10,7 +10,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
     },
     {
       q: "Ab welcher Stärke müssen die Beläge gewechselt werden?",
-      a: "Ein neuer Belag misst 10 bis 12&nbsp;mm. Bei 4&nbsp;mm sollten Sie den Wechsel binnen drei Monaten planen. Bei 3&nbsp;mm schleift der Verschleissindikator bald und löst ein Quietschen aus. Bei 2&nbsp;mm fahren Sie auf der Trägerplatte und beschädigen die Scheibe: sofortiger Wechsel und wahrscheinlich auch Scheibentausch.",
+      a: "Ein neuer Belag misst 10 bis 12&nbsp;mm. Bei 4&nbsp;mm sollten Sie den Wechsel binnen drei Monaten planen. Bei 3&nbsp;mm schleift der Verschleißindikator bald und löst ein Quietschen aus. Bei 2&nbsp;mm fahren Sie auf der Trägerplatte und beschädigen die Scheibe: sofortiger Wechsel und wahrscheinlich auch Scheibentausch.",
     },
     {
       q: "Was ist eine verzogene oder geriefte Scheibe?",
@@ -31,7 +31,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="de"
-        title="Bremsbelag- und Bremsscheibenverschleiss: Was die KI-Vision durch die Speichen erkennt"
+        title="Bremsbelag- und Bremsscheibenverschleiß: Was die KI-Vision durch die Speichen erkennt"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
@@ -68,7 +68,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           Ein neuer Belag hat 10 bis 12&nbsp;mm Belagmaterial. Bei
           6&nbsp;mm sind Sie auf Halbzeit, die App zeigt grünen Indikator.
           Bei 4&nbsp;mm wird er orange: Wechsel in 3&nbsp;Monaten planen.
-          Bei 3&nbsp;mm berührt der interne Verschleissindikator die
+          Bei 3&nbsp;mm berührt der interne Verschleißindikator die
           Scheibe und Sie werden bald ein charakteristisches Quietschen
           hören &mdash; die App zeigt roten Alarm. Bei 2&nbsp;mm oder
           weniger ist es kritisch: Das Belagmaterial nähert sich
@@ -90,7 +90,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
           überdreht werden. Zweiter Defekt: Verzug. Eine verzogene
           Scheibe verursacht Vibrationen bei jedem Bremsen. Die
           Fotoanalyse misst den Verzug nicht direkt, aber sie erkennt
-          Spuren asymmetrischen Verschleisses als Folge. Dritter Defekt:
+          Spuren asymmetrischen Verschleißes als Folge. Dritter Defekt:
           Blaufärbung. Ist die Scheibe bis zur Blaufärbung überhitzt,
           hat ihre Kristallstruktur sich verändert, sie muss ersetzt
           werden.
@@ -129,7 +129,7 @@ export function ArticleDEBremsbelagVerschleissKI() {
         <h2>Die Berechnung der Restreichweite</h2>
         <p>
           Mit dem Verlauf aufeinanderfolgender Messungen berechnet die App
-          Ihre Verschleissgeschwindigkeit in Millimetern pro tausend
+          Ihre Verschleißgeschwindigkeit in Millimetern pro tausend
           Kilometer. Dieser Wert ist fahrerabhängig stark variabel: Ein
           Stadtfahrer verbraucht 1.5&nbsp;mm pro 10&nbsp;000&nbsp;km, ein
           Autobahnfahrer 0.7, ein Bergfahrer kann 2&nbsp;mm pro

@@ -42,7 +42,7 @@ export default function CTABanner() {
       {isVisible && (
         <motion.div
           role="complementary"
-          aria-label={t('scanFree')}
+          aria-label={(APP_PUBLISHED ? t('scanFree') : t('joinBeta'))}
           initial={{ y: 100, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 100, opacity: 0 }}
@@ -51,7 +51,7 @@ export default function CTABanner() {
         >
           <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
             <p className="text-sm font-medium text-white sm:text-base">
-              {t('scanFree')}
+              {(APP_PUBLISHED ? t('scanFree') : t('joinBeta'))}
             </p>
 
             <div className="flex items-center gap-3">
@@ -61,7 +61,7 @@ export default function CTABanner() {
                 rel="noopener noreferrer"
                 className="shrink-0 rounded-full bg-green px-4 py-2 text-sm font-semibold text-white transition-all duration-200 hover:shadow-[0_0_20px_rgba(0,200,83,0.4)]"
               >
-                {t('download')}
+                {APP_PUBLISHED ? t('download') : t('joinBeta')}
               </a>
 
               <button

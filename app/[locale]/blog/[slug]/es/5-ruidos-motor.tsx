@@ -8,7 +8,7 @@ export function ArticleES5RuidosMotor() {
       date="2026-03-05"
       author="AutoDiag EU"
       readingTime={7}
-      category="Diagnostico"
+      category="Diagnóstico"
     >
       <p>
         Tu coche te habla. Sí, literalmente. Cada ruido, cada vibración, cada

@@ -1,3 +1,4 @@
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { generatePageMetadata } from "@/lib/seo";
@@ -115,14 +116,13 @@ export default async function MOTCheckPage({ params }: MOTPageProps) {
             Scan your car before your MOT with AutoDiag EU
           </h2>
           <p className="mb-6 text-secondary">
-            Read fault codes, check emissions health, and listen for suspension
-            noises — all from your phone. Catch problems before the tester does.
+            Read fault codes and check emissions health from your phone. Catch problems before the tester does.
           </p>
           <a
-            href="#beta"
+            href={downloadUrl("en")}
             className="group relative inline-block overflow-hidden rounded-full bg-green px-8 py-3 font-semibold text-black transition-shadow hover:shadow-[0_0_30px_rgba(0,200,83,0.4)]"
           >
-            <span className="relative z-10">Download AutoDiag EU</span>
+            <span className="relative z-10">{APP_PUBLISHED ? "Download AutoDiag EU" : "Join the beta"}</span>
             <span
               aria-hidden="true"
               className="shimmer pointer-events-none absolute inset-0"

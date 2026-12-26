@@ -35,7 +35,7 @@ export function ArticleESChequeo5Puntos() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
-        category="Prevencion"
+        category="Prevención"
       >
         <p>
           La mejor avería es la que pillas antes de que se convierta en

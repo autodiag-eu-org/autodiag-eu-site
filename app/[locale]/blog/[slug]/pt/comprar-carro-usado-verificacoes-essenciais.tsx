@@ -35,7 +35,7 @@ export function ArticlePTComprarUsadoVerifs() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={11}
-        category="Compra usado"
+        category="Compra de usado"
       >
         <p>
           O mercado de usados é uma armadilha. Os anúncios brilham, os
@@ -60,7 +60,7 @@ export function ArticlePTComprarUsadoVerifs() {
         <h2>Inspeção visual da carroçaria</h2>
         <p>
           Comece por dar uma volta ao carro em plena luz do dia. Procure
-          diferenças de tom entre painels (sinal de repintura), restos de
+          diferenças de tom entre painéis (sinal de repintura), restos de
           massa sob plásticos de guarda-lamas, desalinhamentos de capot
           ou portas. Meca a espessura de tinta com medidor (15 a
           30&nbsp;EUR) &mdash; espessura acima de 250 mícrons denuncia
@@ -80,7 +80,7 @@ export function ArticlePTComprarUsadoVerifs() {
         <h2>Os pneus: uma história em quatro capítulos</h2>
         <p>
           Os pneus contam a geometria e o desgaste. Desgaste central:
-          sobrepressao crónica. Desgaste nos ombros: subpressao ou
+          sobrepressão crónica. Desgaste nos ombros: subpressão ou
           amortecedor morto. Desgaste em diagonal (cupping): suspensão ou
           paralelismo. Desgaste uniforme abaixo de 3&nbsp;mm: pneus a
           trocar, fator de negociação. Verifique também as datas de

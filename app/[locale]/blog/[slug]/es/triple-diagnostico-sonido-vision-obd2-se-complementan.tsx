@@ -10,7 +10,7 @@ export function ArticleESTripleDiagnostico() {
     },
     {
       q: "¿Cuál es una avería típica que una sola tecnología falla?",
-      a: "Un rodamiento de cigueenal que empieza a fatigarse: el OBD2 no ve nada porque no se dispara ningún código, la visión IA no accede al interior del cárter, pero el escaneo sonoro detecta la firma acústica del 5&nbsp;% de desgaste anormal. A la inversa, una fuga de líquido de frenos en el cilindro principal no se oye pero se ve al instante.",
+      a: "Un rodamiento de cigüeñal que empieza a fatigarse: el OBD2 no ve nada porque no se dispara ningún código, la visión IA no accede al interior del cárter, pero el escaneo sonoro detecta la firma acústica del 5&nbsp;% de desgaste anormal. A la inversa, una fuga de líquido de frenos en el cilindro principal no se oye pero se ve al instante.",
     },
     {
       q: "¿Necesito obligatoriamente un adaptador OBD2?",
@@ -35,14 +35,14 @@ export function ArticleESTripleDiagnostico() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={10}
-        category="Tecnologia"
+        category="Tecnología"
       >
         <p>
           Hay tres maneras de hacer hablar a un coche: preguntarle,
           escucharle y mirarle. AutoDiag EU es la única herramienta de
           consumo que combina esas tres aproximaciones en una misma
           aplicación. Cada una tiene sus fuerzas, cada una sus ángulos
-          muertos, y es precisamente cruzandolas como se obtiene un
+          muertos, y es precisamente cruzándolas como se obtiene un
           diagnóstico digno de un taller especializado &mdash; sin la
           factura del taller especializado.
         </p>
@@ -63,7 +63,7 @@ export function ArticleESTripleDiagnostico() {
           centralita sabe ver. Un rodamiento de rueda gastado, una correa
           que empieza a resbalar, un amortiguador que gotea, nada de eso
           dispara código. Los sensores están concentrados en combustión y
-          descontaminacion. Todo lo demás es invisible para él.
+          descontaminación. Todo lo demás es invisible para él.
         </p>
 
         <h2>Capa 2: el escaneo sonoro, el oído que no se cansa</h2>

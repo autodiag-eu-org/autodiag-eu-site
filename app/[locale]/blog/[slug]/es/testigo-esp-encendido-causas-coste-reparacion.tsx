@@ -35,7 +35,7 @@ export function ArticleESTestigoESP() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           El testigo ESP, ese pequeño triángulo o ese coche derrapando
@@ -100,7 +100,7 @@ export function ArticleESTestigoESP() {
 
         <h2>Causa 5: bloque hidráulico ESP</h2>
         <p>
-          El bloque hidráulico ESP contiene las electrovalvulas que
+          El bloque hidráulico ESP contiene las electroválvulas que
           frenan selectivamente cada rueda. Cuando falla, es la
           reparación más cara: 600 a 1800 euros la pieza más 150 a 300
           euros de mano de obra y codificación. Las reparaciones

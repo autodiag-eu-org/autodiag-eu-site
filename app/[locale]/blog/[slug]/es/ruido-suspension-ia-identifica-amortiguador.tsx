@@ -5,8 +5,8 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleESRuidoSuspension() {
   const faq: FaqItem[] = [
     {
-      q: "¿Cómo saber si es el amortiguador o el silemblock?",
-      a: "El amortiguador da un ruido mate, grave, con rebote residual tras el bache. El silemblock da un chasquido seco y corto, sin rebote. El Escaneo Sonoro separa estas dos firmas gracias al análisis de la envolvente temporal sobre 138 características.",
+      q: "¿Cómo saber si es el amortiguador o el silentblock?",
+      a: "El amortiguador da un ruido mate, grave, con rebote residual tras el bache. El silentblock da un chasquido seco y corto, sin rebote. El Escaneo Sonoro separa estas dos firmas gracias al análisis de la envolvente temporal sobre 138 características.",
     },
     {
       q: "¿Es fiable la prueba manual de rebote?",
@@ -35,7 +35,7 @@ export function ArticleESRuidoSuspension() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           El amortiguador es uno de los elementos más engañosos de su

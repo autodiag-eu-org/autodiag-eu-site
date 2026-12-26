@@ -35,7 +35,7 @@ export function ArticleES7RuidosHabitaculo() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Escaneo sonoro del habitaculo"
+        category="Escaneo sonoro del habitáculo"
       >
         <p>
           Conoces ese momento en que, tras dos semanas conduciendo, ya no
@@ -60,7 +60,7 @@ export function ArticleES7RuidosHabitaculo() {
 
         <h2>2. El golpe seco en los baches</h2>
         <p>
-          Un &laquo;tac&raquo; neto al pasar un badenn o una tapa de
+          Un &laquo;tac&raquo; neto al pasar un badén o una tapa de
           alcantarilla: suspensión. Más concretamente, un silentblock
           cansado, un bieleta de barra estabilizadora muerta o un tope de
           amortiguador que golpea. En nuestra base de entrenamiento, este
@@ -81,7 +81,7 @@ export function ArticleES7RuidosHabitaculo() {
         <h2>4. El golpe de dirección</h2>
         <p>
           Un clic repetitivo cuando giras a tope parado o en un parking, a
-          menudo es una junta homocinetica. Un golpe más seco que aparece
+          menudo es una junta homocinética. Un golpe más seco que aparece
           en reacción, es una rótula de dirección. Y un ruido mate en
           curvas cerradas, es la cremallera con holgura. Tres piezas, tres
           firmas, costes que van de 80 a 900&nbsp;EUR según la gravedad.

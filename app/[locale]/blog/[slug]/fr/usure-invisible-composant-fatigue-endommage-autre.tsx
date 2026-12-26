@@ -22,7 +22,7 @@ export function ArticleUsureInvisibleCascade() {
     },
     {
       q: "Le scan sonore remplace-t-il la révision chez le garagiste ?",
-      a: "Non, il la prépare. Le scan identifie les zones à vérifier en priorité, le garagiste validé par inspection visuelle et mécanique. C&apos;est un outil d&apos;orientation, pas un diagnostic final.",
+      a: "Non, il la prépare. Le scan identifie les zones à vérifier en priorité, le garagiste valide par inspection visuelle et mécanique. C&apos;est un outil d&apos;orientation, pas un diagnostic final.",
     },
   ];
 
@@ -31,7 +31,7 @@ export function ArticleUsureInvisibleCascade() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="fr"
-        title="Usure invisible : quand une pièce fatiguée en endommagé une autre"
+        title="Usure invisible : quand une pièce fatiguée en endommage une autre"
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
@@ -57,7 +57,7 @@ export function ArticleUsureInvisibleCascade() {
           l&apos;origine. À ce stade, aucun symptôme pour le
           conducteur, juste une vibration très légère au ralenti.
           Cependant, cette vibration se transmet au collecteur
-          d&apos;échappement qui, étant fixe rigidement au moteur d&apos;un
+          d&apos;échappement qui, étant fixé rigidement au moteur d&apos;un
           côté et flexible au catalyseur de l&apos;autre, commence à
           fatiguer à son point de soudure. Six mois plus tard, une
           microfissure apparaît. L&apos;air froid entre dans
@@ -91,9 +91,9 @@ export function ArticleUsureInvisibleCascade() {
           fatigué qui détruit le pneu, puis le pneu usé fait travailler
           la géométrie, qui ruine la crémaillère. Budget initial 180
           euros, budget cascade 1 400 euros. Deuxième : plaquette de
-          frein qui use le disque, disque voile qui chauffe
+          frein qui use le disque, disque voilé qui chauffe
           l&apos;étrier, étrier grippé qui fait chauffer le liquide de
-          frein, liquide dégrade qui attaque le maître-cylindre. Budget
+          frein, liquide dégradé qui attaque le maître-cylindre. Budget
           initial 60 euros, budget cascade 900 euros. Troisième :
           soufflet de cardan déchiré qui laisse entrer eau et
           poussières, tripode qui s&apos;use, transmission qui casse,
@@ -130,12 +130,12 @@ export function ArticleUsureInvisibleCascade() {
 
         <h2>Le scan comme détection de cause racine</h2>
         <p>
-          Quand le voyant moteur s&apos;allumé, l&apos;OBD2 vous donne
+          Quand le voyant moteur s&apos;allume, l&apos;OBD2 vous donne
           un code symptôme. Un P0420 dit &quot;catalyseur
           inefficace&quot;, mais pas POURQUOI il est inefficace. Le
           scan sonore, lui, cherche la cause racine : support moteur,
           fuite d&apos;air, courroie qui glisse, injecteur encrassé. La
-          combinaison OBD2 + scan audio donne l&apos;image complete.
+          combinaison OBD2 + scan audio donne l&apos;image complète.
           C&apos;est la seule manière de réparer une fois pour toutes
           et d&apos;éviter le voyant qui revient.
         </p>

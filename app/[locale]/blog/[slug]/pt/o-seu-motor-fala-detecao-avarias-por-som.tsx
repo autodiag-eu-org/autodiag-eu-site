@@ -35,7 +35,7 @@ export function ArticlePTMotorFala() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Scan Sonoro"
+        category="Scan sonoro"
       >
         <p>
           O seu motor e falador. A cada explosão de um cilindro, a

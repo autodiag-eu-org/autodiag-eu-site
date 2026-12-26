@@ -35,7 +35,7 @@ export function ArticleESVisionFugasBajoCoche() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Vision IA"
+        category="Visión IA"
       >
         <p>
           Da marcha atrás por la mañana y ve una mancha sobre el
@@ -74,7 +74,7 @@ export function ArticleESVisionFugasBajoCoche() {
         <h2>La gravedad según el caudal</h2>
         <p>
           Dos manchas idénticas no cuentan lo mismo. Una mancha de
-          10&nbsp;cm tras 8 horas parado es una alerta sería: unos
+          10&nbsp;cm tras 8 horas parado es una alerta seria: unos
           200&nbsp;ml por noche. La misma acumulada en tres semanas es
           un rezumado a vigilar. Por eso la app pregunta desde cuando
           está aparcado el coche. Con ese dato calcula un caudal en

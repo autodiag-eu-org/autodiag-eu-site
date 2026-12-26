@@ -10,7 +10,7 @@ export function ArticleESFugaColorRevela() {
     },
     {
       q: "¿Una fuga rojo cereza siempre es de transmisión automática?",
-      a: "Casi siempre. La transmisión automática usa ATF (Automatic Transmission Fluid) rojo cereza cuando es nuevo. La dirección asistida a veces comparte ese color pero más ámbar. La posición bajo el vehículo decide: caja&nbsp;= centro, dirección&nbsp;= cerca de la cremallera.",
+      a: "Casi siempre. La transmisión automática usa ATF (Automatic Transmissión Fluid) rojo cereza cuando es nuevo. La dirección asistida a veces comparte ese color pero más ámbar. La posición bajo el vehículo decide: caja&nbsp;= centro, dirección&nbsp;= cerca de la cremallera.",
     },
     {
       q: "Mi refrigerante se vuelve marrón, ¿es grave?",
@@ -35,7 +35,7 @@ export function ArticleESFugaColorRevela() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico visual"
+        category="Diagnóstico visual"
       >
         <p>
           Cada líquido en tu coche tiene su historia química. Esas
@@ -58,7 +58,7 @@ export function ArticleESFugaColorRevela() {
           siempre marrón en el suelo, con viscosidad media: se extiende
           lento y deja una aureola grasa. Posición casi siempre bajo el
           bloque motor o cárter. Coste típico: junta del cárter 80 a
-          180&nbsp;EUR, retenedor de cigueenal lado distribución 250 a
+          180&nbsp;EUR, retenedor de cigüeñal lado distribución 250 a
           450&nbsp;EUR, junta de tapa de balancines 120 a 220&nbsp;EUR.
         </p>
 
@@ -69,7 +69,7 @@ export function ArticleESFugaColorRevela() {
           Los OAT son naranja o rosa: G12+ rosa de Volkswagen, Dex-Cool
           naranja de General Motors. Los HOAT mezclan ambos: amarillo o
           turquesa. Cada color señala una química diferente, y mezclar
-          dos familias causa gelificacion que destruye el circuito. La
+          dos familias causa gelificación que destruye el circuito. La
           Visión IA reconoce el color, identifica el grupo y te avisa si
           hay incoherencia con tu modelo. La fluidez es baja (casi como
           agua), el olor ligeramente dulce. Posición típica: delante del

@@ -111,7 +111,7 @@ export function ArticleDEDiagnoseZukunftTasche() {
           Dasselbe Smartphone erlaubt Analysen, die früher Sonderbänke
           brauchten. Ein Virtual Dyno berechnet die reale Leistung aus
           Beschleunigung, Gewicht und Luftwiderstand, mit GPS und
-          Beschleunigungssensor als Referenz. Die Stossdämpferanalyse
+          Beschleunigungssensor als Referenz. Die Stoßdämpferanalyse
           erfolgt beim Fahren über eine Bodenwelle bei konstanter
           Geschwindigkeit: die vom Sensor gemessene Federung gibt den
           Dämpfungskoeffizienten zeta. Kupplungsrutschen erkennt man

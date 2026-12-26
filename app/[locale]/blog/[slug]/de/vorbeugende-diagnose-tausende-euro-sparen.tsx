@@ -10,7 +10,7 @@ export function ArticleDEVorbeugendeDiagnose() {
     },
     {
       q: "Ist ein monatlicher Klang-Scan wirklich sinnvoll?",
-      a: "Ja. Die meisten mechanischen Verschleisserscheinungen entwickeln sich über Wochen oder Monate. Ein monatlicher Scan zeigt die Kurve statt eines Schnappschusses. Eine Konfidenz, die in drei Monaten von 15 auf 60&nbsp;% auf bearing noise steigt, ist ein klares Signal und mit einem einzelnen Scan nicht erfassbar.",
+      a: "Ja. Die meisten mechanischen Verschleißerscheinungen entwickeln sich über Wochen oder Monate. Ein monatlicher Scan zeigt die Kurve statt eines Schnappschusses. Eine Konfidenz, die in drei Monaten von 15 auf 60&nbsp;% auf bearing noise steigt, ist ein klares Signal und mit einem einzelnen Scan nicht erfassbar.",
     },
     {
       q: "Welche Pannen lohnen sich am meisten zu verhindern?",

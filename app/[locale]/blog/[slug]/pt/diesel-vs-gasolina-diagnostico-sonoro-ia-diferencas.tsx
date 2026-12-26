@@ -14,15 +14,15 @@ export function ArticlePTDieselVsGasolinaSom() {
     },
     {
       q: "Um motor a gasolina muito silencioso pode esconder uma avaria?",
-      a: "Sim, absolutamente. Os motores a gasolina modernos são tão silenciosos que os inícios de avarias mecânicas passam abaixo do limiar de perceicao humana. Uma chumaceira que começa a marcar pode ser inaudível durante meses. O Scan Sonoro e particularmente útil em motores a gasolina por essa razão: compensa o silêncio relativo da mecânica com uma análise fina de harmónicos subtis.",
+      a: "Sim, absolutamente. Os motores a gasolina modernos são tão silenciosos que os inícios de avarias mecânicas passam abaixo do limiar de perceção humana. Uma chumaceira que começa a marcar pode ser inaudível durante meses. O Scan Sonoro e particularmente útil em motores a gasolina por essa razão: compensa o silêncio relativo da mecânica com uma análise fina de harmónicos subtis.",
     },
     {
       q: "As frequências detetadas são diferentes conforme o carburante?",
       a: "Sim. O diesel concentra a sua energia em baixas frequências (50-400&nbsp;Hz) devido ao alto rácio de compressão e ao ruído de combustão. A gasolina estende mais para médias e altas (200&nbsp;Hz - 3&nbsp;kHz). O SVM aprende estas assinaturas distintas e classifica-as corretamente em ambos os casos graças aos 40 coeficientes MFCC que separam eficazmente os dois perfis.",
     },
     {
-      q: "E os híbridos ou bicombustivel GPL?",
-      a: "Os híbridos são caso particular: scaneie sempre o motor térmico em funcionamento, não em modo elétrico. A bicombustivel GPL pode modificar ligeiramente a assinatura por combustão mais limpa e lenta, mas o modelo mantém-se fiável na maioria dos casos. Recolhemos ativamente dados adicionais para essas motorizações.",
+      q: "E os híbridos ou bicombustível GPL?",
+      a: "Os híbridos são caso particular: scaneie sempre o motor térmico em funcionamento, não em modo elétrico. A bicombustível GPL pode modificar ligeiramente a assinatura por combustão mais limpa e lenta, mas o modelo mantém-se fiável na maioria dos casos. Recolhemos ativamente dados adicionais para essas motorizações.",
     },
   ];
 
@@ -35,7 +35,7 @@ export function ArticlePTDieselVsGasolinaSom() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Um motor diesel e um motor a gasolina não soam igual, e
@@ -57,7 +57,7 @@ export function ArticlePTDieselVsGasolinaSom() {
           mecânica dominante. Um diesel, pelo contrário, injeta o
           combustível em ar muito fortemente comprimido (14:1 a
           22:1 contra 8:1 a 11:1 para a gasolina). A
-          autoinflamacao do combustível produz um pico de pressão
+          autoinflamação do combustível produz um pico de pressão
           rápido, quase explosivo, que gera um ruído de combustão
           muito marcado. É o que dá ao diesel o seu carácter
           &laquo;estalante&raquo; típico.

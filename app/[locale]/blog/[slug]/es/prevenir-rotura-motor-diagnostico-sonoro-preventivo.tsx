@@ -35,7 +35,7 @@ export function ArticleESPrevenirRoturaMotor() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevencion"
+        category="Prevención"
       >
         <p>
           Un dato que merecería más atención: el 70&nbsp;% de las roturas
@@ -61,7 +61,7 @@ export function ArticleESPrevenirRoturaMotor() {
 
         <h2>El efecto cascada: una avería desencadena diez</h2>
         <p>
-          Un rodamiento de cigueenal que empieza a gastarse produce
+          Un rodamiento de cigüeñal que empieza a gastarse produce
           partículas metálicas en el aceite. Esas partículas, arrastradas
           por la bomba, gastan el resto de los cojinetes, los soportes de
           árbol de levas, el turbo si tienes. En tres meses, una
@@ -99,7 +99,7 @@ export function ArticleESPrevenirRoturaMotor() {
           mantiene, pasa por taller o, si la reparación es sencilla, hazla
           tú mismo. Entre 30 y 60&nbsp;%, vigila. Bajo 30&nbsp;%, el
           sistema es prudente pero no es aleatorio: algo ligero ha
-          aparecido, tomanota.
+          aparecido, toma nota.
         </p>
 
         <h2>El papel del histórico</h2>

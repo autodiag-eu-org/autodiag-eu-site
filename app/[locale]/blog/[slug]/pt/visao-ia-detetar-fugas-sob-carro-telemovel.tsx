@@ -35,7 +35,7 @@ export function ArticlePTVisaoIAFugasSobCarro() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Visao IA"
+        category="Visão IA"
       >
         <p>
           Faz marcha-atrás de manhã e vê uma mancha no betão. Primeiro

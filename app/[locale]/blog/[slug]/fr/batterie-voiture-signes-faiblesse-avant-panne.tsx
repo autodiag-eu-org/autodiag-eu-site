@@ -10,7 +10,7 @@ export function ArticleBatterieFaiblesse() {
     },
     {
       q: "Quels sont les signes d&apos;une batterie fatiguée ?",
-      a: "Démarrage lent le matin, surtout par temps froid. Horloge et réglages qui se remettent à zéro. Phares qui faiblissent à l&apos;arrêt moteur. Voyant batterie qui s&apos;allumé par moments. Coupure du Start/Stop qui devient permanente. Bruit de relais qui clique sans démarrage. La perte progressive de CCA (cold cranking amps) est mesurable avec un testeur à 20 euros.",
+      a: "Démarrage lent le matin, surtout par temps froid. Horloge et réglages qui se remettent à zéro. Phares qui faiblissent à l&apos;arrêt moteur. Voyant batterie qui s&apos;allume par moments. Coupure du Start/Stop qui devient permanente. Bruit de relais qui clique sans démarrage. La perte progressive de CCA (cold cranking amps) est mesurable avec un testeur à 20 euros.",
     },
     {
       q: "Comment tester une batterie soi-même ?",

@@ -18,7 +18,7 @@ export function ArticleDE7Innenraumgeraeusche() {
     },
     {
       q: "Erfolgt der Scan beim Fahren oder im Stand?",
-      a: "BEIM FAHREN, genau darin liegt der Sinn. Viele Innenraumgeräusche treten nur unter Last auf: Radlagerbrummen bei 70&nbsp;km/h, Stossdämpferschlag auf Fahrbahnkanten, Lüftungspfeifen bei voller Ventilation. Die App zeichnet mehrere Sekunden unter realen Bedingungen auf.",
+      a: "BEIM FAHREN, genau darin liegt der Sinn. Viele Innenraumgeräusche treten nur unter Last auf: Radlagerbrummen bei 70&nbsp;km/h, Stoßdämpferschlag auf Fahrbahnkanten, Lüftungspfeifen bei voller Ventilation. Die App zeichnet mehrere Sekunden unter realen Bedingungen auf.",
     },
     {
       q: "Was ist der Unterschied zum Motor-Scan?",
@@ -62,7 +62,7 @@ export function ArticleDE7Innenraumgeraeusche() {
         <p>
           Ein sauberes „tack“ über einer Bodenschwelle oder einem
           Kanaldeckel: Fahrwerk. Konkret ein ermüdetes Gummilager, eine tote
-          Koppelstange oder ein Stossdämpferanschlag, der durchschlägt. In
+          Koppelstange oder ein Stoßdämpferanschlag, der durchschlägt. In
           unserer Trainingsbasis fällt dieses Geräusch in die Klasse
           „Fahrwerk“ mit klarer Signatur im Tieffrequenzbereich.
         </p>

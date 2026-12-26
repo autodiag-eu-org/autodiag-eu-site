@@ -35,7 +35,7 @@ export function ArticleDEKennzeichenScannen() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
-        category="Gebrauchtkauf"
+        category="Gebrauchtwagenkauf"
       >
         <p>
           Stellen Sie sich vor: Sie stehen auf einem Parkplatz vor einem

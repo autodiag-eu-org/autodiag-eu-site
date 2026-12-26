@@ -87,7 +87,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           Fahrbahnfugen oder Schwellen, fahren zwischen 30 und
           60&nbsp;km/h und nehmen dreißig Sekunden auf. Die KI
           analysiert jedes Audiofenster unabhängig, was ihr erlaubt,
-          Geräusche relativ zu den Stössen zu lokalisieren. Ein
+          Geräusche relativ zu den Stößen zu lokalisieren. Ein
           Klacken, das systematisch nach einem Schlag kommt, ist
           verdächtig.
         </p>
@@ -106,7 +106,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           Endsumme: 1.380&nbsp;EUR statt der ursprünglichen
           350&nbsp;EUR für Stoßdämpfer. Der Klang-Scan schneidet
           diese Kaskade an der Wurzel ab, indem er den
-          Verschleissbeginn erkennt.
+          Verschleißbeginn erkennt.
         </p>
 
         <h2>SVM 7 Klassen und 75,05&nbsp;% konkret</h2>
@@ -117,7 +117,7 @@ export function ArticleDEFahrwerksgeraeusch() {
           es 75,05&nbsp;% Genauigkeit. Das ist weniger als die
           91,3&nbsp;% des Motorscans, und das ist kein Zufall: Die
           Innenraumgeräusche sind vielfältiger, kürzer und stärker
-          mit dem Aussenverkehr vermischt. Aber 75&nbsp;% liegen weit
+          mit dem Außenverkehr vermischt. Aber 75&nbsp;% liegen weit
           über dem menschlichen Ohr unter realen Bedingungen,
           besonders wenn der Fahrer sich an die Klänge seines eigenen
           Fahrzeugs gewöhnt hat.

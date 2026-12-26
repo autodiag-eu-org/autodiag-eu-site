@@ -35,7 +35,7 @@ export function ArticlePTScanearMatricula() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
-        category="Compra usado"
+        category="Compra de usado"
       >
         <p>
           Imagine: esta num parque de estacionamento em frente a um Golf

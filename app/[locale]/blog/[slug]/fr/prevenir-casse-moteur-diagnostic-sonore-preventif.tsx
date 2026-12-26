@@ -14,7 +14,7 @@ export function ArticlePreventionCasseMoteur() {
     },
     {
       q: "Combien d&apos;argent un scan préventif fait-il économiser en moyenne ?",
-      a: "Très variable. Sur 100 conducteurs suivis pendant un an, les économies médianes sont d&apos;environ 340 euros grâce à des réparations intervenues tôt. Pour ceux qui ont attrapé un gros problème (roulement, turbo, distribution) avant la casse, l&apos;économie dépassé 2000 euros. Pour les autres, c&apos;est la tranquillité d&apos;esprit qui compte.",
+      a: "Très variable. Sur 100 conducteurs suivis pendant un an, les économies médianes sont d&apos;environ 340 euros grâce à des réparations intervenues tôt. Pour ceux qui ont attrapé un gros problème (roulement, turbo, distribution) avant la casse, l&apos;économie dépasse 2000 euros. Pour les autres, c&apos;est la tranquillité d&apos;esprit qui compte.",
     },
     {
       q: "L&apos;IA peut-elle me dire combien de temps il me reste avant la panne ?",
@@ -62,7 +62,7 @@ export function ArticlePreventionCasseMoteur() {
           arriver.
         </p>
 
-        <h2>L&apos;effet cascade : une panne en déclenché dix</h2>
+        <h2>L&apos;effet cascade : une panne en déclenche dix</h2>
         <p>
           Le problème des pannes moteur, c&apos;est qu&apos;elles sont
           rarement isolées. Un roulement de vilebrequin qui commence à user
@@ -96,13 +96,13 @@ export function ArticlePreventionCasseMoteur() {
           coupée, téléphone pose sur le capot au même endroit. L&apos;app
           enregistre et compare aux scans précédents. Si une classe de
           panne voit sa confiance grimper, vous êtes averti. Cette
-          repetabilite est essentielle : plus vos conditions sont stables,
+          répétabilité est essentielle : plus vos conditions sont stables,
           plus l&apos;IA détecte les micro-évolutions.
         </p>
 
         <h2>Quand le scan détecte quelque chose</h2>
         <p>
-          Quand une prédiction dépassé 60%, agissez. Faites un deuxième scan
+          Quand une prédiction dépasse 60%, agissez. Faites un deuxième scan
           48 heures plus tard pour confirmer. Si la confiance tient, passez
           en garage ou, si la réparation est simple, faites-la vous-même.
           Entre 30 et 60%, surveillez : refaites un scan par semaine pendant
@@ -115,7 +115,7 @@ export function ArticlePreventionCasseMoteur() {
 
         <h2>Le rôle de l&apos;historique</h2>
         <p>
-          Un scan isole ne vaut pas grand-chose. Un historique de douze
+          Un scan isolé ne vaut pas grand-chose. Un historique de douze
           scans mensuels vaut de l&apos;or. C&apos;est la courbe de
           confidence qui parle : si elle reste stable, tout va bien, même si
           les valeurs absolues ne sont pas à zéro. Si elle grimpe, vous

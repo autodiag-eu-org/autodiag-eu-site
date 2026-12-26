@@ -35,7 +35,7 @@ export function ArticlePTLuzESP() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           A luz ESP, esse pequeno triângulo ou carro a derrapar no seu
@@ -98,7 +98,7 @@ export function ArticlePTLuzESP() {
 
         <h2>Causa 5: bloco hidráulico ESP</h2>
         <p>
-          O bloco hidráulico ESP contém as electrovalvulas que travam
+          O bloco hidráulico ESP contém as eletroválvulas que travam
           seletivamente cada roda. Quando avaria, é a reparação mais
           cara: 600 a 1800 euros a peça mais 150 a 300 euros de mão de
           obra e codificação. As reparações eletrónicas especializadas

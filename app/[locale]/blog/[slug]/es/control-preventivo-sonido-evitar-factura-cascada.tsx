@@ -35,7 +35,7 @@ export function ArticleESControlPreventivoSonido() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevencion"
+        category="Prevención"
       >
         <p>
           La ITV se vive a menudo como una lotería. Llegas al centro,
@@ -68,7 +68,7 @@ export function ArticleESControlPreventivoSonido() {
           carretera con baches entre 40 y 60&nbsp;km/h. Objetivo:
           suspensiones, silentblocks, bieletas. Tercer escaneo: diez
           segundos de maniobras en parking con volante a tope. Objetivo:
-          juntas homocineticas, rótulas de dirección, bomba hidráulica de
+          juntas homocinéticas, rótulas de dirección, bomba hidráulica de
           asistencia. Cuarto escaneo: tres frenadas suaves sucesivas entre
           60 y 30&nbsp;km/h. Objetivo: pastillas, discos, pinzas que se
           pegan. Quinto escaneo: subida de régimen de 1000 a

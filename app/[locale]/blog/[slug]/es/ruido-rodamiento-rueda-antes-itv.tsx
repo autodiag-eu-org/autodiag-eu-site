@@ -35,7 +35,7 @@ export function ArticleESRodamientoRueda() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevencion"
+        category="Prevención"
       >
         <p>
           El rodamiento de rueda es una de las piezas más tramposas de un
@@ -89,7 +89,7 @@ export function ArticleESRodamientoRueda() {
           Un rodamiento que se suelta no es solo una pieza que cambiar. Es
           el calor que sube en el buje, el sensor ABS integrado que se
           quema (150 euros adicionales), el disco de freno que se calienta
-          asimetricamente y se alabea (150 euros más), y en casos
+          asimétricamente y se alabea (150 euros más), y en casos
           extremos, la mangueta que se sobrecalienta y toma juego a su vez
           (450 euros). Un rodamiento de 220 euros detectado a tiempo se
           convierte en una factura de 970 euros si se deja seis meses.

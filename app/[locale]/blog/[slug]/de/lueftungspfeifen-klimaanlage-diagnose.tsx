@@ -22,7 +22,7 @@ export function ArticleDELueftungspfeifen() {
     },
     {
       q: "Kann ein konstantes Pfeifen auch woanders herkommen?",
-      a: "Ja: eine defekte Türdichtung, die bei 110&nbsp;km/h pfeift, ein Luftansaugkanal, der durch die Stirnwand hochkommt, oder ein schlecht eingestellter Aussenspiegel. Die KI unterscheidet anhand der Spektralzone: 2&ndash;4&nbsp;kHz für Dichtungen, 6&ndash;10&nbsp;kHz für die Lüftung.",
+      a: "Ja: eine defekte Türdichtung, die bei 110&nbsp;km/h pfeift, ein Luftansaugkanal, der durch die Stirnwand hochkommt, oder ein schlecht eingestellter Außenspiegel. Die KI unterscheidet anhand der Spektralzone: 2&ndash;4&nbsp;kHz für Dichtungen, 6&ndash;10&nbsp;kHz für die Lüftung.",
     },
   ];
 
@@ -35,11 +35,11 @@ export function ArticleDELueftungspfeifen() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
-        category="Innenraum Klang-Scan"
+        category="Innenraum-Klang-Scan"
       >
         <p>
           Lüftungsgeräusche werden oft vernachlässigt, weil sie die
-          Sicherheit nicht betreffen. Grosser Einschätzungsfehler: Sie sind
+          Sicherheit nicht betreffen. Großer Einschätzungsfehler: Sie sind
           oft die ersten schwachen Signale einer ermüdenden Klimaanlage,
           und der Übergang von einem 20-EUR-Problem (Filter) zu einem
           900-EUR-Problem (Kompressor) spielt sich in drei bis sechs Monaten
@@ -73,7 +73,7 @@ export function ArticleDELueftungspfeifen() {
         <h2>Die Luftverteilungsklappe</h2>
         <p>
           Ein Klackern oder sich wiederholendes Knarzen beim Wechsel der
-          Luftrichtung (Füsse, Gesicht, Windschutzscheibe) deutet auf
+          Luftrichtung (Füße, Gesicht, Windschutzscheibe) deutet auf
           einen ermüdeten Klappenmotor oder einen gebrochenen
           Kunststoff-Nocken hin. Bei vielen Fahrzeugen wird das Problem im
           Armaturenbrett unsichtbar, und Sie können die Luft nicht mehr

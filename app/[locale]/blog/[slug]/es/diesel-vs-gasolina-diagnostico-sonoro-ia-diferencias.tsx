@@ -6,7 +6,7 @@ export function ArticleESDieselVsGasolinaSon() {
   const faq: FaqItem[] = [
     {
       q: "Mi diésel suena mucho al ralentí, ¿es normal?",
-      a: "Sí, hasta cierto punto. Los diésel producen naturalmente un claqueo característico debido a la combustión por compresión, sobre todo en frío. Ese ruido es más marcado en inyección directa common rail moderna. Se vuelve anormal cuando aumenta, cuando toma tono metálico más agudo o cuando persiste incluso tras chauffe completa.",
+      a: "Sí, hasta cierto punto. Los diésel producen naturalmente un claqueo característico debido a la combustión por compresión, sobre todo en frío. Ese ruido es más marcado en inyección directa common rail moderna. Se vuelve anormal cuando aumenta, cuando toma tono metálico más agudo o cuando persiste incluso tras calentarse por completo.",
     },
     {
       q: "¿La IA diferencia entre ruido normal de diésel y una avería?",
@@ -22,7 +22,7 @@ export function ArticleESDieselVsGasolinaSon() {
     },
     {
       q: "¿Y los híbridos o GLP bicombustible?",
-      a: "Los híbridos son caso particular: escanea siempre el motor térmico en marcha, no en modo eléctrico. La bicombustion GLP puede modificar ligeramente la firma por combustión más limpia y lenta, pero el modelo se mantiene fiable en la mayoría de casos. Recogemos activamente datos adicionales para esas motorizaciones.",
+      a: "Los híbridos son caso particular: escanea siempre el motor térmico en marcha, no en modo eléctrico. La bicombustión GLP puede modificar ligeramente la firma por combustión más limpia y lenta, pero el modelo se mantiene fiable en la mayoría de casos. Recogemos activamente datos adicionales para esas motorizaciones.",
     },
   ];
 
@@ -35,7 +35,7 @@ export function ArticleESDieselVsGasolinaSon() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Un motor diésel y uno de gasolina no suenan igual, y no es
@@ -56,7 +56,7 @@ export function ArticleESDieselVsGasolinaSon() {
           más liso con componente mecánico dominante. Un diésel, al
           contrario, inyecta el carburante en aire muy fuertemente
           comprimido (14:1 a 22:1 contra 8:1 a 11:1 en gasolina). La
-          autoignicion del carburante produce un pico de presión
+          autoignición del carburante produce un pico de presión
           rápido, casi explosivo, que genera un ruido de combustión
           muy marcado. Eso es lo que da al diésel su carácter
           &laquo;claqueante&raquo; típico.
@@ -86,7 +86,7 @@ export function ArticleESDieselVsGasolinaSon() {
           misma banda de frecuencia. En diésel, las desviaciones más
           significativas a vigilar son el knock por encima del ruido
           base, los inyectores que toman juego y los rodamientos de
-          cigueenal.
+          cigüeñal.
         </p>
 
         <h2>Lo que la gasolina deja oír</h2>

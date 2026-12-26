@@ -35,7 +35,7 @@ export function ArticlePTCustoCatalisadorP0420() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={9}
-        category="Custos reparação"
+        category="Custos de reparação"
       >
         <p>
           O código <Link href="/pt/codes/p0420">P0420</Link> é o código

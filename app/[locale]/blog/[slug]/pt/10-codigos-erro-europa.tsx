@@ -35,7 +35,7 @@ export function ArticlePT10CodigosErroEuropa() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={11}
-        category="Códigos erro"
+        category="Códigos de erro"
       >
         <p>
           De Lisboa a Berlim: os mesmos dez códigos OBD2 são responsáveis

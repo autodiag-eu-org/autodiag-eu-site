@@ -6,7 +6,7 @@ export function ArticleClaquementDirection() {
   const faq: FaqItem[] = [
     {
       q: "Un claquement de direction est-il dangereux ?",
-      a: "Oui, potentiellement. Une rotule qui lâche en mouvement libéré la roue de son axe de braquage et rend le véhicule incontrôlable. C&apos;est l&apos;une des rares défaillances qui peut provoquer un accident immédiat sans prévenir.",
+      a: "Oui, potentiellement. Une rotule qui lâche en mouvement libère la roue de son axe de braquage et rend le véhicule incontrôlable. C&apos;est l&apos;une des rares défaillances qui peut provoquer un accident immédiat sans prévenir.",
     },
     {
       q: "Comment distinguer cardan, rotule et crémaillère à l&apos;oreille ?",
@@ -35,7 +35,7 @@ export function ArticleClaquementDirection() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Securite"
+        category="Sécurité"
       >
         <p>
           De tous les bruits qu&apos;une voiture peut produire, ceux qui

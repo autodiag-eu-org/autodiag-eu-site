@@ -6,7 +6,7 @@ export function ArticleESAutodiagVsTradicionales() {
   const faq: FaqItem[] = [
     {
       q: "¿AutoDiag EU reemplaza a un escáner profesional?",
-      a: "Para el diagnóstico corriente, sí. Para reprogramacion de centralita, codificación de un nuevo componente en BMW o Mercedes o adaptación de una DSG, sigue haciendo falta una herramienta de taller. Lo que cubrimos es la enorme zona gris entre el propietario que no sabe nada y el mecánico que factura una hora de diagnóstico.",
+      a: "Para el diagnóstico corriente, sí. Para reprogramación de centralita, codificación de un nuevo componente en BMW o Mercedes o adaptación de una DSG, sigue haciendo falta una herramienta de taller. Lo que cubrimos es la enorme zona gris entre el propietario que no sabe nada y el mecánico que factura una hora de diagnóstico.",
     },
     {
       q: "Torque Pro es más barato, ¿por qué elegir AutoDiag EU?",
@@ -35,7 +35,7 @@ export function ArticleESAutodiagVsTradicionales() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={10}
-        category="Comparacion"
+        category="Comparación"
       >
         <p>
           Cuando se lanza una nueva herramienta de diagnóstico, la
@@ -84,7 +84,7 @@ export function ArticleESAutodiagVsTradicionales() {
           Aquí cambiamos de categoría. Un Bosch KTS 560 cuesta entre 3000
           y 6000&nbsp;EUR, un Launch X431 Pro5 unos 2500&nbsp;EUR. Estas
           herramientas acceden a los protocolos completos del fabricante:
-          reprogramacion de inyector, codificación de llave, aprendizaje
+          reprogramación de inyector, codificación de llave, aprendizaje
           de mariposa, adaptación DSG, test de actuador en el ABS. Son
           imprescindibles en un taller multimarca. Para un propietario
           único quedan fuera de alcance y sobredimensionadas. Y sobre
@@ -112,7 +112,7 @@ export function ArticleESAutodiagVsTradicionales() {
           Facile si, Bosch KTS si, Launch X431 si, AutoDiag EU sí.
           Escaneo sonoro motor con SVM entrenado: solo AutoDiag EU.
           Visión IA para fluidos y corrosión: solo AutoDiag EU.
-          Reprogramacion centralita: solo Bosch KTS y Launch X431.
+          Reprogramación centralita: solo Bosch KTS y Launch X431.
           Codificación y adaptación: Bosch KTS y Launch X431. Precio:
           Torque Pro 4&nbsp;EUR, Car Scanner gratis con compras, EOBD
           Facile 50&nbsp;EUR, Bosch KTS 3000 a 6000, Launch X431 2500,

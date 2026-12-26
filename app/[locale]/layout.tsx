@@ -92,7 +92,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           <Navigation />
           {/* pt-16 : hauteur du menu, fixé en haut ; sans cela il cache le titre des pages */}
-          <main className="flex-1 pt-16">{children}</main>
+          <main id="main-content" className="flex-1 pt-16">{children}</main>
           <Footer />
           <ScrollToTop />
         </NextIntlClientProvider>

@@ -6,7 +6,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
   const faq: FaqItem[] = [
     {
       q: "Mein Motor klopft kalt und verschwindet dann, ist das schlimm?",
-      a: "Nicht unbedingt. Ein kurzes Kaltklopfen, das in 10-30&nbsp;Sekunden verschwindet, weist oft auf hydraulische Stössel hin, die sich wieder unter Druck setzen. Wenn es täglich auftritt und der Ölstand stimmt, einfach bei der nächsten Inspektion Qualitätsöl einfüllen. Bleibt das Klopfen warm oder unter Last, ist es etwas anderes.",
+      a: "Nicht unbedingt. Ein kurzes Kaltklopfen, das in 10-30&nbsp;Sekunden verschwindet, weist oft auf hydraulische Stößel hin, die sich wieder unter Druck setzen. Wenn es täglich auftritt und der Ölstand stimmt, einfach bei der nächsten Inspektion Qualitätsöl einfüllen. Bleibt das Klopfen warm oder unter Last, ist es etwas anderes.",
     },
     {
       q: "Unterschied zwischen Klingeln und Klopfen?",
@@ -39,7 +39,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
       >
         <p>
           Klopfen ist nicht gleich Klopfen. Ein metallisches Geräusch
-          unter der Motorhaube ist nichts Aussergewöhnliches &mdash; alle
+          unter der Motorhaube ist nichts Außergewöhnliches &mdash; alle
           Motoren erzeugen welche, in verschiedenen Graden. Das Problem:
           zu wissen, welche normal sind und welche eine 3000&nbsp;EUR-
           Reparatur ankündigen. Ohne Werkzeug kann auch ein erfahrener
@@ -107,7 +107,7 @@ export function ArticleDEMotorKlopfgeraeusch() {
           Kraftstoff (15-20&nbsp;% der leichten Klopfer), verschobene
           Zündverstellung (10&nbsp;%), toter Klopfsensor (15&nbsp;%),
           verschlissene Hydrostößel oder niedriger Ölstand (25&nbsp;%),
-          beginnendes Kolbenspiel (15&nbsp;%), Lagerverschleiss
+          beginnendes Kolbenspiel (15&nbsp;%), Lagerverschleiß
           (10&nbsp;%), sonstige (10&nbsp;%). Die gute Nachricht: mehr als
           die Hälfte dieser Ursachen lassen sich unter 200&nbsp;EUR
           reparieren &mdash; wenn man sie früh erwischt.

@@ -35,7 +35,7 @@ export function ArticleESGolpeteoMotor() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Hay golpeteo y golpeteo. Un ruido metálico bajo el capot no

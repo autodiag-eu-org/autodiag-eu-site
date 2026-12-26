@@ -151,6 +151,7 @@ function AnimatedDots() {
 export default function AppSimulator() {
   const locale = useLocale();
   const t = useTranslations('appSimulator');
+  const tcta = useTranslations('cta');
   const [currentStep, setCurrentStep] = useState(1);
   const [stepProgress, setStepProgress] = useState(0);
   const [isRunning, setIsRunning] = useState(true);
@@ -581,7 +582,7 @@ export default function AppSimulator() {
             <path d="M15.48 14.87L11.95 11.44L1.57 21.78C1.97 22.2 2.62 22.26 3.36 21.83L15.48 14.87Z" />
             <path d="M15.48 7.95L3.36 1.05C2.62 0.62 1.97 0.68 1.57 1.1L11.95 11.44L15.48 7.95Z" />
           </svg>
-          <span className="relative">{t('cta')}</span>
+          <span className="relative">{APP_PUBLISHED ? t('cta') : tcta('joinBeta')}</span>
         </a>
       </div>
     </div>

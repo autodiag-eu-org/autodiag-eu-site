@@ -35,7 +35,7 @@ export function ArticlePTCorrosaoVisaoIA() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevencao"
+        category="Prevenção"
       >
         <p>
           A ferrugem e o assassino silencioso dos veículos europeus.

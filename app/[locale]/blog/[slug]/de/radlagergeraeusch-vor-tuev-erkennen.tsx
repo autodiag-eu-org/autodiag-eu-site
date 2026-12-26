@@ -18,7 +18,7 @@ export function ArticleDERadlagergeraeusch() {
     },
     {
       q: "Kann ich mit einem brummenden Radlager weiterfahren?",
-      a: "Einige hundert Kilometer ohne unmittelbares Risiko, wenn das Geräusch leicht ist. Darüber hinaus heizt der Lagerring auf, das Spiel wächst, und schliesslich kann das Rad einen anormalen Winkel annehmen. Dann ist ein Unfall möglich.",
+      a: "Einige hundert Kilometer ohne unmittelbares Risiko, wenn das Geräusch leicht ist. Darüber hinaus heizt der Lagerring auf, das Spiel wächst, und schließlich kann das Rad einen anormalen Winkel annehmen. Dann ist ein Unfall möglich.",
     },
     {
       q: "Erkennt der Scan ein beginnendes Radlagergeräusch?",

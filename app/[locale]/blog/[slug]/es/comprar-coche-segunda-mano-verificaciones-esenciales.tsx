@@ -35,7 +35,7 @@ export function ArticleESComprarSegundaManoVerifs() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={11}
-        category="Compra segunda mano"
+        category="Compra de segunda mano"
       >
         <p>
           El mercado de segunda mano es una trampa. Los anuncios brillan,
@@ -81,8 +81,8 @@ export function ArticleESComprarSegundaManoVerifs() {
         <h2>Los neumáticos: una historia en cuatro capítulos</h2>
         <p>
           Los neumáticos cuentan la geometría y el desgaste. Desgaste
-          central: sobrepresion crónica. Desgaste en hombros:
-          subpresion o amortiguador muerto. Desgaste en diagonal
+          central: sobrepresión crónica. Desgaste en hombros:
+          subpresión o amortiguador muerto. Desgaste en diagonal
           (cupping): suspensión o paralelismo. Desgaste uniforme por
           debajo de 3&nbsp;mm: neumáticos a cambiar, factor de
           negociación. Compruebe también las fechas de fabricación (DOT):

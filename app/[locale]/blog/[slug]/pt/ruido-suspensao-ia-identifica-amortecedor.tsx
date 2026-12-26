@@ -35,7 +35,7 @@ export function ArticlePTRuidoSuspensao() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           O amortecedor e um dos elementos mais traiçoeiros do seu

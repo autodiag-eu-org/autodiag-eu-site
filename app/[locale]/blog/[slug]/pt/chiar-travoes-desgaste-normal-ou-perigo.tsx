@@ -35,7 +35,7 @@ export function ArticlePTChiarTravoes() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Seguranca"
+        category="Segurança"
       >
         <p>
           O chiar de travão faz parte dos sons mais mal interpretados

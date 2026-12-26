@@ -42,7 +42,7 @@ export function Article11PannesSonores() {
           AutoDiag EU est aujourd&apos;hui capable de reconnaître. Chacune a
           été entraînée sur plusieurs centaines d&apos;enregistrements réels,
           étiquetés à la main, couvrant des moteurs essence, diesel, GPL,
-          hybrides et turbocompresses. Pour chaque panne : la signature
+          hybrides et turbocompressés. Pour chaque panne : la signature
           sonore, le risque si vous l&apos;ignorez, et un ordre de grandeur du
           coût de réparation en Europe.
         </p>
@@ -62,7 +62,7 @@ export function Article11PannesSonores() {
         <p>
           Un grondement sourd, à basse fréquence (50-200 Hz), qui varie avec le
           régime moteur. Indique un roulement de bielle, de vilebrequin ou
-          d&apos;arbre à cames fatigué. Coût : si détecte tôt, 300 à 800 euros
+          d&apos;arbre à cames fatigué. Coût : si détecté tôt, 300 à 800 euros
           de coussinets. Si ignoré, casse moteur complet, 3500 à 6000 euros.
           C&apos;est la panne ou la détection précoce rapporte le plus gros
           retour sur investissement.
@@ -105,7 +105,7 @@ export function Article11PannesSonores() {
           Courroie d&apos;accessoires glacée, tendeur fatigue, poulie grippée.
           Coût : 30 à 250 euros. Important : une courroie d&apos;accessoires
           qui casse n&apos;est pas dramatique, mais la courroie de distribution
-          meritre sa propre catégorie (voir classe 11).
+          mérite sa propre catégorie (voir classe 11).
         </p>
 
         <h2>7. Cliquetis (tick)</h2>

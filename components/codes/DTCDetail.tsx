@@ -1,5 +1,6 @@
 "use client";
 
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 import { useState, useCallback, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
@@ -65,6 +66,7 @@ export default function DTCDetail({
   locale = "fr",
 }: DTCDetailProps) {
   const t = useTranslations('dtcDetail');
+  const tcta = useTranslations('cta');
   const isEN = locale === "en";
   const countries = isEN ? COUNTRY_KEYS_EN : COUNTRY_KEYS;
 
@@ -510,11 +512,11 @@ export default function DTCDetail({
             {t('ctaDescription')}
           </p>
           <a
-            href="#beta"
+            href={downloadUrl(locale)}
             className="group relative inline-block overflow-hidden rounded-full bg-green px-8 py-3 font-semibold text-black transition-shadow hover:shadow-[0_0_30px_rgba(0,200,83,0.4)]"
           >
             <span className="relative z-10">
-              {t('ctaButton')}
+              {APP_PUBLISHED ? t('ctaButton') : tcta('joinBeta')}
             </span>
             <span
               aria-hidden="true"

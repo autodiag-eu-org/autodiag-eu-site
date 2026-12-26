@@ -35,7 +35,7 @@ export function ArticlePannesPlusCheres2026() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={11}
-        category="Coûts réparation"
+        category="Coûts de réparation"
       >
         <p>
           Une voiture ne casse jamais quand ça vous arrange. Certaines

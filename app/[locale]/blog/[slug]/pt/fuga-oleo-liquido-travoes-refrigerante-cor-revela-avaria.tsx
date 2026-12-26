@@ -35,7 +35,7 @@ export function ArticlePTFugaCorRevela() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico visual"
+        category="Diagnóstico visual"
       >
         <p>
           Cada líquido no seu carro tem a sua história química. Essas
@@ -71,7 +71,7 @@ export function ArticlePTFugaCorRevela() {
           G12+ rosa da Volkswagen, Dex-Cool laranja da General Motors.
           Os HOAT misturam ambos: amarelo ou turquesa. Cada cor
           sinaliza uma química diferente, e misturar duas famílias
-          causa gelificacao que destrói o circuito. A Visão IA
+          causa gelificação que destrói o circuito. A Visão IA
           reconhece a cor, identifica o grupo e avisa se houver
           incoerência com o seu modelo. A fluidez é baixa (quase
           como água), o cheiro ligeiramente adocicado. Posição típica:

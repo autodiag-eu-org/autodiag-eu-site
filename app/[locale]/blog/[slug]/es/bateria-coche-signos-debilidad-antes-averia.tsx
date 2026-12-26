@@ -18,7 +18,7 @@ export function ArticleESBateriaDebilidad() {
     },
     {
       q: "¿Debo elegir plomo o AGM?",
-      a: "Depende del coche. Un coche sin Start/Stop y poca electrónica acepta una plomo clásica de 80 a 150&nbsp;EUR. Un coche con Start/Stop exige AGM o EFB (130 a 300&nbsp;EUR) &mdash; una plomo clásica no aguantará 18 meses. Nunca ponga una plomo clásica en un coche concebido para AGM, danaria también el alternador.",
+      a: "Depende del coche. Un coche sin Start/Stop y poca electrónica acepta una plomo clásica de 80 a 150&nbsp;EUR. Un coche con Start/Stop exige AGM o EFB (130 a 300&nbsp;EUR) &mdash; una plomo clásica no aguantará 18 meses. Nunca ponga una plomo clásica en un coche concebido para AGM, dañaría también el alternador.",
     },
     {
       q: "¿Se puede recuperar una batería ya descargada?",
@@ -35,7 +35,7 @@ export function ArticleESBateriaDebilidad() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           La batería es el componente que falla en el peor momento: un

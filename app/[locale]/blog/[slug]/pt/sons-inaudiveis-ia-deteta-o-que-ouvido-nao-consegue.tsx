@@ -6,7 +6,7 @@ export function ArticlePTSonsInaudiveis() {
   const faq: FaqItem[] = [
     {
       q: "O meu telemóvel consegue mesmo captar ultra-sons?",
-      a: "Sim, em parte. A maioria dos smartphones modernos usa microfones MEMS com resposta linear até 20-22&nbsp;kHz, e uma resposta reduzida mas explorable até 24&nbsp;kHz. Além disso, a resposta cai. Para o diagnóstico motor, este intervalo e largamente suficiente: a quase totalidade das assinaturas de avaria situa-se entre 50&nbsp;Hz e 16&nbsp;kHz.",
+      a: "Sim, em parte. A maioria dos smartphones modernos usa microfones MEMS com resposta linear até 20-22&nbsp;kHz, e uma resposta reduzida mas explorável até 24&nbsp;kHz. Além disso, a resposta cai. Para o diagnóstico motor, este intervalo e largamente suficiente: a quase totalidade das assinaturas de avaria situa-se entre 50&nbsp;Hz e 16&nbsp;kHz.",
     },
     {
       q: "O ouvido humano ouve mesmo até 20&nbsp;kHz?",
@@ -18,7 +18,7 @@ export function ArticlePTSonsInaudiveis() {
     },
     {
       q: "Um microfone externo é mais preciso que o do telemóvel?",
-      a: "Um microfone de medida calibrado é mais fiel, sim, mas o microfone de smartphone moderno e suficiente para o diagnóstico. O que conta e que a resposta seja repetivel de uma medição para outra. A IA não precisa de precisão absoluta, precisa de coerência para comparar os seus scans ao longo do tempo.",
+      a: "Um microfone de medida calibrado é mais fiel, sim, mas o microfone de smartphone moderno e suficiente para o diagnóstico. O que conta e que a resposta seja repetível de uma medição para outra. A IA não precisa de precisão absoluta, precisa de coerência para comparar os seus scans ao longo do tempo.",
     },
     {
       q: "Porque é que algumas avarias soam iguais para mim?",
@@ -31,7 +31,7 @@ export function ArticlePTSonsInaudiveis() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="pt"
-        title="Sons inaudiveis: o que a IA deteta e o seu ouvido não percebe"
+        title="Sons inaudíveis: o que a IA deteta e o seu ouvido não percebe"
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
@@ -67,7 +67,7 @@ export function ArticlePTSonsInaudiveis() {
           Um microfone MEMS moderno, o integrado no seu telemóvel, tem
           resposta plana entre 50&nbsp;Hz e 18&nbsp;kHz, com extensão
           até 22&nbsp;kHz. Além disso, a resposta cai mas a informação
-          continua parcialmente explorable até 24&nbsp;kHz para uma IA
+          continua parcialmente explorável até 24&nbsp;kHz para uma IA
           treinada. Em baixas frequências, o microfone desce até
           20&nbsp;Hz, lá onde o ouvido já só sente vibrações no peito.
           Para uma IA, este intervalo alargado significa acesso a
@@ -102,7 +102,7 @@ export function ArticlePTSonsInaudiveis() {
         <h2>Porque 56 características?</h2>
         <p>
           O pipeline extrai 56 valores numéricos de cada gravação: 40
-          coeficientes MFCC que descrevem o timbre na escala perceptual
+          coeficientes MFCC que descrevem o timbre na escala percetual
           Mel, mais 5 características espectrais clássicas (centroide,
           largura de banda, rolloff, fluxo, contraste espectral), mais
           algumas métricas temporais como o envelope de energia ou a

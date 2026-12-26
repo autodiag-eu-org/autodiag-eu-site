@@ -35,7 +35,7 @@ export function ArticleESSilbidoVentilacion() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
-        category="Escaneo sonoro habitaculo"
+        category="Escaneo sonoro del habitáculo"
       >
         <p>
           Se suelen ignorar los ruidos de ventilación porque no afectan a

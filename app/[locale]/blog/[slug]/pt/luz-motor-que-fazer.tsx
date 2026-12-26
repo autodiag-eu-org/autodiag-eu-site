@@ -35,7 +35,7 @@ export function ArticlePTLuzMotorQueFazer() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={8}
-        category="Guia pratico"
+        category="Guia prático"
       >
         <p>
           Acabou de acender no seu painel uma pequena luz laranja em forma

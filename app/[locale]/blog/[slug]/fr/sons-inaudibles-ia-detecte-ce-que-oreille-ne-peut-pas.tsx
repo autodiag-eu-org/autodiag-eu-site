@@ -14,11 +14,11 @@ export function ArticleSonsInaudibles() {
     },
     {
       q: "Pourquoi parler d&apos;infrasons pour un moteur ?",
-      a: "Les grosses masses en rotation — vilebrequin, volant moteur, embrayage — produisent des vibrations très basse fréquence, parfois en dessous de 20 Hz. Ces infrasons sont impossibles à entendre mais un micro les capte. Un desequilibrage de vilebrequin peut apparaître à 12-15 Hz, une zone totalement sourde pour l&apos;oreille.",
+      a: "Les grosses masses en rotation — vilebrequin, volant moteur, embrayage — produisent des vibrations très basse fréquence, parfois en dessous de 20 Hz. Ces infrasons sont impossibles à entendre mais un micro les capte. Un déséquilibrage de vilebrequin peut apparaître à 12-15 Hz, une zone totalement sourde pour l&apos;oreille.",
     },
     {
       q: "Un micro externe est-il plus précis que celui du téléphone ?",
-      a: "Un micro de mesure calibre est plus fidèle, oui, mais le micro de smartphone moderne est suffisant pour le diagnostic. Ce qui compte, c&apos;est que la réponse soit repetable d&apos;une mesure à l&apos;autre. L&apos;IA n&apos;a pas besoin de précision absolue, elle a besoin de cohérence pour comparer vos scans dans le temps.",
+      a: "Un micro de mesure calibre est plus fidèle, oui, mais le micro de smartphone moderne est suffisant pour le diagnostic. Ce qui compte, c&apos;est que la réponse soit répétable d&apos;une mesure à l&apos;autre. L&apos;IA n&apos;a pas besoin de précision absolue, elle a besoin de cohérence pour comparer vos scans dans le temps.",
     },
     {
       q: "Pourquoi certaines pannes sonnent pareil pour moi ?",
@@ -75,7 +75,7 @@ export function ArticleSonsInaudibles() {
           invisibles pour un humain.
         </p>
 
-        <h2>Exemples concrets d&apos;inaudibilite</h2>
+        <h2>Exemples concrets d&apos;inaudibilité</h2>
         <p>
           Un roulement de turbo qui commence à marquer émet un pic spectral
           vers 14-16 kHz, très fin et très bref. Votre oreille, dans un
@@ -90,7 +90,7 @@ export function ArticleSonsInaudibles() {
         <h2>Les infrasons : le territoire cache des gros défauts</h2>
         <p>
           En dessous de 20 Hz, vous ne percevez plus des sons, vous percevez
-          des vibrations. Un desequilibrage de volant moteur produit une
+          des vibrations. Un déséquilibrage de volant moteur produit une
           oscillation à environ 12-15 Hz qui fait trembler le levier de
           vitesse mais que vous n&apos;identifiez pas comme un &quot;bruit&quot;.
           Le micro, lui, enregistre cette composante basse fréquence et le

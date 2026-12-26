@@ -35,11 +35,11 @@ export function ArticleESMotorHabla() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Escaneo Sonoro"
+        category="Escaneo sonoro"
       >
         <p>
           Tu motor es hablador. En cada explosión de un cilindro, en
-          cada giro de cigueenal, en cada paso de correa, emite
+          cada giro de cigüeñal, en cada paso de correa, emite
           sonidos. Algunos son normales &mdash; el runrún regular al
           ralentí, el silbido suave del turbo al subir de presión.
           Otros son señales de alerta que tu oído simplemente no sabe

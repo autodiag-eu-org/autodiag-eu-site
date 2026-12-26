@@ -10,7 +10,7 @@ export function ArticleESCorreaDistribucionSonido() {
     },
     {
       q: "¿Qué es un motor de interferencia?",
-      a: "Un motor en el que las válvulas y los pistones pueden encontrarse si la distribución salta o se rompe. La mayoría de motores modernos son de interferencia. En ellos, una correa que salta dobla válvulas y a veces danna pistones, pasando la factura de 450&nbsp;EUR (cambio correa) a 2000-8000&nbsp;EUR (rectificado culata o cambio motor).",
+      a: "Un motor en el que las válvulas y los pistones pueden encontrarse si la distribución salta o se rompe. La mayoría de motores modernos son de interferencia. En ellos, una correa que salta dobla válvulas y a veces daña pistones, pasando la factura de 450&nbsp;EUR (cambio correa) a 2000-8000&nbsp;EUR (rectificado culata o cambio motor).",
     },
     {
       q: "¿El Escaneo Sonoro puede realmente detectar una distribución en fin de vida?",
@@ -35,7 +35,7 @@ export function ArticleESCorreaDistribucionSonido() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevencion"
+        category="Prevención"
       >
         <p>
           Si tuvieras que quedarte con una sola ventaja del Escaneo

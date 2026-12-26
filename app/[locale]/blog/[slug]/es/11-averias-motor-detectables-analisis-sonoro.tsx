@@ -18,7 +18,7 @@ export function ArticleES11AveriasSonoras() {
     },
     {
       q: "¿Cuánto cuesta ignorar un ruido sospechoso?",
-      a: "Depende de la avería. Una correa de distribución que se rompe en motor de interferencia cuesta entre 2000 y 8000&nbsp;EUR de reparación. Un rodamiento de cigueenal que cede destruye el motor completo, a menudo más de 4000&nbsp;EUR. Un silbido turbo ignorado puede costar 1500&nbsp;EUR de sustitución.",
+      a: "Depende de la avería. Una correa de distribución que se rompe en motor de interferencia cuesta entre 2000 y 8000&nbsp;EUR de reparación. Un rodamiento de cigüeñal que cede destruye el motor completo, a menudo más de 4000&nbsp;EUR. Un silbido turbo ignorado puede costar 1500&nbsp;EUR de sustitución.",
     },
     {
       q: "¿Motor frío o caliente para el escaneo?",
@@ -35,7 +35,7 @@ export function ArticleES11AveriasSonoras() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Aquí tienes la lista completa de las 11 clases de averías que
@@ -61,7 +61,7 @@ export function ArticleES11AveriasSonoras() {
         <h2>2. Ruido de rodamiento (bearing noise)</h2>
         <p>
           Un retumbo sordo, a baja frecuencia (50-200&nbsp;Hz), que
-          varía con el régimen. Indica un rodamiento de biela, cigueenal
+          varía con el régimen. Indica un rodamiento de biela, cigüeñal
           o árbol de levas fatigado. Coste: si se detecta pronto, 300 a
           800&nbsp;EUR de cojinetes. Si se ignora, rotura motor
           completa, 3500 a 6000&nbsp;EUR. Es la avería donde la

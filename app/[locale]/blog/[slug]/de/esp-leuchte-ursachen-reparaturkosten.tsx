@@ -123,7 +123,7 @@ export function ArticleDEESPLeuchte() {
         <h2>Wie man das Problem vermeidet</h2>
         <p>
           Erste Regel: Radsensoren nie mit dem Hochdruckreiniger
-          direkt anstrahlen, Sie können sie abreissen oder Wasser in
+          direkt anstrahlen, Sie können sie abreißen oder Wasser in
           den Stecker drücken. Zweite Regel: Eine gründliche Wartung
           von Belägen und Scheiben verhindert Sensorverschmutzung
           durch Abrieb. Dritte Regel: Regelmäßige Sichtkontrolle der

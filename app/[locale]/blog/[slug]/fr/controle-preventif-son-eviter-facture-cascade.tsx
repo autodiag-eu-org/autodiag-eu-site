@@ -110,7 +110,7 @@ export function ArticleControlePreventifSon() {
 
         <h2>Les pays et leurs spécificités</h2>
         <p>
-          En France, le CT vérifié 133 points dont suspension, freinage,
+          En France, le CT vérifie 133 points dont suspension, freinage,
           direction, émissions. En Allemagne, le TÜV est plus stricte
           sur la corrosion et le châssis. Au Royaume-Uni, le MOT est
           particulièrement attentif aux émissions et à l&apos;éclairage.

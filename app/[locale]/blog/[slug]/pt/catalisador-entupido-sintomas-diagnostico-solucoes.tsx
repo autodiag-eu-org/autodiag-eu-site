@@ -35,7 +35,7 @@ export function ArticlePTCatalisadorEntupido() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Um catalisador que se entope nem sempre anuncia uma luz de

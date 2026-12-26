@@ -1,8 +1,9 @@
 "use client";
 
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 interface CauseCost {
   costMin: number;
@@ -67,6 +68,8 @@ const SYMPTOM_CAUSES: Record<string, CauseCost[]> = {
 
 export default function DiagnosticExpress() {
   const t = useTranslations('diagnosticExpress');
+  const tcta = useTranslations('cta');
+  const locale = useLocale();
   const [selected, setSelected] = useState<string | null>(null);
 
   const activeId = SYMPTOM_IDS.find((id) => id === selected);
@@ -148,10 +151,10 @@ export default function DiagnosticExpress() {
               </div>
               <div className="mt-6 text-center">
                 <a
-                  href="#beta"
+                  href={downloadUrl(locale)}
                   className="inline-flex items-center gap-2 rounded-full bg-green px-6 py-3 font-semibold text-black transition-shadow hover:shadow-[0_0_20px_rgba(0,200,83,0.3)]"
                 >
-                  {t('cta')}
+                  {APP_PUBLISHED ? t('cta') : tcta('joinBeta')}
                 </a>
               </div>
             </div>

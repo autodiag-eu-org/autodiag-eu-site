@@ -72,7 +72,7 @@ export function Article5BruitsMoteur() {
       <h3>Ce que ça peut signifier</h3>
       <ul>
         <li>
-          <strong>Roulement de roue use</strong> : c&apos;est la cause
+          <strong>Roulement de roue usé</strong> : c&apos;est la cause
           numéro 1 de ce type de bruit. Le roulement permet à la roue de
           tourner librement. Quand il s&apos;use, les billes (ou les
           rouleaux) ne tournent plus rond et créent une vibration grave. Le

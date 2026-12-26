@@ -49,7 +49,7 @@ export function ArticleBruitSuspension() {
 
         <h2>Pourquoi l&apos;oreille ne suffit pas</h2>
         <p>
-          Un amortisseur sain écrasé une bosse en un seul mouvement. Un
+          Un amortisseur sain écrase une bosse en un seul mouvement. Un
           amortisseur à 60% d&apos;usure laisse passer un rebond résiduel
           d&apos;une amplitude de quelques millimètres — imperceptible à
           l&apos;oreille, mais qui se traduit par une perte d&apos;appui

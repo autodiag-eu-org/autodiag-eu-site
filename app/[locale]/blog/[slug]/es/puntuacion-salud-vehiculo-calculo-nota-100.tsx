@@ -35,7 +35,7 @@ export function ArticleESPuntuacionSaludVehiculo() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={9}
-        category="Tecnologia"
+        category="Tecnología"
       >
         <p>
           Una cifra única que resume la salud de su coche es un viejo
@@ -64,7 +64,7 @@ export function ArticleESPuntuacionSaludVehiculo() {
         </p>
         <p>
           Crítico (20 a 25): fallos de encendido múltiples, temperatura
-          motor fuera de rango, presión aceité baja. Alto (12 a 18):
+          motor fuera de rango, presión de aceite baja. Alto (12 a 18):
           lambda cansada, mezcla rica o pobre prolongada, EGR bloqueada.
           Medio (6 a 12): catalizador al límite, sensor ABS, airbag.
           Bajo (2 a 5): defectos informativos, testigos secundarios.

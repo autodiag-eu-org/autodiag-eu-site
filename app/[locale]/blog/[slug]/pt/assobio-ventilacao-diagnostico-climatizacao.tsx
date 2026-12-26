@@ -35,7 +35,7 @@ export function ArticlePTAssobioVentilacao() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={8}
-        category="Scan Sonoro habitaculo"
+        category="Scan sonoro do habitáculo"
       >
         <p>
           Costumam-se ignorar os ruídos de ventilação porque não afetam a

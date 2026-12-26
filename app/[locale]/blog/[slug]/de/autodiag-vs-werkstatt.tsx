@@ -8,7 +8,7 @@ export function ArticleDEAutodiagVsWerkstatt() {
       date="2026-02-20"
       author="AutoDiag EU"
       readingTime={8}
-      category="Ersparnisse"
+      category="Sparen"
     >
       <p>
         Jeder Autobesitzer kennt das Gefühl: Die Motorkontrollleuchte geht

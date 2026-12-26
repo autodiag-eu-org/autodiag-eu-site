@@ -35,7 +35,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={9}
-        category="Strategie"
+        category="Stratégie"
       >
         <p>
           L&apos;OBD2 a fêté ses 25 ans en Europe cette année. C&apos;était une
@@ -55,7 +55,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           les valeurs temps réel de régime et charge, effectuer les tests de
           readiness requis au contrôle technique, et naturellement effacer les
           codes une fois la réparation faite. Pour un voyant moteur qui
-          s&apos;allumé et un{" "}
+          s&apos;allume et un{" "}
           <Link href="/codes/p0420">code P0420</Link> qui apparaît, le
           dongle fait son travail à la perfection.
         </p>
@@ -70,7 +70,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
           grince au débrayage, des plaquettes qui crissent : aucun de ces
           signaux n&apos;arrive jusqu&apos;à lui. Pire, certaines pannes
           moteur elles-mêmes peuvent rester silencieuses cote OBD2. Un jeu
-          de distribution naissant n&apos;allumé pas de voyant, une usure de
+          de distribution naissant n&apos;allume pas de voyant, une usure de
           coussinet non plus, une fuite de collecteur d&apos;échappement en
           amont de la première lambda peut passer inaperçue pendant des
           milliers de kilomètres.
@@ -93,7 +93,7 @@ export function ArticlePourquoiOBD2Insuffisant() {
         <h2>La nouvelle réalité du parc automobile</h2>
         <p>
           Le parc européen vieillit. L&apos;âge moyen d&apos;un véhicule en
-          France, Allemagne et Italie dépassé les 12 ans. Les pannes typiques
+          France, Allemagne et Italie dépasse les 12 ans. Les pannes typiques
           ne sont plus des défauts électroniques de voitures récentes mais
           des usures mécaniques cumulées : distribution, embrayage,
           suspension, train roulant, échappement après catalyseur. Sur une

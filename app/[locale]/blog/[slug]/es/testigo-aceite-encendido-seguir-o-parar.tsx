@@ -35,7 +35,7 @@ export function ArticleESTestigoAceite() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           El testigo de aceite es el único testigo en el que la reacción
@@ -53,7 +53,7 @@ export function ArticleESTestigoAceite() {
           insuficiente para lubricar correctamente el motor. Puede venir
           de nivel muy bajo, bomba fallando, colador obstruido o sensor
           defectuoso. En los tres primeros casos, cada segundo cuenta.
-          Los cojinetes de cigueenal y árbol de levas funcionan sobre un
+          Los cojinetes de cigüeñal y árbol de levas funcionan sobre un
           film de aceite de unas diez micras. Sin ese film, el metal roza
           el metal y las piezas se destruyen en pocas decenas de
           segundos.

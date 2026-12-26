@@ -35,7 +35,7 @@ export function ArticlePTConsumoExcessivoCombustivel() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Quando o consumo sobe sem razão aparente, raramente é uma

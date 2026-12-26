@@ -6,7 +6,7 @@ export function ArticleESComoFuncionaSVM() {
   const faq: FaqItem[] = [
     {
       q: "¿Qué es un SVM en términos simples?",
-      a: "Un SVM (Support Vector Machine, máquina de vectores soporté) es un algoritmo de clasificación que busca trazar fronteras óptimas entre varias categorías en un espacio de gran dimensión. Imagina 3963 puntos dispersos en un espacio de 56 dimensiones: el SVM encuentra las superficies que separan mejor los 11 grupos de averías. Un sonido nuevo se clasifica mirando a qué lado de las superficies cae.",
+      a: "Un SVM (Support Vector Machine, máquina de vectores de soporte) es un algoritmo de clasificación que busca trazar fronteras óptimas entre varias categorías en un espacio de gran dimensión. Imagina 3963 puntos dispersos en un espacio de 56 dimensiones: el SVM encuentra las superficies que separan mejor los 11 grupos de averías. Un sonido nuevo se clasifica mirando a qué lado de las superficies cae.",
     },
     {
       q: "¿Por qué 56 características exactamente?",
@@ -35,7 +35,7 @@ export function ArticleESComoFuncionaSVM() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={11}
-        category="Tecnologia"
+        category="Tecnología"
       >
         <p>
           Si te pica la curiosidad por saber lo que realmente pasa
@@ -96,7 +96,7 @@ export function ArticleESComoFuncionaSVM() {
           con reparto aproximado de 80&nbsp;% entrenamiento y
           20&nbsp;% test. El kernel RBF proyecta los datos a un
           espacio de dimensión infinita donde las fronteras entre
-          clases se vuelven lineales. Los hiperparametros C
+          clases se vuelven lineales. Los hiperparámetros C
           (regularización) y gamma (ancho del kernel) se optimizaron
           por grid search con validación cruzada en 5 folds. Resultado
           final: 91.3&nbsp;% de precisión sobre el set de test

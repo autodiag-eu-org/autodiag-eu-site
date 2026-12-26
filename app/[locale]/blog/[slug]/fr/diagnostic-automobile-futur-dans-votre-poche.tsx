@@ -14,7 +14,7 @@ export function ArticleDiagnosticFuturPoche() {
     },
     {
       q: "Le traitement est-il fait sur le téléphone ou sur le serveur ?",
-      a: "Hybride. Le pretraitement audio, l&apos;enregistrement et l&apos;OCR tournent sur le téléphone. La classification SVM et l&apos;analyse Claude fonctionnent sur un serveur FastAPI en Europe centrale. Cela garde le téléphone léger et assure une qualité de modèle homogène.",
+      a: "Hybride. Le prétraitement audio, l&apos;enregistrement et l&apos;OCR tournent sur le téléphone. La classification SVM et l&apos;analyse Claude fonctionnent sur un serveur FastAPI en Europe centrale. Cela garde le téléphone léger et assure une qualité de modèle homogène.",
     },
     {
       q: "Est-ce que ça fonctionne hors ligne ?",
@@ -103,7 +103,7 @@ export function ArticleDiagnosticFuturPoche() {
 
         <h2>L&apos;OBD2 devient une couche parmi d&apos;autres</h2>
         <p>
-          Avec un dongle BLE, le téléphone récupéré les codes et les valeurs
+          Avec un dongle BLE, le téléphone récupère les codes et les valeurs
           temps réel. Mais ce flux n&apos;est plus le cœur du diagnostic,
           c&apos;est une source supplémentaire qui vient confirmer ou
           infirmer ce que le son et la vision ont déjà vu. Cette bascule
@@ -124,7 +124,7 @@ export function ArticleDiagnosticFuturPoche() {
           accéléromètre. L&apos;analyse des amortisseurs se fait en roulant
           sur un dos d&apos;âne à vitesse constante : le rebond mesuré par
           l&apos;accéléromètre donne le coefficient d&apos;amortissement
-          zeta. Le patinage d&apos;embrayage se détecté par corrélation entre
+          zeta. Le patinage d&apos;embrayage se détecte par corrélation entre
           la vitesse GPS réelle et le régime moteur OBD2. Tout ça tient dans
           l&apos;application.
         </p>
@@ -133,7 +133,7 @@ export function ArticleDiagnosticFuturPoche() {
         <p>
           Un propriétaire qui entend un bruit suspect n&apos;a plus besoin
           d&apos;aller au garage pour un diagnostic payant. Il lance un scan,
-          il lit le verdict, il décide. Un acheteur d&apos;occasion vérifié
+          il lit le verdict, il décide. Un acheteur d&apos;occasion vérifie
           une voiture en trente minutes : scan sonore, contrôle visuel,
           lecture OBD2, Drive Test court. Le vendeur peut difficilement
           mentir face à quatre sources de données indépendantes. Voir{" "}

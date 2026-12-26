@@ -70,7 +70,7 @@ export function ArticleDECheckup5Punkte() {
         <p>
           Ein Foto pro Reifen, senkrecht zur Laufläche. Das Modell misst
           die Restprofiltiefe in den Rillen, erkennt anormale
-          Verschleissmuster (Mitte, Schultern, Ränder, Cupping), vergleicht
+          Verschleißmuster (Mitte, Schultern, Ränder, Cupping), vergleicht
           mit dem Verlauf und alarmiert Sie, wenn ein Reifen abweicht.
           Dieser Schritt zahlt sich am schnellsten aus: Ein falsch
           aufgepumpter Reifen, früh erkannt, erspart zweihundert Euro
@@ -93,7 +93,7 @@ export function ArticleDECheckup5Punkte() {
           Belag bei 6&nbsp;mm ist grün. Diese präzise Messung erspart
           Überraschungen auf langer Fahrt. Details im Artikel{" "}
           <Link href="/de/blog/bremsbelag-bremsscheiben-verschleiss-ki-vision-erkennt">
-            Bremsbelag- und Bremsscheibenverschleiss durch KI-Vision
+            Bremsbelag- und Bremsscheibenverschleiß durch KI-Vision
           </Link>
           .
         </p>

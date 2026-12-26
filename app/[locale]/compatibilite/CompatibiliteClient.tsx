@@ -1,12 +1,15 @@
 "use client";
 
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import VehicleSelector from "@/components/tools/VehicleSelector";
 import type { VehicleCompatibility } from "@/lib/vehicles";
 
 export default function CompatibiliteClient() {
   const t = useTranslations("compatibility");
+  const tcta = useTranslations('cta');
+  const locale = useLocale();
   const [result, setResult] = useState<VehicleCompatibility | null>(null);
 
   return (
@@ -94,10 +97,10 @@ export default function CompatibiliteClient() {
               {t("compatibleCTA", { brand: result.brand, model: result.model })}
             </p>
             <a
-              href="#beta"
+              href={downloadUrl(locale)}
               className="group relative inline-block overflow-hidden rounded-full bg-green px-8 py-3 font-semibold text-black transition-shadow hover:shadow-[0_0_30px_rgba(0,200,83,0.4)]"
             >
-              <span className="relative z-10">{t("downloadFree")}</span>
+              <span className="relative z-10">{APP_PUBLISHED ? t("downloadFree") : tcta("joinBeta")}</span>
               <span
                 aria-hidden="true"
                 className="shimmer pointer-events-none absolute inset-0"

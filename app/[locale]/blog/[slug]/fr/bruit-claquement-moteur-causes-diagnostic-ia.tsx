@@ -14,7 +14,7 @@ export function ArticleClaquementMoteur() {
     },
     {
       q: "Le code P0325 signifie-t-il que mon moteur claque ?",
-      a: "Non, le code P0325 concerne le circuit électrique de la sonde cliquetis, pas le claquement lui-même. La sonde peut être en panne sans que le moteur ne cliquete, ou le moteur peut cliquer sans que le code ne s&apos;allumé si la sonde est morte. Un scan sonore vérifié la réalité du bruit indépendamment du capteur.",
+      a: "Non, le code P0325 concerne le circuit électrique de la sonde cliquetis, pas le claquement lui-même. La sonde peut être en panne sans que le moteur ne cliquette, ou le moteur peut cliquer sans que le code ne s&apos;allume si la sonde est morte. Un scan sonore vérifie la réalité du bruit indépendamment du capteur.",
     },
     {
       q: "Combien coûte un moteur qui claque ignoré ?",

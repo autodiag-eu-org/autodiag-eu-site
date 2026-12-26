@@ -26,12 +26,11 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnostiquez votre voiture en 2 minutes",
     ctaBody: (
       <>
-        Téléchargez AutoDiag EU et lisez vos codes défaut, écoutez votre moteur
-        avec l&apos;IA, et comprenez ce qui se passe sous le capot. Gratuit,
-        sans carte bancaire.
+        Rejoignez la bêta d&apos;AutoDiag EU : lisez vos codes défaut et comprenez
+        ce qui se passe sous le capot. Gratuit, sans carte bancaire.
       </>
     ),
-    ctaButton: "Télécharger l'app gratuitement",
+    ctaButton: "Rejoindre la bêta gratuite",
   },
   en: {
     home: "Home",
@@ -42,12 +41,11 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnose your car in 2 minutes",
     ctaBody: (
       <>
-        Download AutoDiag EU to read fault codes, listen to your engine with
-        AI, and understand what&apos;s really going on under the bonnet. Free,
-        no credit card required.
+        Join the AutoDiag EU beta: read your fault codes and understand
+        what&apos;s really going on under the bonnet. Free, no credit card required.
       </>
     ),
-    ctaButton: "Download the free app",
+    ctaButton: "Join the free beta",
   },
   de: {
     home: "Startseite",
@@ -58,12 +56,11 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnostizieren Sie Ihr Auto in 2 Minuten",
     ctaBody: (
       <>
-        Laden Sie AutoDiag EU herunter, lesen Sie Ihre Fehlercodes, hören
-        Sie Ihren Motor mit KI ab und verstehen Sie, was wirklich unter der
-        Haube passiert. Kostenlos, keine Kreditkarte erforderlich.
+        Machen Sie bei der Beta von AutoDiag EU mit: Lesen Sie Ihre Fehlercodes
+        und verstehen Sie, was wirklich unter der Haube passiert. Kostenlos, keine Kreditkarte erforderlich.
       </>
     ),
-    ctaButton: "App kostenlos herunterladen",
+    ctaButton: "Kostenlos zur Beta anmelden",
   },
   es: {
     home: "Inicio",
@@ -74,15 +71,15 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnostica tu coche en 2 minutos",
     ctaBody: (
       <>
-        Descarga AutoDiag EU para leer los códigos de fallo, escuchar tu
-        motor con IA y entender lo que realmente pasa bajo el capo. Gratis,
+        Únete a la beta de AutoDiag EU: lee tus códigos de avería y entiende
+        lo que realmente pasa bajo el capó. Gratis,
         sin tarjeta de crédito.
       </>
     ),
-    ctaButton: "Descargar la app gratis",
+    ctaButton: "Únete a la beta gratuita",
   },
   pt: {
-    home: "Inicio",
+    home: "Início",
     backToBlog: "Voltar ao blog",
     by: "Por",
     dateLocale: "pt-PT",
@@ -90,12 +87,12 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Diagnostique o seu carro em 2 minutos",
     ctaBody: (
       <>
-        Descarregue o AutoDiag EU para ler os códigos de avaria, ouvir o
-        seu motor com IA e perceber o que se passa debaixo do capô. Grátis,
+        Adira à beta do AutoDiag EU: leia os seus códigos de erro e perceba
+        o que se passa debaixo do capô. Grátis,
         sem cartão de crédito.
       </>
     ),
-    ctaButton: "Descarregar a app grátis",
+    ctaButton: "Aderir à beta gratuita",
   },
 };
 

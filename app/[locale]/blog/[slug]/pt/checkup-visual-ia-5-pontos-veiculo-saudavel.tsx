@@ -35,7 +35,7 @@ export function ArticlePTCheckup5Pontos() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
-        category="Prevencao"
+        category="Prevenção"
       >
         <p>
           A melhor avaria é aquela que apanha antes de se tornar

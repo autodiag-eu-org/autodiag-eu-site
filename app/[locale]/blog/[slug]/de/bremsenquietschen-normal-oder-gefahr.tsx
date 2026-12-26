@@ -5,12 +5,12 @@ import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 export function ArticleDEBremsenquietschen() {
   const faq: FaqItem[] = [
     {
-      q: "Ist ein Bremsenquietschen immer ein Verschleisszeichen?",
+      q: "Ist ein Bremsenquietschen immer ein Verschleißzeichen?",
       a: "Nein. Ein Quietschen, das nur in den ersten Morgenkilometern auftritt, ist oft oberflächliche Korrosion der Scheiben, die nach wenigen Bremsungen verschwindet. Ein dauerhaftes Quietschen oder eines, das bei Druck schlimmer wird, zeigt dagegen fast immer echten Verschleiß an.",
     },
     {
       q: "Wie lange reicht die Lebensdauer noch, wenn das Quietschen beginnt?",
-      a: "Kommt auf die Verschleissanzeige an. Mit einem metallischen Warnplättchen haben Sie noch zwischen 500 und 2000&nbsp;km. Kommt das Quietschen von verglasten Belägen oder einem klemmenden Sattel, ist es dringender.",
+      a: "Kommt auf die Verschleißanzeige an. Mit einem metallischen Warnplättchen haben Sie noch zwischen 500 und 2000&nbsp;km. Kommt das Quietschen von verglasten Belägen oder einem klemmenden Sattel, ist es dringender.",
     },
     {
       q: "Erkennt der Klang-Scan ein Bremsproblem im Stand?",

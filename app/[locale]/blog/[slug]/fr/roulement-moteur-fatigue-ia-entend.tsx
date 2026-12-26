@@ -22,7 +22,7 @@ export function ArticleRoulementMoteurFatigue() {
     },
     {
       q: "Pourquoi le scan détecte-t-il un roulement avant que je ne l&apos;entende ?",
-      a: "Parce que l&apos;usure produit d&apos;abord un pic spectral étroit, faible en amplitude, dans une bande que votre oreille traite mal (50-300 Hz ou 8-14 kHz selon le type de roulement). Le classifieur, entraîné sur 3963 enregistrements, repéré ce pic avant qu&apos;il ne devienne assez fort pour être perçu consciemment par un humain.",
+      a: "Parce que l&apos;usure produit d&apos;abord un pic spectral étroit, faible en amplitude, dans une bande que votre oreille traite mal (50-300 Hz ou 8-14 kHz selon le type de roulement). Le classifieur, entraîné sur 3963 enregistrements, repère ce pic avant qu&apos;il ne devienne assez fort pour être perçu consciemment par un humain.",
     },
   ];
 
@@ -55,7 +55,7 @@ export function ArticleRoulementMoteurFatigue() {
           d&apos;huile de quelques microns sépare les surfaces mobiles, et
           tant que ce film est présent, l&apos;usure est nulle. Dès que le
           film s&apos;amincit — huile trop vieille, niveau trop bas,
-          surchauffe momentanée — les aspesites des deux surfaces
+          surchauffe momentanée — les aspérités des deux surfaces
           s&apos;effleurent. Ces contacts produisent des micro-impacts
           rapides qui émettent des ondes acoustiques caractéristiques. Le
           bruit est trop faible pour être audible immédiatement, mais le
@@ -103,7 +103,7 @@ export function ArticleRoulementMoteurFatigue() {
 
         <h2>Détection précoce : la différence entre 500 et 5000 euros</h2>
         <p>
-          Un coussinet détecte au stade d&apos;usure initiale (premiers 10%
+          Un coussinet détecté au stade d&apos;usure initiale (premiers 10%
           du jeu anormal) se remplace lors d&apos;une opération bielles,
           pour 400 à 900 euros selon le véhicule et la main-d&apos;œuvre.
           Le même coussinet ignore jusqu&apos;à la casse détruit la

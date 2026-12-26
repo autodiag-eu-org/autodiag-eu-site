@@ -35,7 +35,7 @@ export function ArticlePT11AvariasSonoras() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Aqui tem a lista completa das 11 classes de avarias que o

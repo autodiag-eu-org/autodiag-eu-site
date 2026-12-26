@@ -64,7 +64,7 @@ export function ArticleDEMotorschadenVermeiden() {
         <p>
           Motorschäden sind selten isoliert. Ein anfangs verschlissenes
           Kurbelwellenlager erzeugt Metallpartikel im Öl. Diese Partikel
-          werden durch die Ölpumpe getragen und verschleissen alle anderen
+          werden durch die Ölpumpe getragen und verschleißen alle anderen
           Lager, die Nockenwellenbocke, den Turbo, falls vorhanden. In drei
           Monaten wird aus einer 500&nbsp;EUR-Reparatur ein überholter
           Motor für 4500&nbsp;EUR. Der vorbeugende Scan schneidet die

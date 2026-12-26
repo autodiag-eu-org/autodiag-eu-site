@@ -18,7 +18,7 @@ export function ArticleScannerPlaque() {
     },
     {
       q: "La Vision IA détecte-t-elle si une plaque a été maquillée ?",
-      a: "Elle détecte les incohérences basiques : format non conforme au pays déclaré, caractères mal aligned, fond anormal. Mais elle ne remplace pas une vérification administrative complete. Pour une transaction, exigez toujours la carte grise et le certificat de non-gage en complément.",
+      a: "Elle détecte les incohérences basiques : format non conforme au pays déclaré, caractères mal alignés, fond anormal. Mais elle ne remplace pas une vérification administrative complète. Pour une transaction, exigez toujours la carte grise et le certificat de non-gage en complément.",
     },
     {
       q: "Les données récupérées incluent-elles le kilométrage et l&apos;historique ?",
@@ -72,7 +72,7 @@ export function ArticleScannerPlaque() {
           informations permettent de vérifier si le véhicule est compatible
           avec les zones à faibles émissions de votre ville, si la
           motorisation annoncée correspond à la réalité, et si l&apos;année
-          est cohérente avec le kilométrage affiche au compteur.
+          est cohérente avec le kilométrage affiché au compteur.
         </p>
 
         <h2>Le test du café</h2>
@@ -84,7 +84,7 @@ export function ArticleScannerPlaque() {
           différente, année décalée de deux ans, modèle plus bas de gamme),
           je n&apos;ai même pas à me déplacer. J&apos;ai épargné un
           déplacement inutile, une heure de négociation et probablement un
-          faux compteur. Sur dix annonces scanees de cette façon, en
+          faux compteur. Sur dix annonces scannées de cette façon, en
           moyenne deux posent problème.
         </p>
 
@@ -112,7 +112,7 @@ export function ArticleScannerPlaque() {
           d&apos;entrée, pas une simple curiosité.
         </p>
 
-        <h2>Quand le scan échoué</h2>
+        <h2>Quand le scan échoue</h2>
         <p>
           Trois cas posent problème. Les plaques personnalisées ou
           contenant trop de caractères fantaisie renvoient un OCR propre
@@ -126,7 +126,7 @@ export function ArticleScannerPlaque() {
 
         <h2>La combinaison gagnante plaque + VIN + OBD2</h2>
         <p>
-          Pour une vérification complete avant achat, le protocole AutoDiag
+          Pour une vérification complète avant achat, le protocole AutoDiag
           EU combine trois couches. Première couche : le scan de plaque en
           dix secondes pour vérifier la cohérence de base. Deuxième couche :
           le{" "}

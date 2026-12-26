@@ -6,7 +6,7 @@ export function ArticlePTTurboAAssobiar() {
   const faq: FaqItem[] = [
     {
       q: "Um ligeiro assobio de turbo é normal?",
-      a: "Sim, todos os turbos fazem um ligeiro assobio agudo em aceleração. E o compressor a rodar a muito alta velocidade (até 200&nbsp;000&nbsp;rpm). Enquanto esse assobio for discreto, regular e subir proporcionalmente ao regime motor, e saudável. Torna-se suspeito quando se amplifica, se modifica ou aparece em regimes inabituais.",
+      a: "Sim, todos os turbos fazem um ligeiro assobio agudo em aceleração. E o compressor a rodar a muito alta velocidade (até 200&nbsp;000&nbsp;rpm). Enquanto esse assobio for discreto, regular e subir proporcionalmente ao regime motor, e saudável. Torna-se suspeito quando se amplifica, se modifica ou aparece em regimes invulgares.",
     },
     {
       q: "O meu turbo assobia mas não acende nenhuma luz, devo preocupar-me?",
@@ -35,7 +35,7 @@ export function ArticlePTTurboAAssobiar() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={8}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           O turbo e uma peça notável de engenharia: uma turbina

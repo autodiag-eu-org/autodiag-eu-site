@@ -10,7 +10,7 @@ export function ArticleESRodamientoMotorFatigado() {
     },
     {
       q: "¿Qué rodamientos internos del motor pueden desgastarse?",
-      a: "Los cojinetes de biela y cigueenal (los más graves), los apoyos de árbol de levas, los rodamientos de bomba de agua, bomba de aceite y en ciertos casos los del turbo. Cada uno tiene firma sonora distinta, localizada en una frecuencia específica ligada a su posición geométrica en el motor.",
+      a: "Los cojinetes de biela y cigüeñal (los más graves), los apoyos de árbol de levas, los rodamientos de bomba de agua, bomba de aceite y en ciertos casos los del turbo. Cada uno tiene firma sonora distinta, localizada en una frecuencia específica ligada a su posición geométrica en el motor.",
     },
     {
       q: "¿El nivel de aceite bajo puede hacer ruido de rodamiento sin desgaste real?",
@@ -35,7 +35,7 @@ export function ArticleESRodamientoMotorFatigado() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           En la jerarquía de las averías de motor, los rodamientos
@@ -68,7 +68,7 @@ export function ArticleESRodamientoMotorFatigado() {
           Cada tipo de rodamiento tiene su frecuencia propia, ligada a
           su geometría y posición en el motor. Los cojinetes de biela
           producen un retumbo grave alrededor de 80-200&nbsp;Hz,
-          calibrado sobre la rotación motor. Los cojinetes de cigueenal
+          calibrado sobre la rotación motor. Los cojinetes de cigüeñal
           son similares pero con huella más amplia. Los apoyos de
           árbol de levas trabajan a la mitad del régimen motor y emiten
           sobre 100-400&nbsp;Hz. Los rodamientos de turbo, mucho más
@@ -107,7 +107,7 @@ export function ArticleESRodamientoMotorFatigado() {
           10&nbsp;% del juego anormal) se cambia en una operación de
           bielas, por 400 a 900&nbsp;EUR según vehículo y mano de obra.
           El mismo cojinete ignorado hasta la rotura destruye el
-          cigueenal, raya los apoyos, envía partículas por todas
+          cigüeñal, raya los apoyos, envía partículas por todas
           partes e impone un cambio completo de motor por 3500 a
           6000&nbsp;EUR. Esta asimetría brutal es la razón principal
           por la que existe el Escaneo Sonoro preventivo. Lee también{" "}

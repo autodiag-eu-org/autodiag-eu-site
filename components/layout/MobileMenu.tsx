@@ -23,6 +23,7 @@ const NAV_LINKS = [
 export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
   const locale = useLocale();
   const t = useTranslations('nav');
+  const tcta = useTranslations('cta');
   const menuRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const playStoreUrl = downloadUrl(locale);
@@ -144,9 +145,9 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               rel="noopener noreferrer"
               onClick={onClose}
               className="flex w-full items-center justify-center gap-2 rounded-full bg-green px-6 py-4 text-lg font-semibold text-white transition-all duration-200 hover:shadow-[0_0_20px_rgba(0,200,83,0.4)]"
-              aria-label={t('download')}
+              aria-label={(APP_PUBLISHED ? t('download') : tcta('joinBeta'))}
             >
-              {t('download')}
+              {(APP_PUBLISHED ? t('download') : tcta('joinBeta'))}
             </a>
           </div>
         </motion.div>

@@ -10,7 +10,7 @@ export function ArticleESEscanearVIN() {
     },
     {
       q: "¿Qué contiene exactamente el VIN?",
-      a: "El VIN se descompone en tres secciones: WMI (3 caracteres, identifica al fabricante y el país), VDS (6 caracteres, describe el modelo, carrocería y motorización), VIS (8 caracteres, incluye año modelo, fabrica de montaje y número de serie). Cada carácter tiene un significado preciso y no puede inventarse.",
+      a: "El VIN se descompone en tres secciones: WMI (3 caracteres, identifica al fabricante y el país), VDS (6 caracteres, describe el modelo, carrocería y motorización), VIS (8 caracteres, incluye año modelo, fábrica de montaje y número de serie). Cada carácter tiene un significado preciso y no puede inventarse.",
     },
     {
       q: "¿Un escaneo VIN da el historial completo del vehículo?",
@@ -35,7 +35,7 @@ export function ArticleESEscanearVIN() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Compra de ocasion"
+        category="Compra de segunda mano"
       >
         <p>
           Diecisiete caracteres. Es todo lo que hace falta para conocer

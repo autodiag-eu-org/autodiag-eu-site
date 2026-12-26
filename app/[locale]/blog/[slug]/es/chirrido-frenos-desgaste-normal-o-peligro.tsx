@@ -81,7 +81,7 @@ export function ArticleESChirridoFrenos() {
         <p>
           Cuarto, la pinza pegada. Una columna de guía agarrotada hace
           trabajar una sola pastilla, que se desgasta en bies, el disco
-          se calienta asimetricamente, y el chirrido aparece con un
+          se calienta asimétricamente, y el chirrido aparece con un
           desvío del vehículo al frenar. Es el caso más caro porque una
           pinza nueva cuesta entre 120 y 400 euros montada.
         </p>

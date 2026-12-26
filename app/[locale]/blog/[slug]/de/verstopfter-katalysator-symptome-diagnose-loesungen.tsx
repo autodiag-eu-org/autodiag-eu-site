@@ -41,7 +41,7 @@ export function ArticleDEVerstopfterKatalysator() {
           Ein sich zusetzender Katalysator kündigt sich nicht immer mit
           einer Motorleuchte an. Manchmal stellt sich das Problem schleichend
           ein: zuerst leichter Drehmomentverlust bergauf, dann steigender
-          Verbrauch, dann seltsamer Geruch und schliesslich ein Auto, das
+          Verbrauch, dann seltsamer Geruch und schließlich ein Auto, das
           nicht mehr hochdreht. Dieser Artikel erklärt im Detail, wie Sie
           die Situation erkennen, korrekt diagnostizieren und zwischen
           Reinigung und Tausch entscheiden.
@@ -123,7 +123,7 @@ export function ArticleDEVerstopfterKatalysator() {
           mit sehr ähnlichen Symptomen: Leistungsverlust, Hitze, hoher
           Verbrauch. Der DPF regeneriert sich normal beim Fahren mit
           hoher Geschwindigkeit (über 60&nbsp;km/h 20 Minuten). Reine
-          Stadtnutzung verstopft ihn schliesslich. Diagnose und
+          Stadtnutzung verstopft ihn schließlich. Diagnose und
           Behandlung unterscheiden sich, aber das Inspektionsprinzip ist
           gleich. Siehe{" "}
           <Link href="/de/blog/diesel-tuev-vorbereitung-2026-leitfaden">

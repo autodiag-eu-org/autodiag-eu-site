@@ -22,7 +22,7 @@ export function ArticleDEMotorSpricht() {
     },
     {
       q: "Ersetzt der Klang-Scan eine klassische OBD2-Diagnose?",
-      a: "Nein, er ergänzt sie. Das OBD2 liest die vom Steuergerät gespeicherten Codes, der Klang-Scan erkennt die mechanischen Probleme, die das Steuergerät nicht sieht: Lagerverschleiss, Riemenspannung, Distributionsspiel, Lagerschalenzustand. Zusammen decken sie 95&nbsp;% der häufigen Pannen ab.",
+      a: "Nein, er ergänzt sie. Das OBD2 liest die vom Steuergerät gespeicherten Codes, der Klang-Scan erkennt die mechanischen Probleme, die das Steuergerät nicht sieht: Lagerverschleiß, Riemenspannung, Distributionsspiel, Lagerschalenzustand. Zusammen decken sie 95&nbsp;% der häufigen Pannen ab.",
     },
   ];
 
@@ -84,7 +84,7 @@ export function ArticleDEMotorSpricht() {
           Die Frage kommt oft: Warum eine Support Vector Machine statt
           eines tiefen neuronalen Netzes wie alle anderen? Die Antwort
           hat drei Punkte. Erstens funktioniert SVM sehr gut auf
-          mittelgrossen Datenmengen (einige Tausend Beispiele), wo ein CNN
+          mittelgroßen Datenmengen (einige Tausend Beispiele), wo ein CNN
           Zehntausende braucht. Zweitens ist es viel schneller beim
           Training und in der Inferenz: Eine Vorhersage dauert
           30&nbsp;Millisekunden auf einem Standardserver. Drittens sind

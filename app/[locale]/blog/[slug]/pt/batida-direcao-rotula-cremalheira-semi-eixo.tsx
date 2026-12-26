@@ -35,7 +35,7 @@ export function ArticlePTBatidaDirecao() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Seguranca"
+        category="Segurança"
       >
         <p>
           De todos os ruídos que um carro pode produzir, os que vêm da

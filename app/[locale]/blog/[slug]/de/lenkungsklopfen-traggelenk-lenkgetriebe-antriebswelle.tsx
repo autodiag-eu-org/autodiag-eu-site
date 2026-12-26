@@ -51,7 +51,7 @@ export function ArticleDELenkungsklopfen() {
           Wenn Sie ein schnelles „Klick-Klick-Klick“ hören,
           wenn Sie in einem Parkhaus voll einschlagen, ist eine
           Achsmanschette gerissen. Das Fett ist ausgelaufen, Wasser und
-          Staub sind eingedrungen, die Kugeln des Tripoden verschleissen
+          Staub sind eingedrungen, die Kugeln des Tripoden verschleißen
           und erzeugen dieses Ratschengeräusch. Anfangs ist es kein
           Problem: Die Antriebswelle hält mehrere tausend Kilometer. Nach
           einer gewissen Zeit zerfallen die Kugeln und die Welle bricht.
@@ -88,7 +88,7 @@ export function ArticleDELenkungsklopfen() {
         <p>
           Eine verschlissene Antriebswelle bricht: Das Auto fährt nicht
           mehr, Abschleppen 150&nbsp;EUR, Antriebswelle 700&nbsp;EUR, dazu
-          eventuell ein Getriebelager, das durch den Bruchstoss deformiert
+          eventuell ein Getriebelager, das durch den Bruchstoß deformiert
           wurde, plus 200&nbsp;EUR. Ein verschlissenes Traggelenk zwingt
           das Lenkgetriebe, das Spiel auszugleichen, was sein Ritzel
           schneller abnutzt: Sechs Monate klopfendes Traggelenk können

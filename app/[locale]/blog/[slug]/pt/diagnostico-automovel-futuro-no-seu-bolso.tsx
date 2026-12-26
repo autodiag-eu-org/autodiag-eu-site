@@ -56,7 +56,7 @@ export function ArticlePTDiagnosticoFuturoBolso() {
           de alta resolução capaz de analisar a cor de um fluido ou a
           geometria de um pneu. Um acelerómetro de três eixos a
           amostrar a 200&nbsp;Hz que mede os cursos da suspensão. Um GPS
-          que dá a velocidade real com precisão submetrica. Um
+          que dá a velocidade real com precisão submétrica. Um
           giroscópio que capta rotações. E claro, processador e
           conectividade para enviar tudo a um servidor de análise.
         </p>

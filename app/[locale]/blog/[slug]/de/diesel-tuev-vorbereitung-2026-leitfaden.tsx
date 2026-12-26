@@ -35,7 +35,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
-        category="Praktischer Leitfaden"
+        category="Anleitung"
       >
         <p>
           Der Diesel-TÜV macht Angst. Die Opazitätsgrenzen sind strenger als
@@ -72,7 +72,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           regeneriert der DPF nicht vollständig und setzt sich zu. Nehmen
           Sie zwei Wochen vor dem TÜV die Autobahn für zwei Fahrten von
           mindestens 30&nbsp;Minuten bei über 2500&nbsp;U/min. Das zwingt
-          mehrere Regenerationszyklen und reinigt die Russablagerungen.
+          mehrere Regenerationszyklen und reinigt die Rußablagerungen.
           Weitere Tipps im{" "}
           
             allgemeinen TÜV-2026-Leitfaden
@@ -84,7 +84,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
         <p>
           Euro&nbsp;6-Diesel nutzen AdBlue zur NOx-Reduktion über einen
           SCR-Katalysator. Wenn das System ausfällt, geht das Steuergerät
-          in den Notlauf und sperrt schliesslich den Start. Häufige
+          in den Notlauf und sperrt schließlich den Start. Häufige
           Ursachen: NOx-Sensor nach Lebensdauerende (200 bis 450&nbsp;EUR),
           verschmutzter AdBlue-Injektor (180 bis 350&nbsp;EUR), Kristallisation
           des Tanks im Winter oder erschöpfte AdBlue-Pumpe (350 bis
@@ -99,7 +99,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           Messungen und senkt die Entgiftungseffizienz. Der Prüfer inspiziert
           optisch und testet mit dem Opazimeter. Häufige Lecks: Krümmer
           (ermüdete Dichtung), Flexrohr nach dem Turbo (Risse) oder
-          Schalldämpfer hinten (Korrosion). Eine kleine Schweissreparatur
+          Schalldämpfer hinten (Korrosion). Eine kleine Schweißreparatur
           kostet 80 bis 150&nbsp;EUR. Ein kompletter Hinterteiltausch 400 bis
           900&nbsp;EUR. Der Klang-Scan erkennt Leckagen an ihrer Signatur
           &mdash; siehe{" "}
@@ -148,7 +148,7 @@ export function ArticleDEDieselTUVVorbereitung2026() {
           statt und prüft nur die abgelehnten Punkte. Priorität: den
           blockierenden Punkt präzise identifizieren, schnell korrigieren
           und erneut vorfahren. Bei abgelehntem DPF eher Profireinigung als
-          Tausch. Bei Auspuffleckage oft eine gezielte Schweissnaht.
+          Tausch. Bei Auspuffleckage oft eine gezielte Schweißnaht.
           Bei AdBlue-Problem erst scannen, bevor man ausgibt. Siehe auch{" "}
           <Link href="/de/codes/p0300">den Code P0300</Link>, der oft
           Verbrennungsfehler bei Dieseln begleitet.

@@ -25,7 +25,7 @@ const LABELS: Record<Locale, LocaleLabels> = {
     minRead: "min de lecture",
     ctaTitle: "Envie de diagnostiquer votre voiture vous-même ?",
     ctaBody:
-      "AutoDiag EU vous donne les outils des pros, en plus simple. Scan audio IA, lecture de codes défaut, tout est la.",
+      "AutoDiag EU vous donne les outils des pros, en plus simple : codes défaut expliqués, mesures en direct, préparation du contrôle technique.",
     ctaButton: "Rejoindre la bêta gratuite",
   },
   en: {
@@ -37,8 +37,8 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Ready to diagnose your car yourself?",
     ctaBody: (
       <>
-        AutoDiag EU gives you professional-grade tools, made simple. AI audio
-        scan, fault code reader, and more &mdash; all in your pocket.
+        AutoDiag EU gives you professional-grade tools, made simple: fault codes
+        explained, live data and MOT preparation, all in your pocket.
       </>
     ),
     ctaButton: "Join the free beta",
@@ -52,11 +52,11 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Bereit, Ihr Auto selbst zu diagnostizieren?",
     ctaBody: (
       <>
-        AutoDiag EU gibt Ihnen professionelle Werkzeuge, einfach gemacht.
-        KI-Audio-Scan, Fehlercode-Leser und mehr &mdash; alles in Ihrer Tasche.
+        AutoDiag EU gibt Ihnen professionelle Werkzeuge, einfach gemacht:
+        erklärte Fehlercodes, Live-Daten und HU-Vorbereitung, alles in Ihrer Tasche.
       </>
     ),
-    ctaButton: "Kostenlose Beta beitreten",
+    ctaButton: "Kostenlos zur Beta anmelden",
   },
   es: {
     home: "Inicio",
@@ -64,18 +64,18 @@ const LABELS: Record<Locale, LocaleLabels> = {
     by: "Por",
     dateLocale: "es-ES",
     minRead: "min de lectura",
-    ctaTitle: "\u00bfListo para diagnosticar tu coche tu mismo?",
+    ctaTitle: "\u00bfListo para diagnosticar tu coche t\u00fa mismo?",
     ctaBody: (
       <>
-        AutoDiag EU te da herramientas profesionales, simplificadas. Escaneo de
-        audio con IA, lector de códigos de avería y mas &mdash; todo en tu
+        AutoDiag EU te da herramientas profesionales, simplificadas: códigos de
+        avería explicados, datos en directo y preparación de la ITV, todo en tu
         bolsillo.
       </>
     ),
-    ctaButton: "Unete a la beta gratuita",
+    ctaButton: "Únete a la beta gratuita",
   },
   pt: {
-    home: "Inicio",
+    home: "Início",
     backToBlog: "Voltar ao blog",
     by: "Por",
     dateLocale: "pt-PT",
@@ -83,12 +83,12 @@ const LABELS: Record<Locale, LocaleLabels> = {
     ctaTitle: "Pronto para diagnosticar o seu carro?",
     ctaBody: (
       <>
-        O AutoDiag EU oferece-lhe ferramentas profissionais, simplificadas.
-        Scan de áudio com IA, leitor de códigos de erro e muito mais &mdash;
+        O AutoDiag EU oferece-lhe ferramentas profissionais, simplificadas:
+        códigos de erro explicados, dados em tempo real e preparação da IPO,
         tudo no seu bolso.
       </>
     ),
-    ctaButton: "Aderir a beta gratuita",
+    ctaButton: "Aderir à beta gratuita",
   },
 };
 

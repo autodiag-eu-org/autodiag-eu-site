@@ -20,6 +20,7 @@ const NAV_LINKS = [
 export default function Navigation() {
   const locale = useLocale();
   const t = useTranslations('nav');
+  const tcta = useTranslations('cta');
   const [isVisible, setIsVisible] = useState(true);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { scrollY } = useScroll();
@@ -105,9 +106,9 @@ export default function Navigation() {
                 target={APP_PUBLISHED ? "_blank" : undefined}
                 rel="noopener noreferrer"
                 className="hidden sm:inline-flex items-center gap-2 rounded-full bg-green px-4 py-2 text-sm font-semibold text-white transition-all duration-200 hover:shadow-[0_0_20px_rgba(0,200,83,0.4)]"
-                aria-label={t('download')}
+                aria-label={(APP_PUBLISHED ? t('download') : tcta('joinBeta'))}
               >
-                {t('download')}
+                {(APP_PUBLISHED ? t('download') : tcta('joinBeta'))}
               </a>
 
               {/* Mobile hamburger */}

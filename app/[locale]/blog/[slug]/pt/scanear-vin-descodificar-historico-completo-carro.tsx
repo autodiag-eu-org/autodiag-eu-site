@@ -10,7 +10,7 @@ export function ArticlePTScanearVIN() {
     },
     {
       q: "O que contém exatamente o VIN?",
-      a: "O VIN decompõe-se em três secções: WMI (3 caracteres, identifica o fabricante e o país), VDS (6 caracteres, descreve o modelo, carroçaria e motorização), VIS (8 caracteres, inclui ano modelo, fábrica de montagem e número de série). Cada caractere tem significado preciso e não pode ser inventado.",
+      a: "O VIN decompõe-se em três secções: WMI (3 caracteres, identifica o fabricante e o país), VDS (6 caracteres, descreve o modelo, carroçaria e motorização), VIS (8 caracteres, inclui ano modelo, fábrica de montagem e número de série). Cada carácter tem significado preciso e não pode ser inventado.",
     },
     {
       q: "Um scan VIN dá o histórico completo do veículo?",
@@ -58,7 +58,7 @@ export function ArticlePTScanearVIN() {
           (Vehicle Descriptor Section): codificam modelo, carroçaria,
           motorização e por vezes o sistema de retenção. Os oito
           últimos formam o VIS (Vehicle Identifier Section): o décimo
-          caractere é o ano modelo (A&nbsp;= 2010, B&nbsp;= 2011,
+          carácter é o ano modelo (A&nbsp;= 2010, B&nbsp;= 2011,
           etc., saltando I, O, Q, U, Z), o décimo primeiro é a
           fábrica de montagem, os seis últimos o número de série
           único.
@@ -143,7 +143,7 @@ export function ArticlePTScanearVIN() {
           independentes nem sempre são registadas. A profundidade do
           histórico depende do país: Espanha, França, Alemanha e
           Bélgica têm bases de inspeção sólidas, outros países são
-          mais lacunares. Quanto a privacidade, a AutoDiag&nbsp;EU
+          mais incompletos. Quanto a privacidade, a AutoDiag&nbsp;EU
           não associa o VIN scaneado a sua conta pessoal, e as
           consultas são purgadas ao fim de sete dias. Consulta,
           decide, esquece. Para complementar com uma verificação

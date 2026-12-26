@@ -14,7 +14,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
     },
     {
       q: "Warum beeinflusst die SVM-Konfidenz den Score?",
-      a: "Weil eine Erkennung bei 55&nbsp;% Konfidenz nicht wie eine bei 92&nbsp;% behandelt werden darf. Die Strafe ist proportional zur Konfidenz. Bei 55&nbsp;% werden 40&nbsp;% der Basisstrafe abgezogen. Bei 92&nbsp;%, 100&nbsp;%. So vermeidet man Fehlalarme, die einen Score ungerecht sinken liessen.",
+      a: "Weil eine Erkennung bei 55&nbsp;% Konfidenz nicht wie eine bei 92&nbsp;% behandelt werden darf. Die Strafe ist proportional zur Konfidenz. Bei 55&nbsp;% werden 40&nbsp;% der Basisstrafe abgezogen. Bei 92&nbsp;%, 100&nbsp;%. So vermeidet man Fehlalarme, die einen Score ungerecht sinken ließen.",
     },
     {
       q: "Entwickelt sich der Score mit der Zeit?",
@@ -100,7 +100,7 @@ export function ArticleDEFahrzeugGesundheitsscore() {
           aktive Korrosion, Belag unter 4&nbsp;mm, Reifen nahe
           gesetzlicher Grenze. Stark (15 bis 20): große Leckage,
           durchdringender Rost, Belag am Lebensende, Reifen an der
-          Verschleissmarke. Die Gewichte sind von europäischen
+          Verschleißmarke. Die Gewichte sind von europäischen
           TÜV-Kriterien inspiriert.
         </p>
 

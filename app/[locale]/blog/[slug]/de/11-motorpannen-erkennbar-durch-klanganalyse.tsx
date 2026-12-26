@@ -14,7 +14,7 @@ export function ArticleDE11PannenKlang() {
     },
     {
       q: "Welche Panne ist am leichtesten zu erkennen?",
-      a: "Ansaugluftlecks haben die beste Präzision, etwa 96&nbsp;%. Das hohe kontinuierliche Pfeifen ist sehr unterscheidbar. Zündaussetzer sind mit 87&nbsp;% schwieriger, da sie sich manchmal mit einem normalen unregelmässigen Leerlauf beim Diesel verwechseln.",
+      a: "Ansaugluftlecks haben die beste Präzision, etwa 96&nbsp;%. Das hohe kontinuierliche Pfeifen ist sehr unterscheidbar. Zündaussetzer sind mit 87&nbsp;% schwieriger, da sie sich manchmal mit einem normalen unregelmäßigen Leerlauf beim Diesel verwechseln.",
     },
     {
       q: "Was kostet das Ignorieren eines verdächtigen Geräuschs?",
@@ -22,7 +22,7 @@ export function ArticleDE11PannenKlang() {
     },
     {
       q: "Motor kalt oder warm für den Scan?",
-      a: "Beide sind nützlich, beantworten aber verschiedene Fragen. Kalter Motor: Sie erkennen mechanisches Spiel und Startgeräusche. Warmer Motor: Sie erkennen Öllecks, warme Lagerverschleisse und den Turbozustand. Ideal: beide machen und vergleichen.",
+      a: "Beide sind nützlich, beantworten aber verschiedene Fragen. Kalter Motor: Sie erkennen mechanisches Spiel und Startgeräusche. Warmer Motor: Sie erkennen Öllecks, warme Lagerverschleiße und den Turbozustand. Ideal: beide machen und vergleichen.",
     },
   ];
 
@@ -43,7 +43,7 @@ export function ArticleDE11PannenKlang() {
           hundert realen, handetikettierten Aufnahmen trainiert, die
           Benzin-, Diesel-, LPG-, Hybrid- und Turbomotoren abdecken. Für
           jede Panne: die Klangsignatur, das Risiko beim Ignorieren und
-          eine Grössenordnung der Reparaturkosten in Europa.
+          eine Größenordnung der Reparaturkosten in Europa.
         </p>
 
         <h2>1. Motorklopfen (knock)</h2>
@@ -51,7 +51,7 @@ export function ArticleDE11PannenKlang() {
           Ein metallischer Klang, oft beschrieben als „Kugeln in
           einer Dose“, der unter Last oder beim Wiederbeschleunigen
           auftritt. Häufige Ursache: Selbstzündung durch schlechten
-          Kraftstoff oder defekten Klopfsensor, manchmal Lagerverschleiss.
+          Kraftstoff oder defekten Klopfsensor, manchmal Lagerverschleiß.
           Kosten: von 40&nbsp;EUR (Kerzenwechsel) bis 3500&nbsp;EUR
           (Grundmotorüberholung). Der Scan unterscheidet leichtes Klopfen
           (Warnung) von starkem Klopfen (sofortiger Stopp).
@@ -103,7 +103,7 @@ export function ArticleDE11PannenKlang() {
           Ein Quietschen oder Kreischen, oft im Kalten oder bei feuchtem
           Wetter. Vereister Aggregatriemen, müdes Spannelement, feste
           Riemenscheibe. Kosten: 30 bis 250&nbsp;EUR. Wichtig: Ein
-          reissender Aggregatriemen ist nicht dramatisch, aber der
+          reißender Aggregatriemen ist nicht dramatisch, aber der
           Zahnriemen verdient seine eigene Kategorie (siehe Klasse 11).
         </p>
 

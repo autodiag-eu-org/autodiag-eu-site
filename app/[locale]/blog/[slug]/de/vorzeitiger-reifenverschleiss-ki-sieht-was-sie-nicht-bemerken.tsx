@@ -6,7 +6,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
   const faq: FaqItem[] = [
     {
       q: "Wie erkenne ich anormalen Reifenverschleiß?",
-      a: "Betrachten Sie das Profil der Laufläche: Ist die Mitte stärker abgenutzt als die Ränder, sind die Reifen zu stark aufgepumpt. Sind die Schultern stärker abgenutzt als die Mitte, chronischer Luftmangel. Ist die Innenseite glatt und die Aussenseite unbeschädigt, liegt ein Spur- oder Sturzproblem vor. Die Vision-KI erkennt diese fünf Muster in einem Foto.",
+      a: "Betrachten Sie das Profil der Laufläche: Ist die Mitte stärker abgenutzt als die Ränder, sind die Reifen zu stark aufgepumpt. Sind die Schultern stärker abgenutzt als die Mitte, chronischer Luftmangel. Ist die Innenseite glatt und die Außenseite unbeschädigt, liegt ein Spur- oder Sturzproblem vor. Die Vision-KI erkennt diese fünf Muster in einem Foto.",
     },
     {
       q: "Ist einseitiger Verschleiß immer ein mechanisches Problem?",
@@ -14,7 +14,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
     },
     {
       q: "Was ist Cupping und wie erkenne ich es?",
-      a: "Cupping, Wellenverschleiss, zeigt welliges Profil auf der Laufläche. Sie spüren es auch beim Fahren: ein regelmäßiges Brummen, das mit der Geschwindigkeit steigt. Das ist die Signatur eines ermüdeten Stossdämpfers, der das Rad bei jeder Unebenheit abspringen lässt.",
+      a: "Cupping, Wellenverschleiß, zeigt welliges Profil auf der Laufläche. Sie spüren es auch beim Fahren: ein regelmäßiges Brummen, das mit der Geschwindigkeit steigt. Das ist die Signatur eines ermüdeten Stoßdämpfers, der das Rad bei jeder Unebenheit abspringen lässt.",
     },
     {
       q: "Wie oft sollte ich den Reifenverschleiß prüfen?",
@@ -40,7 +40,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
         <p>
           Ein Reifen ist nicht nur eine schwarze Hülle. Er ist ein Logbuch,
           das Foto für Foto erzählt, was Ihr Auto wirklich erlebt. Jedes
-          Verschleissmuster ist die Signatur eines präzisen mechanischen
+          Verschleißmuster ist die Signatur eines präzisen mechanischen
           Problems, und meist sieht der Besitzer nichts, bis der TÜV
           ablehnt. Die Vision-KI von AutoDiag EU liest dieses Logbuch für
           Sie. Sie machen ein Foto der Laufläche, sie identifiziert das
@@ -49,13 +49,13 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
 
         <h2>Fünf Muster, fünf Ursachen</h2>
         <p>
-          In 90&nbsp;% der Fälle fallen anormale Verschleisse in fünf
-          Familien. Mittenverschleiss: der Reifen ist überpumpt, der
-          Kontakt konzentriert sich in der Mitte. Schulterverschleiss: der
+          In 90&nbsp;% der Fälle fallen anormale Verschleiße in fünf
+          Familien. Mittenverschleiß: der Reifen ist überpumpt, der
+          Kontakt konzentriert sich in der Mitte. Schulterverschleiß: der
           Reifen ist chronisch unter Druck, die Flanken flachen ab.
-          Ausgeprägter Innenverschleiss: zu negativer Sturz oder
+          Ausgeprägter Innenverschleiß: zu negativer Sturz oder
           geschlossene Vorspur, oft nach einem Bordsteinkontakt.
-          Aussenverschleiss: offene Vorspur oder ermüdeter Querlenkerkopf.
+          Außenverschleiß: offene Vorspur oder ermüdeter Querlenkerkopf.
           Cupping: ermüdeter Stoßdämpfer, der das Rad bei jeder
           Unebenheit abspringen lässt.
         </p>
@@ -66,7 +66,7 @@ export function ArticleDEVorzeitigerReifenverschleiss() {
           Beleuchtung. Die KI macht drei Dinge, die Sie nicht tun. Erstens
           misst sie die Restprofiltiefe in jeder Rille mit 0,3&nbsp;mm
           Genauigkeit, während Ihr Auge vage schätzt. Zweitens vergleicht
-          sie Innen- und Aussenprofiltiefe &mdash; wenn Sie 3,2&nbsp;mm
+          sie Innen- und Außenprofiltiefe &mdash; wenn Sie 3,2&nbsp;mm
           rechts und 1,4&nbsp;mm links haben, ist der Unterschied riesig
           und auf den ersten Blick unsichtbar. Drittens erkennt sie
           beginnendes Cupping, lange bevor Sie das Brummen im Cockpit

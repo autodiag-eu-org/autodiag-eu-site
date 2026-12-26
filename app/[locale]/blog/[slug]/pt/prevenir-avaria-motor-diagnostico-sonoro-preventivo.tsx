@@ -35,7 +35,7 @@ export function ArticlePTPrevenirAvariaMotor() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={12}
-        category="Prevencao motor"
+        category="Prevenção"
       >
         <p>
           Uma avaria de motor completo e a pior fatura que um proprietário

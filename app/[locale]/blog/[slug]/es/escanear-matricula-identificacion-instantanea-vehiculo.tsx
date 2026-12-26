@@ -35,7 +35,7 @@ export function ArticleESEscanearMatricula() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={8}
-        category="Compra ocasion"
+        category="Compra de segunda mano"
       >
         <p>
           Imagine: está en un parking delante de un Golf VII que le

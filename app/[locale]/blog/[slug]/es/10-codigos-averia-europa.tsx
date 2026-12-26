@@ -35,7 +35,7 @@ export function ArticleES10CodigosAveria() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={11}
-        category="Códigos avería"
+        category="Códigos de avería"
       >
         <p>
           De Lisboa a Berlín: los mismos diez códigos OBD2 son responsables

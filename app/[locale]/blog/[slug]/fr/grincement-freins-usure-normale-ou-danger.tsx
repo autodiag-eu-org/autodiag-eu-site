@@ -35,7 +35,7 @@ export function ArticleGrincementFreins() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Securite"
+        category="Sécurité"
       >
         <p>
           Le grincement de frein fait partie des sons les plus mal
@@ -76,7 +76,7 @@ export function ArticleGrincementFreins() {
         </p>
         <p>
           Troisièmement, la corrosion du backplate. La plaque métallique
-          derrière la plaquette rouille, se déforme légèrement, créé un
+          derrière la plaquette rouille, se déforme légèrement, crée un
           mauvais contact avec le piston de l&apos;étrier et induit des
           vibrations. Un simple nettoyage à la brosse métallique et un
           graissage céramique corrigent le problème en vingt minutes.
@@ -84,13 +84,13 @@ export function ArticleGrincementFreins() {
         <p>
           Quatriemement, l&apos;étrier qui colle. Une colonne de guidage
           grippée fait travailler une seule plaquette, elle s&apos;use en
-          biais, le disque chauffe asymetriquement, et le grincement
+          biais, le disque chauffe asymétriquement, et le grincement
           apparaît avec un déporté du véhicule au freinage. C&apos;est le
           cas le plus coûteux car un étrier neuf coûte entre 120 et 400
           euros posé.
         </p>
 
-        <h2>L&apos;effet cascade des freins negliges</h2>
+        <h2>L&apos;effet cascade des freins négligés</h2>
         <p>
           Un grincement ignoré trois mois, c&apos;est généralement un
           disque perdu. Les 60 euros d&apos;un jeu de plaquettes neuves

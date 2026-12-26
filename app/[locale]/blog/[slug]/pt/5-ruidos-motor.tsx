@@ -8,7 +8,7 @@ export function ArticlePT5RuidosMotor() {
       date="2026-03-05"
       author="AutoDiag EU"
       readingTime={7}
-      category="Diagnostico"
+      category="Diagnóstico"
     >
       <p>
         O motor do seu carro fala consigo todos os dias. O problema é que a

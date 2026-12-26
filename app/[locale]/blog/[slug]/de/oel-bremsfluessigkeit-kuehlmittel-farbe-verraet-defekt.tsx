@@ -35,7 +35,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
-        category="Sichtdiagnose"
+        category="Visuelle Diagnose"
       >
         <p>
           Jede Flüssigkeit in Ihrem Auto hat ihre eigene chemische
@@ -54,7 +54,7 @@ export function ArticleDEFluessigkeitFarbeVerraet() {
           Frisch aus der Dose ist Motoröl golden, fast bernsteinfarben,
           mit deutlicher Transparenz. Nach tausend Kilometern im Motor
           beginnt es nachzudunkeln: Verbrennungsrückstände, Kohlepartikel,
-          metallische Verschleissspuren geben ihm nach und nach den
+          metallische Verschleißspuren geben ihm nach und nach den
           charakteristischen braun-schwarzen Ton. Ein Ölleck ist deshalb
           fast immer braun auf dem Boden, mit mittlerer Viskosität: Es
           breitet sich langsam aus und hinterlässt einen fettigen Hof.

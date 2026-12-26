@@ -71,13 +71,13 @@ export function ArticleDEKIVisionLeckagen() {
           bernsteinrot. Scheibenreiniger hellblau. Das ist die Palette.
         </p>
 
-        <h2>Schwere nach Fliessrate</h2>
+        <h2>Schwere nach Fließrate</h2>
         <p>
           Zwei identische Flecke erzählen nicht dieselbe Geschichte.
           Ein 10-cm-Fleck in 8 Stunden Parken ist ernst: rund
           200&nbsp;ml pro Nacht. Derselbe Fleck über drei Wochen ist
           Schwitzen zum Beobachten. Deshalb fragt die App, wie lange
-          das Auto schon steht. Damit berechnet sie eine Fliessrate in
+          das Auto schon steht. Damit berechnet sie eine Fließrate in
           ml/h und klassifiziert in vier Stufen: Schwitzen, langsam,
           moderat, kritisch.
         </p>
@@ -131,7 +131,7 @@ export function ArticleDEKIVisionLeckagen() {
           das Fahrzeug. Mindestens zwei Stunden ruhen lassen, ideal
           über Nacht. Morgens auf einen Meter Abstand hocken, den
           Fleck mit einer Referenz am Boden (Münze, Schlüssel) für
-          Massstab einrahmen. Scan starten. In drei Sekunden wissen
+          Maßstab einrahmen. Scan starten. In drei Sekunden wissen
           Sie, was leckt. Machen Sie das Foto in der Folgewoche
           gleich, um die Entwicklung zu verfolgen.
         </p>

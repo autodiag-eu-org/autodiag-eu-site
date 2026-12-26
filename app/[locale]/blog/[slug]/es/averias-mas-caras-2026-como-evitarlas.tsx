@@ -74,7 +74,7 @@ export function ArticleESAveriasMasCaras2026() {
           prolonga su vida.
         </p>
 
-        <h2>4 &mdash; Válvula EGR y sistema de descontaminacion</h2>
+        <h2>4 &mdash; Válvula EGR y sistema de descontaminación</h2>
         <p>
           Horquilla: 400 a 1200&nbsp;EUR. La válvula EGR se bloquea por
           incrustaciones en diésel principalmente urbanos. Síntomas:

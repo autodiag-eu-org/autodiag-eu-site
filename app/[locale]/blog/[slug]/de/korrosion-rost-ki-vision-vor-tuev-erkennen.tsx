@@ -52,12 +52,12 @@ export function ArticleDEKorrosionKIVision() {
         <p>
           Der Rostmechanismus ist exponentiell. Ein erster Oxidationspunkt
           schafft Mikroporosität, die Feuchtigkeit hält, die Korrosion
-          ausweitet, die die Poren vergrössert. In sechs Monaten
+          ausweitet, die die Poren vergrößert. In sechs Monaten
           verdoppelt sich die betroffene Fläche. In achtzehn Monaten
           gehen Sie von Oberflächenrost (behandelbar für 80&nbsp;EUR
           Material) zu Strukturrost (Schweißen und Schneiden, 400 bis
-          1500&nbsp;EUR). Wenn Sie ihn beim Kofferraumschliessen mit
-          blossem Auge sehen, ist es spät. Die KI-Vision sieht die
+          1500&nbsp;EUR). Wenn Sie ihn beim Kofferraumschließen mit
+          bloßem Auge sehen, ist es spät. Die KI-Vision sieht die
           allerersten Punkte, wenn sie noch Millimeter messen.
         </p>
 

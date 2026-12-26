@@ -9,12 +9,12 @@ export function ArticleDEMotorlagerMuede() {
       a: "Das Radlager variiert mit der Fahrzeuggeschwindigkeit und ändert sich in Kurven. Das Motorlager variiert mit der Motordrehzahl, nicht mit der Geschwindigkeit, und bleibt richtungsunabhängig identisch. Einfacher Test: im Leerlauf, wenn das Geräusch beim Hochdrehen bleibt, ist es Motor. Verschwindet es, ist es wahrscheinlich Rad.",
     },
     {
-      q: "Welche Lager im Motor können verschleissen?",
+      q: "Welche Lager im Motor können verschleißen?",
       a: "Die Pleuel- und Kurbelwellenlagerschalen (am schwerwiegendsten), die Nockenwellenlager, die Wasserpumpenlager, die Ölpumpenlager und in bestimmten Fällen die Turboladerlager. Jedes hat eine andere Klangsignatur, lokalisiert an einer spezifischen Frequenz.",
     },
     {
       q: "Kann niedriger Ölstand Lagergeräusche ohne echten Verschleiß verursachen?",
-      a: "Ja. Ein unzureichender Ölstand entzieht den Lagerschalen ihren Schmierfilm und erzeugt metallische Geräusche ähnlich beginnenden Verschleisses. Erste Prüfung vor jeder Diagnose: der Pegel. Verschwindet das Geräusch nach Nachfüllen, haben Sie eine Katastrophe vermieden. Sonst ist der Verschleiß real.",
+      a: "Ja. Ein unzureichender Ölstand entzieht den Lagerschalen ihren Schmierfilm und erzeugt metallische Geräusche ähnlich beginnenden Verschleißes. Erste Prüfung vor jeder Diagnose: der Pegel. Verschwindet das Geräusch nach Nachfüllen, haben Sie eine Katastrophe vermieden. Sonst ist der Verschleiß real.",
     },
     {
       q: "Ab welchem Kilometerstand ermüden Lagerschalen?",

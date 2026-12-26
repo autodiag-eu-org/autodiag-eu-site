@@ -10,7 +10,7 @@ export function ArticleCourroieDistributionSon() {
     },
     {
       q: "Qu&apos;est-ce qu&apos;un moteur à interférences ?",
-      a: "Un moteur ou les soupapes et les pistons peuvent se rencontrer si la distribution glisse ou casse. La majorité des moteurs modernes sont à interférences. Sur ces moteurs, une courroie qui saute plie les soupapes et parfois endommagé les pistons, ce qui fait passer la facture de 450 euros (remplacement courroie) à 2000-8000 euros (réfection culasse ou échange moteur).",
+      a: "Un moteur ou les soupapes et les pistons peuvent se rencontrer si la distribution glisse ou casse. La majorité des moteurs modernes sont à interférences. Sur ces moteurs, une courroie qui saute plie les soupapes et parfois endommage les pistons, ce qui fait passer la facture de 450 euros (remplacement courroie) à 2000-8000 euros (réfection culasse ou échange moteur).",
     },
     {
       q: "Le scan sonore peut-il vraiment détecter une distribution en fin de vie ?",
@@ -53,7 +53,7 @@ export function ArticleCourroieDistributionSon() {
         <p>
           La courroie de distribution est cachée derrière un carter en
           plastique, généralement du côté gauche du moteur vue du capot.
-          Ce carter étouffé les sons, et le bruit résiduel se mélange au
+          Ce carter étouffe les sons, et le bruit résiduel se mélange au
           reste du moteur : explosions, admission, échappement, ventilateur.
           Pour une oreille humaine, impossible d&apos;isoler le bruit
           spécifique de la distribution. C&apos;est pour ça qu&apos;une
@@ -108,7 +108,7 @@ export function ArticleCourroieDistributionSon() {
           Une courroie prévue pour 120 000 km peut rendre l&apos;âme à 60
           000 km dans certains cas. Les accélérateurs d&apos;usure connus :
           fuite de liquide de refroidissement ou d&apos;huile sur la
-          courroie (le caoutchouc se desagregue), tendeur d&apos;origine
+          courroie (le caoutchouc se désagrège), tendeur d&apos;origine
           faible sur certains modèles, utilisation en ville intensive avec
           beaucoup de démarrages à froid, surchauffe moteur même ponctuelle,
           ou tout simplement un remplacement précédent mal fait avec des
@@ -127,7 +127,7 @@ export function ArticleCourroieDistributionSon() {
           de ratés d&apos;allumage généralisées peut résulter du même
           problème. La couche 5 du pipeline fusionne ces informations :
           quand un de ces codes est présent ET qu&apos;un belt noise est
-          détecté au-dessus de 40%, le système élevé la priorité du
+          détecté au-dessus de 40%, le système élève la priorité du
           diagnostic. C&apos;est un exemple concret de la valeur de la
           fusion audio + OBD2.
         </p>

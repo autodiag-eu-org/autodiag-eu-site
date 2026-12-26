@@ -57,7 +57,7 @@ export function ArticleDEUnsichtbarerVerschleiss() {
           Leerlauf. Diese Vibration überträgt sich aber auf den
           Abgaskrümmer, der an einem Ende starr am Motor und am anderen
           am Katalysator flexibel befestigt ist, und beginnt an seinem
-          Schweisspunkt zu ermüden. Sechs Monate später erscheint ein
+          Schweißpunkt zu ermüden. Sechs Monate später erscheint ein
           Mikroriss. Kalte Luft tritt in den Auspuff ein, verfälscht die
           Lambdasonde, und der Motor geht in Dauerfettgemisch. Sie sehen
           eine Motorkontrollleuchte und einen Code{" "}

@@ -35,7 +35,7 @@ export function ArticleESTestigoMotorQueHacer() {
         date="2026-04-10"
         author="AutoDiag EU"
         readingTime={8}
-        category="Guía practica"
+        category="Guía práctica"
       >
         <p>
           Acaba de encenderse en tu salpicadero un pequeño testigo naranja

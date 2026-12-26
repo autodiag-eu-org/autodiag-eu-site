@@ -35,7 +35,7 @@ export function ArticlePTDiagnosticoPreventivo() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={10}
-        category="Poupanca"
+        category="Poupanças"
       >
         <p>
           Ninguém gosta de pagar uma reparação não prevista. Um

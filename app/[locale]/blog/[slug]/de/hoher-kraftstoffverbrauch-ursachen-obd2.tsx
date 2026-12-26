@@ -22,7 +22,7 @@ export function ArticleDEHoherKraftstoffverbrauch() {
     },
     {
       q: "Kann ein Ölwechsel den Verbrauch senken?",
-      a: "Mässig, 1 bis 3&nbsp;%. Zu altes Öl erhöht die internen Reibungen und treibt den Verbrauch hoch. Wenn Sie den Ölwechselintervall weit überschritten haben, machen Sie ihn, Sie gewinnen ein paar Zehntel. Rechnen Sie nicht damit, eine größere Drift zu kompensieren &mdash; wenn der Verbrauch gesprungen ist, suchen Sie anderswo.",
+      a: "Mäßig, 1 bis 3&nbsp;%. Zu altes Öl erhöht die internen Reibungen und treibt den Verbrauch hoch. Wenn Sie den Ölwechselintervall weit überschritten haben, machen Sie ihn, Sie gewinnen ein paar Zehntel. Rechnen Sie nicht damit, eine größere Drift zu kompensieren &mdash; wenn der Verbrauch gesprungen ist, suchen Sie anderswo.",
     },
   ];
 

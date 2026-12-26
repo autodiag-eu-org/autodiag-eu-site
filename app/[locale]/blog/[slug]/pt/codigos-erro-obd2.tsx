@@ -64,7 +64,7 @@ export function ArticlePTCodigosErroOBD2() {
         <li><strong>U</strong> &mdash; Network (comunicação entre centralinas)</li>
       </ul>
       <p>
-        O segundo caractere indica se o código é genérico (0) ou específico do
+        O segundo carácter indica se o código é genérico (0) ou específico do
         fabricante (1). Os restantes três dígitos identificam o subsistema e a
         avaria específica. Por exemplo, <strong>P0420</strong> significa: P
         (motor), 0 (genérico), 4 (sistema catalítico), 20 (eficiência abaixo

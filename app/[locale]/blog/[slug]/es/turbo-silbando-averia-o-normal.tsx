@@ -35,7 +35,7 @@ export function ArticleESTurboSilbando() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={8}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           El turbo es una pieza notable de ingeniería: una turbina
@@ -43,7 +43,7 @@ export function ArticleESTurboSilbando() {
           un compresor que sopla aire en la admisión, todo girando a
           veces a 200&nbsp;000 revoluciones por minuto, bañado en el
           aceite motor. Esta complejidad explica por qué el turbo es
-          uno de los componentes que más hablan acusticamente. Silba,
+          uno de los componentes que más hablan acústicamente. Silba,
           sopla, golpea, chirría. Algunos de estos ruidos son normales.
           Otros anuncian una reparación de dos mil euros. La diferencia
           se juega en la firma espectral, y es exactamente lo que el

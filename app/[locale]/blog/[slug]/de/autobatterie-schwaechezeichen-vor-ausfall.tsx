@@ -54,7 +54,7 @@ export function ArticleDEAutobatterieSchwaeche() {
           Ab 3 Jahren machen Sie jeden Herbst einen Lasttest &mdash;
           vor dem Winter, der anspruchsvollsten Zeit. Eine Batterie, die
           einen heißen Sommer mit vielen Halten überstanden hat, kann
-          müdermer sein als sie scheint.
+          müder sein als sie scheint.
         </p>
 
         <h2>Zeichen 1: langsamer Kaltstart</h2>

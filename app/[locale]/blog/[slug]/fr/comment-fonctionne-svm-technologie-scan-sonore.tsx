@@ -18,7 +18,7 @@ export function ArticleCommentFonctionneSVM() {
     },
     {
       q: "Quelle est la taille du modèle final ?",
-      a: "Environ 12 Mo pour le fichier .pkl serialise. C&apos;est petit par rapport à un réseau de neurones profond (souvent plusieurs centaines de Mo). Cette légèreté est un avantage concret : le modèle peut être charge en mémoire en moins d&apos;une seconde et une prédiction prend environ 30 ms sur un serveur standard.",
+      a: "Environ 12 Mo pour le fichier .pkl sérialisé. C&apos;est petit par rapport à un réseau de neurones profond (souvent plusieurs centaines de Mo). Cette légèreté est un avantage concret : le modèle peut être chargé en mémoire en moins d&apos;une seconde et une prédiction prend environ 30 ms sur un serveur standard.",
     },
     {
       q: "Comment est géré l&apos;équilibre entre les 11 classes ?",
@@ -62,7 +62,7 @@ export function ArticleCommentFonctionneSVM() {
           réelles.
         </p>
 
-        <h2>Couche 2 : debruitage</h2>
+        <h2>Couche 2 : débruitage</h2>
         <p>
           Même avec un bon enregistrement, il y a toujours du bruit
           parasite : vent, circulation, chauffage habitacle, voix
@@ -97,7 +97,7 @@ export function ArticleCommentFonctionneSVM() {
           une répartition approximative de 80% pour l&apos;entraînement
           et 20% pour le test. Le kernel RBF projette les données dans
           un espace de dimension infinie ou les frontières entre classes
-          deviennent linéaires. Les hyperparametres C (régularisation) et
+          deviennent linéaires. Les hyperparamètres C (régularisation) et
           gamma (largeur du kernel) ont été optimisés par grid search
           avec validation croisée à 5 folds. Résultat final : 91.3% de
           précision sur le set de test indépendant.
@@ -106,7 +106,7 @@ export function ArticleCommentFonctionneSVM() {
         <h2>Couche 5 : fusion OBD2</h2>
         <p>
           Si un dongle OBD2 est connecté au moment du scan, le système
-          récupéré les codes défaut actifs et les données live (régime,
+          récupère les codes défaut actifs et les données live (régime,
           charge, température, tensions de sondes). Ces informations sont
           croisées avec la prédiction audio par un système de règles
           expertes : un code{" "}
@@ -153,7 +153,7 @@ export function ArticleCommentFonctionneSVM() {
           de notre dataset (3963 est confortable pour un SVM, juste
           pour un CNN), la contrainte de latence (30 ms pour le SVM,
           plusieurs centaines de ms pour un CNN classique), et
-          l&apos;interpretabilite (on peut remonter aux fréquences
+          l&apos;interprétabilité (on peut remonter aux fréquences
           influentes avec un SVM, c&apos;est plus difficile avec un
           réseau profond). Le SVM est un choix pragmatique, pas une
           limitation. Quand notre dataset atteindra 15 000 échantillons,

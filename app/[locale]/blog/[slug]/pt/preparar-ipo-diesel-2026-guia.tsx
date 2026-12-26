@@ -35,7 +35,7 @@ export function ArticlePTPrepararIPODiesel2026() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
-        category="Guia pratico"
+        category="Guia prático"
       >
         <p>
           A IPO diesel mete medo. Os limites de opacidade são mais estritos

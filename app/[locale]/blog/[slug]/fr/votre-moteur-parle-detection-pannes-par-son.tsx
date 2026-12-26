@@ -10,7 +10,7 @@ export function ArticleSonMoteurParle() {
     },
     {
       q: "Quel est le taux de réussite du scan sonore AutoDiag EU ?",
-      a: "Le modèle SVM atteint 91.3% de précision en test, sur 11 classes de pannes différentes. Cette précision est calculée sur un jeu de test indépendant du jeu d&apos;entraînement. Dans la pratique, quand la confiance affichée dépassé 80%, le diagnostic est fiable.",
+      a: "Le modèle SVM atteint 91.3% de précision en test, sur 11 classes de pannes différentes. Cette précision est calculée sur un jeu de test indépendant du jeu d&apos;entraînement. Dans la pratique, quand la confiance affichée dépasse 80%, le diagnostic est fiable.",
     },
     {
       q: "Faut-il un dongle OBD2 pour utiliser le scan sonore ?",
@@ -88,7 +88,7 @@ export function ArticleSonMoteurParle() {
           (quelques milliers d&apos;exemples) la ou un CNN a besoin de dizaines
           de milliers. Ensuite, il est beaucoup plus rapide à entraîner et à
           inférer : une prédiction prend 30 millisecondes sur un serveur
-          standard. Enfin, ses décisions sont interpretables : on peut remonter
+          standard. Enfin, ses décisions sont interprétables : on peut remonter
           aux fréquences qui ont déclenché la classification. Un avantage
           concret quand on doit expliquer au conducteur pourquoi l&apos;IA
           pense que son turbo est fatigué.
@@ -99,7 +99,7 @@ export function ArticleSonMoteurParle() {
           Un enregistrement audio ne passe pas directement dans le classifieur.
           Il traverse d&apos;abord six étapes de pré-traitement et de fusion.
           Couche 1 : vérification qualité (volume suffisant, pas de saturation,
-          durée correcte). Couche 2 : debruitage par filtre de Wiener pour
+          durée correcte). Couche 2 : débruitage par filtre de Wiener pour
           retirer le bruit de fond (vent, circulation, chauffage habitacle).
           Couche 3 : extraction des 56 caractéristiques. Couche 4 :
           classification par le SVM. Couche 5 : fusion avec les données OBD2 si

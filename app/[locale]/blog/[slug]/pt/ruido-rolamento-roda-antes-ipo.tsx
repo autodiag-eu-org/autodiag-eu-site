@@ -35,7 +35,7 @@ export function ArticlePTRolamentoRoda() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevencao"
+        category="Prevenção"
       >
         <p>
           O rolamento de roda e uma das peças mais traiçoeiras de um
@@ -108,7 +108,7 @@ export function ArticlePTRolamentoRoda() {
         <h2>O que a adaptação auditiva lhe esconde</h2>
         <p>
           Repito esta ideia porque é central: o seu cérebro adapta a
-          perceao aos ruídos recorrentes. Um rolamento que começa a
+          perceção aos ruídos recorrentes. Um rolamento que começa a
           zumbir a 70 km/h, ouve-o no primeiro dia, esquece-o na segunda
           semana e já não o nota ao fim de um mês. A IA, por sua vez,
           compara objetivamente cada scan ao anterior. Se a confiança

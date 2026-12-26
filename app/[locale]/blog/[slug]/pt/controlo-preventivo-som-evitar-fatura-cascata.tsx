@@ -35,7 +35,7 @@ export function ArticlePTControloPreventivoSom() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevencao"
+        category="Prevenção"
       >
         <p>
           Uma fatura em cascata e essa sequência catastrófica em que uma
@@ -58,7 +58,7 @@ export function ArticlePTControloPreventivoSom() {
 
         <h2>O que o ouvido humano não deteta</h2>
         <p>
-          Uma assinatura sonora em mudança de 5&nbsp;% imperceptivel ao
+          Uma assinatura sonora em mudança de 5&nbsp;% impercetível ao
           ouvido. Um ruído que aumenta 1&nbsp;dB por mês. Um rolamento
           cuja frequência fundamental sobe progressivamente de 180 para
           220&nbsp;Hz ao longo de três meses. O Scan Sonoro, com as suas
@@ -87,7 +87,7 @@ export function ArticlePTControloPreventivoSom() {
 
         <h2>Em que confiar</h2>
         <p>
-          Regra D3 da app. Igual ou superior a 80&nbsp;% e deteccao
+          Regra D3 da app. Igual ou superior a 80&nbsp;% e deteção
           fiável, atua sem hesitar. Entre 60 e 79&nbsp;% e para vigiar,
           refaz o scan em condições diferentes (frio, quente, em estrada)
           e confirma antes de ir à oficina. Entre 30 e 59&nbsp;% e
@@ -100,7 +100,7 @@ export function ArticlePTControloPreventivoSom() {
           Não se trata de transformar cada condutor num mecânico obsessivo,
           mas de lhe dar uma objetividade simples. Um número, uma
           confiança, uma ação. Assim a viatura deixa de ser uma caixa
-          preta que explode em factura surpresa. Para continuar, veja o{" "}
+          preta que explode em fatura surpresa. Para continuar, veja o{" "}
           <Link href="/pt/blog/triplo-diagnostico-som-visao-obd2-completam-se">
             triplo diagnóstico som, visão e OBD2
           </Link>

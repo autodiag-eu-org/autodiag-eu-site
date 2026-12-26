@@ -8,7 +8,7 @@ export function ArticlePTPrepararIPO() {
       date="2026-03-10"
       author="AutoDiag EU"
       readingTime={9}
-      category="Guia pratico"
+      category="Guia prático"
     >
       <p>
         Ninguém gosta de reprovar na inspeção do carro. Em Portugal, a IPO

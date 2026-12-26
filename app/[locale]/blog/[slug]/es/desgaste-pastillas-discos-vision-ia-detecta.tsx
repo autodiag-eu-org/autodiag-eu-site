@@ -10,7 +10,7 @@ export function ArticleESDesgastePastillasVision() {
     },
     {
       q: "¿A partir de qué grosor hay que cambiar las pastillas?",
-      a: "Una pastilla nueva mide 10 a 12&nbsp;mm. A 4&nbsp;mm debes planificar el cambio en tres meses. A 3&nbsp;mm el testigo de desgaste va a rozar pronto el disco y provocar un chirrido. A 2&nbsp;mm ruedas sobre la placa soporté y dañas el disco: cambio inmediato y probable sustitución del disco.",
+      a: "Una pastilla nueva mide 10 a 12&nbsp;mm. A 4&nbsp;mm debes planificar el cambio en tres meses. A 3&nbsp;mm el testigo de desgaste va a rozar pronto el disco y provocar un chirrido. A 2&nbsp;mm ruedas sobre la placa soporte y dañas el disco: cambio inmediato y probable sustitución del disco.",
     },
     {
       q: "¿Qué es un disco alabeado o rayado?",
@@ -35,7 +35,7 @@ export function ArticleESDesgastePastillasVision() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Vision IA"
+        category="Visión IA"
       >
         <p>
           Los frenos son la pieza más importante de tu coche &mdash; más

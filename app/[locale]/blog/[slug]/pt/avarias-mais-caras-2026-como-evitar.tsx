@@ -52,7 +52,7 @@ export function ArticlePTAvariasMaisCaras2026() {
           5000&nbsp;EUR com danos colaterais. Quando um turbo parte e o
           óleo vai para a admissão, o motor pode embalar-se e
           destruir-se em poucos segundos. Sinais prévios: assobio
-          anormal, fumo azul, perda de potência progressiva. Deteccao
+          anormal, fumo azul, perda de potência progressiva. Deteção
           precoce por scan sonoro.
         </p>
 

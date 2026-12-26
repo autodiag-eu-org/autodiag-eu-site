@@ -6,7 +6,7 @@ export function ArticleDEDreifachdiagnose() {
   const faq: FaqItem[] = [
     {
       q: "Warum drei Technologien statt einer einzigen kombinieren?",
-      a: "Weil keine Technologie für sich alle Pannen abdeckt. OBD2 liest die gespeicherten Fehlercodes des Steuergeräts, der Klang-Scan hört mechanische Verschleisserscheinungen, die das Steuergerät ignoriert, und die Vision-KI erkennt sichtbare Anomalien (Lecks, Rost, Reifen). Zusammen überschneiden sich die drei Schichten und liefern oft mehr als 90&nbsp;% Konfidenz.",
+      a: "Weil keine Technologie für sich alle Pannen abdeckt. OBD2 liest die gespeicherten Fehlercodes des Steuergeräts, der Klang-Scan hört mechanische Verschleißerscheinungen, die das Steuergerät ignoriert, und die Vision-KI erkennt sichtbare Anomalien (Lecks, Rost, Reifen). Zusammen überschneiden sich die drei Schichten und liefern oft mehr als 90&nbsp;% Konfidenz.",
     },
     {
       q: "Was ist eine typische Panne, die eine einzelne Technologie verpasst?",

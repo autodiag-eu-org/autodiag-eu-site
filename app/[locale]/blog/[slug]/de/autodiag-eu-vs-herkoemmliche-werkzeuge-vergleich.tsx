@@ -136,7 +136,7 @@ export function ArticleDEAutodiagVsHerkoemmlicheWerkzeuge() {
           blinkende Öllampe sind Warnungen, die ernst zu nehmen sind,
           egal welches Tool Sie nutzen. Was wir versuchen: jedem die
           Fähigkeit zu geben, die richtige Diagnose zu stellen, ohne von
-          einem profesionellen Kostenvoranschlag abhängig zu sein.
+          einem professionellen Kostenvoranschlag abhängig zu sein.
         </p>
       </ArticleLayoutV2>
     </>

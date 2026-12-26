@@ -35,7 +35,7 @@ export function ArticlePT7RuidosHabitaculo() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={9}
-        category="Scan sonoro habitaculo"
+        category="Scan sonoro do habitáculo"
       >
         <p>
           Conhece aquele momento em que, passadas duas semanas de

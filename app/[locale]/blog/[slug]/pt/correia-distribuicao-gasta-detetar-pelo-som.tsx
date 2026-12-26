@@ -35,7 +35,7 @@ export function ArticlePTCorreiaDistribuicaoSom() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevencao"
+        category="Prevenção"
       >
         <p>
           Se tivesse de reter apenas uma vantagem do Scan Sonoro,

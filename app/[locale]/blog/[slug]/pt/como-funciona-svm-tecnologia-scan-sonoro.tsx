@@ -52,7 +52,7 @@ export function ArticlePTComoFuncionaSVM() {
         <h2>Camada 1: verificação de qualidade</h2>
         <p>
           Antes de qualquer análise, verifica-se se a gravação e
-          explorvel. Volume muito baixo? Recusa-se. Saturação
+          explorável. Volume muito baixo? Recusa-se. Saturação
           detetada? Recusa-se. Duração insuficiente (menos de 3
           segundos)? Recusa-se. Ruído de fundo a esmagar o sinal
           motor? Avisa-se o utilizador. Esta porta de qualidade,
@@ -81,7 +81,7 @@ export function ArticlePTComoFuncionaSVM() {
           dividido em janelas de 25&nbsp;ms que se sobrepõem, cada
           janela passa por uma transformada de Fourier, depois por
           uma projeção sobre a escala Mel que corresponde a
-          perceicao humana do timbre, e depois por uma
+          perceção humana do timbre, e depois por uma
           transformada cosseno discreta que produz os 40
           coeficientes MFCC. Adicionam-se 5 características
           espectrais (centroide espectral, largura de banda,
@@ -98,7 +98,7 @@ export function ArticlePTComoFuncionaSVM() {
           uma repartição aproximada de 80&nbsp;% treino e
           20&nbsp;% teste. O kernel RBF projeta os dados num
           espaço de dimensão infinita onde as fronteiras entre
-          classes se tornam lineares. Os hiperparametros C
+          classes se tornam lineares. Os hiperparâmetros C
           (regularização) e gamma (largura do kernel) foram
           otimizados por grid search com validação cruzada em 5
           folds. Resultado final: 91.3&nbsp;% de precisão sobre o
@@ -165,7 +165,7 @@ export function ArticlePTComoFuncionaSVM() {
           CNN + SVM, mas a arquitetura em 7 camadas manter-se-a.
           Para ir mais longe, leia{" "}
           <Link href="/pt/blog/sons-inaudiveis-ia-deteta-o-que-ouvido-nao-consegue">
-            os sons inaudiveis que a IA capta
+            os sons inaudíveis que a IA capta
           </Link>{" "}
           e a{" "}
           <Link href="/pt/blog/11-avarias-motor-detetaveis-analise-sonora">

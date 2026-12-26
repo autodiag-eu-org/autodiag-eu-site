@@ -6,7 +6,7 @@ export function ArticleESDesgasteInvisible() {
   const faq: FaqItem[] = [
     {
       q: "¿Qué es el efecto cascada en mecánica?",
-      a: "Es el fenómeno por el que una pieza gastada pero aún funcional acaba destruyendo a otras a su alrededor. Un soporte de motor cansado vibra, la vibración agrieta el colector de escape, la fuga enganna al lambda, y el motor va mal. Una pieza de 80&nbsp;EUR se convierte en una factura de 1200&nbsp;EUR.",
+      a: "Es el fenómeno por el que una pieza gastada pero aún funcional acaba destruyendo a otras a su alrededor. Un soporte de motor cansado vibra, la vibración agrieta el colector de escape, la fuga engaña al lambda, y el motor va mal. Una pieza de 80&nbsp;EUR se convierte en una factura de 1200&nbsp;EUR.",
     },
     {
       q: "¿Cómo detecta el escaneo sonoro un desgaste aún invisible?",
@@ -35,7 +35,7 @@ export function ArticleESDesgasteInvisible() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevencion"
+        category="Prevención"
       >
         <p>
           Voy a contarte una verdad que pocos entienden fuera de los
@@ -89,7 +89,7 @@ export function ArticleESDesgasteInvisible() {
           disco deformado que calienta la pinza, pinza agarrotada que
           calienta el líquido, líquido degradado que ataca el cilindro
           maestro. Presupuesto inicial 60&nbsp;EUR, cascada 900&nbsp;EUR.
-          Tercero: fuelle de homocinetica rasgado que deja entrar agua y
+          Tercero: fuelle de homocinética rasgado que deja entrar agua y
           polvo, trípode gastado, transmisión rota, silentblock de caja
           dañado. Presupuesto inicial 80&nbsp;EUR, cascada
           1100&nbsp;EUR.

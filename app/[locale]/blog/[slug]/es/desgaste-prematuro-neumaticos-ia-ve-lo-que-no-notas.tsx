@@ -35,7 +35,7 @@ export function ArticleESDesgastePrematuroNeumaticos() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico visual"
+        category="Diagnóstico visual"
       >
         <p>
           Un neumático no es solo una envoltura negra. Es un diario de a

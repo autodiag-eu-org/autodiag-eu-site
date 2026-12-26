@@ -60,7 +60,7 @@ export function ArticleTripleDiagnostic() {
         </p>
         <p>
           Mais l&apos;OBD2 à un défaut majeur : il ne voit que ce que le
-          calculateur sait voir. Un roulement de roue use, une courroie qui
+          calculateur sait voir. Un roulement de roue usé, une courroie qui
           commence à glisser, un amortisseur qui fuit, rien de tout cela ne
           déclenche de code. Les capteurs du moteur sont concentrés autour de
           la combustion et de la dépollution. Tout le reste est invisible pour
@@ -76,7 +76,7 @@ export function ArticleTripleDiagnostic() {
           sifflement qui annonce la casse des paliers, un souffle de fuite
           d&apos;échappement d&apos;une fuite d&apos;air d&apos;admission.
           Votre oreille ne sait pas faire ces distinctions. L&apos;oreille
-          humaine saturé autour de 15 kHz, l&apos;IA travaille sur 56
+          humaine sature autour de 15 kHz, l&apos;IA travaille sur 56
           caractéristiques spectrales et temporelles jusqu&apos;à 22 kHz.
         </p>
         <p>

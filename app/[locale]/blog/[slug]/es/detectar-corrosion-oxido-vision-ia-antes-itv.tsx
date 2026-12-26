@@ -6,7 +6,7 @@ export function ArticleESCorrosionVisionIA() {
   const faq: FaqItem[] = [
     {
       q: "¿Diferencia entre óxido de superficie y óxido estructural?",
-      a: "El óxido de superficie es oxidación marrón limitada a la capa más externa del metal: se va cepillando y se repara con tratamiento antioxido. El óxido estructural ataca el espesor de la chapa, provoca perforaciones, fragiliza la pieza y es motivo de rechazo en ITV. La Visión IA clasifica en cuatro niveles para que sepa si tiene seis meses o ninguno.",
+      a: "El óxido de superficie es oxidación marrón limitada a la capa más externa del metal: se va cepillando y se repara con tratamiento antióxido. El óxido estructural ataca el espesor de la chapa, provoca perforaciones, fragiliza la pieza y es motivo de rechazo en ITV. La Visión IA clasifica en cuatro niveles para que sepa si tiene seis meses o ninguno.",
     },
     {
       q: "¿Qué zonas fotografiar con prioridad?",
@@ -22,7 +22,7 @@ export function ArticleESCorrosionVisionIA() {
     },
     {
       q: "¿Puedo tratar yo mismo la corrosión detectada?",
-      a: "Para óxido nivel 1 (superficial), sí: cepillado, convertidor de óxido, pintura antioxido, 40&nbsp;EUR de materiales. Para niveles 2 y superiores, o si la zona es estructural (larguero, punto de suspensión), la reparación debe hacerla un chapista competente.",
+      a: "Para óxido nivel 1 (superficial), sí: cepillado, convertidor de óxido, pintura antióxido, 40&nbsp;EUR de materiales. Para niveles 2 y superiores, o si la zona es estructural (larguero, punto de suspensión), la reparación debe hacerla un chapista competente.",
     },
   ];
 
@@ -35,7 +35,7 @@ export function ArticleESCorrosionVisionIA() {
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
-        category="Prevencion"
+        category="Prevención"
       >
         <p>
           El óxido es el asesino silencioso de los vehículos europeos.

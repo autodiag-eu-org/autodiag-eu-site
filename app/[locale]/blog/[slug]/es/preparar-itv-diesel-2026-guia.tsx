@@ -6,7 +6,7 @@ export function ArticleESPrepararITVDiesel2026() {
   const faq: FaqItem[] = [
     {
       q: "¿Qué cambia en la ITV diésel en 2026?",
-      a: "Los umbrales de opacimetro siguen siendo exigentes: 1,5&nbsp;m-1 para diésel posteriores a 2008 y 2,5&nbsp;m-1 para los más antiguos. El control visual del FAP es obligatorio: FAP ausente o recortado significa segunda visita automática. El AdBlue se verifica en Euro&nbsp;6, cualquier fallo SCR se penaliza. En 2026 los controles reforzados sobre los sistemas de descontaminacion toman aún más importancia.",
+      a: "Los umbrales de opacímetro siguen siendo exigentes: 1,5&nbsp;m-1 para diésel posteriores a 2008 y 2,5&nbsp;m-1 para los más antiguos. El control visual del FAP es obligatorio: FAP ausente o recortado significa segunda visita automática. El AdBlue se verifica en Euro&nbsp;6, cualquier fallo SCR se penaliza. En 2026 los controles reforzados sobre los sistemas de descontaminación toman aún más importancia.",
     },
     {
       q: "¿Cómo evitar una segunda visita por opacidad?",
@@ -18,7 +18,7 @@ export function ArticleESPrepararITVDiesel2026() {
     },
     {
       q: "¿Qué hacer si el coche es rechazado por AdBlue?",
-      a: "Nunca conducir en modo degradado durante mucho tiempo: la centralita acaba bloqueando el arranque. Compruebe primero el sensor NOx (cambio 200 a 450&nbsp;EUR), luego el inyector AdBlue (180 a 350&nbsp;EUR). Un código P229F o P2BAD en el OBD2 apunta directamente a la avería. Luego haga un ciclo completo de descontaminacion antes de volver a pasar la ITV.",
+      a: "Nunca conducir en modo degradado durante mucho tiempo: la centralita acaba bloqueando el arranque. Compruebe primero el sensor NOx (cambio 200 a 450&nbsp;EUR), luego el inyector AdBlue (180 a 350&nbsp;EUR). Un código P229F o P2BAD en el OBD2 apunta directamente a la avería. Luego haga un ciclo completo de descontaminación antes de volver a pasar la ITV.",
     },
     {
       q: "¿Los diésel antiguos siguen pasando la ITV en 2026?",
@@ -35,11 +35,11 @@ export function ArticleESPrepararITVDiesel2026() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
-        category="Guía practica"
+        category="Guía práctica"
       >
         <p>
           La ITV diésel da miedo. Los umbrales de opacidad son más estrictos
-          que en gasolina, los sistemas de descontaminacion son frágiles y
+          que en gasolina, los sistemas de descontaminación son frágiles y
           una segunda visita por FAP puede costar hasta 2500&nbsp;EUR. Sin
           embargo, con una buena preparación y algunas verificaciones, la
           gran mayoría de rechazos se pueden evitar. Esta guía le explica
@@ -50,7 +50,7 @@ export function ArticleESPrepararITVDiesel2026() {
         <h2>Los 5 puntos que hacen fallar una ITV diésel</h2>
         <p>
           Estadisticamente, el 60&nbsp;% de las segundas visitas diésel
-          conciernen uno de estos cinco puntos: opacimetro demasiado alto,
+          conciernen uno de estos cinco puntos: opacímetro demasiado alto,
           FAP recortado o ausente, fallo AdBlue (SCR), fuga de escape o
           sensor de presión diferencial obstruido. Los cuatro primeros son
           penalizadores, el último se detecta a menudo antes de la ITV con
@@ -59,7 +59,7 @@ export function ArticleESPrepararITVDiesel2026() {
 
         <h2>Opacimetro: entender el test</h2>
         <p>
-          El técnico monta un opacimetro en la salida de escape y realiza
+          El técnico monta un opacímetro en la salida de escape y realiza
           tres aceleraciones libres con motor caliente. El aparato mide la
           absorción luminosa de los humos. Umbrales 2026: 1,5&nbsp;m-1 para
           diésel Euro&nbsp;5 y Euro&nbsp;6 (post-2011), 2,5&nbsp;m-1 para
@@ -98,8 +98,8 @@ export function ArticleESPrepararITVDiesel2026() {
         <h2>Fugas de escape: el silenciador en la mira</h2>
         <p>
           Una fuga antes del catalizador o del FAP falsea las medidas y
-          degrada la eficacia de descontaminacion. El técnico inspecciona
-          visualmente y prueba con su opacimetro. Fugas frecuentes: colector
+          degrada la eficacia de descontaminación. El técnico inspecciona
+          visualmente y prueba con su opacímetro. Fugas frecuentes: colector
           (junta fatigada), flexible tras turbo (fisuras) o silenciador
           trasero (corrosión). Una pequeña reparación por soldadura cuesta
           80 a 150&nbsp;EUR. Un cambio de línea trasera completa 400 a

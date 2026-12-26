@@ -1,7 +1,8 @@
 "use client";
 
+import { APP_PUBLISHED } from '@/lib/links';
 import { motion } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getCurrency } from "@/lib/currency";
 
 function CheckIcon() {
@@ -46,6 +47,8 @@ const PREMIUM_FEATURE_KEYS = [
 export default function PricingSection() {
   const t = useTranslations('pricing');
   const tc = useTranslations('common');
+  const tcta = useTranslations('cta');
+  const colon = useLocale() === 'fr' ? '\u00a0: ' : ': ';
   const cur = getCurrency();
 
   return (
@@ -83,7 +86,7 @@ export default function PricingSection() {
             {FREE_FEATURE_KEYS.map((key) => (
               <li key={key} className="flex items-start gap-2 text-sm text-secondary">
                 <CheckIcon />
-                {t(key)} : {t(`${key}Free`)}
+                {t(key)}{colon}{t(`${key}Free`)}
               </li>
             ))}
           </ul>
@@ -91,7 +94,7 @@ export default function PricingSection() {
             href="#beta"
             className="mt-8 block rounded-full border border-border py-3 text-center font-semibold transition-colors hover:border-cyan/40 hover:text-cyan"
           >
-            {t('ctaFree')}
+            {APP_PUBLISHED ? t('ctaFree') : tcta('joinBeta')}
           </a>
         </motion.div>
 
@@ -122,7 +125,7 @@ export default function PricingSection() {
             {PREMIUM_FEATURE_KEYS.map((key) => (
               <li key={key} className="flex items-start gap-2 text-sm">
                 <CheckIcon />
-                {t(key)} : {t(`${key}Premium`)}
+                {t(key)}{colon}{t(`${key}Premium`)}
               </li>
             ))}
           </ul>
@@ -131,7 +134,7 @@ export default function PricingSection() {
             className="group relative mt-8 block overflow-hidden rounded-full bg-green py-3 text-center font-semibold text-black transition-shadow hover:shadow-[0_0_30px_rgba(0,200,83,0.4)]"
           >
             <span className="relative z-10">
-              {t('ctaPremium')}
+              {APP_PUBLISHED ? t('ctaPremium') : tcta('joinBeta')}
             </span>
             <span
               aria-hidden="true"
@@ -142,7 +145,7 @@ export default function PricingSection() {
       </div>
 
       <p className="mt-8 text-center text-sm text-secondary">
-        {t('paymentNote')} — {t('trialNote')}
+        {APP_PUBLISHED ? `${t('paymentNote')} — ${t('trialNote')}` : t('launchPriceNote')}
       </p>
     </section>
   );

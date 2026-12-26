@@ -21,7 +21,7 @@ export function ArticlePTDesgastePrematuroPneus() {
     },
     {
       q: "A pressão certa muda realmente a longevidade?",
-      a: "Enormemente. Uma subinflacao de 20&nbsp;% encurta a vida útil em 30 a 40&nbsp;%. Verifique mensalmente a frio, de preferência numa bomba aferida, e respeite o valor indicado na porta do condutor ou no tampão do combustível.",
+      a: "Enormemente. Uma subinflação de 20&nbsp;% encurta a vida útil em 30 a 40&nbsp;%. Verifique mensalmente a frio, de preferência numa bomba aferida, e respeite o valor indicado na porta do condutor ou no tampão do combustível.",
     },
   ];
 
@@ -41,7 +41,7 @@ export function ArticlePTDesgastePrematuroPneus() {
           estrada. Quatro zonas do tamanho de uma mão que sustentam mais
           de uma tonelada a 120&nbsp;km/h. E no entanto são uma das peças
           mais negligenciadas. Não porque os condutores sejam descuidados,
-          mas porque o desgaste começa de forma imperceptivel, numa zona
+          mas porque o desgaste começa de forma impercetível, numa zona
           que raramente se olha.
         </p>
 
@@ -57,8 +57,8 @@ export function ArticlePTDesgastePrematuroPneus() {
 
         <h2>Os quatro tipos de desgaste anormal e os seus culpados</h2>
         <p>
-          Desgaste central: subinflacao. Desgaste nos dois bordos:
-          sobreinflacao. Desgaste só no bordo interior: paralelismo
+          Desgaste central: subinflação. Desgaste nos dois bordos:
+          sobreinflação. Desgaste só no bordo interior: paralelismo
           negativo (toe-in). Desgaste em cúpula ou serra: amortecedor
           cansado que faz a roda saltar.
         </p>
@@ -72,7 +72,7 @@ export function ArticlePTDesgastePrematuroPneus() {
 
         <h2>A cascata de danos colaterais</h2>
         <p>
-          Um pneu com desgaste anormal gera microvibracoes contínuas.
+          Um pneu com desgaste anormal gera microvibrações contínuas.
           Essas vibrações são absorvidas pelas rótulas, pelas bielas de
           barra estabilizadora, pelo rolamento, pela cremalheira. Em
           20&nbsp;000&nbsp;km, o que começou com 2&nbsp;mm de desgaste

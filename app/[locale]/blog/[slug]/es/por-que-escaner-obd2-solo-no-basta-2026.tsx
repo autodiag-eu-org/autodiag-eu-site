@@ -22,7 +22,7 @@ export function ArticleESOBD2NoBasta2026() {
     },
     {
       q: "¿Debo abandonar mi escáner OBD2 actual?",
-      a: "En absoluto. Guárdelo y complementelo. Un lector OBD2 de 20 euros más una app que combine sonido y visión, es hoy el combo más eficaz para un coche europeo. Mantiene la lectura de códigos y añade las dos capas que el OBD2 no aporta.",
+      a: "En absoluto. Guárdelo y compleméntelo. Un lector OBD2 de 20 euros más una app que combine sonido y visión, es hoy el combo más eficaz para un coche europeo. Mantiene la lectura de códigos y añade las dos capas que el OBD2 no aporta.",
     },
   ];
 

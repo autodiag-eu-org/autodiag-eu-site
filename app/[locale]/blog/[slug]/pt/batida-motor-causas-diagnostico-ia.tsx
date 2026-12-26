@@ -18,7 +18,7 @@ export function ArticlePTBatidaMotor() {
     },
     {
       q: "Quanto custa um motor que bate ignorado?",
-      a: "Uma batida de biela severa destrói o motor completo em poucas centenas de quilómetros. Substituição: 2500 a 6000&nbsp;EUR. Deteccao precoce por scan sonoro: troca os casquilhos por 400 a 900&nbsp;EUR.",
+      a: "Uma batida de biela severa destrói o motor completo em poucas centenas de quilómetros. Substituição: 2500 a 6000&nbsp;EUR. Deteção precoce por scan sonoro: troca os casquilhos por 400 a 900&nbsp;EUR.",
     },
     {
       q: "Posso rodar com uma ligeira batida?",
@@ -35,7 +35,7 @@ export function ArticlePTBatidaMotor() {
         date="2026-04-11"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Há batida e batida. Um ruído metálico sob o capot não tem nada
@@ -114,7 +114,7 @@ export function ArticlePTBatidaMotor() {
           estado. A folga mecânica cresce, as partículas metálicas
           contaminam o óleo, e em seis meses passa-se de uma reparação
           de 500&nbsp;EUR a uma substituição de motor completa. Por
-          isso insistimos tanto na deteccao precoce.
+          isso insistimos tanto na deteção precoce.
         </p>
 
         <h2>O que fazer</h2>

@@ -10,7 +10,7 @@ export function ArticleDETeuerstePannen2026() {
     },
     {
       q: "Welches Alter ist am riskantesten für große Pannen?",
-      a: "Zwischen 8 und 14 Jahren für die Mehrheit der schweren mechanischen Pannen. Das ist die Periode, in der der Zahnriemen das Ende erreicht, der Turbo zu ermüden beginnt, und Zwischenverschleissteile (Kupplung, Stoßdämpfer) ihre Schäden kumulieren.",
+      a: "Zwischen 8 und 14 Jahren für die Mehrheit der schweren mechanischen Pannen. Das ist die Periode, in der der Zahnriemen das Ende erreicht, der Turbo zu ermüden beginnt, und Zwischenverschleißteile (Kupplung, Stoßdämpfer) ihre Schäden kumulieren.",
     },
     {
       q: "Kann man all diese Pannen vorhersehen?",
@@ -18,11 +18,11 @@ export function ArticleDETeuerstePannen2026() {
     },
     {
       q: "Sind Hybridpannen alle teuer?",
-      a: "Nein. Ein nicht aufladbarer Hybrid verhält sich oft besser als ein klassischer Verbrenner bei gewöhnlichen Pannen: weniger Anlasserverschleiss, regenerative Bremsen schonen die Beläge. Die HV-Batterie bleibt der teure Punkt, ihre Lebensdauer erreicht aber oft 15 Jahre oder 300&nbsp;000&nbsp;km.",
+      a: "Nein. Ein nicht aufladbarer Hybrid verhält sich oft besser als ein klassischer Verbrenner bei gewöhnlichen Pannen: weniger Anlasserverschleiß, regenerative Bremsen schonen die Beläge. Die HV-Batterie bleibt der teure Punkt, ihre Lebensdauer erreicht aber oft 15 Jahre oder 300&nbsp;000&nbsp;km.",
     },
     {
       q: "Mechanische Garantie: lohnt sich das?",
-      a: "Bei einem Gebrauchtwagen 6 bis 10 Jahre alt, ja, bei gutem Lesen der Ausschlüsse. Gute Verträge decken Turbo, Getriebe, Motor, außer Verschleissteilen. 30 bis 60&nbsp;EUR pro Monat für eine ordentliche Deckung. Bei Neuwagen oder Herstellergarantie doppelt.",
+      a: "Bei einem Gebrauchtwagen 6 bis 10 Jahre alt, ja, bei gutem Lesen der Ausschlüsse. Gute Verträge decken Turbo, Getriebe, Motor, außer Verschleißteilen. 30 bis 60&nbsp;EUR pro Monat für eine ordentliche Deckung. Bei Neuwagen oder Herstellergarantie doppelt.",
     },
   ];
 
@@ -62,7 +62,7 @@ export function ArticleDETeuerstePannen2026() {
           eine Reinigung. Der DPF verstopft, wenn er nicht richtig
           regeneriert: zu viel Stadt, zu viele Kurzstrecken. Einmal
           verstopft, bringt er Leistungsverlust, Mehrverbrauch und
-          schliesslich den Notlauf.
+          schließlich den Notlauf.
         </p>
 
         <h2>3 &mdash; DSG und Automatisiertes Getriebe</h2>

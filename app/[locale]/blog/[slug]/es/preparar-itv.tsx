@@ -8,7 +8,7 @@ export function ArticleESPrepararITV() {
       date="2026-03-10"
       author="AutoDiag EU"
       readingTime={9}
-      category="Guía practica"
+      category="Guía práctica"
     >
       <p>
         La ITV (Inspección Técnica de Vehículos) es obligatoria en España

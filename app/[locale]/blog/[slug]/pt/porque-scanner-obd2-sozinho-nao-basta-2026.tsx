@@ -35,7 +35,7 @@ export function ArticlePTOBD2NaoBasta2026() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={9}
-        category="Estrategia"
+        category="Estratégia"
       >
         <p>
           O OBD2 faz este ano 25 anos na Europa. Foi uma revolução em

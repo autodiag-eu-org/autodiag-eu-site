@@ -123,14 +123,14 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-14",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Strategie",
+    category: "Stratégie",
     locale: "fr",
   },
   {
     slug: "diagnostic-automobile-futur-dans-votre-poche",
     title: "Le futur du diagnostic automobile est déjà dans votre poche",
     description:
-      "Microphone, caméra, accelerometre, GPS : six capteurs que votre smartphone possède déjà et qui, avec les bons algorithmes, remplacent un outil de diagnostic professionnel.",
+      "Microphone, caméra, accéléromètre, GPS : six capteurs que votre smartphone possède déjà et qui, avec les bons algorithmes, remplacent un outil de diagnostic professionnel.",
     date: "2026-04-14",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -152,7 +152,7 @@ export const blogPosts: BlogPost[] = [
     slug: "score-sante-vehicule-comment-calculer-note-100",
     title: "Score de santé véhicule : comment on calcule votre note sur 100",
     description:
-      "100 points au départ, pénalités pondereees par confiance et gravité, fusion OBD2 plus son plus vision, historisation dans le temps. Transparence totale sur l'algorithme.",
+      "100 points au départ, pénalités pondérées par confiance et gravité, fusion OBD2 plus son plus vision, historisation dans le temps. Transparence totale sur l'algorithme.",
     date: "2026-04-14",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -207,7 +207,7 @@ export const blogPosts: BlogPost[] = [
     slug: "detecter-corrosion-rouille-vision-ia-avant-ct",
     title: "Détecter la corrosion avec la Vision IA avant le contrôle technique",
     description:
-      "4 niveaux de rouille classes par l'IA : superficielle, active, perforation imminente, structurelle. Anticiper le CT 6 mois avant, économie jusqu'à 1200 euros.",
+      "4 niveaux de rouille classés par l'IA : superficielle, active, perforation imminente, structurelle. Anticiper le CT 6 mois avant, économie jusqu'à 1200 euros.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -277,7 +277,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-12",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Securite",
+    category: "Sécurité",
     locale: "fr",
   },
   {
@@ -299,7 +299,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-04-12",
     author: "AutoDiag EU",
     readingTime: 9,
-    category: "Securite",
+    category: "Sécurité",
     locale: "fr",
   },
   {
@@ -326,7 +326,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "usure-invisible-composant-fatigue-endommage-autre",
-    title: "Usure invisible : quand une pièce fatiguée en endommagé une autre",
+    title: "Usure invisible : quand une pièce fatiguée en endommage une autre",
     description:
       "Effet cascade mécanique explique : support moteur qui fissure le collecteur, amortisseur qui tue la crémaillère. Comment le scan sonore coupe la chaîne à la racine.",
     date: "2026-04-12",
@@ -361,7 +361,7 @@ export const blogPosts: BlogPost[] = [
     slug: "11-pannes-detectables-analyse-sonore-moteur",
     title: "11 pannes moteur détectables par analyse sonore IA",
     description:
-      "Liste complete des 11 classes de pannes détectées par scan sonore AutoDiag EU. Signatures, risques, coûts de réparation et retour sur investissement préventif.",
+      "Liste complète des 11 classes de pannes détectées par scan sonore AutoDiag EU. Signatures, risques, coûts de réparation et retour sur investissement préventif.",
     date: "2026-04-11",
     author: "AutoDiag EU",
     readingTime: 10,

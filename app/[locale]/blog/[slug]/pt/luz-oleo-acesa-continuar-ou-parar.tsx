@@ -35,7 +35,7 @@ export function ArticlePTLuzOleoAcesa() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={9}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           A luz de óleo é a única luz onde a reação correta depende

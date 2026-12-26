@@ -35,7 +35,7 @@ export function ArticleESConsumoExcesivoCombustible() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Cuando el consumo sube sin razón aparente, rara vez es una
@@ -107,12 +107,12 @@ export function ArticleESConsumoExcesivoCombustible() {
           inyectores culpables.
         </p>
 
-        <h2>EGR y sistemas de descontaminacion</h2>
+        <h2>EGR y sistemas de descontaminación</h2>
         <p>
           Una válvula EGR bloqueada abierta diluye el aire admitido y
           sube el consumo. Una EGR bloqueada cerrada satura los NOx
           pero no afecta el consumo. Un FAP colmatado aumenta la
-          contrapresion de escape y por tanto el trabajo del motor:
+          contrapresión de escape y por tanto el trabajo del motor:
           consumo al alza notable. Un diagnóstico OBD2 lee las
           posiciones EGR y las derivas, pero solo una prueba de carretera
           confirma.
@@ -134,7 +134,7 @@ export function ArticleESConsumoExcesivoCombustible() {
 
         <h2>Estilo de conducción: el factor número uno</h2>
         <p>
-          Antes de buscar una avería, pregunter por sus hábitos. &iquest;Ha
+          Antes de buscar una avería, pregúntese por sus hábitos. &iquest;Ha
           cambiado de trayecto? &iquest;De condiciones? &iquest;Hace más
           trayectos cortos? La eco-conducción ahorra fácilmente un
           15&nbsp;% en el mismo vehículo. Anticipar, levantar el pie a

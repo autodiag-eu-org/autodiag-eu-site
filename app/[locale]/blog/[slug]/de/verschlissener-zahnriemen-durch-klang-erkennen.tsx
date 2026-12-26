@@ -10,11 +10,11 @@ export function ArticleDEZahnriemenKlang() {
     },
     {
       q: "Was ist ein Motor mit Ventilüberschneidung?",
-      a: "Ein Motor, bei dem sich Ventile und Kolben treffen können, wenn die Distribution rutscht oder reißt. Die meisten modernen Motoren sind so. Bei diesen Motoren verbiegt ein reissender Riemen die Ventile und beschädigt manchmal die Kolben, was die Rechnung von 450&nbsp;EUR (Riemenwechsel) auf 2000 bis 8000&nbsp;EUR (Zylinderkopf oder Austauschmotor) treibt.",
+      a: "Ein Motor, bei dem sich Ventile und Kolben treffen können, wenn die Distribution rutscht oder reißt. Die meisten modernen Motoren sind so. Bei diesen Motoren verbiegt ein reißender Riemen die Ventile und beschädigt manchmal die Kolben, was die Rechnung von 450&nbsp;EUR (Riemenwechsel) auf 2000 bis 8000&nbsp;EUR (Zylinderkopf oder Austauschmotor) treibt.",
     },
     {
       q: "Kann der Klang-Scan eine Distribution am Lebensende wirklich erkennen?",
-      a: "Ja, mit gewissen Grenzen. Er erkennt besonders gut die Verschleisszeichen des Spanners und der Umlenkrolle, die vor dem Bruch charakteristische Frequenzen erzeugen. Beim Riemen selbst sind die Zeichen subtiler, aber eine Spektraländerung über 70&nbsp;% Konfidenz rechtfertigt eine mechanische Prüfung.",
+      a: "Ja, mit gewissen Grenzen. Er erkennt besonders gut die Verschleißzeichen des Spanners und der Umlenkrolle, die vor dem Bruch charakteristische Frequenzen erzeugen. Beim Riemen selbst sind die Zeichen subtiler, aber eine Spektraländerung über 70&nbsp;% Konfidenz rechtfertigt eine mechanische Prüfung.",
     },
     {
       q: "Welche Warngeräusche hat ein müdes Distributionsspiel?",
@@ -68,7 +68,7 @@ export function ArticleDEZahnriemenKlang() {
           stabile Oberschwingungen, keine Störpeaks. Mit dem Verschleiß
           passieren mehrere Dinge. Der Spanner, der die Riemendehnung
           ausgleicht, arbeitet immer stärker, was einen Spektralpeak bei
-          4&ndash;6&nbsp;kHz erzeugt. Die Riemenzähne verschleissen
+          4&ndash;6&nbsp;kHz erzeugt. Die Riemenzähne verschleißen
           ebenfalls, was gerade Oberschwingungen einführt, die an die
           Zahnpassfrequenz auf den Ritzeln gekoppelt sind. Schließlich
           erscheint bei beginnender Verklemmung der Umlenkrolle ein
@@ -107,7 +107,7 @@ export function ArticleDEZahnriemenKlang() {
         <p>
           Ein für 120&nbsp;000&nbsp;km vorgesehener Riemen kann in
           bestimmten Fällen bei 60&nbsp;000&nbsp;km den Geist aufgeben.
-          Bekannte Verschleissbeschleuniger: Kühlmittel- oder Ölleck auf
+          Bekannte Verschleißbeschleuniger: Kühlmittel- oder Ölleck auf
           den Riemen (Gummi zersetzt sich), schwacher Originalspanner auf
           bestimmten Modellen, intensive Stadtnutzung mit vielen
           Kaltstarts, Motorüberhitzung auch punktuell, oder ein schlecht

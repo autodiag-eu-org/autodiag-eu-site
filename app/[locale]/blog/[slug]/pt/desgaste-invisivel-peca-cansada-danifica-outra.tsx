@@ -35,7 +35,7 @@ export function ArticlePTDesgasteInvisivel() {
         date="2026-04-12"
         author="AutoDiag EU"
         readingTime={10}
-        category="Prevencao"
+        category="Prevenção"
       >
         <p>
           Vou contar-lhe uma verdade que poucos entendem fora dos
@@ -54,7 +54,7 @@ export function ArticlePTDesgasteInvisivel() {
           começa a fissurar, deixa o bloco mover-se alguns milímetros a
           mais. Nesse estádio, nenhum sintoma para o condutor, apenas
           uma vibração muito ligeira ao ralenti. No entanto, essa
-          vibração transmite-se ao colector de escape que, fixado
+          vibração transmite-se ao coletor de escape que, fixado
           rigidamente ao motor de um lado e flexivelmente ao catalisador
           do outro, começa a fadigar no ponto de soldadura. Seis meses
           depois aparece uma microfissura. O ar frio entra no escape,
@@ -89,7 +89,7 @@ export function ArticlePTDesgasteInvisivel() {
           que aquece a pinça, pinça gripada que aquece o líquido,
           líquido degradado que ataca o cilindro mestre. Orçamento
           inicial 60&nbsp;EUR, cascata 900&nbsp;EUR. Terceiro: fole de
-          junta homocinetica rasgado que deixa entrar água e pó, tripode
+          junta homocinética rasgado que deixa entrar água e pó, tripode
           gasto, transmissão partida, silent bloc de caixa danificado.
           Orçamento inicial 80&nbsp;EUR, cascata 1100&nbsp;EUR.
         </p>
@@ -116,7 +116,7 @@ export function ArticlePTDesgasteInvisivel() {
           velocidade constante, travagem, curva).
         </p>
 
-        <h2>O scan como deteccao de causa raiz</h2>
+        <h2>O scan como deteção de causa raiz</h2>
         <p>
           Quando a luz de motor se acende, o OBD2 da-lhe um código
           sintoma. Um P0420 diz &laquo;catalisador ineficiente&raquo;,

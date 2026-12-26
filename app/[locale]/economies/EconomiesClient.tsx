@@ -1,8 +1,9 @@
 "use client";
 
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 import { useState, useMemo } from "react";
 import { motion } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 type CountryKey = "fr" | "de" | "ch" | "es" | "pt";
 
@@ -23,6 +24,8 @@ const countriesConfig: CountryConfig[] = [
 
 export default function EconomiesClient() {
   const t = useTranslations("savings");
+  const tcta = useTranslations('cta');
+  const locale = useLocale();
   const [selectedCountry, setSelectedCountry] = useState<CountryKey>("fr");
   const [visitsPerYear, setVisitsPerYear] = useState(3);
 
@@ -221,10 +224,10 @@ export default function EconomiesClient() {
           {t("ctaDesc")}
         </p>
         <a
-          href="#beta"
+          href={downloadUrl(locale)}
           className="group relative inline-block overflow-hidden rounded-full bg-green px-8 py-3 font-semibold text-black transition-shadow hover:shadow-[0_0_30px_rgba(0,200,83,0.4)]"
         >
-          <span className="relative z-10">{t("ctaButton")}</span>
+          <span className="relative z-10">{APP_PUBLISHED ? t("ctaButton") : tcta("joinBeta")}</span>
           <span
             aria-hidden="true"
             className="shimmer pointer-events-none absolute inset-0"

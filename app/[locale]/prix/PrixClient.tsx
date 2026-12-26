@@ -1,8 +1,9 @@
 "use client";
 
+import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getCurrency } from "@/lib/currency";
 
 /* ── Plan features — keys reference the pricing namespace ── */
@@ -102,6 +103,8 @@ function ChevronIcon({ open }: { open: boolean }) {
 
 export default function PrixClient() {
   const t = useTranslations("pricing");
+  const tcta = useTranslations('cta');
+  const locale = useLocale();
   const cur = getCurrency();
   const [expandedFaq, setExpandedFaq] = useState<Record<number, boolean>>({});
 
@@ -142,10 +145,10 @@ export default function PrixClient() {
             ))}
           </ul>
           <a
-            href="#beta"
+            href={downloadUrl(locale)}
             className="mt-8 block rounded-full border border-border py-3 text-center font-semibold transition-colors hover:border-cyan/40 hover:text-cyan"
           >
-            {t("ctaFree")}
+            {APP_PUBLISHED ? t("ctaFree") : tcta("joinBeta")}
           </a>
         </div>
 
@@ -180,11 +183,11 @@ export default function PrixClient() {
             ))}
           </ul>
           <a
-            href="#beta"
+            href={downloadUrl(locale)}
             className="group relative mt-8 block overflow-hidden rounded-full bg-green py-3 text-center font-semibold text-black transition-shadow hover:shadow-[0_0_30px_rgba(0,200,83,0.4)]"
           >
             <span className="relative z-10">
-              {t("ctaPremium")}
+              {APP_PUBLISHED ? t("ctaPremium") : tcta("joinBeta")}
             </span>
             <span
               aria-hidden="true"
@@ -332,20 +335,20 @@ export default function PrixClient() {
           {t("readyTitle")}
         </h2>
         <p className="mb-6 text-secondary">
-          {t("readyDesc")}
+          {APP_PUBLISHED ? t("readyDesc") : t("launchPriceNote")}
         </p>
         <a
-          href="#beta"
+          href={downloadUrl(locale)}
           className="group relative inline-block overflow-hidden rounded-full bg-green px-8 py-3 font-semibold text-black transition-shadow hover:shadow-[0_0_30px_rgba(0,200,83,0.4)]"
         >
-          <span className="relative z-10">{t("ctaPremium")}</span>
+          <span className="relative z-10">{APP_PUBLISHED ? t("ctaPremium") : tcta("joinBeta")}</span>
           <span
             aria-hidden="true"
             className="shimmer pointer-events-none absolute inset-0"
           />
         </a>
         <p className="mt-4 text-sm text-secondary">
-          {t("paymentNote")}
+          {APP_PUBLISHED ? t("paymentNote") : t("launchPriceNote")}
         </p>
       </div>
     </div>

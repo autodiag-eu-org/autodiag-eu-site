@@ -10,7 +10,7 @@ export function ArticleRoulementRoue() {
     },
     {
       q: "Le roulement est-il un point de refus au CT ?",
-      a: "Oui, depuis 2019 en France. Un jeu de roulement excessif ou un bruit anormal audible au banc à rouleaux entraîné une contre-visite. Même chose en TÜV en Allemagne et en MOT au Royaume-Uni.",
+      a: "Oui, depuis 2019 en France. Un jeu de roulement excessif ou un bruit anormal audible au banc à rouleaux entraîne une contre-visite. Même chose en TÜV en Allemagne et en MOT au Royaume-Uni.",
     },
     {
       q: "Combien coûte un roulement remplacé ?",
@@ -57,7 +57,7 @@ export function ArticleRoulementRoue() {
           commencent à marquer : la graisse se dégrade, les pistes
           internes présentent des micro-écailles, et chaque rotation
           génère un choc acoustique modulé par la vitesse. La fréquence
-          fondamentale se situé entre 100 et 300 Hz à 80 km/h, avec des
+          fondamentale se situe entre 100 et 300 Hz à 80 km/h, avec des
           harmoniques jusqu&apos;à 2 kHz. C&apos;est dans cette zone que
           le SVM est le plus précis.
         </p>
@@ -79,7 +79,7 @@ export function ArticleRoulementRoue() {
         <p>
           Depuis la refonte du contrôle technique français en 2019, les
           points de vérification suspension et train roulant sont plus
-          stricts. Un jeu de roulement mesuré au comparateur entraîné un
+          stricts. Un jeu de roulement mesuré au comparateur entraîne un
           défaut majeur avec contre-visite obligatoire. Comptez 78 euros
           pour la contre-visite en plus de la réparation. Même logique au
           TÜV allemand, au MFK suisse, à l&apos;ITV espagnol et à
@@ -93,10 +93,10 @@ export function ArticleRoulementRoue() {
           Un roulement qui lâche, ce n&apos;est pas juste une pièce à
           changer. C&apos;est la chaleur qui monte dans le moyeu, le
           capteur ABS intégré qui grille (150 euros supplémentaires), le
-          disque de frein qui chauffe asymetriquement et se voile (150
+          disque de frein qui chauffe asymétriquement et se voile (150
           euros de plus), et dans les cas extrêmes, le porte-fusée qui
           surchauffe et prend du jeu à son tour (450 euros). Un
-          roulement à 220 euros détecte tôt devient une facture à 970
+          roulement à 220 euros détecté tôt devient une facture à 970
           euros si on laisse courir six mois.
         </p>
 
@@ -133,7 +133,7 @@ export function ArticleRoulementRoue() {
           </Link>{" "}
           et{" "}
           <Link href="/blog/usure-invisible-composant-fatigue-endommage-autre">
-            comment une pièce fatiguée en endommagé d&apos;autres
+            comment une pièce fatiguée en endommage d&apos;autres
           </Link>
           . Si un code{" "}
           <Link href="/codes/p0011">P0011</Link>{" "}

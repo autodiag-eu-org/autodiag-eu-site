@@ -35,7 +35,7 @@ export function ArticlePTAutodiagVsTradicionais() {
         date="2026-04-14"
         author="AutoDiag EU"
         readingTime={10}
-        category="Comparacao"
+        category="Comparação"
       >
         <p>
           Quando se lança uma nova ferramenta de diagnóstico, a tentação

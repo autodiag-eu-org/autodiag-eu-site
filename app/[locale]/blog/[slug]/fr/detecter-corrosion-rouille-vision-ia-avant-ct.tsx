@@ -6,7 +6,7 @@ export function ArticleCorrosionVisionIA() {
   const faq: FaqItem[] = [
     {
       q: "Quelle différence entre rouille de surface et rouille structurelle ?",
-      a: "La rouille de surface est une oxydation brune qui se limite à la couche superficielle du métal : elle part au brossage et se répare avec un traitement antirouille. La rouille structurelle attaque l&apos;épaisseur de la tôle, provoque des perforations, fragilisé la pièce et devient un motif de refus au contrôle technique. La Vision IA classe les clichés en quatre niveaux pour que vous sachiez si vous avez six mois devant vous ou zéro.",
+      a: "La rouille de surface est une oxydation brune qui se limite à la couche superficielle du métal : elle part au brossage et se répare avec un traitement antirouille. La rouille structurelle attaque l&apos;épaisseur de la tôle, provoque des perforations, fragilise la pièce et devient un motif de refus au contrôle technique. La Vision IA classe les clichés en quatre niveaux pour que vous sachiez si vous avez six mois devant vous ou zéro.",
     },
     {
       q: "Quelles zones faut-il photographier en priorité ?",
@@ -51,7 +51,7 @@ export function ArticleCorrosionVisionIA() {
         <h2>Pourquoi détecter tôt change tout</h2>
         <p>
           Le mécanisme de la rouille est exponentiel. Un premier point
-          d&apos;oxydation créé une micro-porosité qui retient l&apos;humidité,
+          d&apos;oxydation crée une micro-porosité qui retient l&apos;humidité,
           qui étend la corrosion, qui élargit la porosité. En six mois,
           vous doublez la surface touchée. En dix-huit mois, vous passez de
           la rouille de surface (traitable à 80 euros de produits) à la
@@ -107,7 +107,7 @@ export function ArticleCorrosionVisionIA() {
 
         <h2>La comparaison avant-après</h2>
         <p>
-          La vraie force de la Vision IA n&apos;est pas un cliché isole,
+          La vraie force de la Vision IA n&apos;est pas un cliché isolé,
           c&apos;est la série. Vous photographiez les mêmes zones tous les
           six mois, le système compare l&apos;historique et vous alerte
           quand une zone progresse d&apos;un niveau. Cette progression est

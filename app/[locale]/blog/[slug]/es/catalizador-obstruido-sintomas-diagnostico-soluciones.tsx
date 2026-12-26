@@ -6,7 +6,7 @@ export function ArticleESCatalizadorObstruido() {
   const faq: FaqItem[] = [
     {
       q: "¿Qué diferencia entre catalizador obstruido e ineficaz?",
-      a: "Un catalizador ineficaz ya no hace su trabajo de descontaminacion: deja pasar contaminantes, lo que dispara el código P0420. Un catalizador obstruido está físicamente bloqueado: la sección de paso se reduce, la contrapresion de escape sube, el motor se ahoga. Los síntomas son totalmente distintos: pérdida masiva de potencia en el segundo caso, nada en el primero.",
+      a: "Un catalizador ineficaz ya no hace su trabajo de descontaminación: deja pasar contaminantes, lo que dispara el código P0420. Un catalizador obstruido está físicamente bloqueado: la sección de paso se reduce, la contrapresión de escape sube, el motor se ahoga. Los síntomas son totalmente distintos: pérdida masiva de potencia en el segundo caso, nada en el primero.",
     },
     {
       q: "¿Cuáles son los síntomas típicos de un catalizador obstruido?",
@@ -35,7 +35,7 @@ export function ArticleESCatalizadorObstruido() {
         date="2026-04-15"
         author="AutoDiag EU"
         readingTime={10}
-        category="Diagnostico"
+        category="Diagnóstico"
       >
         <p>
           Un catalizador que se obstruye no siempre enciende un testigo
@@ -69,7 +69,7 @@ export function ArticleESCatalizadorObstruido() {
           
           . Un catalizador físicamente obstruido no dispara
           forzosamente ese código &mdash; ralentiza el escape y crea una
-          contrapresion que ahoga el motor. Son dos problemas primos
+          contrapresión que ahoga el motor. Son dos problemas primos
           pero distintos.
         </p>
 
@@ -85,9 +85,9 @@ export function ArticleESCatalizadorObstruido() {
           hecho esta alteración acústica.
         </p>
 
-        <h2>Diagnóstico profesional: la medida de contrapresion</h2>
+        <h2>Diagnóstico profesional: la medida de contrapresión</h2>
         <p>
-          El test definitivo es la medida de contrapresion. Se desmonta
+          El test definitivo es la medida de contrapresión. Se desmonta
           la sonda lambda aguas arriba y se monta un manómetro en su
           lugar. Motor al ralentí: la presión debe ser inferior a
           0,2&nbsp;bar. A 2500&nbsp;rpm mantenidas: inferior a 0,5&nbsp;bar.

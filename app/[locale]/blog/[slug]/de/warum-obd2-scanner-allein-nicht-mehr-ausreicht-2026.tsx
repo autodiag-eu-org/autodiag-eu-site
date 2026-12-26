@@ -10,7 +10,7 @@ export function ArticleDEOBD2Unzureichend2026() {
     },
     {
       q: "Welcher Anteil der Pannen ist für OBD2 unsichtbar?",
-      a: "Unsere interne Schätzung, basierend auf 3963 Audioaufnahmen und deren OBD2-Kontexten, liegt bei 35 bis 45&nbsp;% der mechanischen Ausfälle, die nie einen Fehlercode auslösen. Radlager, Fahrwerk, mechanische Getriebe, Auspuff nach dem Katalysator, Kupplungsverschleiss &mdash; all das entgeht dem Steuergerät.",
+      a: "Unsere interne Schätzung, basierend auf 3963 Audioaufnahmen und deren OBD2-Kontexten, liegt bei 35 bis 45&nbsp;% der mechanischen Ausfälle, die nie einen Fehlercode auslösen. Radlager, Fahrwerk, mechanische Getriebe, Auspuff nach dem Katalysator, Kupplungsverschleiß &mdash; all das entgeht dem Steuergerät.",
     },
     {
       q: "Warum ist ein Fehlercode nicht immer präzise genug?",
@@ -70,7 +70,7 @@ export function ArticleDEOBD2Unzureichend2026() {
           schleift, quietschende Beläge: Keines dieser Signale erreicht
           es. Schlimmer, einige Motorstörungen selbst können OBD2-seitig
           stumm bleiben. Ein beginnendes Steuerketten-Spiel löst keine
-          Leuchte aus, ein Pleuellagerverschleiss ebenso wenig, ein
+          Leuchte aus, ein Pleuellagerverschleiß ebenso wenig, ein
           Auspuffkrümmerleck vor der ersten Lambdasonde kann tausende
           Kilometer unbemerkt bleiben.
         </p>
@@ -96,7 +96,7 @@ export function ArticleDEOBD2Unzureichend2026() {
           Der europäische Park altert. Das Durchschnittsalter eines
           Fahrzeugs in Frankreich, Deutschland und Italien übersteigt
           12 Jahre. Typische Ausfälle sind keine elektronischen Fehler
-          neuer Autos mehr, sondern kumulierte mechanische Verschleisse:
+          neuer Autos mehr, sondern kumulierte mechanische Verschleiße:
           Steuerkette, Kupplung, Fahrwerk, Antrieb, Auspuff nach dem
           Katalysator. An einem über zehnjährigen Auto betrifft die
           Mehrheit der Reparaturen Bauteile, die OBD2 nicht sieht.

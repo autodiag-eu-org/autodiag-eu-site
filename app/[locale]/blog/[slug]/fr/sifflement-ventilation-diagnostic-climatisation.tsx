@@ -64,7 +64,7 @@ export function ArticleSifflementVentilation() {
         <p>
           C&apos;est la cause la plus fréquente et la plus bénigne.
           Quand le filtre se remplit de pollen, feuilles et poussières,
-          l&apos;air passe plus difficilement et créé un sifflement à
+          l&apos;air passe plus difficilement et crée un sifflement à
           l&apos;entrée. Le bruit augmente quand vous poussez la
           ventilation. Solution : 15 euros de filtre et dix minutes de
           remplacement. Le problème, c&apos;est que si on laisse
@@ -89,7 +89,7 @@ export function ArticleSifflementVentilation() {
         <p>
           Le compresseur lui-même peut produire plusieurs sons. Un
           claquement sec à l&apos;enclenchement du bouton AC indique un
-          embrayage magnétique use. Un ronronnement rauque continu
+          embrayage magnétique usé. Un ronronnement rauque continu
           indique les roulements internes du compresseur qui
           s&apos;essoufflent. Un sifflement aigu pendant la régulation
           indique souvent un détendeur bouché. Les trois signatures ont
@@ -114,7 +114,7 @@ export function ArticleSifflementVentilation() {
         <h2>SVM 7 classes et la ventilation</h2>
         <p>
           La classe &quot;ventilation&quot; de notre modèle habitacle
-          est l&apos;une des plus precises car ses bruits sont très
+          est l&apos;une des plus précises car ses bruits sont très
           caractéristiques et peu mélangés avec le reste. Sur notre jeu
           de test, elle dépasse les 80% de précision individuelle
           (tandis que la précision globale 7 classes est de 75.05%).

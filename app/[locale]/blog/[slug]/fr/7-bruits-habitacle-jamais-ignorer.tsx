@@ -10,7 +10,7 @@ export function Article7BruitsHabitacle() {
     },
     {
       q: "Mon oreille s&apos;est habituée au bruit, est-ce grave ?",
-      a: "Oui, et c&apos;est exactement pour ça que le Scan Sonore existe. Le cerveau humain filtre automatiquement les sons repetes quotidiennement, un phénomène appelé adaptation auditive. L&apos;IA, elle, ne s&apos;adapte jamais : elle compare votre habitacle au modèle SVM 7 classes entraîné à 75.05% de précision sur 138 caractéristiques.",
+      a: "Oui, et c&apos;est exactement pour ça que le Scan Sonore existe. Le cerveau humain filtre automatiquement les sons répétés quotidiennement, un phénomène appelé adaptation auditive. L&apos;IA, elle, ne s&apos;adapte jamais : elle compare votre habitacle au modèle SVM 7 classes entraîné à 75.05% de précision sur 138 caractéristiques.",
     },
     {
       q: "À quelle fréquence dois-je scanner mon habitacle ?",
@@ -57,7 +57,7 @@ export function Article7BruitsHabitacle() {
           disque (comptez 200 à 400 euros de plus) et parfois l&apos;étrier.
           Le Scan Sonore reconnaît la signature spectrale de ce grincement
           dès les premières sorties, bien avant que l&apos;indicateur au
-          tableau de bord ne s&apos;allumé.
+          tableau de bord ne s&apos;allume.
         </p>
 
         <h2>2. Le claquement sec sur les bosses</h2>
@@ -98,7 +98,7 @@ export function Article7BruitsHabitacle() {
           sifflement constant de la soufflante annonce un filtre
           d&apos;habitacle colmaté ou un roulement de turbine qui part. Plus
           subtil : un claquement à l&apos;enclenchement du compresseur de
-          clim indique un embrayage magnétique use, précurseur d&apos;une
+          clim indique un embrayage magnétique usé, précurseur d&apos;une
           réparation à 800 euros.
         </p>
 
@@ -108,7 +108,7 @@ export function Article7BruitsHabitacle() {
           varie quand vous changez de voie. C&apos;est en général le signe
           d&apos;un amortisseur fatigué qui fait rebondir la roue au lieu de
           l&apos;appuyer au sol. C&apos;est aussi le début de l&apos;effet
-          cascade : un amortisseur mort détruit le pneu, le pneu use tué la
+          cascade : un amortisseur mort détruit le pneu, le pneu usé tue la
           géométrie, la géométrie ruine la crémaillère de direction. Un
           amortisseur à 180 euros évite 1400 euros de facture totale.
         </p>
