@@ -50,7 +50,7 @@ export default async function QuizPage({ params }: QuizPageProps) {
   const { locale } = await params;
   const text = TEXT[uiLang(locale)];
   return (
-    <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+    <div className="mx-auto max-w-3xl overflow-x-clip px-4 py-12 sm:px-6 lg:px-8">
       <div className="mb-10 text-center">
         <h1 className="text-3xl font-bold sm:text-4xl lg:text-5xl">
           {text.h1[0]}{text.h1[0].endsWith("-") ? "" : " "}
