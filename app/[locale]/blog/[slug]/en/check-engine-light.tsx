@@ -22,7 +22,7 @@ export function ArticleCheckEngineLightWhatToDo() {
     },
     {
       q: "Which fault codes are the most common when the engine light comes on?",
-      a: "Across European vehicles, the most common codes are P0420 (catalyst efficiency), P0171 (lean mixture), P0300 (random misfires), P0442 (small EVAP leak) and P0128 (engine coolant thermostat). Together they account for roughly 60% of all check engine light incidents.",
+      a: "Across European vehicles, the most common codes are P0420 (catalyst efficiency), P0171 (lean mixture), P0300 (random misfires), P0442 (small EVAP leak) and P0128 (engine coolant thermostat). ",
     },
   ];
 
@@ -40,8 +40,7 @@ export function ArticleCheckEngineLightWhatToDo() {
         <p>
           That little amber engine symbol just appeared on your dashboard,
           and you&apos;re wondering whether to pull over, call breakdown
-          recovery, or carry on driving. Good news: in 90% of cases, it
-          doesn&apos;t mean your engine is about to explode. But you
+          recovery, or carry on driving. Good news: most of the time, it doesn&apos;t mean your engine is about to explode. But you
           shouldn&apos;t ignore it either. Here&apos;s exactly what to do,
           step by step.
         </p>
@@ -91,8 +90,7 @@ export function ArticleCheckEngineLightWhatToDo() {
           with an app like AutoDiag EU. Plug the adapter into the OBD2
           port (under the dash on the driver side), open the app, and
           within ten seconds you see every active code, explained in plain
-          English, with probable causes and a realistic repair cost
-          estimate.
+          English, with its severity when it is known.
         </p>
 
         <h2>3. Identify the likely cause</h2>
@@ -125,8 +123,7 @@ export function ArticleCheckEngineLightWhatToDo() {
           </li>
         </ul>
         <p>
-          If your code matches one of these five, you&apos;re in the 60% of
-          most common faults across Europe. The repair is usually cheaper
+          If your code matches one of these five, it&apos;s one of the most common faults across Europe. The repair is usually cheaper
           than you expect, especially for do-it-yourself-friendly fixes
           like a fuel cap or a sensor clean.
         </p>
@@ -135,8 +132,7 @@ export function ArticleCheckEngineLightWhatToDo() {
         <p>
           Before even reading the codes, here are five things you can
           check that sometimes clear a check engine light on their own.
-          First, reseat the fuel cap firmly — a loose cap accounts for up
-          to 20% of check engine warnings. Next, check the oil level: too
+          First, reseat the fuel cap firmly — a loose cap can be enough to trigger the warning light. Next, check the oil level: too
           low can trigger a warning. Then the coolant level. Listen for
           unusual noises at idle: a hiss can mean a vacuum leak, a tick
           can mean a failing spark plug. Finally, note any recent

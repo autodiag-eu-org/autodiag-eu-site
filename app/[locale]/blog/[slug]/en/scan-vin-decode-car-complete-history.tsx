@@ -6,7 +6,7 @@ export function ArticleScanVIN() {
   const faq: FaqItem[] = [
     {
       q: "What is a VIN and where do I find it?",
-      a: "The VIN (Vehicle Identification Number) is a unique 17-character code stamped on every vehicle since 1981. You find it etched at the base of the windscreen on the driver's side, on the driver's door frame, on a manufacturer plate under the bonnet, and on the V5C logbook. Vision AI reads the 17 characters directly from a photo of the stamp or the logbook.",
+      a: "The VIN (Vehicle Identification Number) is a unique 17-character code stamped on every vehicle since 1981. You find it etched at the base of the windscreen on the driver's side, on the driver's door frame, on a manufacturer plate under the bonnet, and on the V5C logbook. ",
     },
     {
       q: "What does the VIN actually contain?",
@@ -14,7 +14,7 @@ export function ArticleScanVIN() {
     },
     {
       q: "Does a VIN scan return the full vehicle history?",
-      a: "It gives access to whatever the European aggregated databases hold: recorded accident claims, successive mileages at MOTs, dealer-logged services, manufacturer recalls. Depth depends on country and how well official services share data. It is incomparably richer than a plate scan.",
+      a: "No. The VIN identifies the car, not its past. In the UK, gov.uk gives the MOT history with mileages; in France, HistoVec is the free official service.",
     },
     {
       q: "Why is the VIN more reliable than the plate for buying?",
@@ -22,7 +22,7 @@ export function ArticleScanVIN() {
     },
     {
       q: "Any privacy concerns when scanning a VIN?",
-      a: "For your own car, none. For a car you want to buy, you are within your rights to consult its history — European law even requires the seller to disclose certain information. AutoDiag EU does not tie scanned VINs to your identity.",
+      a: "For your own car, none. For a car you want to buy, you are within your rights to consult its history — European law even requires the seller to disclose certain information. In AutoDiag EU, the VIN you enter is kept in your garage, linked to your account.",
     },
   ];
 
@@ -31,20 +31,17 @@ export function ArticleScanVIN() {
       <FaqJsonLd items={faq} />
       <ArticleLayoutV2
         locale="en"
-        title="Scan the VIN: decode a car's complete history"
+        title="The VIN: what it tells you, and where to find a car&apos;s history"
         date="2026-04-13"
         author="AutoDiag EU"
         readingTime={9}
         category="Used Car Buying"
       >
         <p>
-          Seventeen characters. That is all you need to know a car&apos;s
-          entire story. The VIN (Vehicle Identification Number) is the
+          Seventeen characters. That is a car&apos;s identity card. The VIN (Vehicle Identification Number) is the
           true DNA of a vehicle: it encodes maker, plant, model year,
           engine type, bodywork, and each unit gets its own unique
-          serial. Scanning that VIN with your phone opens a full file in
-          two seconds — and in the context of a used purchase, it saves
-          thousands of pounds in avoided bad surprises.
+          serial. The VIN tells you which car is in front of you. It does not contain its past: the history is found elsewhere, and this article tells you where.
         </p>
 
         <h2>The anatomy of 17 characters</h2>
@@ -61,35 +58,16 @@ export function ArticleScanVIN() {
           the last six are the serial number for that plant and year.
         </p>
 
-        <h2>What the Vision AI OCR captures</h2>
+        <h2>Where to read the VIN</h2>
         <p>
           The VIN is stamped or stickered in several places on a car.
           The most accessible is the lower portion of the windscreen on
           the driver&apos;s side, visible from outside through the glass.
-          The etching is small, reflective, often partly obscured by
-          dust. Vision AI handles that: it equalises exposure, removes
-          reflections, and reads the 17 characters with built-in
-          tolerance for the classic confusions (zero versus letter O,
-          one versus letter I). It can also read the VIN from the
-          manufacturer plate under the bonnet, or from a photo of the
-          V5C logbook — handy for scanning remotely before driving to
-          see a car.
+          You also find it on the manufacturer plate and on the V5C logbook. Copy it carefully: a VIN never contains the letters I, O and Q. In AutoDiag EU you type it by hand; the app works out the make and, when possible, the model and year.
         </p>
 
-        <h2>Used buying, changed forever</h2>
-        <p>
-          Typical scenario: you answer an advert for a 2016 Audi A4
-          Avant 2.0 TDI, 90 000 miles claimed. The seller has service
-          receipts, the car looks clean, everything seems fine. You scan
-          the VIN with your phone. The answer comes back in three
-          seconds: model year is indeed 2016, but the mileage recorded
-          at the last MOT (14 months ago) was 104 500 miles. Conclusion:
-          the odometer has been wound back by 14 500 miles. You walk
-          away. Odometer fraud is the most common used-car scam and
-          Vision AI catches it in three seconds. On fifty used-car
-          purchases, it is not unusual for one or two to show this
-          kind of inconsistency.
-        </p>
+        <h2>Buying used: where to find the history</h2>
+        <p>In the UK, the free MOT history service on gov.uk shows the mileage recorded at each test, along with failures and advisories. In France, ask the seller for the HistoVec report, a free service of the Interior Ministry. Compare the mileages with each other and with the service invoices: a figure that goes down reveals a clocked odometer. AutoDiag EU does not provide this history today.</p>
 
         <h2>Forgotten manufacturer recalls</h2>
         <p>
@@ -98,9 +76,7 @@ export function ArticleScanVIN() {
           high-pressure fuel pumps, ABS modules, injectors — the list
           is long. Owners are supposed to receive a letter, but with
           moves, resales and lost post, many cars are still on the road
-          with uncorrected defects. The VIN scan queries manufacturer
-          databases and lists the recalls that apply to that exact car
-          with their status (done or outstanding). If a recall is still
+          with uncorrected defects. With the VIN, the manufacturer&apos;s website or a franchised dealer can tell you whether a recall applies to that exact car and whether it has been done. If a recall is still
           open, you can demand a free repair at a dealer before
           completing the purchase.
         </p>
@@ -127,21 +103,17 @@ export function ArticleScanVIN() {
           only for the registration, sometimes for the full VIN.
           VIN-based quotes are more precise because they account for
           the exact model, equipment level, and declared modifications.
-          A VIN scan before shopping around can move a quote by 10 to
-          25 percent either way. On a typical annual premium of 500 to
-          1100 GBP, that is 50 to 275 GBP a year potentially saved.
+          Give every insurer the exact version so that you compare like with like.
         </p>
 
         <h2>Limits and privacy</h2>
         <p>
-          The VIN scan does not give you everything. Unreported
+          No history is complete. Unreported
           accidents do not show. Work done at independent garages
           outside the dealer network is not always captured. The depth
           of history depends on country: the UK, France, Germany and
           Belgium have robust MOT/CT databases, other countries are
-          thinner. On the privacy side, AutoDiag EU does not tie
-          scanned VINs to your personal account and requests are
-          purged within seven days. You query, decide and forget. To
+          thinner. On the privacy side, the VIN you enter in AutoDiag EU is kept in your garage, linked to your account; our privacy policy explains who receives it for decoding. To
           round it off with an electronic check, add an OBD2 scan that
           exposes the stored codes — including the{" "}
           <Link href="/en/codes/p0011">P0011 code</Link> often linked

@@ -58,7 +58,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <p>
         Astuce : si vous ne la trouvez pas, cherchez
         &laquo; emplacement prise OBD2 &raquo; suivi du modèle de votre
-        voiture. Mais dans 90% des cas, c&apos;est sous le volant, à portée de
+        voiture. Mais le plus souvent, c&apos;est sous le volant, à portée de
         main.
       </p>
 
@@ -72,8 +72,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
       <h3>La première lettre — le système concerné</h3>
       <ul>
         <li>
-          <strong>P (Powertrain)</strong> — Moteur et transmission. C&apos;est
-          le type le plus courant, environ 70% des codes que vous verrez.
+          <strong>P (Powertrain)</strong> — Moteur et transmission. C&apos;est le type le plus courant.
           Ça couvre tout ce qui fait avancer la voiture : injection, allumage,
           turbo, boîte de vitesses, embrayage.
         </li>
@@ -155,8 +154,7 @@ export function ArticleCommentLireCodeDefautOBD2() {
         dépression fissuré), un capteur de débit d&apos;air (MAF) encrassé,
         ou un injecteur qui ne dose plus correctement. Premier réflexe : si
         votre voiture a plus de 100 000 km, nettoyez le capteur MAF avec un
-        nettoyant spécifique (environ 10 euros en magasin auto). Ça résout le
-        problème dans 30% des cas. Sinon, il faudra chercher la prise
+        nettoyant spécifique (environ 10 euros en magasin auto). Cela suffit parfois à résoudre le problème. Sinon, il faudra chercher la prise
         d&apos;air — un mécanicien utilisera une machine à fumée pour la
         détecter.
       </p>
@@ -192,15 +190,10 @@ export function ArticleCommentLireCodeDefautOBD2() {
         détecte automatiquement votre véhicule et ses protocoles de
         communication. En quelques secondes, vous voyez tous les codes défaut
         actifs, mais surtout : l&apos;app vous les explique en français,
-        avec les causes probables, le niveau de gravité (est-ce que je peux
-        encore rouler ?), et une estimation du coût de réparation dans votre
-        pays.
+        avec ce qu&apos;il faut vérifier en premier et le niveau de gravité quand il est connu (est-ce que je peux encore rouler ?).
       </p>
       <p>
-        Mieux encore : si vous avez un doute sur un bruit, vous pouvez
-        utiliser le <strong>Scan Sonore</strong> — notre IA audio écoute
-        votre moteur pendant 10 secondes et détecte 11 types de pannes
-        différentes par le son. Combiné avec les codes défaut OBD2, ça vous
+        Mieux encore : si vous avez un doute sur un bruit, enregistrez-le avec votre téléphone et faites-le écouter à un mécanicien. L&apos;analyse automatique des sons arrivera plus tard dans l&apos;application. Combiné avec les codes défaut OBD2, ça vous
         donne un diagnostic beaucoup plus complet qu&apos;un simple lecteur
         de codes.
       </p>

@@ -14,7 +14,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
     },
     {
       q: "Faut-il toujours remplacer le catalyseur complet ?",
-      a: "Non, dans environ 40% des cas un simple remplacement de la sonde lambda arrière suffit. C'est pourquoi un diagnostic précis est essentiel avant de se lancer dans une grosse dépense. Si la sonde a plus de 100 000 km et que le catalyseur a moins de 150 000 km, commencez par la sonde (coût 80 à 200 euros).",
+      a: "Non, le remplacement de la sonde lambda arrière suffit parfois. C'est pourquoi un diagnostic précis est essentiel avant de se lancer dans une grosse dépense. Si la sonde a plus de 100 000 km et que le catalyseur a moins de 150 000 km, commencez par la sonde (coût 80 à 200 euros).",
     },
     {
       q: "Un additif pour catalyseur peut-il réellement résoudre un P0420 ?",
@@ -141,8 +141,7 @@ export function ArticleCoutReparationCatalyseurP0420() {
         <h2>Les pièges à éviter</h2>
         <p>
           <strong>Piège 1 :</strong> accepter un devis pour un catalyseur
-          neuf sans avoir testé la sonde lambda arrière. La sonde coûte 10
-          fois moins cher et résout le problème dans près de 40% des cas.
+          neuf sans avoir testé la sonde lambda arrière. La sonde coûte bien moins cher et suffit parfois à résoudre le problème.
         </p>
         <p>
           <strong>Piège 2 :</strong> acheter un catalyseur universel non
@@ -180,12 +179,10 @@ export function ArticleCoutReparationCatalyseurP0420() {
         <h2>En résumé</h2>
         <p>
           Un code <Link href="/codes/p0420">P0420</Link> ne veut pas
-          forcément dire &laquo; catalyseur à 1 500 euros &raquo;. Dans
-          40% des cas, c&apos;est juste une sonde à 100 euros. Dans la
+          forcément dire &laquo; catalyseur à 1 500 euros &raquo;. Parfois, c&apos;est juste une sonde à 100 euros. Dans la
           majorité des cas restants, un catalyseur adaptable à 500 euros
           fait parfaitement le travail. Avec un diagnostic précis via
-          AutoDiag EU et un garagiste honnête, vous pouvez diviser la
-          facture par 3. Ne payez jamais un catalyseur complet sans avoir
+          AutoDiag EU et un garagiste honnête, vous pouvez éviter de changer un catalyseur encore bon. Ne payez jamais un catalyseur complet sans avoir
           testé la sonde lambda d&apos;abord.
         </p>
       </ArticleLayoutV2>

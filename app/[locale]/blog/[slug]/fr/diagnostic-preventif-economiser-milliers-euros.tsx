@@ -9,8 +9,8 @@ export function ArticleDiagnosticPreventifEconomies() {
       a: "Pour un usage normal avec une voiture de plus de cinq ans, on observe facilement entre 800 et 2500 euros d&apos;économies par an. Cela vient de pannes détectées avant casse (roulements, distribution, lambda) et de pièces remplacées au bon moment plutôt qu&apos;en urgence. L&apos;économie ne vient pas d&apos;une seule grosse pièce mais d&apos;une accumulation de petites décisions prises au bon moment.",
     },
     {
-      q: "Un scan sonore mensuel est-il vraiment utile ?",
-      a: "Oui. La plupart des usures mécaniques évoluent sur plusieurs semaines ou mois. Un scan mensuel permet de voir la courbe plutôt que l&apos;instantané. Une confiance qui passe de 15% à 60% sur la classe « bruit de roulement » en trois mois est un signal clair et impossible à détecter avec un seul scan.",
+      q: "Une lecture des codes chaque mois est-elle vraiment utile ?",
+      a: "Oui. La plupart des usures mécaniques évoluent sur plusieurs semaines ou mois. Une lecture par mois montre si un code revient ou si une mesure dérive, ce qu&apos;une seule lecture ne peut pas montrer.",
     },
     {
       q: "Quelles sont les pannes les plus rentables à prévenir ?",
@@ -18,11 +18,11 @@ export function ArticleDiagnosticPreventifEconomies() {
     },
     {
       q: "Comment prioriser quand on a plusieurs alertes ?",
-      a: "Utilisez le score de santé : traitez d&apos;abord ce qui pèse le plus dans le calcul. Un code OBD2 critique passe avant une anomalie sonore à 55% de confiance. Une fuite visuelle active passe avant une légère corrosion superficielle. Le score indique la hiérarchie en un coup d&apos;œil.",
+      a: "Commencez par la sécurité (freins, direction, pneus), puis par ce qui peut casser autre chose : fuite d&apos;huile, surchauffe, ratés d&apos;allumage. L&apos;esthétique et le confort passent après.",
     },
     {
       q: "Faut-il tout réparer immédiatement ?",
-      a: "Non. Certaines anomalies peuvent être surveillées avant d&apos;être traitées, à condition de les surveiller vraiment. L&apos;application permet de suivre l&apos;évolution et vous alerte quand un seuil est franchi. La réparation immédiate n&apos;est nécessaire que pour les pannes critiques ou qui affectent la sécurité directement.",
+      a: "Non. Certaines anomalies peuvent être surveillées avant d&apos;être traitées, à condition de les surveiller vraiment. Relisez les codes régulièrement et notez ce qui change. La réparation immédiate n&apos;est nécessaire que pour les pannes critiques ou qui affectent la sécurité directement.",
     },
   ];
 
@@ -54,9 +54,7 @@ export function ArticleDiagnosticPreventifEconomies() {
           (400 euros), abîme le disque par échauffement (120 euros), use un
           pneu en biais (180 euros) et peut même fragiliser le porte-fusée
           (250 euros). La même panne, détectée tôt, coûte 150 euros.
-          Détectée tard, elle coûte 900 euros. Le scan sonore détecte la
-          signature d'un roulement dès 5% d&apos;usure anormale, bien avant
-          que vous ne l&apos;entendiez. Voir{" "}
+          Détectée tard, elle coûte 900 euros. Un ronronnement qui augmente avec la vitesse est le premier signe : faites-le contrôler sans attendre. Voir{" "}
           
           l&apos;article sur les roulements fatigués
           
@@ -83,8 +81,7 @@ export function ArticleDiagnosticPreventifEconomies() {
           distribution casse les soupapes sur les pistons. Résultat :
           réfection complète, voire remplacement moteur, 3500 à 6000 euros.
           Une distribution changée à temps (entre 100000 et 160000 km selon
-          modèle) coûte entre 500 et 1200 euros. Le scan sonore identifie
-          les signatures de desserrage ou tension anormale avant la casse.
+          modèle) coûte entre 500 et 1200 euros. Respectez l&apos;intervalle du constructeur, en kilomètres et en années : une courroie peut casser sans prévenir.
           Voir{" "}
           
           détecter une courroie de distribution usée par le son
@@ -111,10 +108,7 @@ export function ArticleDiagnosticPreventifEconomies() {
           inégale, les disques chauffent plus, le train roulant vieillit
           plus vite. Changer une paire d&apos;amortisseurs : 300 à 500
           euros. Ne pas les changer : une paire de pneus à 400 euros par an
-          plus usure accélérée de tout le train. L&apos;analyse
-          accéléromètre du Drive Test mesure le coefficient
-          d&apos;amortissement zeta en roulant sur un dos d&apos;âne, sans
-          démontage.
+          plus usure accélérée de tout le train. Un contrôle simple : appuyez fort sur un coin de la voiture ; si elle rebondit plus d&apos;une fois, faites vérifier les amortisseurs.
         </p>
 
         <h2>Cas n° 5 : les injecteurs diesel encrassés</h2>
@@ -124,24 +118,11 @@ export function ArticleDiagnosticPreventifEconomies() {
           noires, code de raté ponctuel. Laissé trop longtemps, il finit
           par endommager le piston ou le catalyseur ou le FAP. Nettoyer ou
           remplacer un injecteur à temps : 150 à 400 euros. Réparer les
-          dégâts après : 1500 euros et plus. La fusion scan sonore (bruit
-          d'injecteur) plus OBD2 (fuel trims anormaux) donne une
-          détection précoce fiable.
+          dégâts après : 1500 euros et plus. Les corrections de carburant lues par la prise OBD2 aident à le repérer tôt.
         </p>
 
         <h2>Le bilan annuel d&apos;un propriétaire attentif</h2>
-        <p>
-          Prenons un exemple chiffré sur une voiture de 9 ans, 130000 km.
-          Sur l&apos;année, l&apos;application a détecté : une dérive
-          lambda (réparée pour 110 euros, 1000 euros économisés sur le
-          catalyseur), un roulement naissant (180 euros, 600 euros
-          économisés sur le disque et le pneu), une amorce de fuite turbo
-          (400 euros de reprise d&apos;étanchéité, 1800 euros économisés
-          sur l&apos;échange complet), et une usure de plaquettes détectée
-          en avance (70 euros, 250 euros économisés sur le disque rayé).
-          Total dépensé : 760 euros. Total économisé : 3650 euros. Marge
-          nette : environ 2890 euros sur l&apos;année.
-        </p>
+        <p>Les prix donnés plus haut sont des ordres de grandeur, à vérifier par un devis. Le principe ne change pas : une sonde lambda, un roulement ou un joint de turbo coûtent bien moins cher que le catalyseur, le moyeu ou le turbo complet qu&apos;ils peuvent abîmer. Une lecture des codes par mois, un coup d&apos;œil sous la voiture et l&apos;entretien à l&apos;heure suffisent souvent à éviter l&apos;enchaînement.</p>
 
         <h2>Le paradoxe de la prévention</h2>
         <p>
@@ -151,8 +132,7 @@ export function ArticleDiagnosticPreventifEconomies() {
           pour cette raison que beaucoup de propriétaires négligent le
           diagnostic préventif : ils n&apos;ont pas le réflexe de comparer
           le coût réel des interventions faites avec le coût qu&apos;elles
-          auraient atteint sans intervention. Le score de santé, historisé
-          dans l&apos;application, rend ce comparatif visible et concret.
+          auraient atteint sans intervention. Garder l&apos;historique des codes et des réparations aide à faire cette comparaison.
           Voir{" "}
           
           comment le score de santé est calculé

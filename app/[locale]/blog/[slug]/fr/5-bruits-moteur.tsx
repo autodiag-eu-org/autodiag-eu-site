@@ -220,46 +220,19 @@ export function Article5BruitsMoteur() {
         endommagés.
       </p>
 
-      <h2>Comment l&apos;IA audio détecte ces bruits</h2>
-      <p>
-        Chez AutoDiag EU, on a développé une technologie unique : le
-        <strong> Scan Sonore</strong>. C&apos;est une intelligence
-        artificielle entraînée sur des milliers d&apos;enregistrements de
-        moteurs — sains et malades. Voilà comment ça marche :
-      </p>
+      <h2>Comment bien décrire un bruit au mécanicien</h2>
+      <p>Un enregistrement vaut mieux qu&apos;une imitation. Voici comment faire avec votre téléphone, sans vous approcher des pièces en mouvement :</p>
       <ul>
-        <li>
-          Vous placez votre téléphone près du moteur (capot ouvert, moteur
-          au ralenti)
-        </li>
-        <li>
-          L&apos;app enregistre 10 secondes de son
-        </li>
-        <li>
-          Notre IA analyse le spectre audio et identifie les fréquences
-          anormales
-        </li>
-        <li>
-          Elle compare avec sa base de données de 11 types de pannes connues
-        </li>
-        <li>
-          Vous recevez un résultat avec un indice de confiance et une
-          explication en français
-        </li>
+        <li>Placez le téléphone près du compartiment moteur, sans rien poser sur le moteur</li>
+        <li>Enregistrez une vingtaine de secondes au ralenti</li>
+        <li>Recommencez au moment où le bruit apparaît : à froid, à chaud ou en accélérant</li>
+        <li>Coupez la radio et la ventilation</li>
+        <li>Notez la vitesse, le régime et la température au moment du bruit</li>
       </ul>
+      <p>L&apos;analyse automatique des sons est en préparation dans AutoDiag EU ; elle n&apos;est pas encore disponible.</p>
       <p>
-        Le Scan Sonore détecte notamment : les cliquetis de distribution, les
-        grondements de roulement, les sifflements de courroie, les
-        claquements d&apos;injecteur, les grincements de frein, les fuites
-        d&apos;air, et les bruits de turbo. Le taux de détection est de 91,3%
-        sur les 5 classes principales, vérifié sur notre jeu de test.
-      </p>
-      <p>
-        Et quand le Scan Sonore est combiné avec la lecture des codes défaut
-        OBD2, la précision du diagnostic augmente encore. Par exemple, un
-        sifflement + un code P0234 (suralimentation excessive) pointe
-        directement vers un problème de turbo. L&apos;IA croise les
-        informations pour vous donner le diagnostic le plus fiable possible.
+        La lecture des codes défaut complète l&apos;écoute. Par exemple, un
+        sifflement + un code P0234 (suralimentation excessive) oriente vers le turbo ou ses durites.
       </p>
 
       <h2>Quand faut-il s&apos;inquiéter ?</h2>
@@ -307,8 +280,7 @@ export function Article5BruitsMoteur() {
         </li>
       </ul>
       <p>
-        Ces informations sont précieuses pour le mécanicien. Et avec
-        AutoDiag EU, vous pouvez même enregistrer le bruit et le montrer —
+        Ces informations sont précieuses pour le mécanicien. Et vous pouvez enregistrer le bruit et le faire écouter —
         plus besoin d&apos;essayer de le reproduire au garage (on connaît tous
         ce moment où la voiture décide de ne plus faire le bruit devant le
         mécanicien).
@@ -320,9 +292,7 @@ export function Article5BruitsMoteur() {
         un grondement, un sifflement, un claquement ou un grincement — chacun
         raconte une histoire. En apprenant à les reconnaître, vous pouvez
         réagir au bon moment, éviter les pannes coûteuses et garder votre
-        voiture en bonne santé plus longtemps. Et si vous avez un doute,
-        le Scan Sonore d&apos;AutoDiag EU est là pour vous aider à mettre
-        un nom sur le bruit.
+        voiture en bonne santé plus longtemps. Et si vous avez un doute, faites écouter le bruit à un mécanicien.
       </p>
     </ArticleLayout>
   );

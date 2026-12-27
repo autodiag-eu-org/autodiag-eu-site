@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -6,7 +7,7 @@ export function ArticleVisionFuitesSousVoiture() {
   const faq: FaqItem[] = [
     {
       q: "Comment la Vision IA distingue-t-elle une fuite d&apos;huile d&apos;une fuite de liquide de refroidissement ?",
-      a: "Le modèle analyse trois signaux à la fois : la couleur de la tache (brun-noir pour l&apos;huile moteur, vert/orange/rose pour le liquide de refroidissement), la viscosité estimée par la forme de l&apos;auréole, et la position sous le véhicule. Une tache vert fluor devant le moteur = liquide de refroidissement à 95% de probabilité. Une tache brun-noir au milieu = huile moteur.",
+      a: "Le modèle analyse trois signaux à la fois : la couleur de la tache (brun-noir pour l&apos;huile moteur, vert/orange/rose pour le liquide de refroidissement), la viscosité estimée par la forme de l&apos;auréole, et la position sous le véhicule. Une tache vert fluor devant le moteur = très probablement du liquide de refroidissement. Une tache brun-noir au milieu = huile moteur.",
     },
     {
       q: "À partir de quelle taille de tache dois-je m&apos;inquiéter ?",
@@ -37,6 +38,7 @@ export function ArticleVisionFuitesSousVoiture() {
         readingTime={9}
         category="Vision IA"
       >
+        <UpcomingNotice locale="fr" />
         <p>
           Vous reculez votre voiture le matin et vous apercevez une tache sur
           le béton. Votre premier réflexe est de plisser les yeux et de vous

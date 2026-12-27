@@ -172,33 +172,16 @@ export function ArticlePTPrepararIPO() {
         </li>
       </ul>
 
-      <h2>Os 5 motivos de reprovação mais frequentes</h2>
+      <h2>Os motivos de reprovação mais frequentes</h2>
       <p>
-        Com base nos dados dos centros de inspeção portugueses, os cinco
-        motivos mais comuns de reprovação são:
+        Segundo os relatórios anuais do IMT, as luzes e o equipamento elétrico são a causa mais frequente nos ligeiros, seguidos da direção e do sistema de escape. Verifique em especial:
       </p>
       <ol>
-        <li>
-          <strong>Emissões excessivas</strong> &mdash; Catalisador desgastado,
-          DPF entupido ou sonda lambda defeituosa. Representa cerca de 20%
-          das reprovações.
-        </li>
-        <li>
-          <strong>Iluminação defeituosa</strong> &mdash; Lâmpadas fundidas,
-          faróis desalinhados ou luzes partidas. Cerca de 18% das reprovações.
-        </li>
-        <li>
-          <strong>Travões desgastados</strong> &mdash; Pastilhas abaixo do
-          mínimo, discos gastos ou desequilíbrio entre lados. Cerca de 15%.
-        </li>
-        <li>
-          <strong>Pneus abaixo do limite</strong> &mdash; Piso inferior a
-          1,6mm ou danos laterais. Cerca de 12%.
-        </li>
-        <li>
-          <strong>Suspensão com folga</strong> &mdash; Amortecedores gastos,
-          rótulas com folga ou molas partidas. Cerca de 10%.
-        </li>
+        <li><strong>Iluminação</strong>: lâmpadas fundidas, faróis desalinhados ou luzes partidas.</li>
+        <li><strong>Direção e suspensão</strong>: rótulas com folga, amortecedores gastos ou molas partidas.</li>
+        <li><strong>Escape e emissões</strong>: fugas, catalisador desgastado, DPF entupido ou sonda lambda defeituosa.</li>
+        <li><strong>Travões e pneus</strong>: pastilhas abaixo do mínimo, piso inferior a 1,6 mm.</li>
+        
       </ol>
 
       <h2>Em resumo</h2>

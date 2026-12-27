@@ -61,9 +61,7 @@ export function ArticleBatterieFaiblesse() {
 
         <h2>Signe 1 : démarrage lent au froid</h2>
         <p>
-          Le froid est l&apos;ennemi numéro un. Une batterie fatiguée
-          perd jusqu&apos;à 35% de sa capacité à zéro degré et 50% à
-          moins 18. Si votre moteur tourne plus lentement en hiver
+          Le froid est l&apos;ennemi numéro un. Le froid fait perdre à la batterie une bonne partie de sa capacité. Si votre moteur tourne plus lentement en hiver
           qu&apos;en été, c&apos;est le premier signal. Un démarrage
           plus long au matin que l&apos;après-midi est aussi typique.
           Le bruit caractéristique : le démarreur force au lieu de
@@ -129,8 +127,7 @@ export function ArticleBatterieFaiblesse() {
           aux bornes doit être entre 13,8 et 14,4V. Plus basse : charge
           insuffisante, l&apos;alternateur est fatigué. Plus haute
           (au-dessus de 15V) : régulateur fou qui surcharge et tue la
-          batterie prématurément. Le scan sonore peut détecter un
-          alternateur qui commence à siffler. Voir{" "}
+          batterie prématurément. Un alternateur qui siffle est aussi un signe à faire contrôler. Voir{" "}
           
           les 11 pannes détectables par analyse sonore
           

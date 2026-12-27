@@ -143,8 +143,7 @@ export function ArticleES10CodigosAveria() {
           Estos diez códigos cubren cerca de tres cuartos de los casos de
           testigo del motor encendido en Europa. Con un adaptador ELM327
           por 20 EUR y AutoDiag EU, identificas el código en segundos,
-          entiendes la causa y ves los costes típicos &mdash; antes de ir
-          al taller. Así evitas sorpresas en el presupuesto.
+          entiendes qué significa y sabes si es urgente, antes de ir al taller. Así evitas sorpresas en el presupuesto.
         </p>
       </ArticleLayout>
     </>

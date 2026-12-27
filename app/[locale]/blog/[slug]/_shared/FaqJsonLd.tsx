@@ -5,16 +5,19 @@ interface FaqItem {
 
 export type { FaqItem };
 
+/** Les textes sont écrits comme du JSX : « &apos; » doit redevenir une apostrophe dans les données lues par Google. */
+const decode = (t: string) => t.replace(/&apos;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+
 export function FaqJsonLd({ items }: { items: FaqItem[] }) {
   const data = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: items.map((item) => ({
       "@type": "Question",
-      name: item.q,
+      name: decode(item.q),
       acceptedAnswer: {
         "@type": "Answer",
-        text: item.a,
+        text: decode(item.a),
       },
     })),
   };

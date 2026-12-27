@@ -128,9 +128,7 @@ export function ArticleDEOBD2CodesHandy() {
         <p>
           Über die Codes hinaus bietet AutoDiag EU Live-Daten zu Drehzahl,
           Kühlmittel, Lambdasonde, Luftmasse und vielen weiteren Parametern.
-          Besonders nützlich: der Audio-Scan. Halten Sie das Handy neben den
-          Motor, die KI analysiert das Geräusch und erkennt typische Probleme
-          wie Lagerschäden, Klopfen oder Riemenquietschen.
+          Besonders nützlich: der Audio-Scan. Eine automatische Klanganalyse ist in Vorbereitung, aber noch nicht verfügbar.
         </p>
 
         <h2>Schritt 7: Codes löschen &mdash; mit Vorsicht</h2>

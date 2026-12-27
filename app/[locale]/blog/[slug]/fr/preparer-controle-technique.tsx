@@ -33,8 +33,7 @@ export function ArticlePreparerControleTechnique() {
         strict avec l&apos;ajout de nombreux points sur les émissions et la
         pollution. Un véhicule peut recevoir une
         &laquo; défaillance critique &raquo; qui interdit de rouler
-        immédiatement. Le coût moyen est de 78 euros, mais ça varie de 50 à
-        100 euros selon les centres et les régions. Si votre voiture échoue,
+        immédiatement. Le prix est libre et varie beaucoup d&apos;un centre à l&apos;autre : comparez-le sur le site officiel prix.conso.gouv.fr. Si votre voiture échoue,
         vous avez 2 mois pour faire les réparations et passer la
         contre-visite (environ 15 à 30 euros).
       </p>
@@ -153,8 +152,7 @@ export function ArticlePreparerControleTechnique() {
       <h3>4. Les pneus — souvent sous-estimés</h3>
       <ul>
         <li>
-          Profondeur de sculpture : minimum légal 1,6 mm, mais à 3 mm votre
-          distance de freinage augmente déjà de 20% sur sol mouillé
+          Profondeur de sculpture : minimum légal 1,6 mm, mais à 3 mm votre distance de freinage augmente déjà sur sol mouillé
         </li>
         <li>Pas de hernie, pas de coupure visible sur les flancs</li>
         <li>Les 4 pneus du même type (pas de mélange radial/diagonal)</li>
@@ -248,9 +246,7 @@ export function ArticlePreparerControleTechnique() {
 
       <h2>Les coûts à prévoir</h2>
       <p>
-        En moyenne, les Français dépensent entre 200 et 400 euros pour
-        préparer leur voiture au CT (réparations incluses). Les postes les
-        plus courants :
+        Les postes les plus courants, en ordre de grandeur :
       </p>
       <ul>
         <li>Ampoules : 5 à 30 euros</li>
@@ -265,14 +261,14 @@ export function ArticlePreparerControleTechnique() {
         une contre-visite à 30 euros (plus le temps perdu et le stress).
       </p>
 
-      <h2>Les 5 motifs de refus les plus fréquents</h2>
-      <p>Voici ce qui fait échouer le plus de voitures :</p>
+      <h2>Les motifs de refus les plus fréquents</h2>
+      <p>En 2025, 18,9% des voitures particulières ont dû passer une contre-visite, selon le bilan de l&apos;UTAC-OTC, l&apos;organisme officiel du contrôle technique. Les défauts les plus relevés :</p>
       <ul>
-        <li><strong>Éclairage défaillant</strong> — 22% des refus. C&apos;est bête, c&apos;est facile à réparer, et pourtant c&apos;est la première cause.</li>
-        <li><strong>Émissions polluantes excessives</strong> — 18% des refus. Surtout les diesels anciens.</li>
-        <li><strong>Freinage insuffisant</strong> — 15% des refus. Plaquettes usées ou déséquilibre.</li>
-        <li><strong>Visibilité</strong> — 12% des refus. Pare-brise fissuré, essuie-glaces morts.</li>
-        <li><strong>Suspension / direction</strong> — 10% des refus. Jeu dans la direction, amortisseurs fatigués.</li>
+        <li><strong>Liaison au sol</strong> : pneus usés, suspension, essieux.</li>
+        <li><strong>Éclairage et visibilité</strong> : surtout des phares mal réglés. C&apos;est facile à corriger avant le rendez-vous.</li>
+        <li><strong>Pollution</strong> : émissions trop élevées et fuites, surtout sur les diesels anciens.</li>
+        
+        
       </ul>
 
       <h2>En résumé</h2>

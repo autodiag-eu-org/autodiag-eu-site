@@ -219,10 +219,7 @@ export function ArticleOBD2Comprendre() {
       <p>
         Pour utiliser AutoDiag EU, on recommande le <strong>Vgate iCar Pro
         2S Bluetooth BLE</strong>. Il coûte environ 25 euros, il est fiable,
-        il supporte tous les protocoles OBD2, et on l&apos;a testé en
-        conditions réelles sur des dizaines de véhicules européens (Renault,
-        Peugeot, Volkswagen, BMW, Mercedes, Fiat, Opel, Skoda, Seat, Audi,
-        Toyota, etc.). Évitez les dongles à moins de 10 euros — ils utilisent
+        il supporte tous les protocoles OBD2, et c&apos;est celui que nous utilisons pour nos essais. Évitez les dongles à moins de 10 euros — ils utilisent
         souvent de fausses puces qui ne fonctionnent pas correctement.
       </p>
 
@@ -242,8 +239,7 @@ export function ArticleOBD2Comprendre() {
         </li>
         <li>
           Les codes constructeur (P1xxx) ne sont pas toujours documentés
-          publiquement. AutoDiag EU en couvre 250 avec des explications
-          complètes, mais il en existe des milliers.
+          publiquement. Il en existe des milliers : AutoDiag EU explique ceux dont le sens est public, et le dit quand il ne l&apos;est pas.
         </li>
         <li>
           La vitesse de rafraîchissement des données est limitée. Ne vous
@@ -261,19 +257,9 @@ export function ArticleOBD2Comprendre() {
         diagnostic à distance, sans avoir besoin de brancher quoi que ce soit.
         En attendant, certains constructeurs proposent déjà des API
         (Smartcar, par exemple) qui permettent de lire des données à distance
-        via le cloud. AutoDiag EU intègre déjà Smartcar pour les véhicules
-        compatibles (plus de 40 constructeurs).
+        via le cloud. 
       </p>
-      <p>
-        Mais la vraie révolution, c&apos;est ce qu&apos;on fait chez
-        AutoDiag EU avec le diagnostic multi-capteurs : OBD2 + audio IA +
-        vision IA + accéléromètre + GPS. En combinant toutes ces sources
-        d&apos;information, on peut détecter des problèmes que l&apos;OBD2
-        seul ne voit pas. Un amortisseur fatigué ne génère aucun code défaut,
-        mais notre analyse du rebond (via l&apos;accéléromètre) le détecte.
-        Un disque de frein voilé ne déclenche aucun voyant, mais notre
-        analyse fréquentielle du freinage le révèle.
-      </p>
+      <p>L&apos;OBD2 ne voit pas tout : un amortisseur fatigué ou un disque de frein voilé n&apos;allume aucun voyant. Écouter, regarder et essayer la voiture reste indispensable.</p>
 
       <h2>En résumé</h2>
       <p>

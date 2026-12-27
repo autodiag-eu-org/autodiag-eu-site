@@ -14,7 +14,7 @@ export function ArticleMostExpensiveRepairs2026() {
     },
     {
       q: "Can all these faults be anticipated?",
-      a: "Most, yes. A monthly preventive scan combining OBD2, sound and vision catches weak signals in 80% of cases. The remaining 20% are sudden failures (brand-new defective part, impact, hidden corrosion) impossible to anticipate. But catching 80% of big faults is already the bulk of the savings.",
+      a: "Many of them, yes. Reading the fault codes every month and looking under the car helps you spot some problems early. Other failures happen suddenly (brand-new defective part, impact, hidden corrosion) and give no warning.",
     },
     {
       q: "Are hybrid faults always expensive?",
@@ -51,8 +51,7 @@ export function ArticleMostExpensiveRepairs2026() {
           with collateral damage. When a turbo fails and oil gets into
           the intake, the engine can run away and destroy itself in
           seconds. Early warning signs: abnormal whistle, blue smoke,
-          progressive loss of power. Early detection via sound scan
-          (turbo whistle class).
+          progressive loss of power. First sign: an unusual turbo whistle.
         </p>
 
         <h2>2 — Blocked DPF and exhaust line</h2>

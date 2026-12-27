@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -37,12 +38,12 @@ export function ArticleFluidColourReveals() {
         readingTime={10}
         category="Visual Diagnostic"
       >
+        <UpcomingNotice locale="en" />
         <p>
           Every fluid in your car has its own chemical history. Those
           histories read through colour, texture and smell. A good
           mechanic can identify a leak in three seconds just from looking
-          at the stain. The Vision AI in AutoDiag EU learned the same
-          language by studying thousands of annotated images. In this
+          at the stain. The Vision AI in AutoDiag EU will learn to read the same language. In this
           article I will walk you through the complete catalogue, why
           each fluid is that colour, and what a leak really tells you
           about the health of your vehicle.
@@ -144,11 +145,7 @@ export function ArticleFluidColourReveals() {
           question: where is the stain under the car? Centre equals
           gearbox or steering. Block equals engine. Wheel equals brake.
           Front low equals radiator. Third question: how long has the
-          car been parked? That number gives flow rate. The three
-          answers converge on a diagnosis with a confidence score.
-          Above 85% the AI states the answer. Between 60 and 85 it
-          offers two hypotheses and asks you to verify (smell, texture
-          by touch). Below 60 it points you straight to a garage. For
+          car been parked? That number gives flow rate. When the three answers agree, the fluid is almost certain. If in doubt, compare smell and texture. And if you still hesitate, go to a garage. For
           more, read the companion article on{" "}
           <Link href="/en/blog/vision-ai-detect-leaks-under-car-with-phone">
             leak detection under the car

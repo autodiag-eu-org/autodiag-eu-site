@@ -156,11 +156,7 @@ export function ArticleDETUVVorbereitung() {
           Lambdawerte und Kraftstofftrimm geben Hinweise auf versteckte
           Probleme.
         </li>
-        <li>
-          <strong>KI-Audio-Scan:</strong> Der Klang-Scan erkennt
-          verdächtige Motorgeräusche (Lagerschaden, Klopfen, Riemen),
-          bevor sie zum TÜV-Problem werden.
-        </li>
+        <li><strong>Hinhören:</strong> Klappern, Poltern oder Schleifen vor dem Termin in der Werkstatt prüfen lassen.</li>
       </ul>
 
       <h2>Der ideale Vorbereitungskalender</h2>
@@ -171,8 +167,7 @@ export function ArticleDETUVVorbereitung() {
       <ul>
         <li>
           <strong>4 Wochen vorher:</strong> Fehlerspeicher mit AutoDiag EU
-          auslesen und gefundene Codes recherchieren. KI-Audio-Scan
-          durchführen.
+          auslesen und gefundene Codes recherchieren. Auf ungewohnte Geräusche achten.
         </li>
         <li>
           <strong>3 Wochen vorher:</strong> Eventuelle Reparaturen
@@ -197,35 +192,17 @@ export function ArticleDETUVVorbereitung() {
 
       <h2>Die 5 häufigsten Durchfallgründe</h2>
       <p>
-        Laut den aktuellen Statistiken der Prüforganisationen fallen in
-        Deutschland jährlich rund <strong>20&nbsp;% aller Fahrzeuge</strong>
-        {" "}bei der HU durch. Die Top-5-Gründe:
+        Laut TÜV-Report 2027 fielen zwischen Juli 2025 und Juni 2026 20,9 % der geprüften Pkw mit erheblichen oder gefährlichen Mängeln durch. Diese Mängel nannte der TÜV-Verband im Report 2026 am häufigsten:
       </p>
       <ul>
-        <li>
-          <strong>1. Beleuchtung (ca. 26&nbsp;%)</strong> &mdash; defekte
-          Glühbirnen, falsch eingestellte Scheinwerfer
-        </li>
-        <li>
-          <strong>2. Achsen/Räder/Reifen (ca. 15&nbsp;%)</strong> &mdash;
-          zu wenig Profil, defekte Traggelenke, ausgeschlagene Spurstangen
-        </li>
-        <li>
-          <strong>3. Bremsen (ca. 14&nbsp;%)</strong> &mdash; verschlissene
-          Beläge, verzogene Scheiben, undichte Leitungen
-        </li>
-        <li>
-          <strong>4. Umweltbelastung/Abgase (ca. 11&nbsp;%)</strong> &mdash;
-          Motorkontrollleuchte aktiv, AU-Werte überschritten, defekter Kat
-        </li>
-        <li>
-          <strong>5. Karosserie/Rahmen (ca. 8&nbsp;%)</strong> &mdash;
-          Durchrostungen an tragenden Teilen, scharfe Kanten
-        </li>
+        <li><strong>1. Abblendlicht</strong>: defekte Lampen, falsch eingestellte Scheinwerfer</li>
+        <li><strong>2. Bremsen</strong>: Bremsscheiben, Bremsbeläge und Bremsleitungen</li>
+        <li><strong>3. Fahrwerksfedern</strong>: Risse und Brüche</li>
+        <li><strong>4. Reifen</strong>: zu wenig Profil, Beschädigungen</li>
+        <li><strong>5. Blinker, Ölverlust am Motor, Schweller und Stoßdämpfer</strong></li>
       </ul>
       <p>
-        Zusammengenommen machen diese fünf Kategorien fast drei Viertel
-        aller Beanstandungen aus. Und das Beste: Die meisten davon können
+        Das Beste: Vieles davon können
         Sie selbst vorab prüfen und günstig beheben lassen.
       </p>
 
@@ -235,8 +212,7 @@ export function ArticleDETUVVorbereitung() {
         Vorbereitung &mdash; Beleuchtung, Bremsen, Reifen, Abgase und
         Karosserie &mdash; erhöhen Sie Ihre Chancen auf ein Bestehen beim
         ersten Anlauf erheblich. Nutzen Sie AutoDiag EU, um den
-        Fehlerspeicher vorab auszulesen, die Readiness-Monitore zu prüfen
-        und einen KI-Audio-Scan durchzuführen. So kommen Sie entspannt
+        Fehlerspeicher vorab auszulesen, und um die Readiness-Monitore zu prüfen. So kommen Sie entspannt
         zum TÜV &mdash; und fahren mit der begehrten Plakette wieder nach
         Hause.
       </p>

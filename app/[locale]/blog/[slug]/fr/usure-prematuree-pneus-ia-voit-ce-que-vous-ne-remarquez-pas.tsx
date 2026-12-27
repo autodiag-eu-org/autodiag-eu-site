@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -22,7 +23,7 @@ export function ArticleUsurePrematureePneus() {
     },
     {
       q: "Un pneu usé à 1,8 mm doit-il être changé immédiatement ?",
-      a: "La limite légale en Europe est 1,6 mm, mais les performances en freinage sur sol mouillé chutent dès 3 mm. À 1,8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. L&apos;IA mesure la profondeur résiduelle via la photo avec une tolérance de plus ou moins 0,3 mm.",
+      a: "La limite légale en Europe est 1,6 mm, mais les performances en freinage sur sol mouillé chutent dès 3 mm. À 1,8 mm, vous êtes dans la zone rouge : commandez vos pneus la semaine suivante. Pour une mesure sûre, utilisez une jauge de profondeur : elle coûte quelques euros.",
     },
   ];
 
@@ -37,6 +38,7 @@ export function ArticleUsurePrematureePneus() {
         readingTime={10}
         category="Diagnostic visuel"
       >
+        <UpcomingNotice locale="fr" />
         <p>
           Un pneu n&apos;est pas juste une enveloppe noire. C&apos;est un
           carnet de bord qui raconte, cliché après cliché, ce que votre
@@ -118,8 +120,7 @@ export function ArticleUsurePrematureePneus() {
           deux mois à l&apos;avance, commander le train de pneus quand vous
           trouvez les meilleurs prix, et arriver au CT serein. Pour un train
           complet de pneus milieu de gamme en 205/55 R16, on parle de 380 à
-          520 euros selon la marque. Se précipiter la veille du CT, c&apos;est
-          payer 15% à 25% de plus.
+          520 euros selon la marque. Se précipiter la veille du CT, c&apos;est souvent payer plus cher.
         </p>
 
         <h2>Ce que l&apos;IA ne peut pas voir</h2>

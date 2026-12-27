@@ -142,8 +142,7 @@ export function ArticlePT10CodigosErroEuropa() {
         <p>
           Estes dez códigos cobrem cerca de três quartos dos casos de
           luz do motor acesa na Europa. Com um adaptador ELM327 por 20
-          EUR e o AutoDiag EU, identifica o código em segundos, percebe
-          a causa e vê os custos típicos &mdash; antes de ir à oficina.
+          EUR e o AutoDiag EU, identifica o código em segundos, percebe o que significa e sabe se é urgente, antes de ir à oficina.
           Assim evita surpresas no orçamento.
         </p>
       </ArticleLayout>

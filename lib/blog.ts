@@ -42,7 +42,7 @@ export const blogPosts: BlogPost[] = [
     slug: "acheter-voiture-occasion-verifications-essentielles",
     title: "Acheter une voiture d'occasion : les vérifications essentielles en 2026",
     description:
-      "Checklist complète : historique VIN, inspection visuelle, scan OBD2, scan sonore, essai routier. 30 minutes qui évitent 80% des mauvaises affaires.",
+      "Checklist complète : historique officiel, inspection visuelle, lecture OBD2, écoute du moteur, essai routier. Trente minutes qui évitent beaucoup de mauvaises surprises.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 11,
@@ -174,7 +174,7 @@ export const blogPosts: BlogPost[] = [
     slug: "vision-ia-detecter-fuites-sous-voiture-telephone",
     title: "Vision IA : détecter les fuites sous votre voiture avec un téléphone",
     description:
-      "Photographiez une tache au sol, la Vision IA identifie le liquide (huile, refroidissement, frein, boîte automatique), mesure la gravité et vous dit si vous pouvez rouler ou non.",
+      "Couleur, texture, emplacement de la tache : comment reconnaître une fuite d'huile, de refroidissement ou de frein. L'analyse par photo arrivera plus tard dans l'app.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -185,7 +185,7 @@ export const blogPosts: BlogPost[] = [
     slug: "usure-prematuree-pneus-ia-voit-ce-que-vous-ne-remarquez-pas",
     title: "Usure prématurée des pneus : l'IA voit ce que vous ne remarquez pas",
     description:
-      "Usure centrale, épaules, cupping, carrossage : 5 motifs d'usure et leur cause mécanique. La Vision IA mesure la profondeur résiduelle via photo.",
+      "Usure au centre, sur les bords, en vagues : 5 motifs d'usure et leur cause mécanique. L'analyse par photo arrivera plus tard dans l'app.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -218,7 +218,7 @@ export const blogPosts: BlogPost[] = [
     slug: "checkup-visuel-ia-5-points-vehicule-sain",
     title: "Checkup visuel IA en cinq points : garder votre véhicule en bonne santé",
     description:
-      "Routine mensuelle de 5 minutes : sol, pneus, plaquettes, sous le capot, éclairage. La Vision IA guide chaque cliché et génère un rapport complet.",
+      "Routine mensuelle de 5 minutes : sol, pneus, plaquettes, sous le capot, éclairage. L'analyse par photo arrivera plus tard dans l'app.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 8,
@@ -238,9 +238,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "scanner-vin-decoder-historique-complet-voiture",
-    title: "Scanner le VIN : décoder l'historique complet d'une voiture",
+    title: "Numéro de châssis (VIN) : ce qu'il dit, et où trouver l'historique",
     description:
-      "OCR VIN 17 caractères : constructeur, année, motorisation, historique kilométrique, rappels constructeur, entretien. Détecter un compteur trafiqué en 3 secondes.",
+      "Lire les 17 caractères : constructeur, année, usine. Et où demander gratuitement l'historique officiel avant d'acheter une voiture d'occasion.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -557,13 +557,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "autodiag-vs-garage-economies",
-    title: "AutoDiag EU vs garage : combien vous économisez vraiment",
+    title: "AutoDiag EU ou garage : qui fait quoi ?",
     description:
-      "Comparaison détaillée des coûts de diagnostic automobile entre AutoDiag EU et les garages en France, Allemagne et Suisse.",
+      "Ce que vous pouvez lire vous-même avec un adaptateur OBD2, ce que seul le garage peut faire, et les questions à poser sur le prix.",
     date: "2026-02-20",
     author: "AutoDiag EU",
-    readingTime: 8,
-    category: "Économies",
+    readingTime: 4,
+    category: "Guide pratique",
     locale: "fr",
   },
   /* ---- EN articles ---- */
@@ -582,7 +582,7 @@ export const blogPosts: BlogPost[] = [
     slug: "most-expensive-car-repairs-2026-how-to-avoid",
     title: "Most expensive car repairs in 2026 and how to avoid them",
     description:
-      "The top 10 ruinous faults of 2026, their early warning signs, and how preventive diagnostics catch 80% of them before the invoice explodes.",
+      "The costliest faults of 2026, their early warning signs, and what helps you avoid them.",
     date: "2026-04-15",
     author: "AutoDiag EU",
     readingTime: 11,
@@ -725,7 +725,7 @@ export const blogPosts: BlogPost[] = [
     slug: "vision-ai-detect-leaks-under-car-with-phone",
     title: "Vision AI: spot the leak under your car with just a phone",
     description:
-      "Photograph a stain on the ground, Vision AI identifies the fluid (oil, coolant, brake, ATF), grades severity and tells you whether it is safe to drive.",
+      "Colour, texture, position of the stain: how to recognise an oil, coolant or brake fluid leak. Photo analysis will come later in the app.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -736,7 +736,7 @@ export const blogPosts: BlogPost[] = [
     slug: "premature-tyre-wear-ai-sees-what-you-dont-notice",
     title: "Premature tyre wear: AI sees what you do not notice",
     description:
-      "Centre, shoulder, cupping, camber: 5 wear patterns and their mechanical root cause. Vision AI measures residual depth from a single photo.",
+      "Centre, shoulder, cupping, camber: 5 wear patterns and their mechanical cause. Photo analysis will come later in the app.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -769,7 +769,7 @@ export const blogPosts: BlogPost[] = [
     slug: "ai-visual-checkup-5-points-healthy-vehicle",
     title: "AI visual checkup in five points: keeping your vehicle healthy",
     description:
-      "A 5-minute monthly routine: ground, tyres, pads, under the bonnet, lights. Vision AI guides every shot and generates a single report.",
+      "A 5-minute monthly routine: ground, tyres, pads, under the bonnet, lights. Photo analysis will come later in the app.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 8,
@@ -789,9 +789,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "scan-vin-decode-car-complete-history",
-    title: "Scan the VIN: decode a car's complete history",
+    title: "The VIN: what it tells you, and where to find a car's history",
     description:
-      "17-character VIN OCR: maker, year, engine, mileage history, manufacturer recalls, service. Spot a clocked odometer in 3 seconds.",
+      "Reading the 17 characters: maker, year, plant. And where to get the free official history before buying a used car.",
     date: "2026-04-13",
     author: "AutoDiag EU",
     readingTime: 9,
@@ -1066,7 +1066,7 @@ export const blogPosts: BlogPost[] = [
     slug: "top-10-mot-failure-reasons-2026",
     title: "Top 10 MOT Failure Reasons in 2026 — And How to Avoid Them",
     description:
-      "The most common reasons cars fail their MOT in the UK, based on real DVSA statistics. Repair costs, prevention tips, and how AutoDiag EU helps.",
+      "The most common reasons cars fail their MOT in Great Britain, with DVSA figures for 2025 to 2026, rough repair prices and how to prepare.",
     date: "2026-04-01",
     author: "AutoDiag EU",
     readingTime: 12,
@@ -1086,9 +1086,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "best-obd2-app-uk-2026",
-    title: "Best OBD2 Apps in the UK (2026) — Honest Comparison",
+    title: "OBD2 Apps in the UK (2026): Which One for Which Use?",
     description:
-      "Comparing Torque Pro, Car Scanner, Carly, OBDeleven, and AutoDiag EU. Honest pros and cons for UK drivers in 2026.",
+      "Torque Pro, Car Scanner, Carly, OBDeleven and AutoDiag EU: what each publisher offers and who it suits.",
     date: "2026-03-20",
     author: "AutoDiag EU",
     readingTime: 10,
@@ -1108,13 +1108,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "car-diagnostic-app-vs-garage-uk",
-    title: "Car Diagnostic App vs Garage — What's Really Worth It in the UK?",
+    title: "Car Diagnostic App or Garage: Who Does What?",
     description:
-      "An honest cost comparison between using AutoDiag EU and visiting a garage for diagnostics. Annual savings breakdown in GBP.",
+      "What you can read yourself with an OBD2 adapter, what only the garage can do, and the questions to ask about the price.",
     date: "2026-03-10",
     author: "AutoDiag EU",
-    readingTime: 10,
-    category: "Savings",
+    readingTime: 4,
+    category: "Practical guide",
     locale: "en",
   },
   /* ---- DE articles ---- */
@@ -1219,13 +1219,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "autodiag-vs-werkstatt-ersparnisse",
-    title: "AutoDiag EU oder Werkstatt: Wie viel sparen Sie wirklich?",
+    title: "AutoDiag EU oder Werkstatt: Wer macht was?",
     description:
-      "Detaillierter Kostenvergleich zwischen AutoDiag EU und Werkstattdiagnose in Deutschland, Frankreich und der Schweiz.",
+      "Was Sie mit einem OBD2-Adapter selbst auslesen können, was nur die Werkstatt kann und was Sie zum Preis fragen sollten.",
     date: "2026-02-20",
     author: "AutoDiag EU",
-    readingTime: 8,
-    category: "Ersparnisse",
+    readingTime: 4,
+    category: "Ratgeber",
     locale: "de",
   },
   /* ---- ES articles ---- */
@@ -1330,13 +1330,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "autodiag-vs-taller-ahorros",
-    title: "AutoDiag EU o taller: ¿cuánto ahorras realmente?",
+    title: "AutoDiag EU o taller: ¿quién hace qué?",
     description:
-      "Comparación detallada de costes de diagnóstico entre AutoDiag EU y talleres en España, Francia y Alemania.",
+      "Lo que puedes leer tú mismo con un adaptador OBD2, lo que solo puede hacer el taller y las preguntas que conviene hacer sobre el precio.",
     date: "2026-02-20",
     author: "AutoDiag EU",
-    readingTime: 8,
-    category: "Ahorros",
+    readingTime: 4,
+    category: "Guía práctica",
     locale: "es",
   },
   /* ---- PT articles ---- */
@@ -1441,13 +1441,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "autodiag-vs-oficina-poupancas",
-    title: "AutoDiag EU ou oficina: quanto poupa realmente?",
+    title: "AutoDiag EU ou oficina: quem faz o quê?",
     description:
-      "Comparação detalhada de custos de diagnóstico entre AutoDiag EU e oficinas em Portugal, França e Alemanha.",
+      "O que pode ler sozinho com um adaptador OBD2, o que só a oficina pode fazer e as perguntas a fazer sobre o preço.",
     date: "2026-02-20",
     author: "AutoDiag EU",
-    readingTime: 8,
-    category: "Poupanças",
+    readingTime: 4,
+    category: "Guia prático",
     locale: "pt",
   },
 ];

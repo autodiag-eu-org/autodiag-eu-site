@@ -6,7 +6,7 @@ export function ArticleAcheterOccasionVerifs() {
   const faq: FaqItem[] = [
     {
       q: "Quelle est la vérification la plus importante avant d&apos;acheter ?",
-      a: "Le scan OBD2 complet, suivi immédiatement d&apos;un scan sonore moteur. Le premier révèle les codes cachés et les valeurs de vieillissement (lambda, catalyseur, fuel trims). Le second détecte les usures mécaniques que le vendeur ne peut pas masquer même en effaçant les codes. À eux deux, ils donnent une photo fiable de la santé réelle du véhicule en moins de dix minutes.",
+      a: "La lecture OBD2 complète, suivie d&apos;une écoute attentive du moteur à froid. La première montre les codes enregistrés et les mesures (sonde lambda, corrections de carburant), et si les codes viennent d&apos;être effacés. La seconde fait entendre des bruits mécaniques que le vendeur ne peut pas masquer.",
     },
     {
       q: "Peut-on effacer un voyant juste avant la vente ?",
@@ -18,7 +18,7 @@ export function ArticleAcheterOccasionVerifs() {
     },
     {
       q: "Dois-je payer un pré-achat chez un mécanicien ?",
-      a: "Pour une voiture au-delà de 10000 euros, oui c&apos;est une bonne idée, comptez 100 à 200 euros. Pour une voiture en dessous, un scan complet avec l&apos;application plus un essai routier attentif couvre 85% des cas. Si vous avez un doute spécifique (embrayage, boîte), un passage chez un mécanicien spécialiste de la marque reste rassurant.",
+      a: "Pour une voiture au-delà de 10000 euros, oui c&apos;est une bonne idée, comptez 100 à 200 euros. Pour une voiture en dessous, un scan complet avec l&apos;application plus un essai routier attentif suffit le plus souvent. Si vous avez un doute spécifique (embrayage, boîte), un passage chez un mécanicien spécialiste de la marque reste rassurant.",
     },
     {
       q: "Quels documents exiger impérativement ?",
@@ -39,11 +39,8 @@ export function ArticleAcheterOccasionVerifs() {
       >
         <p>
           L&apos;occasion est un marché piège. Les annonces brillent, les
-          vendeurs sont aimables, les photos sont flatteuses, et pourtant
-          un acheteur sur trois regrette son achat dans les six mois selon
-          les études de consommation européennes. La bonne nouvelle :
-          80% des mauvaises affaires auraient pu être évitées avec une
-          inspection méthodique de trente minutes. Voici la checklist
+          vendeurs sont aimables, les photos sont flatteuses, et pourtant certains acheteurs regrettent vite leur achat. La bonne nouvelle :
+          Beaucoup de mauvaises affaires s&apos;évitent avec une inspection méthodique de trente minutes. Voici la checklist
           complète qu&apos;un acheteur averti doit suivre en 2026.
         </p>
 
@@ -113,9 +110,9 @@ export function ArticleAcheterOccasionVerifs() {
           avertissement sérieux.
         </p>
 
-        <h2>Scan sonore : un indice de plus</h2>
+        <h2>Écouter le moteur : un indice de plus</h2>
         <p>
-          Même si le vendeur a effacé les codes défaut, l&apos;usure mécanique s&apos;entend souvent. Enregistrez 30 secondes moteur chaud au ralenti, puis 30 secondes à 2500 tr/min. Le scan sonore (fonction en bêta) peut signaler un bruit anormal : c&apos;est une indication à faire confirmer par un mécanicien, pas un verdict.
+          Même si le vendeur a effacé les codes défaut, l&apos;usure mécanique s&apos;entend souvent. Enregistrez 30 secondes moteur chaud au ralenti, puis 30 secondes à 2500 tr/min. Un bruit anormal est une indication à faire confirmer par un mécanicien, pas un verdict.
         </p>
 
         <h2>Essai routier méthodique</h2>

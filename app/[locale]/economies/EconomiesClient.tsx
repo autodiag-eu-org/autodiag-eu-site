@@ -10,16 +10,17 @@ type CountryKey = "fr" | "de" | "ch" | "es" | "pt";
 interface CountryConfig {
   key: CountryKey;
   currency: string;
+  /** exemple de départ, à remplacer par le prix annoncé par le garage : aucune moyenne officielle n'existe */
   diagCost: number;
   premiumPrice: number;
 }
 
 const countriesConfig: CountryConfig[] = [
-  { key: "fr", currency: "EUR", diagCost: 80, premiumPrice: 45 },
-  { key: "de", currency: "EUR", diagCost: 120, premiumPrice: 45 },
+  { key: "fr", currency: "EUR", diagCost: 80, premiumPrice: 49 },
+  { key: "de", currency: "EUR", diagCost: 120, premiumPrice: 49 },
   { key: "ch", currency: "CHF", diagCost: 150, premiumPrice: 49 },
-  { key: "es", currency: "EUR", diagCost: 60, premiumPrice: 45 },
-  { key: "pt", currency: "EUR", diagCost: 50, premiumPrice: 45 },
+  { key: "es", currency: "EUR", diagCost: 60, premiumPrice: 49 },
+  { key: "pt", currency: "EUR", diagCost: 50, premiumPrice: 49 },
 ];
 
 export default function EconomiesClient() {
@@ -27,20 +28,22 @@ export default function EconomiesClient() {
   const tcta = useTranslations('cta');
   const locale = useLocale();
   const [selectedCountry, setSelectedCountry] = useState<CountryKey>("fr");
-  const [visitsPerYear, setVisitsPerYear] = useState(3);
+  const [visitsPerYear, setVisitsPerYear] = useState(1);
+  const [quoted, setQuoted] = useState<number | null>(null);
 
   const country = useMemo(
     () => countriesConfig.find((c) => c.key === selectedCountry)!,
     [selectedCountry]
   );
 
-  const garageCostYear = country.diagCost * visitsPerYear;
+  const garagePrice = quoted ?? country.diagCost;
+  const garageCostYear = garagePrice * visitsPerYear;
   const garageCost3Years = garageCostYear * 3;
   const premiumCostYear = country.premiumPrice;
   const premiumCost3Years = premiumCostYear * 3;
   const savingsYear = Math.max(0, garageCostYear - premiumCostYear);
   const savings3Years = Math.max(0, garageCost3Years - premiumCost3Years);
-  const costPerDiagGarage = country.diagCost;
+  const costPerDiagGarage = garagePrice;
   const costPerDiagPremium =
     visitsPerYear > 0
       ? Math.round((premiumCostYear / visitsPerYear) * 100) / 100
@@ -67,8 +70,7 @@ export default function EconomiesClient() {
               id="country-select"
               value={selectedCountry}
               onChange={(e) =>
-                setSelectedCountry(e.target.value as CountryKey)
-              }
+                { setSelectedCountry(e.target.value as CountryKey); setQuoted(null); }}
               className="w-full rounded-lg border border-border bg-surface px-3 py-2.5 text-sm text-white transition-colors focus:border-cyan/50 focus:outline-none focus:ring-2 focus:ring-cyan/20"
             >
               {countriesConfig.map((c) => (
@@ -77,6 +79,23 @@ export default function EconomiesClient() {
                 </option>
               ))}
             </select>
+          </div>
+
+          <div>
+            <label htmlFor="garage-price" className="mb-2 block text-sm font-medium text-secondary">
+              {t("garagePriceLabel")} ({country.currency})
+            </label>
+            <input
+              id="garage-price"
+              type="number"
+              inputMode="numeric"
+              min={0}
+              max={2000}
+              value={quoted ?? country.diagCost}
+              onChange={(e) => setQuoted(Math.min(2000, Math.max(0, Number(e.target.value) || 0)))}
+              className="w-full rounded-lg border border-border bg-surface px-3 py-2.5 text-sm text-white transition-colors focus:border-cyan/50 focus:outline-none focus:ring-2 focus:ring-cyan/20"
+            />
+            <p className="mt-1 text-xs text-secondary/60">{t("garagePriceHint")}</p>
           </div>
 
           <div>

@@ -115,10 +115,7 @@ export function ArticlePTCodigosErroOBD2() {
         Pro, disponível por cerca de 25&euro;) e o seu telemóvel. Ligue o
         dongle à ficha OBD2, abra a aplicação e em poucos segundos terá a
         lista completa dos códigos de erro ativos. Mas o AutoDiag EU vai mais
-        longe do que simplesmente mostrar os códigos &mdash; a nossa IA
-        mecânico traduz cada código numa linguagem clara, explica as causas
-        prováveis, estima os custos de reparação e indica-lhe o nível de
-        urgência. Não precisa de pesquisar no Google nem de tentar decifrar
+        longe do que simplesmente mostrar os códigos : explica cada código numa linguagem clara e indica o nível de urgência quando é conhecido. Não precisa de pesquisar no Google nem de tentar decifrar
         códigos enigmáticos.
       </p>
 
@@ -145,8 +142,7 @@ export function ArticlePTCodigosErroOBD2() {
         </li>
         <li>
           <strong>Confiar apenas num código</strong> &mdash; Um único código
-          pode ter dezenas de causas possíveis. O AutoDiag EU cruza os dados
-          do OBD2 com o histórico do veículo para estreitar as hipóteses.
+          pode ter dezenas de causas possíveis. 
         </li>
         <li>
           <strong>Ignorar códigos pendentes</strong> &mdash; Mesmo que a luz

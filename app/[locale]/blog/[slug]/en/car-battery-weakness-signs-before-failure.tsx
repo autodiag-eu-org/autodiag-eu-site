@@ -14,7 +14,7 @@ export function ArticleCarBatteryWeaknessSigns() {
     },
     {
       q: "Why does my car start fine in summer and struggle in winter?",
-      a: "Cold reduces the chemical activity inside the battery. A battery that delivers 100% capacity at 25 C drops to about 65% at 0 C and only 40% at -15 C. Simultaneously, the engine demands more cranking power because cold oil thickens. A battery already worn at 70% capacity will fail on the first properly cold morning.",
+      a: "Cold reduces the chemical activity inside the battery. Its available capacity drops sharply below freezing. At the same time, the engine demands more cranking power because cold oil thickens. A battery that is already worn may fail on the first properly cold morning.",
     },
     {
       q: "Can a weak battery damage other components?",
@@ -73,9 +73,7 @@ export function ArticleCarBatteryWeaknessSigns() {
           disappearing, the radio rebooting, electric windows slowing
           down — these are symptoms of a battery that briefly drops
           below 11.5 V under load. Before diving into expensive
-          sensor diagnostics, test the battery first. In 30% of
-          mystery electronic faults, a weak battery is the real
-          culprit. See{" "}
+          sensor diagnostics, test the battery first. Behind many mystery electronic faults, a weak battery is the real culprit. See{" "}
           <Link href="/en/blog/esp-warning-light-causes-repair-cost">
             ESP warning light causes
           </Link>

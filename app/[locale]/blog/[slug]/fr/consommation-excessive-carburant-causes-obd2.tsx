@@ -6,7 +6,7 @@ export function ArticleConsommationExcessiveCarburant() {
   const faq: FaqItem[] = [
     {
       q: "À partir de quelle différence une consommation est-elle anormale ?",
-      a: "Au-delà de 15% d&apos;écart par rapport à la consommation annoncée (WLTP ou constructeur), ou au-delà de 20% de la moyenne que vous aviez habituellement, c&apos;est un signal. Par exemple si votre voiture consomme normalement 6L pour 100 km et qu&apos;elle passe à 7,5L sans changement d&apos;usage, quelque chose a dérivé. Les variations saisonnières expliquent 5 à 10%, au-delà il faut chercher.",
+      a: "Au-delà de 15% d&apos;écart par rapport à la consommation annoncée (WLTP ou constructeur), ou au-delà de 20% de la moyenne que vous aviez habituellement, c&apos;est un signal. Par exemple si votre voiture consomme normalement 6L pour 100 km et qu&apos;elle passe à 7,5L sans changement d&apos;usage, quelque chose a dérivé. Les saisons expliquent une petite partie des variations ; au-delà, il faut chercher.",
     },
     {
       q: "Quelle est la cause la plus fréquente de surconsommation ?",
@@ -14,7 +14,7 @@ export function ArticleConsommationExcessiveCarburant() {
     },
     {
       q: "Le style de conduite compte-t-il vraiment ?",
-      a: "Énormément. Un pied lourd peut doubler la consommation en ville. Les accélérations franches, freinages brutaux et vitesses élevées sur autoroute sont les trois principaux facteurs. À 130 km/h on consomme typiquement 30% de plus qu&apos;à 110 km/h. Un conducteur attentif économise facilement 1 à 2 litres aux 100 km sans rien changer à sa voiture.",
+      a: "Énormément. Un pied lourd peut doubler la consommation en ville. Les accélérations franches, freinages brutaux et vitesses élevées sur autoroute sont les trois principaux facteurs. À 130 km/h, on consomme nettement plus qu&apos;à 110 km/h. Une conduite souple fait baisser la consommation sans rien changer à la voiture.",
     },
     {
       q: "Comment diagnostiquer via OBD2 ?",
@@ -22,7 +22,7 @@ export function ArticleConsommationExcessiveCarburant() {
     },
     {
       q: "Une vidange peut-elle réduire la consommation ?",
-      a: "Modérément, 1 à 3%. Une huile trop vieille augmente les frottements internes et fait monter la consommation. Si vous avez dépassé l&apos;intervalle de vidange de beaucoup, faites-la, vous gagnerez quelques centièmes. Ne comptez pas dessus pour compenser une dérive plus importante — si la consommation a fait un bond, cherchez ailleurs.",
+      a: "Un peu. Une huile trop vieille augmente les frottements internes et fait monter la consommation. Si vous avez dépassé l&apos;intervalle de vidange de beaucoup, faites-la, vous gagnerez quelques centièmes. Ne comptez pas dessus pour compenser une dérive plus importante — si la consommation a fait un bond, cherchez ailleurs.",
     },
   ];
 
@@ -39,8 +39,7 @@ export function ArticleConsommationExcessiveCarburant() {
       >
         <p>
           Quand la consommation grimpe sans raison apparente, c&apos;est
-          rarement une fatalité. Dans 80% des cas, un diagnostic OBD2
-          méthodique trouve la cause en moins d&apos;une heure. Ce guide
+          rarement une fatalité. Un diagnostic OBD2 méthodique trouve souvent la cause en moins d&apos;une heure. Ce guide
           vous donne la checklist exacte pour identifier le coupable,
           des causes bénignes aux pannes plus sérieuses, avec les
           fourchettes de prix de chaque intervention.
@@ -49,8 +48,7 @@ export function ArticleConsommationExcessiveCarburant() {
         <h2>Vérifier d&apos;abord ce qui coûte zéro</h2>
         <p>
           Avant de sortir l&apos;OBD2, éliminer les fausses alertes.
-          Pression des pneus : un sous-gonflage de 0,5 bar augmente la
-          consommation de 3 à 5%. Filtre à air : un filtre colmaté peut
+          Pression des pneus : un sous-gonflage de 0,5 bar suffit à augmenter la consommation. Filtre à air : un filtre colmaté peut
           coûter 0,3 à 0,5 litre aux 100 km. Barres de toit ou coffre de
           toit : jusqu&apos;à 1,5 litre de plus sur autoroute. Essence
           de mauvaise qualité ou mélange avec de l&apos;E85 non prévu :
@@ -141,8 +139,7 @@ export function ArticleConsommationExcessiveCarburant() {
         <p>
           Avant de chercher une panne, interrogez-vous sur vos
           habitudes. Avez-vous changé de trajet ? De conditions ?
-          Faites-vous plus de courts trajets ? L&apos;écoconduite
-          économise facilement 15% sur un même véhicule. Anticiper,
+          Faites-vous plus de courts trajets ? L&apos;écoconduite fait aussi baisser la consommation d&apos;un même véhicule. Anticiper,
           lever le pied à temps, rouler à 110 plutôt que 130, couper le
           moteur à l&apos;arrêt prolongé, tout ça cumulé fait une vraie
           différence. Voir aussi{" "}

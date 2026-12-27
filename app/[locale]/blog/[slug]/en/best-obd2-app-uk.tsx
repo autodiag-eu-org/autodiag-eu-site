@@ -4,7 +4,7 @@ export function ArticleBestOBD2AppUK2026() {
   return (
     <ArticleLayout
       locale="en"
-      title="Best OBD2 Apps in the UK (2026) &mdash; Honest Comparison"
+      title="OBD2 Apps in the UK (2026): Which One for Which Use?"
       date="2026-03-20"
       author="AutoDiag EU"
       readingTime={10}
@@ -19,10 +19,7 @@ export function ArticleBestOBD2AppUK2026() {
         haven&apos;t been updated since 2019.
       </p>
       <p>
-        We&apos;ve tested the most popular OBD2 apps available to UK drivers
-        in 2026 and put together this honest comparison. No sponsored rankings,
-        no affiliate tricks &mdash; just genuine pros and cons based on real
-        testing with real cars. Let&apos;s get into it.
+        This comparison is based on what each publisher says its app does, not on a laboratory test. AutoDiag EU is our own app, so judge that section for yourself. Prices and features change: check them in the store before you buy.
       </p>
 
       <h2>What to look for in an OBD2 app</h2>
@@ -66,8 +63,7 @@ export function ArticleBestOBD2AppUK2026() {
       <p>
         Torque Pro has been around since the early days of Android and it
         remains one of the most downloaded OBD2 apps on the Play Store.
-        It&apos;s a one-off purchase of around £3.50, which makes it one of
-        the cheapest options available.
+        It&apos;s a low-cost one-off purchase, which makes it one of the cheapest options available.
       </p>
       <p><strong>Pros:</strong></p>
       <ul>
@@ -97,7 +93,7 @@ export function ArticleBestOBD2AppUK2026() {
       <p>
         Car Scanner is a solid middle-ground option available on both Android
         and iOS. The free version covers the basics, while the Pro version
-        (around £20 one-off or via subscription) adds enhanced diagnostics for
+        (paid) adds enhanced diagnostics for
         certain manufacturers.
       </p>
       <p><strong>Pros:</strong></p>
@@ -128,9 +124,7 @@ export function ArticleBestOBD2AppUK2026() {
         Carly positions itself as the premium option for European cars,
         particularly BMW, Mercedes, Audi, VW, Porsche, and Renault. It offers
         deep manufacturer-specific diagnostics, coding (changing car settings),
-        and a used car check feature. The catch: it requires their own
-        proprietary adapter (around £50) and an annual subscription of
-        approximately £55&ndash;£85 per year depending on your car&apos;s make.
+        and a used car check feature. The catch: it requires their own proprietary adapter and an annual subscription, with a price that depends on your car&apos;s make.
       </p>
       <p><strong>Pros:</strong></p>
       <ul>
@@ -162,8 +156,7 @@ export function ArticleBestOBD2AppUK2026() {
         Audi, Škoda, SEAT, Porsche, Lamborghini, and Bentley. It offers
         genuinely deep diagnostics and coding for these brands, with a
         community-driven &ldquo;One-Click Apps&rdquo; feature that lets you
-        apply common coding changes with a single tap. Like Carly, it requires
-        its own Bluetooth adapter (around £30&ndash;£60).
+        apply common coding changes with a single tap. Like Carly, it requires its own Bluetooth adapter.
       </p>
       <p><strong>Pros:</strong></p>
       <ul>
@@ -189,45 +182,25 @@ export function ArticleBestOBD2AppUK2026() {
       <h2>AutoDiag EU &mdash; the new contender</h2>
       <p>
         Full disclosure: this is our app, so take this section with a pinch of
-        salt and judge for yourself. AutoDiag EU launched in 2026 with a
-        fundamentally different approach to car diagnostics. While other apps
-        focus purely on OBD2 data, we built AutoDiag EU around the idea that
-        your phone has more diagnostic potential than just reading fault codes.
+        salt and judge for yourself. AutoDiag EU is in a free, closed beta on Android. The aim is simple: explain what the car says in plain language.
       </p>
       <p><strong>Pros:</strong></p>
       <ul>
-        <li>
-          <strong>Sound scan (beta):</strong> listens to engine and cabin noises with your phone&apos;s microphone and flags anything unusual to have checked by a mechanic.
-        </li>
-        <li>
-          <strong>Vision AI:</strong> Take a photo under the bonnet and the AI
-          identifies components and potential issues. Useful for checking belt
-          condition, fluid levels, and more.
-        </li>
-        <li>
-          <strong>Drive Test without a dongle:</strong> Uses your phone&apos;s
-          accelerometer, gyroscope, GPS, and microphone to analyse suspension,
-          steering, and drivetrain health during a normal drive. No dongle
-          required.
-        </li>
-        <li>
-          <strong>AI mechanic:</strong> Ask questions in plain English and get
-          personalised answers based on your specific vehicle and its fault
-          codes.
-        </li>
+        
+        <li><strong>Coming later:</strong> sound analysis, photo analysis and a mechanic assistant. They are not available in the beta.</li>
+        
+        
         <li>
           <strong>Full OBD2 support:</strong> Read and clear codes, live data,
           freeze frames &mdash; all the standard OBD2 features, with clear
           plain-English explanations.
         </li>
         <li>
-          <strong>MOT preparation:</strong> Pre-MOT checklist with country-specific
-          guidance for the UK, France, Germany, Switzerland, Spain, and Portugal.
+          <strong>MOT preparation:</strong> Pre-MOT checklist with country-specific guidance.
         </li>
         <li>
-          <strong>Affordable:</strong> Free tier available. Premium at
-          approximately <strong>&pound;42 per year</strong> &mdash; less than a
-          single garage diagnostic session.
+          <strong>Affordable:</strong> Free during the beta. A free version and a Premium version at
+          &pound;42 per year are planned for launch.
         </li>
         <li>Works with any standard ELM327 Bluetooth dongle &mdash; no proprietary hardware</li>
       </ul>
@@ -239,11 +212,7 @@ export function ArticleBestOBD2AppUK2026() {
         <li>Enhanced manufacturer-specific diagnostics still growing</li>
       </ul>
       <p>
-        <strong>Verdict:</strong> AutoDiag EU is the only app that combines
-        OBD2 diagnostics with AI audio scanning, computer vision, and
-        dongle-free sensor analysis. If you want more than just a code reader
-        &mdash; if you want an app that actually helps you understand your car
-        &mdash; it&apos;s worth a look.
+        <strong>Verdict:</strong> Still young and in beta. If you want fault codes explained in plain language and help preparing for the MOT, you can ask to join.
       </p>
 
       <h2>Quick comparison table</h2>
@@ -255,12 +224,12 @@ export function ArticleBestOBD2AppUK2026() {
         <li><strong>Generic OBD2 codes:</strong> All five apps support this</li>
         <li><strong>Enhanced manufacturer codes:</strong> Carly (best), OBDeleven (VAG only), Car Scanner (limited), Torque Pro (no), AutoDiag EU (growing)</li>
         <li><strong>Vehicle coding:</strong> Carly and OBDeleven only</li>
-        <li><strong>AI audio diagnostics:</strong> AutoDiag EU only</li>
-        <li><strong>Vision AI:</strong> AutoDiag EU only</li>
-        <li><strong>Dongle-free diagnostics:</strong> AutoDiag EU only</li>
-        <li><strong>MOT preparation:</strong> AutoDiag EU only</li>
+        
+        
+        
+        <li><strong>MOT preparation checklist:</strong> AutoDiag EU</li>
         <li><strong>iOS support:</strong> Car Scanner and Carly (AutoDiag EU coming soon)</li>
-        <li><strong>Price per year:</strong> Torque Pro &pound;3.50 one-off, Car Scanner &pound;20 one-off, Carly &pound;55&ndash;&pound;85 + &pound;50 adapter, OBDeleven &pound;30&ndash;&pound;60 adapter + credits, AutoDiag EU &pound;42/year (free tier available)</li>
+        <li><strong>Price model:</strong> Torque Pro one-off, Car Scanner free with paid options, Carly subscription plus adapter, OBDeleven adapter plus paid options, AutoDiag EU free during the beta</li>
       </ul>
 
       <h2>Which app is right for you?</h2>
@@ -270,7 +239,7 @@ export function ArticleBestOBD2AppUK2026() {
       <ul>
         <li>
           <strong>You just want cheap gauges and raw data:</strong> Torque Pro
-          is hard to beat at &pound;3.50.
+          is hard to beat.
         </li>
         <li>
           <strong>You drive a BMW and want coding:</strong> Carly is the way
@@ -285,12 +254,7 @@ export function ArticleBestOBD2AppUK2026() {
           <strong>You want a solid all-rounder on iOS:</strong> Car Scanner
           does a decent job across the board.
         </li>
-        <li>
-          <strong>You want diagnostics beyond just fault codes:</strong>
-          AutoDiag EU is the only app that listens to your car, watches through
-          your camera, and uses your phone&apos;s motion sensors &mdash; all on
-          top of standard OBD2 features.
-        </li>
+        <li><strong>You want codes explained in plain language:</strong> that is what AutoDiag EU is for, and you can ask to join the beta.</li>
       </ul>
 
       <h2>The bottom line</h2>
@@ -298,12 +262,9 @@ export function ArticleBestOBD2AppUK2026() {
         The OBD2 app market in 2026 is more competitive than ever, and that&apos;s
         great for drivers. Gone are the days when you needed a &pound;2,000
         diagnostic machine to understand what&apos;s happening under your
-        bonnet. Whether you choose a &pound;3.50 app or a premium subscription
+        bonnet. Whether you choose a low-cost app or a premium subscription
         service, you&apos;re putting yourself in control of your car&apos;s
-        health &mdash; and that&apos;s always a good thing. We genuinely believe
-        AutoDiag EU offers something no other app can match, but don&apos;t just
-        take our word for it &mdash; try the free version and see for
-        yourself.
+        health &mdash; and that&apos;s always a good thing. Start with what you need, not with the longest feature list.
       </p>
     </ArticleLayout>
   );

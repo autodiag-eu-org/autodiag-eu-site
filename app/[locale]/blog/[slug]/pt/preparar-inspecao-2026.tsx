@@ -22,7 +22,7 @@ export function ArticlePTPrepararInspecao2026() {
     },
     {
       q: "Pode o AutoDiag EU substituir a IPO oficial?",
-      a: "Não, a IPO tem de ser feita num centro autorizado IMT. O AutoDiag EU é uma ferramenta de preparação: leitura de códigos, dados em tempo real, scan de áudio do motor. Assim evita surpresas desagradáveis no centro de inspeções.",
+      a: "Não, a IPO tem de ser feita num centro autorizado IMT. O AutoDiag EU é uma ferramenta de preparação: leitura de códigos, dados em tempo real, ouvir se há ruídos estranhos. Assim evita surpresas desagradáveis no centro de inspeções.",
     },
   ];
 
@@ -118,7 +118,7 @@ export function ArticlePTPrepararInspecao2026() {
         <ul>
           <li>
             <strong>4 semanas antes:</strong> scan OBD com AutoDiag EU,
-            pesquisa das causas dos códigos, scan de áudio do motor.
+            pesquisa das causas dos códigos, ouvir se há ruídos estranhos.
           </li>
           <li>
             <strong>3 semanas antes:</strong> reparações na oficina.

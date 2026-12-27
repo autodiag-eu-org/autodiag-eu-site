@@ -50,8 +50,7 @@ export function ArticlePreparerCTDiesel2026() {
 
         <h2>Les 5 points qui font échouer un CT diesel</h2>
         <p>
-          Statistiquement, 60% des contre-visites diesel concernent un de
-          ces cinq points : opacimétrie trop élevée, FAP découpé ou absent,
+          Cinq points reviennent souvent dans les contre-visites diesel : opacimétrie trop élevée, FAP découpé ou absent,
           défaillance AdBlue (SCR), fuite d&apos;échappement, ou capteur de
           pression différentielle bouché. Les quatre premiers sont
           pénalisants, le dernier est souvent détectable avant le CT par
@@ -106,8 +105,7 @@ export function ArticlePreparerCTDiesel2026() {
           inox après turbo (fissuration), ou sur le corps du silencieux
           arrière (corrosion). Une petite réparation par soudure coûte 80 à
           150 euros. Un remplacement de ligne arrière complète coûte entre 400 et
-          900 euros. Le scan sonore détecte les fuites par leur signature
-          typique — voir{" "}
+          900 euros. Un souffle ou un claquement qui suit le régime trahit souvent une fuite — voir{" "}
           
           le contrôle préventif par le son
           
@@ -134,8 +132,7 @@ export function ArticlePreparerCTDiesel2026() {
           Jour J-10 : scan OBD2 complet, correction des codes éventuels.
           Jour J-7 : vérification visuelle des fuites d&apos;échappement
           et des coulures d&apos;huile moteur. Jour J-5 : contrôle des
-          pneus, des feux, du liquide lave-glace. Jour J-3 : scan sonore
-          pour détecter tout bruit moteur anormal. Jour J : rendez-vous
+          pneus, des feux, du liquide lave-glace. Jour J-3 : écoutez le moteur à froid et à chaud pour repérer tout bruit anormal. Jour J : rendez-vous
           pris, voiture chaude en arrivant, réservoir AdBlue au moins à
           moitié.
         </p>

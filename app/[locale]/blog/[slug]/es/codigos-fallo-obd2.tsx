@@ -125,9 +125,7 @@ export function ArticleESCodigosFalloOBD2() {
         <li>Para cada código: causas probables, nivel de gravedad, coste estimado y si puedes seguir conduciendo o no</li>
       </ol>
       <p>
-        Además, el asistente mecánico con IA de AutoDiag EU te explica el
-        problema con palabras sencillas, como lo haría un amigo mecánico de
-        confianza. Sin jerga técnica innecesaria.
+        Además, cada código va acompañado de una explicación con palabras sencillas. Sin jerga técnica innecesaria.
       </p>
 
       <h2>&iquest;Cuándo hay que ir al taller?</h2>

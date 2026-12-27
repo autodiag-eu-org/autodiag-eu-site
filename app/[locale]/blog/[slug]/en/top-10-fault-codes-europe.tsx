@@ -71,9 +71,7 @@ export function ArticleTop10CommonFaultCodesEurope() {
         <h2>3. <Link href="/en/codes/p0300">P0300</Link> — Random misfire detected</h2>
         <p>
           The most felt: the engine vibrates, stumbles, misses. Random
-          means the ECU cannot pinpoint a single cylinder. Causes: worn
-          spark plugs (80% of cases on petrol engines past 60,000 miles
-          without a change), tired coils, dirty injectors. Danger:
+          means the ECU cannot pinpoint a single cylinder. Causes: worn spark plugs (especially on petrol engines past 60,000 miles without a change), tired coils, dirty injectors. Danger:
           misfires destroy the catalytic converter. Treat fast.
         </p>
 
@@ -81,8 +79,7 @@ export function ArticleTop10CommonFaultCodesEurope() {
         <p>
           The mildest of the list. The EVAP system captures fuel vapour
           from the tank and routes it back to the engine. A small leak is
-          almost always a loose fuel cap or a worn cap seal. Tightening
-          the cap and driving 50 miles clears it in 60% of cases.
+          almost always a loose fuel cap or a worn cap seal. Tightening the cap and driving 50 miles often clears it.
           Otherwise, replace the cap (GBP 12 to 35).
         </p>
 
@@ -141,9 +138,7 @@ export function ArticleTop10CommonFaultCodesEurope() {
         <p>
           When your engine light comes on, plug in an ELM327 adapter with
           AutoDiag EU and compare the code against this list. Eight times
-          out of ten, you&apos;ll land on one of these ten. The app also
-          gives you vehicle-specific probable causes, a country-specific
-          cost estimate, and a severity indicator (drive or stop?). You
+          out of ten, you&apos;ll land on one of these ten. The app also tells you what the code means, what to check first and how serious it is when that is known (drive or stop?). You
           arrive at the garage already knowing what&apos;s wrong, which
           dramatically limits the risk of an inflated quote.
         </p>
@@ -152,8 +147,7 @@ export function ArticleTop10CommonFaultCodesEurope() {
         <p>
           These ten codes cover the vast majority of check engine lights
           you&apos;ll ever see on a European car. With a GBP 12 adapter
-          and the AutoDiag EU app, you get an accurate diagnosis and a
-          realistic repair estimate in seconds. No more garage bill
+          and the AutoDiag EU app, you know in seconds what the code says and whether it is urgent. No more garage bill
           surprises.
         </p>
       </ArticleLayoutV2>

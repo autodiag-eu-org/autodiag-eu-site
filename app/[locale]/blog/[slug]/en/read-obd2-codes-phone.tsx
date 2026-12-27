@@ -10,7 +10,7 @@ export function ArticleReadOBD2CodesPhone() {
     },
     {
       q: "Where is the OBD2 port in my car?",
-      a: "In 90% of cars, the OBD2 port is under the dashboard on the driver's side, within 60 cm of the steering wheel. On some BMWs and Mercedes it may be in the centre console or behind a plastic cover. In the glovebox on certain A-Class models. Above the clutch pedal on many Renaults and Peugeots. It has been mandatory on all petrol cars sold in the EU since 2001 and diesels since 2004.",
+      a: "Most often, the OBD2 port is under the dashboard on the driver's side, within 60 cm of the steering wheel. On some BMWs and Mercedes it may be in the centre console or behind a plastic cover. In the glovebox on certain A-Class models. Above the clutch pedal on many Renaults and Peugeots. It has been mandatory on all petrol cars sold in the EU since 2001 and diesels since 2004.",
     },
     {
       q: "iPhone or Android — which is better for OBD2?",
@@ -68,8 +68,7 @@ export function ArticleReadOBD2CodesPhone() {
         <h2>Step 2: Find the OBD2 port</h2>
         <p>
           Every petrol car sold in the EU since 2001 (and diesel since
-          2004) has a 16-pin OBD2 port. In 90% of cases it&apos;s under
-          the dash on the driver&apos;s side, within 60 cm of the
+          2004) has a 16-pin OBD2 port. Most often it&apos;s under the dash on the driver&apos;s side, within 60 cm of the
           steering wheel. On some BMWs it&apos;s in the centre console or
           behind a plastic cover. On Mercedes A-Class models, sometimes in
           the glovebox. On Renaults and Peugeots, often above the clutch
@@ -104,8 +103,7 @@ export function ArticleReadOBD2CodesPhone() {
           communication protocols (ISO 9141, KWP2000, CAN, CAN-FD), and
           reports the result. Usually 10 to 15 seconds. Then tap
           &quot;Read fault codes&quot;. The app queries the ECU and
-          displays all active codes in plain English, with severity and a
-          realistic repair cost estimate.
+          displays all active codes in plain English, with severity when it is known.
         </p>
         <p>
           If you hit a <Link href="/en/codes/p0420">P0420</Link>, a{" "}

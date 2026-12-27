@@ -85,7 +85,7 @@ export function ArticleHowToPrepareCarForMOT() {
       <h3>Run an OBD2 scan</h3>
       <p>
         This is where AutoDiag EU earns its keep. Connect your ELM327 dongle
-        (or use the app&apos;s dongle-free features) and scan for fault codes.
+         and scan for fault codes.
         If your engine management light is on, you <strong>will</strong> fail
         the MOT &mdash; no exceptions since 2018. The app reads all stored
         codes, explains them in plain English, and tells you which ones are
@@ -113,10 +113,7 @@ export function ArticleHowToPrepareCarForMOT() {
         for excessive play.
       </p>
       <p>
-        AutoDiag EU&apos;s <strong>AI audio scan</strong> is particularly
-        useful here. Drive over a few speed bumps with the app recording and
-        it will flag any knocking, clunking, or bearing noise that might
-        indicate worn suspension components.
+        Drive slowly over a few speed bumps with the radio off and listen: knocking, clunking or a constant hum can mean worn suspension parts or a wheel bearing. Have it checked.
       </p>
 
       <h3>Steering</h3>
@@ -142,9 +139,7 @@ export function ArticleHowToPrepareCarForMOT() {
         Take the car for a short drive and brake firmly from 30mph. The car
         should stop in a straight line without pulling to one side. Any
         vibration through the pedal suggests warped discs. Squealing or
-        grinding means pads are due. AutoDiag EU&apos;s audio scan is trained
-        to identify brake squeal and grinding patterns and will flag them with
-        a confidence score.
+        grinding means pads are due. 
       </p>
 
       <h3>Bodywork</h3>

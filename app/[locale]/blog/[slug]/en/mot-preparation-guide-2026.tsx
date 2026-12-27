@@ -22,7 +22,7 @@ export function ArticleMOTPreparationGuide2026() {
     },
     {
       q: "What are the most common MOT failure reasons?",
-      a: "The top four fail categories in the UK are: lighting and signalling (roughly 18% of fails), suspension, brakes, and tyres. Together they account for over 60% of all MOT failures. Emissions failures have risen in recent years thanks to stricter OBD-based checks.",
+      a: "In 2025 to 2026, DVSA figures for cars and light vans show faults in these categories: lamps and electrical equipment (10.4% of tests), suspension (8.9%), tyres (6.2%) and brakes (6.1%). Overall, 27.5% of vehicles failed at first.",
     },
   ];
 

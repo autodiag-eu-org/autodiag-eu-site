@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -22,7 +23,7 @@ export function ArticleVisualCheckup5Points() {
     },
     {
       q: "Does the checkup catch everything?",
-      a: "It catches what is visible from the outside. Electronic faults and internal engine problems need an OBD2 scan or a sound scan to surface. The three technologies complement each other and together they cover more than 90% of common faults.",
+      a: "It catches what is visible from the outside. Electronic faults and internal engine problems need an OBD2 scan or a sound scan to surface. The three complement each other.",
     },
   ];
 
@@ -37,11 +38,10 @@ export function ArticleVisualCheckup5Points() {
         readingTime={8}
         category="Prevention"
       >
+        <UpcomingNotice locale="en" />
         <p>
           The best breakdown is the one you caught before it became a
-          breakdown. That is not a slogan, it is an economic truth: an
-          anticipated repair costs on average four times less than an
-          emergency one. The problem is that most drivers have no idea
+          breakdown. That is not a slogan, it is an economic truth: an early repair almost always costs less than an emergency one. The problem is that most drivers have no idea
           what to look at, or when. The five-point visual checkup is the
           routine we designed to answer exactly that: five minutes, five
           zones, a phone, and Vision AI doing the expert work.
@@ -130,7 +130,7 @@ export function ArticleVisualCheckup5Points() {
           abnormal, you are warned before you notice anything yourself.
         </p>
 
-        <h2>The 90% combo</h2>
+        <h2>Three views that complete each other</h2>
         <p>
           The visual checkup is not a standalone tool. It is part of a
           triad: Vision AI for the exterior, sound scanning for noises
@@ -142,9 +142,7 @@ export function ArticleVisualCheckup5Points() {
           <Link href="/en/codes/p0171">
             P0171 and the lean mixture codes
           </Link>
-          ). All three together cover more than 90% of common faults on
-          European cars in their early phase, where repairs are still
-          affordable. Five minutes a month on visual, three minutes on
+          ). Together, they help you spot common faults early, while repairs are still affordable. Five minutes a month on visual, three minutes on
           sound, two minutes on electronic. Ten monthly minutes that
           save about 700 GBP a year by our estimates.
         </p>

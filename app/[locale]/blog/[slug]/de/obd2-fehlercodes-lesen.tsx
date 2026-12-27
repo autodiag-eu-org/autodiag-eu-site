@@ -66,8 +66,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <p>
         Tipp: Wenn Sie die Buchse nicht finden, suchen Sie online nach
         „OBD2-Buchse Standort“ gefolgt von Ihrem
-        Fahrzeugmodell. In 90&nbsp;% der Fälle ist sie aber unter dem
-        Lenkrad, direkt griffbereit.
+        Fahrzeugmodell. Meistens ist sie aber unter dem Lenkrad, direkt griffbereit.
       </p>
 
       <h2>Wie sind die Fehlercodes aufgebaut?</h2>
@@ -80,8 +79,7 @@ export function ArticleDEOBD2FehlercodesLesen() {
       <h3>Der erste Buchstabe &mdash; das betroffene System</h3>
       <ul>
         <li>
-          <strong>P (Powertrain)</strong> &mdash; Motor und Getriebe. Das ist
-          der häufigste Typ, etwa 70&nbsp;% aller Codes. Alles, was den
+          <strong>P (Powertrain)</strong> &mdash; Motor und Getriebe. Das ist der häufigste Typ. Alles, was den
           Antrieb betrifft: Einspritzung, Zündung, Turbolader,
           Schaltgetriebe, Kupplung.
         </li>

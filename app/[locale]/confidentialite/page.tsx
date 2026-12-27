@@ -143,9 +143,11 @@ export default async function ConfidentialitePage({
                   Diagnostics via the mobile application
                 </h3>
                 <p className="mb-2">
-                  <strong className="text-white">Data:</strong> vehicle
-                  technical data (fault codes, engine parameters), engine audio
-                  recordings (if the audio scan feature is used)
+                  <strong className="text-white">Data:</strong> account
+                  (email address), vehicle and its VIN, fault codes and results,
+                  engine sound recordings (only with your consent), location for
+                  weather, fuel prices and nearby garages (only with your
+                  permission, not stored on our server)
                 </p>
                 <p className="mb-2">
                   <strong className="text-white">Legal basis:</strong>{" "}
@@ -173,8 +175,11 @@ export default async function ConfidentialitePage({
               </li>
               <li>
                 <strong className="text-white">Application diagnostics:</strong>{" "}
-                automatic purge after 30 days (free plan) or 90 days (Premium
-                plan), unless the user requests that their history be retained
+                kept for as long as your account exists. You can request the
+                deletion of your account in the app or by email; it is carried
+                out within 30 days. Engine sound recordings are kept until you
+                delete them in the app, at most for as long as your account
+                exists
               </li>
             </ul>
           </section>
@@ -189,16 +194,23 @@ export default async function ConfidentialitePage({
             </p>
             <ul className="mt-3 list-inside list-disc space-y-2">
               <li>
-                <strong className="text-white">Supabase (Singapore/EU):</strong>{" "}
-                database hosting, GDPR-compliant infrastructure
+                <strong className="text-white">Supabase (servers in Frankfurt, US company):</strong>{" "}
+                database, accounts, sound recordings and app server
               </li>
               <li>
                 <strong className="text-white">Vercel (USA):</strong>{" "}
-                website hosting, DPA signed
+                website hosting
               </li>
               <li>
                 <strong className="text-white">Infomaniak (Switzerland):</strong>{" "}
                 domain name and e-mail hosting
+              </li>
+              <li>
+                <strong className="text-white">Services used by the app:</strong>{" "}
+                auto.dev and NHTSA (USA) receive the VIN in order to decode it;
+                OpenWeather (United Kingdom), data.economie.gouv.fr (France) and
+                OpenStreetMap (Germany) receive the location. Your name and
+                email address are never sent to them
               </li>
             </ul>
             <p className="mt-3">
@@ -349,7 +361,7 @@ export default async function ConfidentialitePage({
           </section>
 
           <p className="pt-4 text-sm text-secondary/60">
-            Last updated: 24 December 2026
+            Last updated: 27 December 2026
           </p>
         </div>
       </div>
@@ -458,9 +470,12 @@ export default async function ConfidentialitePage({
                 Diagnostics via l&apos;application mobile
               </h3>
               <p className="mb-2">
-                <strong className="text-white">Données :</strong> données
-                techniques du véhicule (codes défaut, paramètres moteur),
-                enregistrements audio moteur (si scan sonore utilisé)
+                <strong className="text-white">Données :</strong> compte
+                (adresse e-mail), véhicule et son numéro de châssis, codes
+                défaut et résultats, enregistrements du son du moteur
+                (seulement avec votre accord), position pour la météo, le prix
+                des carburants et les garages proches (seulement avec votre
+                autorisation, non conservée sur notre serveur)
               </p>
               <p className="mb-2">
                 <strong className="text-white">Base légale :</strong>{" "}
@@ -486,9 +501,11 @@ export default async function ConfidentialitePage({
             </li>
             <li>
               <strong className="text-white">Diagnostics application :</strong>{" "}
-              purge automatique après 30 jours (plan gratuit) ou 90 jours
-              (plan Premium), sauf historique conservé à la demande de
-              l&apos;utilisateur
+              conservés tant que votre compte existe. Vous pouvez demander la
+              suppression de votre compte dans l&apos;application ou par e-mail ;
+              elle est faite sous 30 jours. Les sons de moteur sont conservés
+              jusqu&apos;à ce que vous les supprimiez dans l&apos;application, au
+              plus tant que votre compte existe
             </li>
           </ul>
         </section>
@@ -503,17 +520,25 @@ export default async function ConfidentialitePage({
           </p>
           <ul className="mt-3 list-inside list-disc space-y-2">
             <li>
-              <strong className="text-white">Supabase (Singapour/EU) :</strong>{" "}
-              hébergement base de données, infrastructure conforme RGPD
+              <strong className="text-white">Supabase (serveurs à Francfort, société américaine) :</strong>{" "}
+              base de données, comptes, sons enregistrés et serveur de l&apos;application
             </li>
             <li>
-              <strong className="text-white">Vercel (USA) :</strong>{" "}
-              hébergement du site web, DPA signé
+              <strong className="text-white">Vercel (États-Unis) :</strong>{" "}
+              hébergement du site web
             </li>
             <li>
               <strong className="text-white">Infomaniak (Suisse) :</strong>{" "}
               hébergement du nom de domaine et de la messagerie
-            </li>
+              </li>
+              <li>
+                <strong className="text-white">Services utilisés par l&apos;application :</strong>{" "}
+                auto.dev et NHTSA (États-Unis) reçoivent le numéro de châssis
+                pour le décoder ; OpenWeather (Royaume-Uni),
+                data.economie.gouv.fr (France) et OpenStreetMap (Allemagne)
+                reçoivent la position. Votre nom et votre e-mail ne leur sont
+                jamais envoyés
+              </li>
           </ul>
           <p className="mt-3">
             Les transferts vers des pays tiers (USA) sont encadrés par les
@@ -659,7 +684,7 @@ export default async function ConfidentialitePage({
         </section>
 
         <p className="pt-4 text-sm text-secondary/60">
-          Dernière mise à jour : 24 décembre 2026
+          Dernière mise à jour : 27 décembre 2026
         </p>
       </div>
     </div>

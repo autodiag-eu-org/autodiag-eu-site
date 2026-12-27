@@ -10,7 +10,7 @@ export function ArticleLireCodesOBD2Telephone() {
     },
     {
       q: "Où se trouve la prise OBD2 sur ma voiture ?",
-      a: "Dans 90% des cas, la prise OBD2 est située sous le tableau de bord côté conducteur, à proximité de la colonne de direction. Sur certaines BMW et Mercedes, elle peut être cachée dans la console centrale ou la boîte à gants. Sur les Renault et Peugeot, souvent juste au-dessus de la pédale d'embrayage. Elle est obligatoire sur tous les véhicules essence vendus en Europe depuis 2001, et diesel depuis 2004.",
+      a: "Le plus souvent, la prise OBD2 est située sous le tableau de bord côté conducteur, à proximité de la colonne de direction. Sur certaines BMW et Mercedes, elle peut être cachée dans la console centrale ou la boîte à gants. Sur les Renault et Peugeot, souvent juste au-dessus de la pédale d'embrayage. Elle est obligatoire sur tous les véhicules essence vendus en Europe depuis 2001, et diesel depuis 2004.",
     },
     {
       q: "iPhone ou Android : lequel est meilleur pour l'OBD2 ?",
@@ -73,7 +73,7 @@ export function ArticleLireCodesOBD2Telephone() {
         <p>
           Toutes les voitures essence vendues en Europe depuis 2001 (et
           diesel depuis 2004) sont équipées d&apos;une prise OBD2 à 16
-          broches. Dans 90% des cas, elle est située sous le tableau de
+          broches. Le plus souvent, elle est située sous le tableau de
           bord côté conducteur, à moins de 60 cm du volant. Sur certaines
           BMW, elle est dans la console centrale ou derrière un cache en
           plastique. Sur les Mercedes Classe A, elle peut être dans la
@@ -113,8 +113,7 @@ export function ArticleLireCodesOBD2Telephone() {
           KWP2000, CAN, CAN-FD), et vous annonce le résultat. En général,
           ça prend 10 à 15 secondes. Ensuite, appuyez sur &laquo; Lire les
           codes défaut &raquo;. L&apos;app interroge le calculateur et
-          vous affiche en français tous les codes actifs, leur nom, leur
-          gravité, et une estimation du coût de réparation.
+          vous affiche en français tous les codes actifs, leur nom et leur gravité quand elle est connue.
         </p>
         <p>
           Si vous tombez sur un{" "}

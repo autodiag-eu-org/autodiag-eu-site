@@ -122,7 +122,7 @@ export function ArticleDETUVVorbereitung2026() {
         <ul>
           <li>
             <strong>4 Wochen vorher:</strong> OBD-Scan mit AutoDiag EU,
-            Fehlercodes recherchieren, Audio-Scan des Motors.
+            Fehlercodes recherchieren, auf ungewohnte Geräusche achten.
           </li>
           <li>
             <strong>3 Wochen vorher:</strong> Reparaturen in der Werkstatt.

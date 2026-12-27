@@ -43,9 +43,7 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Nicht abwarten. Werkstatttermin innerhalb
-        von 1&ndash;2 Wochen vereinbaren. Mit dem Klang-Scan von AutoDiag EU
-        können Sie das Geräusch aufnehmen und die KI analysieren lassen
-        &mdash; sie erkennt Steuerkettengeräusche mit hoher Treffsicherheit.
+        von 1&ndash;2 Wochen vereinbaren. Nehmen Sie das Geräusch beim Kaltstart mit dem Handy auf und lassen Sie es in der Werkstatt anhören.
       </p>
 
       <h2>2. Brummen bei höherer Geschwindigkeit &mdash; Radlager</h2>
@@ -71,9 +69,7 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Zeitnah prüfen lassen (innerhalb von
-        1&ndash;2 Wochen). Der Drive-Test von AutoDiag EU kann durch die
-        Sensoren Ihres Smartphones (Beschleunigungsmesser und Gyroskop)
-        Vibrationen erkennen, die auf Radlagerprobleme hindeuten.
+        1&ndash;2 Wochen). Ein Brummen, das mit der Geschwindigkeit lauter wird und sich in Kurven ändert, spricht für ein Radlager.
       </p>
 
       <h2>3. Pfeifen oder Quietschen &mdash; Keilriemen</h2>
@@ -98,10 +94,7 @@ export function ArticleDE5Motorgerausche() {
         inklusive Spannrolle 120&ndash;300&nbsp;EUR.
       </p>
       <p>
-        <strong>Was tun:</strong> Der Klang-Scan von AutoDiag EU ist speziell
-        darauf trainiert, Riemengeräusche zu erkennen. Aufnahme machen,
-        analysieren lassen, und bei bestätigtem Befund einen
-        Werkstatttermin vereinbaren. Oft reicht eine Nachspannung oder
+        <strong>Was tun:</strong> Riemen auf Risse und Spannung prüfen lassen und einen Werkstatttermin vereinbaren. Oft reicht eine Nachspannung oder
         ein neuer Riemen &mdash; beides günstig und schnell erledigt.
       </p>
 
@@ -136,10 +129,7 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Sofort die Drehzahl niedrig halten und
-        Volllast vermeiden. Werkstatttermin so schnell wie möglich. Der
-        Klang-Scan kann zwischen Steuerketten-Klappern und Pleuel-Klopfen
-        unterscheiden &mdash; eine entscheidende Information für die
-        Werkstatt.
+        Volllast vermeiden. Werkstatttermin so schnell wie möglich. Merken Sie sich, bei welcher Drehzahl und Last es klopft: Das hilft der Werkstatt.
       </p>
 
       <h2>5. Schleifen beim Bremsen &mdash; Bremsbeläge am Limit</h2>
@@ -166,22 +156,11 @@ export function ArticleDE5Motorgerausche() {
       </p>
       <p>
         <strong>Was tun:</strong> Sofort aufhören zu fahren oder nur noch
-        vorsichtig zur nächsten Werkstatt. AutoDiag EU erkennt Bremsgeräusche
-        per KI-Audio-Scan und kann über den OBD2-Anschluss
-        auch den Verschleißstand der Beläge (sofern elektronisch
-        überwacht) auslesen.
+        vorsichtig zur nächsten Werkstatt. Bei Bremsen gibt es kein Abwarten.
       </p>
 
-      <h2>Bonus: Der Klang-Scan von AutoDiag EU</h2>
-      <p>
-        Unser KI-basierter Klang-Scan (basierend auf Machine Learning) ist
-        darauf trainiert, 11 verschiedene Fehlerkategorien am Klang zu
-        erkennen: Lagerschaden, Auspuffleck, Riemenquietschen, Klopfen,
-        Steuerkette, Luftleck und mehr. Sie müssen kein Mechaniker sein
-        &mdash; halten Sie einfach Ihr Smartphone an den Motor, und die
-        App sagt Ihnen, was sie hört. Kombiniert mit dem OBD2-Fehlerspeicher erhalten Sie ein vollständiges Bild der Gesundheit
-        Ihres Fahrzeugs.
-      </p>
+      <h2>Das Geräusch richtig beschreiben</h2>
+      <p>Eine Aufnahme sagt mehr als jede Beschreibung: rund 20 Sekunden, Radio und Lüftung aus, im Moment des Geräuschs. Notieren Sie Drehzahl, Geschwindigkeit und Motortemperatur, und lesen Sie die Fehlercodes aus. Eine automatische Klanganalyse ist für AutoDiag EU in Vorbereitung, aber noch nicht verfügbar.</p>
     </ArticleLayout>
   );
 }

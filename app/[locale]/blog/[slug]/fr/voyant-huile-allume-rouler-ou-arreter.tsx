@@ -110,9 +110,7 @@ export function ArticleVoyantHuileAllume() {
           est en train de vous dire quelque chose. Les causes fréquentes :
           segments de piston usés, joints de queue de soupape, turbo qui
           fuit vers l&apos;admission, joint de culasse naissant. Une
-          vérification mensuelle du niveau prévient les surprises. Le scan
-          sonore peut détecter certaines de ces usures avant qu&apos;elles
-          ne deviennent visibles. Voir{" "}
+          vérification mensuelle du niveau prévient les surprises. Un bruit nouveau au démarrage ou au ralenti est souvent le premier signe de ces usures. Voir{" "}
           
           les 11 pannes détectables par analyse sonore
           

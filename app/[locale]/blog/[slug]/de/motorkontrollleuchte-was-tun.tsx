@@ -86,8 +86,7 @@ export function ArticleDEMotorkontrollleuchte() {
           Option 1: Werkstatt. Kostet in Deutschland 30 bis 80 EUR nur fürs
           Auslesen. Option 2: ELM327-Bluetooth-Adapter ab 20 EUR plus AutoDiag
           EU. Der Adapter wird in die OBD2-Buchse gesteckt (meist unter dem
-          Lenkrad), die App liest alle aktiven und gespeicherten Codes, erklärt
-          sie verständlich auf Deutsch und zeigt typische Reparaturkosten.
+          Lenkrad), die App liest alle aktiven und gespeicherten Codes, erklärt sie verständlich auf Deutsch und zeigt den Schweregrad, wenn er bekannt ist.
         </p>
 
         <h2>3. Die wahrscheinlichste Ursache identifizieren</h2>

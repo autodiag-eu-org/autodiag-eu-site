@@ -61,7 +61,7 @@ export function ArticleVoyantESPAllume() {
 
         <h2>Cause 1 : capteur de vitesse de roue</h2>
         <p>
-          C&apos;est la cause la plus fréquente, environ 40% des cas. Le
+          C&apos;est la cause la plus fréquente. Le
           capteur lit une cible crantée sur le moyeu. Il s'encrasse par
           dépôts de frein, se coupe par choc, ou vieillit simplement. Le
           remplacement coûte 80 à 200 euros pièce, plus 60 à 120 euros de

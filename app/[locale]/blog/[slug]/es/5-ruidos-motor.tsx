@@ -139,20 +139,9 @@ export function ArticleES5RuidosMotor() {
         80&ndash;200&nbsp;&euro;.
       </p>
 
-      <h2>Cómo te ayuda el Escaneo Sonoro de AutoDiag EU</h2>
-      <p>
-        AutoDiag EU integra una función única en el mercado: el{" "}
-        <strong>Escaneo Sonoro</strong>. Graba el sonido de tu motor con el
-        micrófono del móvil durante 15 segundos y nuestra inteligencia
-        artificial (modelo SVM entrenado con más de 3.900 muestras de audio
-        reales) analiza las frecuencias para identificar el tipo de ruido.
-        Combinado con los datos OBD2 en tiempo real, el diagnóstico gana en
-        precisión y fiabilidad.
-      </p>
-      <p>
-        No necesitas ser mecánico. No necesitas experiencia. Solo necesitas
-        15 segundos y tu teléfono móvil.
-      </p>
+      <h2>Cómo describir bien el ruido</h2>
+      <p>Una grabación vale más que una imitación: unos 20 segundos, con la radio y la ventilación apagadas, en el momento del ruido. Apunta el régimen, la velocidad y la temperatura del motor, y lee los códigos de avería. El análisis automático de sonidos está en preparación en AutoDiag EU, pero aún no está disponible.</p>
+      
 
       <h2>En resumen</h2>
       <p>
@@ -160,8 +149,7 @@ export function ArticleES5RuidosMotor() {
         &mdash; es un coche que te está pidiendo atención. Traqueteo, zumbido,
         silbido, golpeteo o chirrido: cada sonido tiene un significado, y
         ahora ya sabes cuál. Escucha a tu coche, actúa a tiempo y ahórrate
-        averías costosas. Con AutoDiag EU, tienes un mecánico en el bolsillo
-        que entiende cada ruido.
+        averías costosas. Y si tienes dudas, haz que un mecánico escuche el ruido.
       </p>
     </ArticleLayout>
   );

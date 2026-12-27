@@ -142,7 +142,7 @@
         },
         {
           "question": "Combien coûte le remplacement d'un catalyseur ?",
-          "answer": "En France, comptez entre 400 et 1500 euros selon la marque et le modèle. En Suisse, les prix sont 30 à 50% plus élevés. Parfois, c'est juste la sonde lambda à changer, ce qui revient beaucoup moins cher."
+          "answer": "En France, comptez entre 400 et 1500 euros selon la marque et le modèle. En Suisse, les prix sont nettement plus élevés. Parfois, c'est juste la sonde lambda à changer, ce qui revient beaucoup moins cher."
         },
         {
           "question": "Comment savoir si c'est le catalyseur ou la sonde lambda ?",
@@ -174,7 +174,7 @@
         },
         {
           "question": "Was kostet der Austausch eines Katalysators?",
-          "answer": "In Deutschland müssen Sie mit 400 bis 1500 Euro rechnen, je nach Marke und Modell. In der Schweiz sind die Preise 30 bis 50 % höher. Manchmal muss nur die Lambdasonde gewechselt werden, was viel günstiger ist."
+          "answer": "In Deutschland müssen Sie mit 400 bis 1500 Euro rechnen, je nach Marke und Modell. In der Schweiz sind die Preise deutlich höher. Manchmal muss nur die Lambdasonde gewechselt werden, was viel günstiger ist."
         },
         {
           "question": "Wie erkennt man, ob es der Katalysator oder die Lambdasonde ist?",
@@ -188,7 +188,7 @@
         },
         {
           "question": "¿Cuánto cuesta reemplazar un catalizador?",
-          "answer": "En España, cuenta entre 400 y 1500 euros según la marca y el modelo. En Suiza los precios son entre un 30 y un 50% más altos. A veces solo hay que cambiar la sonda lambda, lo que sale mucho más barato."
+          "answer": "En España, cuenta entre 400 y 1500 euros según la marca y el modelo. En Suiza los precios son bastante más altos. A veces solo hay que cambiar la sonda lambda, lo que sale mucho más barato."
         },
         {
           "question": "¿Cómo saber si es el catalizador o la sonda lambda?",
@@ -202,7 +202,7 @@
         },
         {
           "question": "Quanto custa substituir um catalisador?",
-          "answer": "Em Portugal, conte entre 400 e 1500 euros conforme a marca e o modelo. Na Suíça os preços são 30 a 50% mais elevados. Por vezes basta trocar a sonda lambda, o que fica muito mais barato."
+          "answer": "Em Portugal, conte entre 400 e 1500 euros conforme a marca e o modelo. Na Suíça os preços são bastante mais elevados. Por vezes basta trocar a sonda lambda, o que fica muito mais barato."
         },
         {
           "question": "Como saber se é o catalisador ou a sonda lambda?",
@@ -391,7 +391,7 @@
         },
         {
           "question": "Peut-on nettoyer le débitmètre soi-même ?",
-          "answer": "Oui, avec un nettoyant spécifique pour débitmètre (MAF cleaner). C'est une opération simple qui règle le problème dans environ 30% des cas. Ne jamais utiliser de nettoyant frein ou autre produit non adapté."
+          "answer": "Oui, avec un nettoyant spécifique pour débitmètre (MAF cleaner). C'est une opération simple qui suffit parfois à régler le problème. Ne jamais utiliser de nettoyant frein ou autre produit non adapté."
         }
       ],
       "en": [
@@ -423,7 +423,7 @@
         },
         {
           "question": "Kann man den Luftmassenmesser selbst reinigen?",
-          "answer": "Ja, mit einem speziellen Reiniger für Luftmassenmesser (MAF Cleaner). Das ist eine einfache Arbeit, die das Problem in etwa 30 % der Fälle löst. Niemals Bremsenreiniger oder ein anderes ungeeignetes Produkt verwenden."
+          "answer": "Ja, mit einem speziellen Reiniger für Luftmassenmesser (MAF Cleaner). Das ist eine einfache Arbeit, die das Problem manchmal schon löst. Niemals Bremsenreiniger oder ein anderes ungeeignetes Produkt verwenden."
         }
       ],
       "es": [
@@ -437,7 +437,7 @@
         },
         {
           "question": "¿Se puede limpiar el caudalímetro uno mismo?",
-          "answer": "Sí, con un limpiador específico para caudalímetros (MAF cleaner). Es una operación sencilla que resuelve el problema en cerca del 30 % de los casos. Nunca uses limpiador de frenos u otro producto no adecuado."
+          "answer": "Sí, con un limpiador específico para caudalímetros (MAF cleaner). Es una operación sencilla que a veces basta para resolver el problema. Nunca uses limpiador de frenos u otro producto no adecuado."
         }
       ],
       "pt": [
@@ -451,7 +451,7 @@
         },
         {
           "question": "Pode-se limpar o caudalímetro sozinho?",
-          "answer": "Sim, com um produto específico (MAF cleaner). É uma operação simples que resolve o problema em cerca de 30 % dos casos. Nunca utilize limpa-travões ou outro produto não adequado."
+          "answer": "Sim, com um produto específico (MAF cleaner). É uma operação simples que por vezes basta para resolver o problema. Nunca utilize limpa-travões ou outro produto não adequado."
         }
       ]
     },
@@ -632,7 +632,7 @@
         },
         {
           "question": "Est-ce que je consomme plus avec ce code ?",
-          "answer": "Oui, un mélange trop riche augmente la consommation de 10 à 25%. C'est de l'argent gaspillé à chaque plein en attendant la réparation."
+          "answer": "Oui, un mélange trop riche augmente la consommation. C'est de l'argent gaspillé à chaque plein en attendant la réparation."
         },
         {
           "question": "Comment différencier un problème d'injecteur d'un problème de capteur ?",
@@ -664,7 +664,7 @@
         },
         {
           "question": "Verbrauche ich mit diesem Code mehr?",
-          "answer": "Ja, ein zu fettes Gemisch erhöht den Verbrauch um 10 bis 25 %. Das ist bis zur Reparatur bei jedem Tankstopp verlorenes Geld."
+          "answer": "Ja, ein zu fettes Gemisch erhöht den Verbrauch. Das ist bis zur Reparatur bei jedem Tankstopp verlorenes Geld."
         },
         {
           "question": "Wie unterscheidet man ein Einspritzventil- von einem Sensorproblem?",
@@ -678,7 +678,7 @@
         },
         {
           "question": "¿Consumo más con este código?",
-          "answer": "Sí, una mezcla demasiado rica aumenta el consumo entre un 10 y un 25 %. Es dinero desperdiciado en cada repostaje mientras esperas la reparación."
+          "answer": "Sí, una mezcla demasiado rica aumenta el consumo. Es dinero desperdiciado en cada repostaje mientras esperas la reparación."
         },
         {
           "question": "¿Cómo diferenciar un problema de inyector de uno de sensor?",
@@ -692,7 +692,7 @@
         },
         {
           "question": "Consumo mais com este código?",
-          "answer": "Sim, uma mistura demasiado rica aumenta o consumo entre 10 e 25 %. É dinheiro desperdiçado em cada enchimento enquanto espera pela reparação."
+          "answer": "Sim, uma mistura demasiado rica aumenta o consumo. É dinheiro desperdiçado em cada enchimento enquanto espera pela reparação."
         },
         {
           "question": "Como distinguir um problema de injetor de um problema de sensor?",
@@ -2338,7 +2338,7 @@
       "fr": [
         {
           "question": "Est-ce que c'est juste le bouchon d'essence ?",
-          "answer": "Dans environ 40% des cas, oui. Vérifiez que le bouchon se ferme avec un clic et que le joint en caoutchouc n'est pas fissuré. Un bouchon neuf coûte entre 10 et 40 euros."
+          "answer": "Souvent, oui. Vérifiez que le bouchon se ferme avec un clic et que le joint en caoutchouc n'est pas fissuré. Un bouchon neuf coûte entre 10 et 40 euros."
         },
         {
           "question": "Le P0442 affecte-t-il la conduite ?",
@@ -2370,7 +2370,7 @@
       "de": [
         {
           "question": "Ist es nur der Tankdeckel?",
-          "answer": "In etwa 40 % der Fälle ja. Prüfen Sie, ob der Deckel mit einem Klick schließt und ob die Gummidichtung nicht rissig ist. Ein neuer Deckel kostet zwischen 10 und 40 Euro."
+          "answer": "Oft ja. Prüfen Sie, ob der Deckel mit einem Klick schließt und ob die Gummidichtung nicht rissig ist. Ein neuer Deckel kostet zwischen 10 und 40 Euro."
         },
         {
           "question": "Beeinträchtigt P0442 die Fahrt?",
@@ -2384,7 +2384,7 @@
       "es": [
         {
           "question": "¿Es solo el tapón del depósito?",
-          "answer": "En alrededor del 40% de los casos, sí. Verifica que el tapón se cierre con un clic y que la junta de goma no esté agrietada. Un tapón nuevo cuesta entre 10 y 40 euros."
+          "answer": "A menudo, sí. Verifica que el tapón se cierre con un clic y que la junta de goma no esté agrietada. Un tapón nuevo cuesta entre 10 y 40 euros."
         },
         {
           "question": "¿El P0442 afecta a la conducción?",
@@ -2398,7 +2398,7 @@
       "pt": [
         {
           "question": "É apenas o tampão do depósito?",
-          "answer": "Em cerca de 40% dos casos, sim. Verifique se o tampão fecha com um clique e se a junta de borracha não está fissurada. Um tampão novo custa entre 10 e 40 euros."
+          "answer": "Muitas vezes, sim. Verifique se o tampão fecha com um clique e se a junta de borracha não está fissurada. Um tampão novo custa entre 10 e 40 euros."
         },
         {
           "question": "O P0442 afeta a condução?",
@@ -6731,7 +6731,7 @@
         },
         {
           "question": "Ma consommation a augmenté, est-ce le capteur ECT ?",
-          "answer": "C'est possible. Un capteur qui indique toujours froid pousse le calculateur à enrichir le mélange en permanence, comme lors d'un démarrage à froid. Cela peut augmenter la consommation de 15 à 30%."
+          "answer": "C'est possible. Un capteur qui indique toujours froid pousse le calculateur à enrichir le mélange en permanence, comme lors d'un démarrage à froid. Cela peut nettement augmenter la consommation."
         },
         {
           "question": "Comment vérifier le capteur ECT avec un multimètre ?",
@@ -6763,7 +6763,7 @@
         },
         {
           "question": "Mein Verbrauch ist gestiegen, liegt es am ECT-Sensor?",
-          "answer": "Das ist möglich. Ein Sensor, der immer 'kalt' anzeigt, zwingt das Steuergerät, das Gemisch dauerhaft anzureichern, wie bei einem Kaltstart. Das kann den Verbrauch um 15 bis 30 % erhöhen."
+          "answer": "Das ist möglich. Ein Sensor, der immer 'kalt' anzeigt, zwingt das Steuergerät, das Gemisch dauerhaft anzureichern, wie bei einem Kaltstart. Das kann den Verbrauch deutlich erhöhen."
         },
         {
           "question": "Wie prüft man den ECT-Sensor mit einem Multimeter?",
@@ -6777,7 +6777,7 @@
         },
         {
           "question": "Mi consumo ha aumentado, ¿es el sensor ECT?",
-          "answer": "Es posible. Un sensor que indica siempre frío empuja a la centralita a enriquecer la mezcla de forma permanente, como en un arranque en frío. Puede aumentar el consumo entre un 15 y un 30 %."
+          "answer": "Es posible. Un sensor que indica siempre frío empuja a la centralita a enriquecer la mezcla de forma permanente, como en un arranque en frío. Puede aumentar bastante el consumo."
         },
         {
           "question": "¿Cómo comprobar el sensor ECT con multímetro?",
@@ -6791,7 +6791,7 @@
         },
         {
           "question": "O meu consumo aumentou, é o sensor ECT?",
-          "answer": "É possível. Um sensor que indica sempre frio leva a centralina a enriquecer a mistura permanentemente, como num arranque a frio. Pode aumentar o consumo entre 15 e 30 %."
+          "answer": "É possível. Um sensor que indica sempre frio leva a centralina a enriquecer a mistura permanentemente, como num arranque a frio. Pode aumentar bastante o consumo."
         },
         {
           "question": "Como verificar o sensor ECT com multímetro?",
@@ -6940,7 +6940,7 @@
       "fr": [
         {
           "question": "Nettoyer le papillon suffit-il à résoudre le P0121 ?",
-          "answer": "Dans environ 50% des cas oui. Utilisez un nettoyant pour corps de papillon, nettoyez la zone du volet et laissez sécher complètement. Après remontage, un réapprentissage du ralenti est souvent nécessaire."
+          "answer": "Souvent, oui. Utilisez un nettoyant pour corps de papillon, nettoyez la zone du volet et laissez sécher complètement. Après remontage, un réapprentissage du ralenti est souvent nécessaire."
         },
         {
           "question": "Qu'est-ce qu'une piste résistive usée ?",
@@ -6972,7 +6972,7 @@
       "de": [
         {
           "question": "Reicht die Reinigung der Drosselklappe für den P0121 aus?",
-          "answer": "In etwa 50 % der Fälle ja. Verwenden Sie einen Drosselklappenreiniger, reinigen Sie den Bereich der Klappe und lassen Sie alles vollständig trocknen. Nach dem Zusammenbau ist oft eine Leerlaufanlernung nötig."
+          "answer": "Oft ja. Verwenden Sie einen Drosselklappenreiniger, reinigen Sie den Bereich der Klappe und lassen Sie alles vollständig trocknen. Nach dem Zusammenbau ist oft eine Leerlaufanlernung nötig."
         },
         {
           "question": "Was ist eine verschlissene Widerstandsbahn?",
@@ -6986,7 +6986,7 @@
       "es": [
         {
           "question": "¿Basta con limpiar la mariposa para resolver el P0121?",
-          "answer": "En cerca del 50 % de los casos sí. Usa un limpiador para cuerpo de mariposa, limpia la zona del volante y deja secar completamente. Tras volver a montar, suele ser necesario un reaprendizaje del ralentí."
+          "answer": "A menudo, sí. Usa un limpiador para cuerpo de mariposa, limpia la zona del volante y deja secar completamente. Tras volver a montar, suele ser necesario un reaprendizaje del ralentí."
         },
         {
           "question": "¿Qué es una pista resistiva desgastada?",
@@ -7000,7 +7000,7 @@
       "pt": [
         {
           "question": "Limpar a borboleta é suficiente para resolver o P0121?",
-          "answer": "Em cerca de 50 % dos casos, sim. Utilize um limpador para corpo de borboleta, limpe a zona da válvula e deixe secar completamente. Após voltar a montar, é muitas vezes necessária uma reaprendizagem do ralenti."
+          "answer": "Muitas vezes, sim. Utilize um limpador para corpo de borboleta, limpe a zona da válvula e deixe secar completamente. Após voltar a montar, é muitas vezes necessária uma reaprendizagem do ralenti."
         },
         {
           "question": "O que é uma pista resistiva desgastada?",
@@ -7793,7 +7793,7 @@
         },
         {
           "question": "Combien consomme-t-on en plus avec un P0134 ?",
-          "answer": "En boucle ouverte, la surconsommation peut atteindre 20 à 30% car le calculateur utilise des valeurs par défaut généralement trop riches pour protéger le moteur et le catalyseur."
+          "answer": "En boucle ouverte, la consommation augmente car le calculateur utilise des valeurs par défaut généralement trop riches pour protéger le moteur et le catalyseur."
         },
         {
           "question": "Ce code empêche-t-il de passer le contrôle technique ?",
@@ -7825,7 +7825,7 @@
         },
         {
           "question": "Wie viel verbraucht man mehr mit einem P0134?",
-          "answer": "Im offenen Regelkreis kann der Mehrverbrauch 20 bis 30 % erreichen, da das Steuergerät Standardwerte verwendet, die generell zu fett sind, um den Motor und den Katalysator zu schützen."
+          "answer": "Im offenen Regelkreis steigt der Verbrauch, da das Steuergerät Standardwerte verwendet, die generell zu fett sind, um den Motor und den Katalysator zu schützen."
         },
         {
           "question": "Verhindert dieser Code das Bestehen des TÜV?",
@@ -7839,7 +7839,7 @@
         },
         {
           "question": "¿Cuánto se consume de más con un P0134?",
-          "answer": "En bucle abierto, el sobreconsumo puede alcanzar el 20 al 30% porque la centralita utiliza valores por defecto generalmente demasiado ricos para proteger el motor y el catalizador."
+          "answer": "En bucle abierto, el consumo aumenta porque la centralita utiliza valores por defecto generalmente demasiado ricos para proteger el motor y el catalizador."
         },
         {
           "question": "¿Este código impide pasar la ITV?",
@@ -7853,7 +7853,7 @@
         },
         {
           "question": "Quanto se consome a mais com um P0134?",
-          "answer": "Em ciclo aberto, o sobreconsumo pode atingir 20 a 30% porque a centralina utiliza valores padrão geralmente demasiado ricos para proteger o motor e o catalisador."
+          "answer": "Em ciclo aberto, o consumo aumenta porque a centralina utiliza valores padrão geralmente demasiado ricos para proteger o motor e o catalisador."
         },
         {
           "question": "Este código impede passar a IPO?",
@@ -15032,7 +15032,7 @@
         },
         {
           "question": "Peut-on réparer un calculateur ?",
-          "answer": "Oui, des spécialistes en électronique automobile peuvent réparer et reprogrammer les calculateurs. C'est souvent 50 à 70% moins cher qu'un remplacement neuf."
+          "answer": "Oui, des spécialistes en électronique automobile peuvent réparer et reprogrammer les calculateurs. C'est souvent bien moins cher qu'un remplacement neuf."
         },
         {
           "question": "Une mise à jour logicielle peut-elle causer ce code ?",
@@ -15064,7 +15064,7 @@
         },
         {
           "question": "Kann man ein Steuergerät reparieren?",
-          "answer": "Ja, Spezialisten für Fahrzeugelektronik können Steuergeräte reparieren und umprogrammieren. Das ist oft 50 bis 70% günstiger als ein Neuteil."
+          "answer": "Ja, Spezialisten für Fahrzeugelektronik können Steuergeräte reparieren und umprogrammieren. Das ist oft deutlich günstiger als ein Neuteil."
         },
         {
           "question": "Kann ein Software-Update diesen Code verursachen?",
@@ -15078,7 +15078,7 @@
         },
         {
           "question": "¿Se puede reparar una centralita?",
-          "answer": "Sí, los especialistas en electrónica del automóvil pueden reparar y reprogramar las centralitas. Suele ser un 50 a 70% más barato que un reemplazo nuevo."
+          "answer": "Sí, los especialistas en electrónica del automóvil pueden reparar y reprogramar las centralitas. Suele ser bastante más barato que un reemplazo nuevo."
         },
         {
           "question": "¿Una actualización de software puede causar este código?",
@@ -15092,7 +15092,7 @@
         },
         {
           "question": "Pode-se reparar uma centralina?",
-          "answer": "Sim, especialistas em eletrónica automóvel podem reparar e reprogramar as centralinas. É frequentemente 50 a 70% mais barato do que uma substituição nova."
+          "answer": "Sim, especialistas em eletrónica automóvel podem reparar e reprogramar as centralinas. É muitas vezes bem mais barato do que uma substituição nova."
         },
         {
           "question": "Uma atualização de software pode causar este código?",
@@ -16183,11 +16183,11 @@
       "pt": "Embraiagem do conversor de binário — circuito defeituoso"
     },
     "description": {
-      "fr": "Le P0740 concerne l'embrayage de pontage du convertisseur de couple (TCC). Ce mécanisme verrouille le convertisseur de couple à haute vitesse pour éliminer le patinage et réduire la consommation. Si le circuit de commande est défaillant, l'embrayage ne se verrouille pas ou reste verrouillé en permanence. Un embrayage qui ne se verrouille pas augmente la consommation de 5 à 10%. Un embrayage bloqué en position verrouillée fait caler le moteur à l'arrêt. L'électrovanne TCC dans le corps de vanne est souvent en cause, mais le câblage et le calculateur de boîte sont aussi à vérifier. Ce problème est fréquent sur les véhicules avec beaucoup de kilomètres en ville.",
+      "fr": "Le P0740 concerne l'embrayage de pontage du convertisseur de couple (TCC). Ce mécanisme verrouille le convertisseur de couple à haute vitesse pour éliminer le patinage et réduire la consommation. Si le circuit de commande est défaillant, l'embrayage ne se verrouille pas ou reste verrouillé en permanence. Un embrayage qui ne se verrouille pas augmente la consommation. Un embrayage bloqué en position verrouillée fait caler le moteur à l'arrêt. L'électrovanne TCC dans le corps de vanne est souvent en cause, mais le câblage et le calculateur de boîte sont aussi à vérifier. Ce problème est fréquent sur les véhicules avec beaucoup de kilomètres en ville.",
       "en": "The P0740 diagnostic code indicates a problem with torque converter clutch — circuit fault in your gearbox system. Modern automatic and semi-automatic gearboxes are controlled by a dedicated computer that manages gear changes, torque converter operation, and various solenoid valves. When this computer detects an anomaly, it stores a fault code and may put the gearbox into limp mode — this is a safety feature that limits the car to one or two gears to protect the transmission from further damage. You might notice harsh or delayed gear changes, a reluctance to shift, or the car staying in a low gear regardless of speed. While it can be concerning, limp mode is actually your gearbox protecting itself. A specialist garage with gearbox diagnostic equipment can read the code and assess whether the issue is electrical — such as a faulty speed sensor or solenoid — or mechanical, like worn clutch packs or a failing torque converter. Gearbox repairs can be costly, so early diagnosis is essential. Sometimes a simple fluid change and solenoid replacement is all that is needed, saving you from a far more expensive rebuild.",
-      "de": "Der P0740 betrifft die Überbrückungskupplung des Drehmomentwandlers (TCC). Dieser Mechanismus verriegelt den Drehmomentwandler bei hoher Geschwindigkeit, um den Schlupf zu eliminieren und den Kraftstoffverbrauch zu senken. Wenn der Steuerkreis defekt ist, verriegelt sich die Kupplung nicht oder bleibt dauerhaft verriegelt. Eine Kupplung, die sich nicht verriegelt, erhöht den Verbrauch um 5 bis 10 %. Eine in verriegelter Position blockierte Kupplung lässt den Motor beim Anhalten abwürgen. Das TCC-Magnetventil im Ventilkörper ist häufig die Ursache, aber auch die Verkabelung und das Getriebesteuergerät sind zu prüfen. Dieses Problem tritt häufig bei Fahrzeugen mit hoher Stadtkilometerleistung auf.",
-      "es": "El P0740 se refiere al embrague de puente del convertidor de par (TCC). Este mecanismo bloquea el convertidor de par a alta velocidad para eliminar el deslizamiento y reducir el consumo. Si el circuito de mando está defectuoso, el embrague no se bloquea o permanece bloqueado permanentemente. Un embrague que no se bloquea aumenta el consumo del 5 al 10%. Un embrague atascado en posición bloqueada hace que el motor se cale al detenerse. El solenoide TCC en el cuerpo de válvulas suele ser el responsable, pero el cableado y la centralita de la caja también deben verificarse. Este problema es frecuente en vehículos con muchos kilómetros en ciudad.",
-      "pt": "O P0740 diz respeito a embraiagem de ponte do conversor de binário (TCC). Este mecanismo bloqueia o conversor de binário a alta velocidade para eliminar a patinagem e reduzir o consumo. Se o circuito de comando estiver defeituoso, a embraiagem não bloqueia ou permanece bloqueada permanentemente. Uma embraiagem que não bloqueia aumenta o consumo em 5 a 10%. Uma embraiagem presa na posição bloqueada faz o motor calar ao parar. O solenoide TCC no corpo de válvulas é frequentemente a causa, mas a cablagem e a centralina da caixa também devem ser verificadas. Este problema é frequente em veículos com muitos quilómetros em cidade."
+      "de": "Der P0740 betrifft die Überbrückungskupplung des Drehmomentwandlers (TCC). Dieser Mechanismus verriegelt den Drehmomentwandler bei hoher Geschwindigkeit, um den Schlupf zu eliminieren und den Kraftstoffverbrauch zu senken. Wenn der Steuerkreis defekt ist, verriegelt sich die Kupplung nicht oder bleibt dauerhaft verriegelt. Eine Kupplung, die sich nicht verriegelt, erhöht den Verbrauch. Eine in verriegelter Position blockierte Kupplung lässt den Motor beim Anhalten abwürgen. Das TCC-Magnetventil im Ventilkörper ist häufig die Ursache, aber auch die Verkabelung und das Getriebesteuergerät sind zu prüfen. Dieses Problem tritt häufig bei Fahrzeugen mit hoher Stadtkilometerleistung auf.",
+      "es": "El P0740 se refiere al embrague de puente del convertidor de par (TCC). Este mecanismo bloquea el convertidor de par a alta velocidad para eliminar el deslizamiento y reducir el consumo. Si el circuito de mando está defectuoso, el embrague no se bloquea o permanece bloqueado permanentemente. Un embrague que no se bloquea aumenta el consumo. Un embrague atascado en posición bloqueada hace que el motor se cale al detenerse. El solenoide TCC en el cuerpo de válvulas suele ser el responsable, pero el cableado y la centralita de la caja también deben verificarse. Este problema es frecuente en vehículos con muchos kilómetros en ciudad.",
+      "pt": "O P0740 diz respeito a embraiagem de ponte do conversor de binário (TCC). Este mecanismo bloqueia o conversor de binário a alta velocidade para eliminar a patinagem e reduzir o consumo. Se o circuito de comando estiver defeituoso, a embraiagem não bloqueia ou permanece bloqueada permanentemente. Uma embraiagem que não bloqueia aumenta o consumo. Uma embraiagem presa na posição bloqueada faz o motor calar ao parar. O solenoide TCC no corpo de válvulas é frequentemente a causa, mas a cablagem e a centralina da caixa também devem ser verificadas. Este problema é frequente em veículos com muitos quilómetros em cidade."
     },
     "severity": "medium",
     "canDrive": true,
@@ -17460,11 +17460,11 @@
       "pt": "Bloco hidráulico ABS — solenoide defeituoso"
     },
     "description": {
-      "fr": "Le C0060 pointe un problème sur une électrovanne à l'intérieur du bloc hydraulique ABS. Le bloc ABS contient des électrovannes qui modulent la pression de freinage indépendamment sur chaque roue lors d'un freinage d'urgence. Si une électrovanne est bloquée ou ne répond plus, l'ABS ne peut plus réduire la pression sur la roue qui bloque. Le bloc hydraulique est un composant coûteux car il intègre les électrovannes, la pompe et l'unité électronique. Cependant, des spécialistes en réparation de blocs ABS existent et peuvent souvent réparer l'unité pour 30 à 50% du prix d'un remplacement neuf. Le défaut peut être intermittent au début, provoquant des interventions ABS inattendues ou un voyant qui s'allume puis s'éteint.",
+      "fr": "Le C0060 pointe un problème sur une électrovanne à l'intérieur du bloc hydraulique ABS. Le bloc ABS contient des électrovannes qui modulent la pression de freinage indépendamment sur chaque roue lors d'un freinage d'urgence. Si une électrovanne est bloquée ou ne répond plus, l'ABS ne peut plus réduire la pression sur la roue qui bloque. Le bloc hydraulique est un composant coûteux car il intègre les électrovannes, la pompe et l'unité électronique. Cependant, des spécialistes en réparation de blocs ABS existent et peuvent souvent réparer l'unité pour bien moins cher qu'un remplacement neuf. Le défaut peut être intermittent au début, provoquant des interventions ABS inattendues ou un voyant qui s'allume puis s'éteint.",
       "en": "The C0060 fault code relates to abs hydraulic unit — solenoid fault in your anti-lock braking system. The ABS is a crucial safety feature that prevents your wheels from locking up during heavy braking, allowing you to maintain steering control in emergency situations. When the ABS module detects a fault, it illuminates the ABS warning light on your dashboard and stores this code. Your normal brakes will still work perfectly fine, but the ABS function may be deactivated until the fault is repaired. This means that in an emergency stop, your wheels could lock up on slippery surfaces, which reduces your ability to steer. Common causes of ABS faults include dirty or damaged wheel speed sensors, corroded wiring, a faulty ABS ring on the wheel hub, or problems with the ABS hydraulic unit itself. A mechanic can diagnose the issue by reading the fault code and checking the sensor signals. Many ABS repairs are relatively straightforward and involve cleaning or replacing a sensor. It is worth noting that the MOT test does check the ABS warning light, so this needs fixing before your next test.",
-      "de": "Der C0060 weist auf ein Problem mit einem Magnetventil im ABS-Hydraulikblock hin. Der ABS-Block enthält Magnetventile, die den Bremsdruck bei einer Notbremsung unabhängig an jedem Rad modulieren. Wenn ein Magnetventil blockiert ist oder nicht mehr reagiert, kann das ABS den Druck am blockierenden Rad nicht mehr reduzieren. Der Hydraulikblock ist ein teures Bauteil, da er die Magnetventile, die Pumpe und die Elektronikeinheit integriert. Es gibt jedoch Spezialisten für die Reparatur von ABS-Blöcken, die die Einheit oft für 30 bis 50% des Neupreises instand setzen können. Der Defekt kann anfangs intermittierend auftreten und unerwartete ABS-Eingriffe oder eine Warnleuchte verursachen, die sich ein- und ausschaltet.",
-      "es": "El C0060 indica un problema en una electroválvula del bloque hidráulico ABS. El bloque ABS contiene electroválvulas que modulan la presión de frenado de forma independiente en cada rueda durante un frenado de emergencia. Si una electroválvula está bloqueada o no responde, el ABS no puede reducir la presión en la rueda que bloquea. El bloque hidráulico es un componente costoso porque integra las electroválvulas, la bomba y la unidad electrónica. Sin embargo, existen especialistas en reparación de bloques ABS que pueden a menudo reparar la unidad por un 30 a 50% del precio de una nueva. El defecto puede ser intermitente al principio, provocando intervenciones ABS inesperadas o una luz que se enciende y se apaga.",
-      "pt": "O C0060 aponta para um problema numa eletroválvula no interior do bloco hidráulico ABS. O bloco ABS contém eletroválvulas que modulam a pressão de travagem de forma independente em cada roda durante uma travagem de emergência. Se uma eletroválvula estiver bloqueada ou não responder, o ABS não consegue reduzir a pressão na roda que bloqueia. O bloco hidráulico é um componente dispendioso porque integra as eletroválvulas, a bomba e a unidade eletrónica. No entanto, existem especialistas em reparação de blocos ABS que podem frequentemente reparar a unidade por 30 a 50% do preço de uma nova. O defeito pode ser intermitente no início, provocando intervenções ABS inesperadas ou uma luz que acende e apaga."
+      "de": "Der C0060 weist auf ein Problem mit einem Magnetventil im ABS-Hydraulikblock hin. Der ABS-Block enthält Magnetventile, die den Bremsdruck bei einer Notbremsung unabhängig an jedem Rad modulieren. Wenn ein Magnetventil blockiert ist oder nicht mehr reagiert, kann das ABS den Druck am blockierenden Rad nicht mehr reduzieren. Der Hydraulikblock ist ein teures Bauteil, da er die Magnetventile, die Pumpe und die Elektronikeinheit integriert. Es gibt jedoch Spezialisten für die Reparatur von ABS-Blöcken, die die Einheit oft deutlich günstiger als zum Neupreis instand setzen können. Der Defekt kann anfangs intermittierend auftreten und unerwartete ABS-Eingriffe oder eine Warnleuchte verursachen, die sich ein- und ausschaltet.",
+      "es": "El C0060 indica un problema en una electroválvula del bloque hidráulico ABS. El bloque ABS contiene electroválvulas que modulan la presión de frenado de forma independiente en cada rueda durante un frenado de emergencia. Si una electroválvula está bloqueada o no responde, el ABS no puede reducir la presión en la rueda que bloquea. El bloque hidráulico es un componente costoso porque integra las electroválvulas, la bomba y la unidad electrónica. Sin embargo, existen especialistas en reparación de bloques ABS que pueden a menudo reparar la unidad por mucho menos que el precio de una nueva. El defecto puede ser intermitente al principio, provocando intervenciones ABS inesperadas o una luz que se enciende y se apaga.",
+      "pt": "O C0060 aponta para um problema numa eletroválvula no interior do bloco hidráulico ABS. O bloco ABS contém eletroválvulas que modulam a pressão de travagem de forma independente em cada roda durante uma travagem de emergência. Se uma eletroválvula estiver bloqueada ou não responder, o ABS não consegue reduzir a pressão na roda que bloqueia. O bloco hidráulico é um componente dispendioso porque integra as eletroválvulas, a bomba e a unidade eletrónica. No entanto, existem especialistas em reparação de blocos ABS que podem frequentemente reparar a unidade por muito menos do que o preço de uma nova. O defeito pode ser intermitente no início, provocando intervenções ABS inesperadas ou uma luz que acende e apaga."
     },
     "severity": "high",
     "canDrive": true,
@@ -23093,11 +23093,11 @@
         },
         {
           "question": "Le débitmètre peut-il être encrassé sans être en panne ?",
-          "answer": "Oui, c'est même très courant. Le fil chaud se couvre progressivement de dépôts qui faussent la mesure. Un nettoyage peut restaurer 95% de la précision."
+          "answer": "Oui, c'est même très courant. Le fil chaud se couvre progressivement de dépôts qui faussent la mesure. Un nettoyage peut suffire à retrouver une mesure correcte."
         },
         {
           "question": "Quel est l'impact réel sur la consommation ?",
-          "answer": "Un débitmètre qui sous-estime le débit de 10% fait injecter 10% de carburant en trop. Sur un plein de 50 litres, ça fait 5 litres gaspillés. À 1.80 euro le litre, ça chiffre vite."
+          "answer": "Le calculateur dose le carburant à partir de l'air mesuré. Si la mesure est trop haute, il en injecte trop et la consommation augmente ; si elle est trop basse, il en injecte trop peu et le moteur manque de puissance. La sonde lambda corrige une partie de l'écart."
         }
       ],
       "en": [
@@ -23125,11 +23125,11 @@
         },
         {
           "question": "Kann der Luftmassenmesser verschmutzt sein, ohne defekt zu sein?",
-          "answer": "Ja, das ist sogar sehr verbreitet. Der Heißdraht bedeckt sich nach und nach mit Ablagerungen, die die Messung verfälschen. Eine Reinigung kann 95 % der Genauigkeit wiederherstellen."
+          "answer": "Ja, das ist sogar sehr verbreitet. Der Heißdraht bedeckt sich nach und nach mit Ablagerungen, die die Messung verfälschen. Eine Reinigung kann ausreichen, um wieder richtige Werte zu erhalten."
         },
         {
           "question": "Wie groß ist die tatsächliche Auswirkung auf den Verbrauch?",
-          "answer": "Ein Luftmassenmesser, der den Durchsatz um 10 % unterschätzt, lässt 10 % zu viel Kraftstoff einspritzen. Bei einer Tankfüllung von 50 Litern sind das 5 verschwendete Liter. Bei 1,80 Euro pro Liter summiert sich das schnell."
+          "answer": "Das Steuergerät dosiert den Kraftstoff nach der gemessenen Luft. Ist der Messwert zu hoch, spritzt es zu viel ein und der Verbrauch steigt; ist er zu niedrig, spritzt es zu wenig ein und dem Motor fehlt Leistung. Die Lambdasonde gleicht einen Teil davon aus."
         }
       ],
       "es": [
@@ -23139,11 +23139,11 @@
         },
         {
           "question": "¿Puede estar sucio el caudalímetro sin estar averiado?",
-          "answer": "Sí, es incluso muy común. El hilo caliente se cubre progresivamente de depósitos que falsean la medición. Una limpieza puede restaurar el 95% de la precisión."
+          "answer": "Sí, es incluso muy común. El hilo caliente se cubre progresivamente de depósitos que falsean la medición. Una limpieza puede bastar para recuperar una medición correcta."
         },
         {
           "question": "¿Cuál es el impacto real en el consumo?",
-          "answer": "Un caudalímetro que subestima el caudal en un 10% hace inyectar un 10% más de combustible. En un depósito de 50 litros, son 5 litros desperdiciados. A 1,80 euros el litro, la cuenta sube rápido."
+          "answer": "La centralita dosifica el combustible según el aire medido. Si la medida es demasiado alta, inyecta de más y el consumo sube; si es demasiado baja, inyecta de menos y al motor le falta potencia. La sonda lambda corrige parte de la diferencia."
         }
       ],
       "pt": [
@@ -23153,11 +23153,11 @@
         },
         {
           "question": "O caudalímetro pode estar sujo sem estar avariado?",
-          "answer": "Sim, é mesmo muito comum. O fio quente cobre-se progressivamente de depósitos que falseiam a medição. Uma limpeza pode restaurar 95% da precisão."
+          "answer": "Sim, é mesmo muito comum. O fio quente cobre-se progressivamente de depósitos que falseiam a medição. Uma limpeza pode bastar para voltar a ter uma medição correta."
         },
         {
           "question": "Qual é o impacto real no consumo?",
-          "answer": "Um caudalímetro que subestima o caudal em 10% faz injetar 10% de combustível a mais. Num depósito de 50 litros, são 5 litros desperdiçados. A 1,80 euro o litro, a conta sobe depressa."
+          "answer": "A centralina doseia o combustível a partir do ar medido. Se a medição for demasiado alta, injeta a mais e o consumo sobe; se for demasiado baixa, injeta a menos e falta potência ao motor. A sonda lambda corrige parte da diferença."
         }
       ]
     },
@@ -31247,12 +31247,12 @@
       "fr": [
         "Cylindre 1 mort",
         "Vibrations fortes",
-        "Perte de 25 % de puissance"
+        "Perte de puissance nette"
       ],
       "en": [
         "Cylinder 1 dead",
         "Strong vibrations",
-        "Around 25% power loss"
+        "Clear loss of power"
       ],
       "de": [
         "Motorkontrollleuchte an",
@@ -53182,7 +53182,7 @@
         },
         {
           "question": "Combien coûte un FAP neuf ?",
-          "answer": "Entre 500 et 2000 euros selon le véhicule. C'est un composant cher car il contient des métaux précieux. Des alternatives reconditionnées existent pour 30 à 50% moins cher."
+          "answer": "Entre 500 et 2000 euros selon le véhicule. C'est un composant cher car il contient des métaux précieux. Des pièces reconditionnées existent, moins chères."
         }
       ],
       "en": [
@@ -53214,7 +53214,7 @@
         },
         {
           "question": "Wie viel kostet ein neuer DPF?",
-          "answer": "Zwischen 500 und 2000 Euro je nach Fahrzeug. Es ist ein teures Bauteil, weil es Edelmetalle enthält. Aufgearbeitete Alternativen gibt es 30 bis 50% günstiger."
+          "answer": "Zwischen 500 und 2000 Euro je nach Fahrzeug. Es ist ein teures Bauteil, weil es Edelmetalle enthält. Es gibt günstigere aufgearbeitete Teile."
         }
       ],
       "es": [
@@ -53228,7 +53228,7 @@
         },
         {
           "question": "¿Cuánto cuesta un FAP nuevo?",
-          "answer": "Entre 500 y 2000 euros según el vehículo. Es un componente caro porque contiene metales preciosos. Existen alternativas reacondicionadas entre un 30 y un 50% más baratas."
+          "answer": "Entre 500 y 2000 euros según el vehículo. Es un componente caro porque contiene metales preciosos. Existen piezas reacondicionadas más baratas."
         }
       ],
       "pt": [
@@ -53242,7 +53242,7 @@
         },
         {
           "question": "Quanto custa um FAP novo?",
-          "answer": "Entre 500 e 2000 euros conforme o veículo. É um componente caro porque contém metais preciosos. Existem alternativas recondicionadas 30 a 50% mais baratas."
+          "answer": "Entre 500 e 2000 euros conforme o veículo. É um componente caro porque contém metais preciosos. Existem peças recondicionadas mais baratas."
         }
       ]
     },

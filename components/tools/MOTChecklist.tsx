@@ -9,7 +9,8 @@ type CheckStatus = "unchecked" | "passed" | "failed";
 interface MOTPoint {
   id: string;
   name: string;
-  failRate: string;
+  /** part des contrôles avec un défaut dans cette catégorie, DVSA 2025-2026 ; null = pas de chiffre publié à part */
+  failRate: string | null;
   description: string;
   obd2Checkable: boolean;
   autodiagHelp: string;
@@ -101,9 +102,9 @@ export default function MOTChecklist() {
                 <div className="flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="font-semibold">{point.name}</h3>
-                    <span className="rounded-full bg-red-500/10 px-2 py-0.5 text-xs font-medium text-red-400">
-                      {point.failRate} failure rate
-                    </span>
+                    {point.failRate && (<span className="rounded-full bg-red-500/10 px-2 py-0.5 text-xs font-medium text-red-400">
+                      {point.failRate} of tests
+                    </span>)}
                     {point.obd2Checkable && (
                       <span className="rounded-full bg-cyan/10 px-2 py-0.5 text-xs font-medium text-cyan">
                         OBD2

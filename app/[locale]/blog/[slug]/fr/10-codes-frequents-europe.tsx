@@ -39,8 +39,7 @@ export function Article10CodesDefautFrequentsEurope() {
       >
         <p>
           Si vous branchez un outil de diagnostic sur une voiture au hasard
-          en France, en Allemagne ou en Espagne, vous tomberez dans 80% des
-          cas sur les mêmes dix codes défaut. Ce n&apos;est pas un hasard :
+          en France, en Allemagne ou en Espagne, vous tomberez souvent sur les mêmes codes défaut. Ce n&apos;est pas un hasard :
           ces codes correspondent aux pannes les plus courantes d&apos;un
           moteur vieillissant, aux composants d&apos;usure classiques, et
           aux points faibles partagés par la majorité des constructeurs
@@ -76,8 +75,7 @@ export function Article10CodesDefautFrequentsEurope() {
         <p>
           Le plus ressenti : le moteur vibre, il a des à-coups, il broute.
           Aléatoire veut dire que le calculateur ne peut pas isoler un
-          cylindre précis. Causes : bougies usées (80% des cas sur les
-          moteurs essence au-delà de 60 000 km sans changement), bobines
+          cylindre précis. Causes : bougies usées (surtout sur les moteurs essence au-delà de 60 000 km sans changement), bobines
           fatiguées, rampe d&apos;injection sale. Danger : les ratés
           détruisent le catalyseur. À traiter rapidement.
         </p>
@@ -87,8 +85,7 @@ export function Article10CodesDefautFrequentsEurope() {
           Le plus bénin de la liste. Le système EVAP récupère les vapeurs
           d&apos;essence du réservoir pour les brûler dans le moteur. Une
           petite fuite, c&apos;est presque toujours un bouchon de
-          réservoir mal vissé ou un joint de bouchon usé. Revisser
-          correctement et rouler 50 km suffit dans 60% des cas. Sinon,
+          réservoir mal vissé ou un joint de bouchon usé. Revisser correctement et rouler 50 km suffit souvent. Sinon,
           remplacer le bouchon (15 à 40 euros).
         </p>
 
@@ -152,11 +149,7 @@ export function Article10CodesDefautFrequentsEurope() {
         <h2>Comment utiliser cette liste ?</h2>
         <p>
           Quand votre voyant moteur s&apos;allume, branchez un dongle ELM327
-          avec AutoDiag EU et comparez le code affiché à cette liste. Dans
-          80% des cas, vous tomberez sur l&apos;un de ces dix. L&apos;app
-          vous donnera aussi les causes probables spécifiques à votre
-          véhicule, une estimation du coût dans votre pays, et un niveau
-          de gravité (peut-on rouler ou faut-il s&apos;arrêter ?). Vous
+          avec AutoDiag EU et comparez le code affiché à cette liste. Vous tomberez souvent sur l&apos;un de ces dix. L&apos;app vous donnera aussi le sens du code, ce qu&apos;il faut vérifier en premier et sa gravité quand elle est connue (peut-on rouler ou faut-il s&apos;arrêter ?). Vous
           arrivez chez le garagiste en sachant déjà ce qui se passe, ce
           qui limite énormément le risque de devis gonflé.
         </p>
@@ -165,9 +158,7 @@ export function Article10CodesDefautFrequentsEurope() {
         <p>
           Ces dix codes défaut couvrent la grande majorité des voyants
           moteur que vous verrez sur une voiture européenne. Avec un
-          dongle à 15 euros et l&apos;app AutoDiag EU, vous avez un
-          diagnostic précis et une estimation fiable du coût de réparation
-          en quelques secondes. Fini les mauvaises surprises au garage.
+          dongle à 15 euros et l&apos;app AutoDiag EU, vous savez en quelques secondes ce que dit le code et s&apos;il est urgent. Fini les mauvaises surprises au garage.
         </p>
       </ArticleLayoutV2>
     </>

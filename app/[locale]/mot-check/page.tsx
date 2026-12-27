@@ -39,7 +39,7 @@ export default async function MOTCheckPage({ params }: MOTPageProps) {
         name: "What are the most common MOT failure reasons?",
         acceptedAnswer: {
           "@type": "Answer" as const,
-          text: "The most common MOT failure reasons are lighting and signalling (12.75%), suspension (10.67%), tyres (10.05%), brakes (9.80%), and emissions (8.20%). Together, these five categories account for over half of all MOT failures in the UK.",
+          text: "In 2025 to 2026, DVSA figures for cars and light vans show faults in lamps and electrical equipment (10.4% of tests), suspension (8.9%), tyres (6.2%), brakes (6.1%) and visibility (4.3%). Overall, 27.5% of vehicles failed at first.",
         },
       },
       {
@@ -47,7 +47,7 @@ export default async function MOTCheckPage({ params }: MOTPageProps) {
         name: "Can AutoDiag EU help me prepare for my MOT?",
         acceptedAnswer: {
           "@type": "Answer" as const,
-          text: "Yes. AutoDiag EU can read OBD2 fault codes related to emissions, brakes (ABS), airbags, and lighting circuits. The AI audio scan can also detect suspension and exhaust noises. While AutoDiag EU cannot check tyres or bodywork, it covers many of the electronic and engine-related MOT test items.",
+          text: "Yes. AutoDiag EU reads the engine fault codes, shows whether the emissions self-tests are finished and gives you a checklist for what must be checked by eye. The app is in a free, closed beta.",
         },
       },
       {
@@ -83,7 +83,7 @@ export default async function MOTCheckPage({ params }: MOTPageProps) {
         </h1>
         <p className="mt-4 text-lg text-secondary">
           Go through every major MOT checkpoint before your test. Based on real
-          DVSA test categories and failure statistics.
+          DVSA test categories and failure statistics (April 2025 to March 2026).
         </p>
       </div>
 
@@ -94,8 +94,8 @@ export default async function MOTCheckPage({ params }: MOTPageProps) {
           <p className="mt-1 text-xs text-secondary">Test categories</p>
         </div>
         <div className="rounded-xl border border-border bg-glass p-4 text-center backdrop-blur-md">
-          <p className="text-2xl font-bold text-gradient">36%</p>
-          <p className="mt-1 text-xs text-secondary">Fail first time</p>
+          <p className="text-2xl font-bold text-gradient">27.5%</p>
+          <p className="mt-1 text-xs text-secondary">Fail first time (DVSA, 2025–26)</p>
         </div>
         <div className="rounded-xl border border-border bg-glass p-4 text-center backdrop-blur-md">
           <p className="text-2xl font-bold text-gradient">£54.85</p>

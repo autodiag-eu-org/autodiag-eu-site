@@ -9,8 +9,8 @@ export function ArticlePreventiveDiagnosticsSavings() {
       a: "For a normal use case with a car over five years old, you can easily reach 700 to 2200 GBP in savings per year. It comes from faults caught before they destroy other parts (bearings, timing, lambdas) and from parts replaced on time rather than in emergency. Savings come from an accumulation of small decisions taken at the right moment, not from one big component.",
     },
     {
-      q: "Is a monthly sound scan actually useful?",
-      a: "Yes. Most mechanical wear evolves over weeks or months. A monthly scan lets you see the curve rather than a snapshot. A confidence rising from 15% to 60% on the bearing noise class over three months is a clear signal impossible to detect from a single scan.",
+      q: "Is reading the codes every month actually useful?",
+      a: "Yes. Most mechanical wear evolves over weeks or months. A monthly reading shows whether a code comes back or a value drifts, which a single reading cannot show.",
     },
     {
       q: "Which faults are the most valuable to prevent?",
@@ -18,11 +18,11 @@ export function ArticlePreventiveDiagnosticsSavings() {
     },
     {
       q: "How do I prioritise when several alerts pop up at once?",
-      a: "Use the health score: first address what weighs most in the calculation. A critical OBD2 code comes before a sound anomaly at 55% confidence. An active visual leak comes before light surface corrosion. The score shows the hierarchy at a glance.",
+      a: "Start with safety (brakes, steering, tyres), then with whatever can break something else: oil leak, overheating, misfires. Looks and comfort come after.",
     },
     {
       q: "Do I have to repair everything immediately?",
-      a: "No. Some anomalies can be monitored before being treated, provided you actually monitor them. The app tracks evolution and alerts you when a threshold is crossed. Immediate repair is only needed for critical faults or anything that directly affects safety.",
+      a: "No. Some anomalies can be monitored before being treated, provided you actually monitor them. Read the codes regularly and note what changes. Immediate repair is only needed for critical faults or anything that directly affects safety.",
     },
   ];
 
@@ -52,9 +52,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
           Left too long, it kills its hub (350 GBP), overheats the disc
           (100 GBP), wears a tyre unevenly (160 GBP) and can even
           stress the hub carrier (220 GBP). Same fault, caught early,
-          costs 120 GBP. Caught late, it costs 800 GBP. The sound scan
-          picks up the bearing noise signature at the 5% abnormal wear
-          mark, long before you hear it. See{" "}
+          costs 120 GBP. Caught late, it costs 800 GBP. A hum that grows with speed is the first sign: have it checked without waiting. See{" "}
           
           the article on tired engine bearings
           
@@ -81,8 +79,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
           into the pistons. Result: full rebuild or engine replacement,
           3000 to 5500 GBP. A timing job done on schedule (typically
           between 60000 and 100000 miles depending on model) costs
-          between 450 and 1100 GBP. The sound scan identifies
-          slackening or abnormal tension signatures before failure.
+          between 450 and 1100 GBP. Follow the manufacturer&apos;s interval, in both miles and years: a belt can snap without warning.
           See{" "}
           
           detect a worn timing belt by sound
@@ -108,9 +105,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
           uneven, discs heat more, the running gear ages faster.
           Replace a pair of shocks: 250 to 450 GBP. Don&apos;t replace
           them: a pair of tyres at 350 GBP per year plus accelerated
-          wear across the whole axle. The Drive Test accelerometer
-          analysis measures the damping ratio zeta while rolling over
-          a speed bump, no disassembly needed.
+          wear across the whole axle. A simple check: push down hard on one corner of the car; if it bounces more than once, have the shock absorbers checked.
         </p>
 
         <h2>Case 5: clogged diesel injectors</h2>
@@ -120,22 +115,11 @@ export function ArticlePreventiveDiagnosticsSavings() {
           smoke, occasional misfire code. Left too long, it ends up
           damaging the piston or the DPF. Clean or replace an
           injector on time: 130 to 350 GBP. Fix the downstream
-          damage: 1300 GBP and up. The fusion of sound scan (injector
-          noise class) and OBD2 (abnormal fuel trims) gives reliable
-          early detection.
+          damage: 1300 GBP and up. The fuel trims read through the OBD2 port help you spot it early.
         </p>
 
         <h2>Yearly ledger of a careful owner</h2>
-        <p>
-          Concrete example on a 9-year-old car, 80000 miles. Over the
-          year the app detected: lambda drift (fixed for 90 GBP, 900
-          GBP saved on the catalyst), an early bearing (150 GBP, 500
-          GBP saved on disc and tyre), the start of a turbo leak (350
-          GBP reseal, 1600 GBP saved on full replacement), and brake
-          pad wear spotted early (60 GBP, 220 GBP saved on a scored
-          disc). Total spent: 650 GBP. Total saved: 3220 GBP. Net
-          margin: roughly 2570 GBP over the year.
-        </p>
+        <p>The prices above are rough figures, to be checked with a quote. The principle does not change: a lambda sensor, a bearing or a turbo seal costs far less than the catalytic converter, the hub or the complete turbo it can damage. Reading the codes once a month, a look under the car and servicing on time are often enough to stop the chain.</p>
 
         <h2>The paradox of prevention</h2>
         <p>
@@ -144,8 +128,7 @@ export function ArticlePreventiveDiagnosticsSavings() {
           repairs you did. That is why many owners neglect preventive
           diagnostics: they never compare the real cost of what they
           fixed against the cost it would have reached without action.
-          The health score, archived inside the app, makes that
-          comparison visible and concrete. See{" "}
+          Keeping a history of codes and repairs helps you make that comparison. See{" "}
           
           how the health score is calculated
           

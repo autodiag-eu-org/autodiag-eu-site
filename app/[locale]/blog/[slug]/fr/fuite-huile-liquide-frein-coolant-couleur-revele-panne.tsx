@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -37,13 +38,13 @@ export function ArticleFuiteCouleurRevele() {
         readingTime={10}
         category="Diagnostic visuel"
       >
+        <UpcomingNotice locale="fr" />
         <p>
           Chaque liquide dans votre voiture a sa propre histoire chimique.
           Ces histoires se lisent à travers la couleur, la texture et
           l&apos;odeur. Un bon mécanicien peut identifier une fuite en
           trois secondes juste en regardant la tache. La Vision IA
-          d&apos;AutoDiag EU a appris le même langage, en étudiant des
-          milliers de clichés annotés. Dans cet article, je vais vous
+          d&apos;AutoDiag EU apprendra à lire le même langage. Dans cet article, je vais vous
           montrer le catalogue complet, pourquoi chaque liquide a cette
           couleur, et ce qu&apos;une fuite vous dit vraiment sur la santé
           de votre véhicule.
@@ -155,10 +156,7 @@ export function ArticleFuiteCouleurRevele() {
           Roue = frein. Avant bas = radiateur. Troisième question : depuis
           combien de temps le véhicule est-il garé ? Cette donnée calcule
           le débit. Les trois réponses convergent vers un diagnostic avec
-          un indice de confiance. Au-dessus de 85%, l&apos;IA affirme.
-          Entre 60% et 85%, elle propose deux hypothèses et vous demande
-          de préciser (odeur, texture au toucher). En dessous de 60%, elle
-          vous oriente vers le garage directement. Pour compléter, lisez
+          un indice de confiance. Quand les trois réponses concordent, le liquide est presque sûr. Si le doute reste, comparez l&apos;odeur et la texture. Et si vous hésitez encore, allez au garage. Pour compléter, lisez
           aussi{" "}
           <Link href="/blog/vision-ia-detecter-fuites-sous-voiture-telephone">
             détection de fuites sous voiture

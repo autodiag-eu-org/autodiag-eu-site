@@ -121,7 +121,7 @@ export function ArticleESPrepararITV2026() {
         <ul>
           <li>
             <strong>4 semanas antes:</strong> escaneo OBD con AutoDiag EU,
-            buscar causas de los códigos, escaneo audio del motor.
+            buscar causas de los códigos, escuchar si hay ruidos extraños.
           </li>
           <li>
             <strong>3 semanas antes:</strong> reparaciones en el taller.

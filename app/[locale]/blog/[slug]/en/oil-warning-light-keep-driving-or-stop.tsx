@@ -102,8 +102,7 @@ export function ArticleOilWarningLight() {
           to tell you something. Common causes: worn piston rings,
           valve stem seals, turbo leaking into the intake, early
           head gasket. A monthly level check prevents surprises.
-          Sound scanning can detect some of these wears before they
-          become visible. See{" "}
+          A new noise at start-up or at idle is often the first sign of this wear. See{" "}
           
           the 11 engine faults detectable by sound
           

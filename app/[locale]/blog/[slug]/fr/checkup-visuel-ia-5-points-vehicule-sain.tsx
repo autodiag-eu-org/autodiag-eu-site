@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -22,7 +23,7 @@ export function ArticleCheckup5Points() {
     },
     {
       q: "Le contrôle détecte-t-il tout ?",
-      a: "Il détecte ce qui est visible de l&apos;extérieur. Pour les pannes électroniques ou les problèmes internes au moteur, il faut coupler avec un scan OBD2 ou un scan sonore. Les trois technologies se complètent et couvrent ensemble plus de 90% des pannes courantes.",
+      a: "Il détecte ce qui est visible de l&apos;extérieur. Pour les pannes électroniques ou les problèmes internes au moteur, il faut coupler avec un scan OBD2 ou un scan sonore. Les trois se complètent.",
     },
   ];
 
@@ -37,11 +38,11 @@ export function ArticleCheckup5Points() {
         readingTime={8}
         category="Prévention"
       >
+        <UpcomingNotice locale="fr" />
         <p>
           La meilleure panne est celle qu&apos;on attrape avant qu&apos;elle
           ne devienne une panne. Ce n&apos;est pas un slogan, c&apos;est une
-          vérité économique : une réparation anticipée coûte en moyenne
-          quatre fois moins qu&apos;une réparation d&apos;urgence. Le
+          vérité économique : une réparation anticipée coûte presque toujours moins cher qu&apos;une réparation d&apos;urgence. Le
           problème, c&apos;est que la plupart des gens ne savent pas quoi
           regarder, ni quand. Le contrôle visuel en cinq points est la
           routine que nous avons conçue pour répondre exactement à ça :
@@ -141,7 +142,7 @@ export function ArticleCheckup5Points() {
           vous êtes prévenu avant même de percevoir quoi que ce soit.
         </p>
 
-        <h2>La combinaison qui couvre 90% des cas</h2>
+        <h2>Trois regards qui se complètent</h2>
         <p>
           Le contrôle visuel n&apos;est pas un outil isolé. Il fait partie
           d&apos;une triade : Vision IA pour l&apos;extérieur, scan sonore
@@ -153,12 +154,9 @@ export function ArticleCheckup5Points() {
           <Link href="/codes/p0171">
             code P0171 et les codes de mélange pauvre
           </Link>
-          ). Les trois ensemble couvrent plus de 90% des pannes courantes
-          des véhicules européens, dans leur phase précoce, là où la
-          réparation reste abordable. Cinq minutes par mois sur le visuel,
+          ). Ensemble, ils aident à repérer tôt les pannes courantes, quand la réparation reste abordable. Cinq minutes par mois sur le visuel,
           trois minutes sur le sonore, deux minutes sur l&apos;électronique.
-          Dix minutes mensuelles qui épargnent en moyenne 800 euros par an
-          selon nos estimations.
+          Dix minutes par mois qui peuvent éviter une grosse facture.
         </p>
       </ArticleLayoutV2>
     </>

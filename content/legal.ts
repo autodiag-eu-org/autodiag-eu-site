@@ -5,9 +5,11 @@
  */
 export type LegalPage = 'mentions-legales' | 'cgv' | 'confidentialite';
 export type LegalLocale = 'de' | 'es' | 'pt';
+/** Les conditions de vente sont ici dans les 5 langues. */
+type Everywhere = Record<LegalLocale | 'fr' | 'en', LegalContent>;
 export interface LegalContent { title: string; metaTitle: string; description: string; body: string }
 
-export const LEGAL: Record<LegalPage, Record<LegalLocale, LegalContent>> = {
+export const LEGAL: Record<Exclude<LegalPage, 'cgv'>, Record<LegalLocale, LegalContent>> & { cgv: Everywhere } = {
   'mentions-legales': {
     de: {
       title: 'Impressum',
@@ -116,158 +118,170 @@ Para qualquer questão sobre este aviso legal, escreva-nos para info@autodiag-eu
     },
   },
   cgv: {
-    de: {
-      title: 'Allgemeine Geschäftsbedingungen',
-      metaTitle: 'Allgemeine Geschäftsbedingungen',
-      description: 'AGB von AutoDiag EU: Premium-Abo für 49 CHF pro Jahr, 7 Tage kostenlos testen, Abrechnung über Google Play.',
+    fr: {
+      title: "Conditions générales de vente",
+      metaTitle: "Conditions générales de vente",
+      description: "Conditions de vente d'AutoDiag EU : l'app est en bêta fermée et gratuite. Aucun abonnement n'est en vente. Prix prévu au lancement : 49 € par an.",
       body: `
-## 1. Präambel
-Diese Allgemeinen Geschäftsbedingungen (nachfolgend „AGB“) regeln das Vertragsverhältnis zwischen AutoDiag EU (Unternehmen noch nicht eingetragen), Route du Jura 10, 2926 Boncourt, Schweiz (nachfolgend „der Anbieter“), und jeder natürlichen oder juristischen Person, die das Premium-Angebot der App AutoDiag EU abonnieren möchte (nachfolgend „der Nutzer“).
-Mit dem Abschluss des Premium-Abos erklärt der Nutzer, diese AGB gelesen zu haben und sie ohne Vorbehalt zu akzeptieren.
-## 2. Beschreibung des Produkts
-AutoDiag EU ist eine mobile App zur Fahrzeugdiagnose für Android (Google Play Store). Die App bietet:
-- **Kostenlose Version:** unbegrenztes Auslesen der Fehlercodes, 4 PIDs in Echtzeit, 1 Motor-Klangscan und 1 Innenraum-Klangscan pro Woche, 3 KI-Fragen pro Tag, Verlauf der letzten 7 Tage
-- **Premium-Version:** alle Funktionen ohne Einschränkung — Klangscans, PIDs, Löschen der Fehlercodes, Kostenvoranschlag, Vorbereitung auf die Hauptuntersuchung für 5 Länder, PDF-Export, unbegrenzter KI-Mechaniker, unbegrenzter Verlauf
-## 3. Preise
 [[
-**Premium: 49 CHF / Jahr**
-Preis inklusive aller Steuern. Die Schweizer Mehrwertsteuer von 8,1 % ist im angezeigten Preis enthalten. Der Preis kann je nach Wohnsitzland aufgrund der Preispolitik von Google Play leicht abweichen.
+**AutoDiag EU est en bêta fermée et gratuite.** Aucun abonnement n'est en vente, aucun paiement n'est demandé et aucune carte bancaire n'est enregistrée.
 ]]
-## 4. Kostenlose Testphase
-Der Nutzer kann die Premium-Version 7 Tage lang kostenlos testen. In dieser Zeit sind alle Premium-Funktionen ohne Einschränkung verfügbar. Für den Start der Testphase ist keine Kreditkarte erforderlich.
-Am Ende der Testphase wird der Nutzer eingeladen, ein Premium-Abo abzuschließen. Ohne Abo kehrt der Zugang automatisch zur kostenlosen Version zurück, ohne Verlust der bereits durchgeführten Diagnosen (im Rahmen der Aufbewahrungsdauer des kostenlosen Plans).
-## 5. Abrechnung und Zahlung
-Die Abrechnung erfolgt ausschließlich über **Google Play Billing**. Der Anbieter hat keinen Zugriff auf Ihre Zahlungsdaten (Kreditkarte, Google-Pay-Konto). Die Zahlung wird über das Google-Play-Konto des Nutzers abgebucht.
-## 6. Automatische Verlängerung
-Das Premium-Abo verlängert sich automatisch zu jedem Jahrestermin. Der Nutzer wird vor jeder Verlängerung von Google Play benachrichtigt. Abgebucht wird der zum Zeitpunkt der Verlängerung geltende Preis.
-## 7. Kündigung des Abos
-Der Nutzer kann sein Abo jederzeit direkt im **Google Play Store** kündigen:
-1. Öffnen Sie den Google Play Store auf Ihrem Android-Gerät
-1. Tippen Sie oben rechts auf Ihr Profilbild und dann auf „Zahlungen und Abos“
-1. Wählen Sie „Abos“
-1. Wählen Sie AutoDiag EU
-1. Tippen Sie auf „Abo kündigen“
-Die Kündigung wird zum Ende des laufenden Abrechnungszeitraums wirksam. Bis zu diesem Datum behält der Nutzer den Premium-Zugang.
-## 8. Erstattungen
-Für Erstattungen gilt Folgendes:
-- **Innerhalb von 48 Stunden nach dem Kauf:** automatische Erstattung über Google Play, ohne Angabe von Gründen
-- **Nach 48 Stunden:** Erstattung auf begründete Anfrage bei unserem Kundendienst unter info@autodiag-eu.com. Jede Anfrage wird einzeln geprüft.
-## 9. Widerrufsrecht (EU)
-Gemäß der europäischen Richtlinie 2011/83/EU über die Rechte der Verbraucher haben Nutzer mit Wohnsitz in der Europäischen Union ein Widerrufsrecht von **14 Tagen** ab dem Datum des Abschlusses des Abos.
-Um dieses Recht auszuüben, senden Sie eine E-Mail an info@autodiag-eu.com. Teilen Sie uns darin klar mit, dass Sie widerrufen möchten, und geben Sie Ihre Google-Play-Kennung oder die mit Ihrem Konto verknüpfte E-Mail-Adresse an. Die Erstattung erfolgt innerhalb von 14 Tagen nach Eingang Ihrer Anfrage.
-## 10. Mindestalter
-Die Nutzung der App AutoDiag EU und der Abschluss des Premium-Abos sind Personen ab **18 Jahren** vorbehalten. Mit dem Abschluss erklärt der Nutzer, dieses Mindestalter erreicht zu haben.
-## 11. Haftungsbeschränkung
-Die App AutoDiag EU liefert Diagnoseinformationen zur Orientierung. Diese Informationen ersetzen in keinem Fall den Rat einer qualifizierten Fachwerkstatt. Der Anbieter haftet weder für Entscheidungen, die der Nutzer auf Grundlage der Diagnosen der App trifft, noch für daraus entstehende direkte oder indirekte Schäden.
-## 12. Änderung der AGB
-Der Anbieter behält sich das Recht vor, diese AGB jederzeit zu ändern. Änderungen treten mit ihrer Veröffentlichung auf der Website in Kraft. Über wesentliche Änderungen wird der Nutzer mindestens 30 Tage vor Inkrafttreten der neuen Bedingungen per E-Mail oder durch eine Mitteilung in der App informiert.
-## 13. Anwendbares Recht und Gerichtsstand
-Diese AGB unterliegen schweizerischem Recht. Für alle Streitigkeiten über die Auslegung oder Erfüllung dieser AGB sind ausschließlich die **Gerichte des Kantons Jura, Schweiz**, zuständig, vorbehaltlich der zwingenden Verbraucherschutzvorschriften im Wohnsitzland des Nutzers.
+## 1. Qui propose l'application
+AutoDiag EU (société pas encore immatriculée), Route du Jura 10, 2926 Boncourt, Suisse. E-mail : info@autodiag-eu.com
+## 2. Ce que comprend la bêta
+L'application fonctionne sur Android. Elle n'est pas encore sur Google Play : l'accès se fait sur inscription et sur invitation.
+- **Disponible :** lecture et effacement des codes défaut, mesures en direct, test rapide, préparation au contrôle technique, enregistrement volontaire de sons de moteur
+- **Pas encore disponible :** analyse automatique des sons, analyse de photos, assistant mécanicien
+Pendant la bêta, des fonctions peuvent changer, être mises en pause ou contenir des erreurs.
+## 3. Prix prévu au lancement
+[[
+**Une version gratuite, et une version Premium à 49 € par an (49 CHF en Suisse, 42 £ au Royaume-Uni).**
+Ce prix est donné à titre indicatif et peut changer avant le lancement. Un essai gratuit de 7 jours est prévu.
+]]
+## 4. Avant toute vente
+Les conditions complètes seront publiées sur cette page avant l'ouverture des abonnements : prix définitif, paiement, renouvellement, annulation, remboursement et droit de rétractation de 14 jours pour les consommateurs de l'Union européenne et du Royaume-Uni.
+Un compte ouvert pendant la bêta ne deviendra jamais payant sans votre accord.
+## 5. Âge minimum
+L'application est réservée aux personnes de **18 ans et plus**.
+## 6. Limites du diagnostic
+Les informations de l'application sont indicatives. Elles ne remplacent pas l'avis d'un mécanicien professionnel. AutoDiag EU ne peut être tenu responsable des décisions prises sur la seule base de ces informations, dans les limites permises par la loi.
+## 7. Droit applicable
+Ces conditions sont soumises au droit suisse. Les tribunaux du canton du Jura, en Suisse, sont compétents, sous réserve des règles de protection du consommateur de votre pays de résidence.
+## Contact
+Une question ? Écrivez-nous à info@autodiag-eu.com.
+~~Dernière mise à jour : 27 décembre 2026`,
+    },
+    en: {
+      title: "Terms and Conditions",
+      metaTitle: "Terms and Conditions",
+      description: "AutoDiag EU terms of sale: the app is in a free, closed beta. No subscription is on sale. Planned launch price: £42 per year.",
+      body: `
+[[
+**AutoDiag EU is in a free, closed beta.** No subscription is on sale, no payment is requested and no bank card is stored.
+]]
+## 1. Who provides the app
+AutoDiag EU (company not yet registered), Route du Jura 10, 2926 Boncourt, Switzerland. Email: info@autodiag-eu.com
+## 2. What the beta includes
+The app runs on Android. It is not on Google Play yet: access is by registration and invitation.
+- **Available:** reading and clearing fault codes, live readings, quick test, MOT preparation, voluntary recording of engine sounds
+- **Not available yet:** automatic sound analysis, photo analysis, mechanic assistant
+During the beta, features may change, be paused or contain errors.
+## 3. Planned launch price
+[[
+**A free version, and a Premium version at £42 per year (€49 in the European Union, CHF 49 in Switzerland).**
+This price is indicative and may change before launch. A 7-day free trial is planned.
+]]
+## 4. Before any sale
+The full terms will be published on this page before subscriptions open: final price, payment, renewal, cancellation, refunds and the 14-day right to cancel for consumers in the United Kingdom and the European Union.
+An account opened during the beta will never become a paid account without your consent.
+## 5. Minimum age
+The app is reserved for people aged **18 and over**.
+## 6. Limits of the diagnosis
+The information in the app is for guidance only. It does not replace the advice of a professional mechanic. AutoDiag EU cannot be held liable for decisions based solely on this information, to the extent permitted by law.
+## 7. Applicable law
+These terms are governed by Swiss law. The courts of the canton of Jura, Switzerland, have jurisdiction, subject to the consumer protection rules of your country of residence. Nothing in these terms affects your statutory rights.
+## Contact
+Any questions? Write to us at info@autodiag-eu.com.
+~~Last updated: 27 December 2026`,
+    },
+    de: {
+      title: "Allgemeine Geschäftsbedingungen",
+      metaTitle: "Allgemeine Geschäftsbedingungen",
+      description: "Verkaufsbedingungen von AutoDiag EU: Die App ist in einer kostenlosen, geschlossenen Beta. Es wird kein Abo verkauft. Geplanter Preis zum Start: 49 € pro Jahr.",
+      body: `
+[[
+**AutoDiag EU befindet sich in einer kostenlosen, geschlossenen Beta.** Es wird kein Abo verkauft, keine Zahlung verlangt und keine Bankkarte gespeichert.
+]]
+## 1. Wer die App anbietet
+AutoDiag EU (Unternehmen noch nicht eingetragen), Route du Jura 10, 2926 Boncourt, Schweiz. E-Mail: info@autodiag-eu.com
+## 2. Was die Beta umfasst
+Die App läuft auf Android. Sie ist noch nicht bei Google Play: Der Zugang erfolgt nach Anmeldung und auf Einladung.
+- **Verfügbar:** Auslesen und Löschen der Fehlercodes, Messwerte in Echtzeit, Schnelltest, Vorbereitung auf die Hauptuntersuchung, freiwillige Aufnahme von Motorgeräuschen
+- **Noch nicht verfügbar:** automatische Klanganalyse, Fotoanalyse, Mechaniker-Assistent
+Während der Beta können sich Funktionen ändern, pausieren oder Fehler enthalten.
+## 3. Geplanter Preis zum Start
+[[
+**Eine kostenlose Version und eine Premium-Version für 49 € pro Jahr (49 CHF in der Schweiz, 42 £ im Vereinigten Königreich).**
+Dieser Preis ist unverbindlich und kann sich bis zum Start ändern. Eine kostenlose Testphase von 7 Tagen ist geplant.
+]]
+## 4. Vor jedem Verkauf
+Die vollständigen Bedingungen werden auf dieser Seite veröffentlicht, bevor Abos angeboten werden: endgültiger Preis, Zahlung, Verlängerung, Kündigung, Erstattung und das 14-tägige Widerrufsrecht für Verbraucher in der Europäischen Union und im Vereinigten Königreich.
+Ein während der Beta eröffnetes Konto wird nie ohne Ihre Zustimmung kostenpflichtig.
+## 5. Mindestalter
+Die App ist Personen ab **18 Jahren** vorbehalten.
+## 6. Grenzen der Diagnose
+Die Informationen der App dienen zur Orientierung. Sie ersetzen nicht den Rat einer Fachwerkstatt. AutoDiag EU haftet im gesetzlich zulässigen Rahmen nicht für Entscheidungen, die allein auf diesen Informationen beruhen.
+## 7. Anwendbares Recht
+Diese Bedingungen unterliegen schweizerischem Recht. Zuständig sind die Gerichte des Kantons Jura, Schweiz, vorbehaltlich der Verbraucherschutzvorschriften Ihres Wohnsitzlandes.
 ## Kontakt
-Bei Fragen zu diesen Allgemeinen Geschäftsbedingungen schreiben Sie uns an info@autodiag-eu.com.
-~~Letzte Aktualisierung: 22. Dezember 2026`,
+Haben Sie Fragen? Schreiben Sie uns an info@autodiag-eu.com.
+~~Letzte Aktualisierung: 27. Dezember 2026`,
     },
     es: {
-      title: 'Condiciones generales de venta',
-      metaTitle: 'Condiciones generales de venta',
-      description: 'Condiciones generales de venta de AutoDiag EU: suscripción Premium de 49 CHF al año, 7 días de prueba gratis, facturación por Google Play.',
+      title: "Condiciones generales de venta",
+      metaTitle: "Condiciones generales de venta",
+      description: "Condiciones de venta de AutoDiag EU: la app está en beta cerrada y gratuita. No hay ninguna suscripción a la venta. Precio previsto en el lanzamiento: 49 € al año.",
       body: `
-## 1. Preámbulo
-Las presentes condiciones generales de venta (en adelante, «CGV») regulan la relación contractual entre AutoDiag EU (sociedad aún no inscrita), Route du Jura 10, 2926 Boncourt, Suiza (en adelante, «el Editor»), y toda persona física o jurídica que desee suscribirse a la oferta Premium de la app AutoDiag EU (en adelante, «el Usuario»).
-Al suscribirse a la oferta Premium, el Usuario declara haber leído estas CGV y aceptarlas sin reservas.
-## 2. Descripción del producto
-AutoDiag EU es una app móvil de diagnóstico de automóviles disponible en Android (Google Play Store). La app ofrece:
-- **Versión gratuita:** lectura ilimitada de los códigos de avería, 4 PIDs en tiempo real, 1 escaneo sonoro del motor y 1 del habitáculo por semana, 3 preguntas a la IA al día, historial de 7 días
-- **Versión Premium:** todas las funciones sin límite: escaneos sonoros, PIDs, borrado de códigos, presupuesto de reparación, pre-ITV para 5 países, exportación en PDF, mecánico IA ilimitado, historial ilimitado
-## 3. Precios
 [[
-**Premium: 49 CHF / año**
-Precio con todos los impuestos incluidos. El IVA suizo del 8,1 % está incluido en el precio indicado. El precio puede variar ligeramente según tu país de residencia debido a la política de precios de Google Play.
+**AutoDiag EU está en beta cerrada y gratuita.** No hay ninguna suscripción a la venta, no se pide ningún pago y no se guarda ninguna tarjeta bancaria.
 ]]
-## 4. Prueba gratuita
-El Usuario dispone de una prueba gratuita de 7 días de la versión Premium. Durante ese período, todas las funciones Premium están disponibles sin restricciones. No se necesita tarjeta bancaria para empezar la prueba.
-Al terminar la prueba, se invitará al Usuario a suscribirse a Premium. Sin suscripción, el acceso vuelve automáticamente a la versión gratuita, sin perder los diagnósticos ya realizados (dentro del plazo de conservación del plan gratuito).
-## 5. Facturación y pago
-La facturación se gestiona exclusivamente mediante **Google Play Billing**. El Editor no tiene acceso a tus datos de pago (tarjeta bancaria, cuenta de Google Pay). El pago se carga en la cuenta de Google Play del Usuario.
-## 6. Renovación automática
-La suscripción Premium se renueva automáticamente en cada vencimiento anual. Google Play avisa al Usuario antes de cada renovación. Se cobra el precio vigente en el momento de la renovación.
-## 7. Cancelación de la suscripción
-El Usuario puede cancelar su suscripción en cualquier momento directamente desde **Google Play Store**:
-1. Abre Google Play Store en tu dispositivo Android
-1. Toca tu foto de perfil, arriba a la derecha, y luego «Pagos y suscripciones»
-1. Elige «Suscripciones»
-1. Elige AutoDiag EU
-1. Toca «Cancelar suscripción»
-La cancelación surte efecto al final del período de facturación en curso. El Usuario conserva el acceso Premium hasta esa fecha.
-## 8. Política de reembolso
-La política de reembolso es la siguiente:
-- **En las 48 horas siguientes a la compra:** reembolso automático a través de Google Play, sin necesidad de justificación
-- **Después de 48 horas:** reembolso previa solicitud motivada a nuestro servicio de atención al cliente en info@autodiag-eu.com. Cada solicitud se estudia de forma individual.
-## 9. Derecho de desistimiento (UE)
-De acuerdo con la Directiva europea 2011/83/UE sobre los derechos de los consumidores, los Usuarios residentes en la Unión Europea disponen de un derecho de desistimiento de **14 días** a partir de la fecha de suscripción.
-Para ejercerlo, envía un correo a info@autodiag-eu.com indicando claramente que deseas desistir, junto con tu identificador de Google Play o el correo asociado a tu cuenta. El reembolso se realizará en los 14 días siguientes a la recepción de tu solicitud.
-## 10. Edad mínima
-El uso de la app AutoDiag EU y la suscripción a la oferta Premium están reservados a personas de **18 años o más**. Al suscribirse, el Usuario declara haber alcanzado esa edad mínima.
-## 11. Limitación de responsabilidad
-La app AutoDiag EU ofrece información de diagnóstico a título orientativo. Esa información no sustituye en ningún caso la opinión de un mecánico profesional cualificado. El Editor no será responsable de las decisiones que tome el Usuario basándose en los diagnósticos de la app, ni de los daños directos o indirectos que puedan derivarse.
-## 12. Modificación de las CGV
-El Editor se reserva el derecho de modificar estas CGV en cualquier momento. Los cambios surten efecto desde su publicación en el sitio. Se informará al Usuario de todo cambio sustancial por correo electrónico o mediante un aviso en la app al menos 30 días antes de la entrada en vigor de las nuevas condiciones.
-## 13. Ley aplicable y jurisdicción
-Estas CGV se rigen por el derecho suizo. Cualquier litigio sobre la interpretación o la ejecución de estas CGV se someterá a la competencia exclusiva de los **tribunales del cantón del Jura, Suiza**, sin perjuicio de las normas imperativas de protección del consumidor del país de residencia del Usuario.
+## 1. Quién ofrece la app
+AutoDiag EU (sociedad aún no inscrita), Route du Jura 10, 2926 Boncourt, Suiza. Correo electrónico: info@autodiag-eu.com
+## 2. Qué incluye la beta
+La app funciona en Android. Todavía no está en Google Play: el acceso es por inscripción y por invitación.
+- **Disponible:** lectura y borrado de los códigos de avería, mediciones en directo, prueba rápida, preparación de la ITV, grabación voluntaria de sonidos del motor
+- **Aún no disponible:** análisis automático de sonidos, análisis de fotos, asistente mecánico
+Durante la beta, algunas funciones pueden cambiar, quedar en pausa o contener errores.
+## 3. Precio previsto en el lanzamiento
+[[
+**Una versión gratuita y una versión Premium de 49 € al año (49 CHF en Suiza, 42 £ en el Reino Unido).**
+Este precio es orientativo y puede cambiar antes del lanzamiento. Está prevista una prueba gratuita de 7 días.
+]]
+## 4. Antes de cualquier venta
+Las condiciones completas se publicarán en esta página antes de abrir las suscripciones: precio definitivo, pago, renovación, cancelación, reembolso y derecho de desistimiento de 14 días para los consumidores de la Unión Europea y del Reino Unido.
+Una cuenta abierta durante la beta nunca pasará a ser de pago sin tu consentimiento.
+## 5. Edad mínima
+La app está reservada a personas de **18 años o más**.
+## 6. Límites del diagnóstico
+La información de la app es orientativa. No sustituye la opinión de un mecánico profesional. AutoDiag EU no será responsable de las decisiones tomadas únicamente a partir de esta información, dentro de los límites que permite la ley.
+## 7. Ley aplicable
+Estas condiciones se rigen por el derecho suizo. Son competentes los tribunales del cantón del Jura, Suiza, sin perjuicio de las normas de protección del consumidor de tu país de residencia.
 ## Contacto
-Para cualquier pregunta sobre estas condiciones generales de venta, escríbenos a info@autodiag-eu.com.
-~~Última actualización: 22 de diciembre de 2026`,
+¿Tienes alguna pregunta? Escríbenos a info@autodiag-eu.com.
+~~Última actualización: 27 de diciembre de 2026`,
     },
     pt: {
-      title: 'Condições gerais de venda',
-      metaTitle: 'Condições gerais de venda',
-      description: 'Condições gerais de venda da AutoDiag EU: subscrição Premium de 49 CHF por ano, 7 dias de teste gratuito, faturação pelo Google Play.',
+      title: "Condições gerais de venda",
+      metaTitle: "Condições gerais de venda",
+      description: "Condições de venda da AutoDiag EU: a app está em beta fechada e gratuita. Não há nenhuma subscrição à venda. Preço previsto no lançamento: 49 € por ano.",
       body: `
-## 1. Preâmbulo
-As presentes condições gerais de venda (a seguir «CGV») regem as relações contratuais entre a AutoDiag EU (sociedade ainda não registada), Route du Jura 10, 2926 Boncourt, Suíça (a seguir «o Editor»), e qualquer pessoa singular ou coletiva que deseje subscrever a oferta Premium da app AutoDiag EU (a seguir «o Utilizador»).
-Ao subscrever a oferta Premium, o Utilizador declara ter lido estas CGV e aceitá-las sem reservas.
-## 2. Descrição do produto
-A AutoDiag EU é uma app móvel de diagnóstico automóvel disponível em Android (Google Play Store). A app oferece:
-- **Versão gratuita:** leitura ilimitada dos códigos de erro, 4 PIDs em tempo real, 1 scan sonoro do motor e 1 do habitáculo por semana, 3 perguntas à IA por dia, histórico de 7 dias
-- **Versão Premium:** todas as funções sem limite: scans sonoros, PIDs, limpeza de códigos, orçamento de reparação, pré-inspeção para 5 países, exportação em PDF, mecânico IA ilimitado, histórico ilimitado
-## 3. Preços
 [[
-**Premium: 49 CHF / ano**
-Preço com todos os impostos incluídos. O IVA suíço de 8,1 % está incluído no preço indicado. O preço pode variar ligeiramente consoante o seu país de residência, devido à política de preços do Google Play.
+**A AutoDiag EU está em beta fechada e gratuita.** Não há nenhuma subscrição à venda, não é pedido qualquer pagamento e não é guardado nenhum cartão bancário.
 ]]
-## 4. Teste gratuito
-O Utilizador dispõe de um teste gratuito de 7 dias da versão Premium. Durante esse período, todas as funções Premium estão acessíveis sem restrições. Não é necessário cartão bancário para iniciar o teste.
-No fim do teste, o Utilizador será convidado a subscrever o Premium. Sem subscrição, o acesso volta automaticamente à versão gratuita, sem perda dos diagnósticos já efetuados (dentro do prazo de conservação do plano gratuito).
-## 5. Faturação e pagamento
-A faturação é gerida exclusivamente pelo **Google Play Billing**. O Editor não tem acesso aos seus dados de pagamento (cartão bancário, conta Google Pay). O pagamento é debitado através da conta Google Play do Utilizador.
-## 6. Renovação automática
-A subscrição Premium renova-se automaticamente em cada data anual. O Google Play avisa o Utilizador antes de cada renovação. É debitado o preço em vigor no momento da renovação.
-## 7. Cancelamento da subscrição
-O Utilizador pode cancelar a sua subscrição a qualquer momento diretamente na **Google Play Store**:
-1. Abra a Google Play Store no seu dispositivo Android
-1. Toque na sua fotografia de perfil, no canto superior direito, e depois em «Pagamentos e subscrições»
-1. Escolha «Subscrições»
-1. Escolha AutoDiag EU
-1. Toque em «Cancelar subscrição»
-O cancelamento produz efeito no fim do período de faturação em curso. O Utilizador mantém o acesso Premium até essa data.
-## 8. Política de reembolso
-A política de reembolso é a seguinte:
-- **Nas 48 horas seguintes à compra:** reembolso automático através do Google Play, sem necessidade de justificação
-- **Após 48 horas:** reembolso mediante pedido fundamentado ao nosso serviço de apoio ao cliente em info@autodiag-eu.com. Cada pedido é analisado individualmente.
-## 9. Direito de livre resolução (UE)
-Nos termos da Diretiva europeia 2011/83/UE relativa aos direitos dos consumidores, os Utilizadores residentes na União Europeia dispõem de um direito de livre resolução de **14 dias** a contar da data da subscrição.
-Para exercer este direito, envie um e-mail para info@autodiag-eu.com indicando claramente que deseja resolver o contrato, com o seu identificador Google Play ou o e-mail associado à sua conta. O reembolso será efetuado nos 14 dias seguintes à receção do seu pedido.
-## 10. Idade mínima
-A utilização da app AutoDiag EU e a subscrição da oferta Premium estão reservadas a pessoas com **18 anos ou mais**. Ao subscrever, o Utilizador declara ter atingido essa idade mínima.
-## 11. Limitação de responsabilidade
-A app AutoDiag EU fornece informações de diagnóstico a título indicativo. Essas informações não substituem, em caso algum, a opinião de um mecânico profissional qualificado. O Editor não é responsável pelas decisões tomadas pelo Utilizador com base nos diagnósticos da app, nem pelos danos diretos ou indiretos que daí possam resultar.
-## 12. Alteração das CGV
-O Editor reserva-se o direito de alterar estas CGV a qualquer momento. As alterações produzem efeito a partir da sua publicação no site. O Utilizador será informado de qualquer alteração substancial por e-mail ou por aviso na app, pelo menos 30 dias antes da entrada em vigor das novas condições.
-## 13. Lei aplicável e jurisdição
-Estas CGV regem-se pelo direito suíço. Qualquer litígio relativo à interpretação ou à execução destas CGV será submetido à competência exclusiva dos **tribunais do cantão do Jura, Suíça**, sem prejuízo das disposições imperativas de proteção do consumidor aplicáveis no país de residência do Utilizador.
+## 1. Quem disponibiliza a app
+AutoDiag EU (sociedade ainda não registada), Route du Jura 10, 2926 Boncourt, Suíça. E-mail: info@autodiag-eu.com
+## 2. O que inclui a beta
+A app funciona em Android. Ainda não está no Google Play: o acesso faz-se por inscrição e por convite.
+- **Disponível:** leitura e apagamento dos códigos de erro, medições em direto, teste rápido, preparação da inspeção, gravação voluntária de sons do motor
+- **Ainda não disponível:** análise automática dos sons, análise de fotos, assistente mecânico
+Durante a beta, algumas funções podem mudar, ficar em pausa ou conter erros.
+## 3. Preço previsto no lançamento
+[[
+**Uma versão gratuita e uma versão Premium a 49 € por ano (49 CHF na Suíça, 42 £ no Reino Unido).**
+Este preço é indicativo e pode mudar antes do lançamento. Está previsto um teste gratuito de 7 dias.
+]]
+## 4. Antes de qualquer venda
+As condições completas serão publicadas nesta página antes da abertura das subscrições: preço definitivo, pagamento, renovação, cancelamento, reembolso e direito de livre resolução de 14 dias para os consumidores da União Europeia e do Reino Unido.
+Uma conta aberta durante a beta nunca passará a ser paga sem o seu acordo.
+## 5. Idade mínima
+A app é reservada a pessoas com **18 anos ou mais**.
+## 6. Limites do diagnóstico
+As informações da app são indicativas. Não substituem a opinião de um mecânico profissional. A AutoDiag EU não pode ser responsabilizada por decisões tomadas apenas com base nestas informações, nos limites permitidos pela lei.
+## 7. Lei aplicável
+Estas condições regem-se pelo direito suíço. São competentes os tribunais do cantão do Jura, Suíça, sem prejuízo das regras de proteção do consumidor do seu país de residência.
 ## Contacto
-Para qualquer questão sobre estas condições gerais de venda, escreva-nos para info@autodiag-eu.com.
-~~Última atualização: 22 de dezembro de 2026`,
+Tem alguma pergunta? Escreva-nos para info@autodiag-eu.com.
+~~Última atualização: 27 de dezembro de 2026`,
     },
   },
   confidentialite: {
@@ -299,18 +313,20 @@ Wir erheben nur die Daten, die für den Betrieb unserer Dienste nötig sind. Im 
 ]]
 [[
 ### Diagnosen über die App
-**Daten:** technische Fahrzeugdaten (Fehlercodes, Motorwerte), Tonaufnahmen des Motors (bei Nutzung des Klangscans)
+**Daten:** Konto (E-Mail-Adresse), Fahrzeug samt Fahrgestellnummer, Fehlercodes und Ergebnisse, Tonaufnahmen des Motors (nur wenn Sie zustimmen), Standort für Wetter, Kraftstoffpreise und Werkstätten in der Nähe (nur mit Ihrer Erlaubnis, nicht auf unserem Server gespeichert)
 **Rechtsgrundlage:** Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)
 **Zweck:** Bereitstellung des Diagnosedienstes
 ]]
 ## 3. Speicherdauer
 - **E-Mail-Adressen und Betadaten:** bis zu Ihrer Abmeldung oder Ihrem Löschantrag
-- **Diagnosen der App:** automatische Löschung nach 30 Tagen (kostenloser Plan) oder 90 Tagen (Premium-Plan), außer der Nutzer wünscht die Aufbewahrung seines Verlaufs
+- **Diagnosen der App:** solange Ihr Konto besteht. Sie können die Löschung Ihres Kontos in der App oder per E-Mail verlangen; sie erfolgt innerhalb von 30 Tagen
+- **Tonaufnahmen des Motors:** bis Sie sie in der App löschen, höchstens solange Ihr Konto besteht
 ## 4. Weitergabe der Daten
 Wir verkaufen Ihre Daten nie. Nur folgende Auftragsverarbeiter haben Zugriff auf bestimmte Daten:
-- **Supabase (Singapur/EU):** Hosting der Datenbank, DSGVO-konforme Infrastruktur
-- **Vercel (USA):** Hosting der Website, Auftragsverarbeitungsvertrag unterzeichnet
+- **Supabase (Server in Frankfurt, US-Unternehmen):** Datenbank, Konten, Tonaufnahmen und Server der App
+- **Vercel (USA):** Hosting der Website
 - **Infomaniak (Schweiz):** Hosting des Domainnamens und der E-Mail
+- **Dienste der App:** auto.dev und NHTSA (USA) erhalten die Fahrgestellnummer, um sie zu entschlüsseln; OpenWeather (Vereinigtes Königreich), data.economie.gouv.fr (Frankreich) und OpenStreetMap (Deutschland) erhalten den Standort. Ihr Name und Ihre E-Mail-Adresse werden nie an sie gesendet
 Übermittlungen in Drittländer (USA) erfolgen auf Grundlage der Standardvertragsklauseln der Europäischen Kommission und des EU-US Data Privacy Framework.
 ## 5. Ihre Rechte
 Nach der DSGVO und dem revDSG haben Sie folgende Rechte:
@@ -336,7 +352,7 @@ Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer personenbezogenen Daten I
 Wir behalten uns das Recht vor, diese Datenschutzerklärung jederzeit zu ändern. Jede Änderung wird auf dieser Seite mit dem Datum der Aktualisierung veröffentlicht. Bei wesentlichen Änderungen informieren wir Sie per E-Mail oder durch einen Hinweis auf der Website.
 ## Kontakt
 Bei Fragen zum Schutz Ihrer Daten schreiben Sie uns an info@autodiag-eu.com.
-~~Letzte Aktualisierung: 24. Dezember 2026`,
+~~Letzte Aktualisierung: 27. Dezember 2026`,
     },
     es: {
       title: 'Política de privacidad',
@@ -366,18 +382,20 @@ Solo recogemos los datos necesarios para que funcionen nuestros servicios. Este 
 ]]
 [[
 ### Diagnósticos con la app
-**Datos:** datos técnicos del vehículo (códigos de avería, parámetros del motor), grabaciones de sonido del motor (si se usa el escaneo sonoro)
+**Datos:** cuenta (correo electrónico), vehículo y su número de bastidor, códigos de avería y resultados, grabaciones de sonido del motor (solo si das tu consentimiento), ubicación para la meteorología, los precios de los carburantes y los talleres cercanos (solo con tu autorización, no se conserva en nuestro servidor)
 **Base legal:** ejecución del contrato (artículo 6.1.b del RGPD)
 **Finalidad:** prestación del servicio de diagnóstico
 ]]
 ## 3. Plazos de conservación
 - **Correos y datos de la beta:** hasta que te des de baja o pidas su supresión
-- **Diagnósticos de la app:** borrado automático a los 30 días (plan gratuito) o a los 90 días (plan Premium), salvo que el usuario pida conservar su historial
+- **Diagnósticos de la app:** mientras exista tu cuenta. Puedes pedir la supresión de tu cuenta en la app o por correo; se realiza en un plazo de 30 días
+- **Grabaciones de sonido del motor:** hasta que las elimines en la app, como máximo mientras exista tu cuenta
 ## 4. Cesión de datos
 Nunca vendemos tus datos. Los únicos encargados del tratamiento con acceso a ciertos datos son:
-- **Supabase (Singapur/UE):** alojamiento de la base de datos, infraestructura conforme con el RGPD
-- **Vercel (EE. UU.):** alojamiento del sitio web, contrato de tratamiento de datos firmado
+- **Supabase (servidores en Fráncfort, empresa estadounidense):** base de datos, cuentas, grabaciones de sonido y servidor de la app
+- **Vercel (EE. UU.):** alojamiento del sitio web
 - **Infomaniak (Suiza):** alojamiento del nombre de dominio y del correo
+- **Servicios de la app:** auto.dev y NHTSA (EE. UU.) reciben el número de bastidor para descodificarlo; OpenWeather (Reino Unido), data.economie.gouv.fr (Francia) y OpenStreetMap (Alemania) reciben la ubicación. Nunca se les envía tu nombre ni tu correo
 Las transferencias a terceros países (EE. UU.) se rigen por las cláusulas contractuales tipo de la Comisión Europea y por el Marco de Privacidad de Datos UE-EE. UU.
 ## 5. Tus derechos
 De acuerdo con el RGPD y la nLPD, tienes los siguientes derechos:
@@ -402,7 +420,7 @@ Si crees que el tratamiento de tus datos personales vulnera tus derechos, puedes
 Nos reservamos el derecho de modificar esta política de privacidad en cualquier momento. Todo cambio se publicará en esta página con la fecha de actualización. Si el cambio es sustancial, te avisaremos por correo o con un aviso en el sitio.
 ## Contacto
 Para cualquier pregunta sobre la protección de tus datos, escríbenos a info@autodiag-eu.com.
-~~Última actualización: 24 de diciembre de 2026`,
+~~Última actualización: 27 de diciembre de 2026`,
     },
     pt: {
       title: 'Política de privacidade',
@@ -432,18 +450,20 @@ Recolhemos apenas os dados necessários ao funcionamento dos nossos serviços. E
 ]]
 [[
 ### Diagnósticos através da app
-**Dados:** dados técnicos do veículo (códigos de erro, parâmetros do motor), gravações do som do motor (se o scan sonoro for utilizado)
+**Dados:** conta (e-mail), veículo e respetivo número de chassis, códigos de erro e resultados, gravações do som do motor (apenas se der o seu consentimento), localização para a meteorologia, os preços dos combustíveis e as oficinas próximas (apenas com a sua autorização, não é conservada no nosso servidor)
 **Base legal:** execução do contrato (artigo 6.1.b do RGPD)
 **Finalidade:** prestação do serviço de diagnóstico
 ]]
 ## 3. Prazos de conservação
 - **E-mails e dados da beta:** até cancelar a inscrição ou pedir a eliminação
-- **Diagnósticos da app:** eliminação automática após 30 dias (plano gratuito) ou 90 dias (plano Premium), salvo se o utilizador pedir para conservar o histórico
+- **Diagnósticos da app:** enquanto a sua conta existir. Pode pedir a eliminação da conta na app ou por e-mail; é feita no prazo de 30 dias
+- **Gravações do som do motor:** até as eliminar na app, no máximo enquanto a sua conta existir
 ## 4. Partilha de dados
 Nunca vendemos os seus dados. Os únicos subcontratantes com acesso a certos dados são:
-- **Supabase (Singapura/UE):** alojamento da base de dados, infraestrutura conforme com o RGPD
-- **Vercel (EUA):** alojamento do site, acordo de tratamento de dados assinado
+- **Supabase (servidores em Frankfurt, empresa americana):** base de dados, contas, gravações de som e servidor da app
+- **Vercel (EUA):** alojamento do site
 - **Infomaniak (Suíça):** alojamento do nome de domínio e do correio eletrónico
+- **Serviços da app:** a auto.dev e a NHTSA (EUA) recebem o número de chassis para o descodificar; a OpenWeather (Reino Unido), o data.economie.gouv.fr (França) e o OpenStreetMap (Alemanha) recebem a localização. O seu nome e o seu e-mail nunca lhes são enviados
 As transferências para países terceiros (EUA) são enquadradas pelas cláusulas contratuais-tipo da Comissão Europeia e pelo Quadro de Privacidade de Dados UE-EUA.
 ## 5. Os seus direitos
 Nos termos do RGPD e da nLPD, tem os seguintes direitos:
@@ -468,7 +488,7 @@ Se considerar que o tratamento dos seus dados pessoais viola os seus direitos, p
 Reservamo-nos o direito de alterar esta política de privacidade a qualquer momento. Qualquer alteração será publicada nesta página com a data de atualização. Em caso de alteração substancial, informá-lo-emos por e-mail ou por um aviso no site.
 ## Contacto
 Para qualquer questão sobre a proteção dos seus dados, escreva-nos para info@autodiag-eu.com.
-~~Última atualização: 24 de dezembro de 2026`,
+~~Última atualização: 27 de dezembro de 2026`,
     },
   },
 };

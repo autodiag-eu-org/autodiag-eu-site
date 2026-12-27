@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -22,7 +23,7 @@ export function ArticleTyreWearAI() {
     },
     {
       q: "Do I need to change a tyre at 1.8 mm immediately?",
-      a: "The legal limit in the UK and across the EU is 1.6 mm, but wet braking drops off sharply below 3 mm. At 1.8 mm you are in the red zone: order replacements within a week. Vision AI measures residual depth from the photo to plus or minus 0.3 mm.",
+      a: "The legal limit in the UK and across the EU is 1.6 mm, but wet braking drops off sharply below 3 mm. At 1.8 mm you are in the red zone: order replacements within a week. For a reliable measurement, use a tread depth gauge: it costs a few pounds.",
     },
   ];
 
@@ -37,6 +38,7 @@ export function ArticleTyreWearAI() {
         readingTime={10}
         category="Visual Diagnostic"
       >
+        <UpcomingNotice locale="en" />
         <p>
           A tyre is not just a black rubber casing. It is a logbook that
           reads, photograph after photograph, exactly what your car is

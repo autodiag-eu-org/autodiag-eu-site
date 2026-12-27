@@ -14,7 +14,7 @@ export function ArticleP0420CatalyticConverterCost() {
     },
     {
       q: "Does the catalyst always need to be replaced entirely?",
-      a: "No. In about 40% of cases, replacing the downstream oxygen sensor alone fixes the problem. That's why an accurate diagnosis matters before spending big. If the sensor has over 100,000 km and the catalyst has less than 150,000 km, start with the sensor (GBP 70 to 170).",
+      a: "No. Replacing the downstream oxygen sensor alone sometimes fixes the problem. That's why an accurate diagnosis matters before spending big. If the sensor has over 100,000 km and the catalyst has less than 150,000 km, start with the sensor (GBP 70 to 170).",
     },
     {
       q: "Can a catalyst cleaner additive really clear a P0420?",
@@ -134,9 +134,7 @@ export function ArticleP0420CatalyticConverterCost() {
         <h2>Traps to avoid</h2>
         <p>
           <strong>Trap 1:</strong> accepting a quote for a new catalyst
-          without testing the downstream lambda sensor first. The sensor
-          costs 10 times less and fixes the issue in nearly 40% of
-          cases.
+          without testing the downstream lambda sensor first. The sensor costs far less and is sometimes enough to fix the issue.
         </p>
         <p>
           <strong>Trap 2:</strong> buying a non-homologated universal
@@ -153,8 +151,7 @@ export function ArticleP0420CatalyticConverterCost() {
         <p>
           The AutoDiag EU method: before paying GBP 50 for a garage
           diagnosis, run your own pre-check. The app shows live data
-          from both lambda sensors, calculates amplitude and frequency,
-          and tells you which one is failing. You walk into the garage
+          from both lambda sensors, so you can see whether one of them has stopped reacting. You walk into the garage
           saying &quot;the downstream oxygen sensor is dead, replace
           it&quot;. You skip the diagnosis fee and dramatically reduce
           the risk of being sold a full catalyst you don&apos;t need.
@@ -172,11 +169,9 @@ export function ArticleP0420CatalyticConverterCost() {
         <h2>In short</h2>
         <p>
           A <Link href="/en/codes/p0420">P0420</Link> code doesn&apos;t
-          automatically mean &quot;GBP 1,300 catalyst&quot;. In 40% of
-          cases it&apos;s just a GBP 90 sensor. In most other cases, a
+          automatically mean &quot;GBP 1,300 catalyst&quot;. Sometimes it&apos;s just a GBP 90 sensor. In most other cases, a
           GBP 450 aftermarket catalyst does the job perfectly. With an
-          accurate AutoDiag EU diagnosis and an honest garage, you can
-          slash the bill by two thirds. Never pay for a full catalyst
+          accurate AutoDiag EU diagnosis and an honest garage, you can avoid replacing a catalytic converter that is still good. Never pay for a full catalyst
           without testing the lambda sensor first.
         </p>
       </ArticleLayoutV2>

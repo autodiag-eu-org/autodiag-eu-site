@@ -84,8 +84,7 @@ export function ArticleCatalyseurBouche() {
           plancher, parfois jusqu&apos;à fondre les tapis. Symptôme 5 :
           odeur d&apos;œuf pourri ou de soufre caractéristique.
           Symptôme 6 : bruit d&apos;échappement modifié, plus sourd.
-          Un scan sonore détecte d&apos;ailleurs cette altération
-          acoustique.
+          
         </p>
 
         <h2>Diagnostic professionnel : la mesure de contre-pression</h2>
@@ -145,8 +144,7 @@ export function ArticleCatalyseurBouche() {
         <p>
           Trois catégories. Pièce constructeur OEM : qualité maximale,
           prix élevé, garantie longue. Pièce équivalente OES : fabriquée
-          par le même équipementier, sans logo constructeur, 30 à 50%
-          moins cher. Pièce adaptable : qualité variable, à choisir
+          par le même équipementier, sans logo constructeur, en général nettement moins cher. Pièce adaptable : qualité variable, à choisir
           chez un fabricant reconnu. Évitez impérativement les pièces
           très bas de gamme : elles sont souvent recyclées de
           catalyseurs volés et n&apos;ont pas la charge de métaux

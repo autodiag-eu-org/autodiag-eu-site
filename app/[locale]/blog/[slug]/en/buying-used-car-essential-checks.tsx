@@ -6,7 +6,7 @@ export function ArticleBuyingUsedCarChecks() {
   const faq: FaqItem[] = [
     {
       q: "What is the most important check before buying?",
-      a: "A full OBD2 scan, immediately followed by an engine sound scan. The first reveals hidden codes and ageing values (lambda, catalyst, fuel trims). The second detects mechanical wear the seller can't mask even by clearing codes. Together, they give a reliable picture of the car's real health in under ten minutes.",
+      a: "A full OBD2 scan, followed by listening carefully to the engine from cold. The first shows the stored codes and readings (lambda sensor, fuel trims), and whether the codes have just been cleared. The second lets you hear mechanical noises the seller cannot mask.",
     },
     {
       q: "Can a seller clear a warning light just before sale?",
@@ -18,7 +18,7 @@ export function ArticleBuyingUsedCarChecks() {
     },
     {
       q: "Should I pay for a pre-purchase inspection at a garage?",
-      a: "For a car above 9000 GBP, yes it's a good idea, expect 80 to 170 GBP. For a cheaper car, a full app-based scan plus an attentive test drive covers 85% of cases. If you have a specific doubt (clutch, gearbox), a stop at a brand specialist is reassuring.",
+      a: "For a car above 9000 GBP, yes it's a good idea, expect 80 to 170 GBP. For a cheaper car, a full app-based scan plus an attentive test drive is usually enough. If you have a specific doubt (clutch, gearbox), a stop at a brand specialist is reassuring.",
     },
     {
       q: "Which documents are absolutely essential?",
@@ -39,11 +39,7 @@ export function ArticleBuyingUsedCarChecks() {
       >
         <p>
           The used-car market is a trap. Adverts shine, sellers are
-          pleasant, photos are flattering, yet one in three buyers
-          regrets their purchase within six months according to
-          European consumer studies. The good news: 80% of bad deals
-          could have been avoided with a methodical 30-minute
-          inspection. Here is the full checklist a careful buyer
+          pleasant, photos are flattering, yet some buyers soon regret their purchase. The good news: Many bad deals can be avoided with a methodical 30-minute inspection. Here is the full checklist a careful buyer
           should follow in 2026.
         </p>
 
@@ -109,9 +105,9 @@ export function ArticleBuyingUsedCarChecks() {
           serious warning.
         </p>
 
-        <h2>Sound scan: one more clue</h2>
+        <h2>Listening to the engine: one more clue</h2>
         <p>
-          Even if the seller has cleared the fault codes, mechanical wear can often be heard. Record 30 seconds at hot idle, then 30 seconds at 2500 RPM. The sound scan (beta feature) can flag an abnormal noise: treat it as a clue to have checked by a mechanic, not a verdict.
+          Even if the seller has cleared the fault codes, mechanical wear can often be heard. Record 30 seconds at hot idle, then 30 seconds at 2500 RPM. An abnormal noise is a clue to have checked by a mechanic, not a verdict.
         </p>
 
         <h2>Methodical test drive</h2>

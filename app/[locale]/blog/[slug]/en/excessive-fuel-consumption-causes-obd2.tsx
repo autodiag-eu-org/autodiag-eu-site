@@ -6,7 +6,7 @@ export function ArticleExcessiveFuelConsumption() {
   const faq: FaqItem[] = [
     {
       q: "Above what difference is a fuel consumption abnormal?",
-      a: "Beyond 15% off the claimed figure (WLTP or manufacturer), or beyond 20% off your usual average, it's a signal. For example if your car normally returns 45 mpg and drops to 38 mpg without any change in use, something has drifted. Seasonal variation explains 5 to 10%, beyond that you need to investigate.",
+      a: "Beyond 15% off the claimed figure (WLTP or manufacturer), or beyond 20% off your usual average, it's a signal. For example if your car normally returns 45 mpg and drops to 38 mpg without any change in use, something has drifted. The seasons explain a small part of the variation; beyond that, you need to investigate.",
     },
     {
       q: "What is the most frequent cause of overconsumption?",
@@ -14,7 +14,7 @@ export function ArticleExcessiveFuelConsumption() {
     },
     {
       q: "Does driving style really matter?",
-      a: "Enormously. A heavy foot can double urban fuel use. Hard acceleration, sudden braking and high motorway speeds are the three main factors. At 80 mph you typically burn 30% more than at 70 mph. A careful driver easily saves 5 to 10 mpg without changing anything on the car.",
+      a: "Enormously. A heavy foot can double urban fuel use. Hard acceleration, sudden braking and high motorway speeds are the three main factors. At 80 mph you burn noticeably more than at 70 mph (the legal limit). Smooth driving lowers consumption without changing anything on the car.",
     },
     {
       q: "How do I diagnose via OBD2?",
@@ -22,7 +22,7 @@ export function ArticleExcessiveFuelConsumption() {
     },
     {
       q: "Can an oil service reduce consumption?",
-      a: "Moderately, 1 to 3%. Oil that's too old increases internal friction and raises consumption. If you went well past the service interval, do the service, you'll gain a little. Don't count on it to compensate for bigger drift — if consumption jumped, look elsewhere.",
+      a: "A little. Oil that's too old increases internal friction and raises consumption. If you went well past the service interval, do the service, you'll gain a little. Don't count on it to compensate for bigger drift — if consumption jumped, look elsewhere.",
     },
   ];
 
@@ -39,8 +39,7 @@ export function ArticleExcessiveFuelConsumption() {
       >
         <p>
           When fuel consumption rises for no obvious reason, it&apos;s
-          rarely a dead end. In 80% of cases, a methodical OBD2
-          diagnostic finds the cause in under an hour. This guide
+          rarely a dead end. A methodical OBD2 diagnostic often finds the cause in under an hour. This guide
           gives you the exact checklist to identify the culprit, from
           benign causes to more serious faults, with price bands for
           each intervention.
@@ -49,7 +48,7 @@ export function ArticleExcessiveFuelConsumption() {
         <h2>Check what costs zero first</h2>
         <p>
           Before pulling out the OBD2, rule out false alerts. Tyre
-          pressure: 0.5 bar low adds 3 to 5% consumption. Air
+          pressure: Being 0.5 bar low is enough to raise consumption. Air
           filter: a clogged filter can cost 2 to 4 mpg. Roof bars or
           roof box: up to 8 mpg worse on motorway. Poor quality
           fuel: it exists more often than people think. Weather:
@@ -134,7 +133,7 @@ export function ArticleExcessiveFuelConsumption() {
         <p>
           Before hunting for a fault, question your habits. Have
           you changed routes? Conditions? More short trips?
-          Eco-driving easily saves 15% on the same car. Anticipate,
+          Eco-driving also lowers consumption on the same car. Anticipate,
           ease off in time, drive at 70 rather than 80, shut the
           engine at prolonged stops — all of that adds up. See also{" "}
           <Link href="/en/blog/preventive-diagnostics-save-thousands-per-year">

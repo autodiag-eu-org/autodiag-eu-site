@@ -122,10 +122,7 @@ export function ArticleESLeerCodigosOBD2Movil() {
         <h2>Paso 6: Datos en tiempo real y escaneo audio</h2>
         <p>
           Más allá de los códigos, AutoDiag EU ofrece datos en vivo: rpm,
-          refrigerante, sonda lambda, caudalímetro y muchos más. El
-          escaneo audio es útil: acerca el móvil al motor y la IA analiza
-          el sonido para detectar problemas típicos como rodamientos,
-          picado o correas.
+          refrigerante, sonda lambda, caudalímetro y muchos más. El análisis automático de sonidos está en preparación, pero aún no está disponible.
         </p>
 
         <h2>Paso 7: Borrar códigos &mdash; con cuidado</h2>

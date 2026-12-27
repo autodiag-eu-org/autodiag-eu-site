@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -6,7 +7,7 @@ export function ArticleUsurePlaquettesVision() {
   const faq: FaqItem[] = [
     {
       q: "Comment mesurer l&apos;épaisseur d&apos;une plaquette sans démonter la roue ?",
-      a: "La Vision IA photographie la plaquette à travers les rayons de la jante, en utilisant la lampe du téléphone pour éclairer la zone. Elle mesure la partie visible de la garniture avec une précision de plus ou moins 0,5 mm en calibrant sur la taille du disque détecté dans l&apos;image. C&apos;est précis à condition que la prise de vue soit nette et bien éclairée.",
+      a: "La Vision IA photographie la plaquette à travers les rayons de la jante, en utilisant la lampe du téléphone pour éclairer la zone. Elle mesure la partie visible de la garniture en se calibrant sur la taille du disque détecté dans l&apos;image. La prise de vue doit être nette et bien éclairée ; seul un contrôle roue démontée donne une mesure sûre.",
     },
     {
       q: "À partir de quelle épaisseur faut-il changer les plaquettes ?",
@@ -37,6 +38,7 @@ export function ArticleUsurePlaquettesVision() {
         readingTime={9}
         category="Vision IA"
       >
+        <UpcomingNotice locale="fr" />
         <p>
           Les freins sont la pièce la plus importante de votre voiture —
           plus que le moteur, plus que la boîte, plus que la suspension.
@@ -121,8 +123,7 @@ export function ArticleUsurePlaquettesVision() {
           
           scan sonore des bruits de frein
           {" "}
-          détecte ce qui est audible. Ensemble, les deux technologies
-          couvrent 95% des problèmes de freinage. Si vous voyez une
+          détecte ce qui est audible. Regarder et écouter se complètent. Si vous voyez une
           plaquette à 4 mm et que vous entendez déjà un grincement
           cyclique, vous êtes probablement au-delà du simple usage normal :
           il y a probablement une composante étrier ou piston. Si vous
@@ -136,9 +137,7 @@ export function ArticleUsurePlaquettesVision() {
           Avec l&apos;historique des mesures successives, l&apos;application
           calcule votre vitesse d&apos;usure en millimètres par mille
           kilomètres. Cette valeur est très variable selon le
-          conducteur : un citadin use 1,5 mm par 10 000 km, un
-          autoroutier 0,7 mm par 10 000 km, un conducteur montagneux
-          peut dépasser 2 mm par 10 000 km. Une fois votre vitesse
+          conducteur : la ville et la montagne usent bien plus vite les plaquettes que l&apos;autoroute. Une fois votre vitesse
           personnelle connue, l&apos;application projette le moment où
           vous atteindrez 3 mm, puis 2 mm. Vous planifiez votre
           intervention à l&apos;avance, vous comparez les devis, vous

@@ -14,7 +14,7 @@ export function ArticlePannesPlusCheres2026() {
     },
     {
       q: "Peut-on anticiper toutes ces pannes ?",
-      a: "La plupart, oui. Un scan préventif mensuel combinant OBD2, sonore et visuel attrape les signaux faibles sur 80% des cas. Les 20% restants sont des défauts brutaux (casse d&apos;une pièce neuve défectueuse, choc, corrosion cachée) impossibles à anticiper. Mais attraper 80% des grosses pannes, c&apos;est déjà l&apos;essentiel des économies.",
+      a: "Beaucoup, oui. Lire les codes défaut chaque mois et regarder sous la voiture permet de repérer tôt une partie des problèmes. D&apos;autres pannes arrivent d&apos;un coup (pièce neuve défectueuse, choc, corrosion cachée) et ne se voient pas venir.",
     },
     {
       q: "Les pannes hybrides sont-elles toutes chères ?",
@@ -53,8 +53,7 @@ export function ArticlePannesPlusCheres2026() {
           et que l&apos;huile part dans l&apos;admission, le moteur peut
           s&apos;emballer et se détruire en quelques secondes. Signes
           avant-coureurs : sifflement anormal, fumée bleue, perte de
-          puissance progressive. Détection précoce par scan sonore (sifflement
-          de turbo).
+          puissance progressive. Premier signe : un sifflement inhabituel du turbo.
         </p>
 
         <h2>2 — FAP bouché et ligne d&apos;échappement</h2>

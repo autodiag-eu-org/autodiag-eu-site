@@ -100,7 +100,7 @@ export function ArticleESOBD2Entender() {
         <li><strong>Diagnóstico preventivo</strong> &mdash; Detectar problemas antes de que se conviertan en averías costosas</li>
       </ul>
 
-      <h2>El futuro: OBD3, Smartcar y diagnóstico multi-sensor</h2>
+      <h2>El futuro: OBD3 y datos a distancia</h2>
       <p>
         El OBD2 lleva con nosotros desde 1996, pero la tecnología no se
         detiene. <strong>OBD3</strong> propone enviar los datos de diagnóstico
@@ -109,14 +109,7 @@ export function ArticleESOBD2Entender() {
         permiten acceder a los datos del coche a través de APIs en la nube,
         sin dongle físico, en más de 40 marcas.
       </p>
-      <p>
-        Y luego está el enfoque de AutoDiag EU: combinar el OBD2 clásico con
-        sensores del teléfono (micrófono, acelerómetro, giroscopio, GPS) para
-        un diagnóstico <strong>multi-sensor</strong> mucho más completo.
-        Escaneo Sonoro por IA, Drive Test sin dongle, detección de vibraciones
-        anormales &mdash; el futuro del diagnóstico es la fusión de datos, y
-        ya está aquí.
-      </p>
+      <p>El OBD2 no lo ve todo: un amortiguador gastado o un disco alabeado no encienden ningún testigo. Escuchar, mirar y probar el coche sigue siendo necesario.</p>
 
       <h2>En resumen</h2>
       <p>

@@ -96,8 +96,7 @@ export function ArticleDEOBD2Verstehen() {
       <p>
         Die Basisfunktion: Alle gespeicherten Diagnostic Trouble Codes (DTCs)
         auslesen, verstehen und &mdash; wenn die Ursache behoben ist &mdash;
-        löschen. AutoDiag EU erklärt jeden Code auf Deutsch mit Ursachen,
-        Schweregrad und geschätzten Reparaturkosten.
+        löschen. AutoDiag EU erklärt jeden Code auf Deutsch und nennt den Schweregrad, wenn er bekannt ist.
       </p>
 
       <h3>Live-Daten in Echtzeit</h3>
@@ -132,8 +131,7 @@ export function ArticleDEOBD2Verstehen() {
       <p>
         OBD2 warnt nicht erst bei einem Defekt &mdash; es zeigt Tendenzen.
         Wenn die Lambdawerte schleichend abdriften oder die
-        Kühlmitteltemperatur langsam steigt, erkennt AutoDiag EU das und
-        warnt Sie, bevor ein teurer Schaden entsteht.
+        Kühlmitteltemperatur langsam steigt, sehen Sie das in den Messwerten, bevor ein teurer Schaden entsteht.
       </p>
 
       <h2>Was brauche ich dafür?</h2>
@@ -157,19 +155,14 @@ export function ArticleDEOBD2Verstehen() {
         OBD2 gibt Ihnen Zugang zum Motor-Steuergerät, aber nicht zu allen
         Systemen im Fahrzeug. Herstellerspezifische Funktionen (Codierungen,
         Anpassungen, Getriebe-Steuergerät, Airbag-Codes) erfordern oft
-        teurere Diagnosesoftware. Genau hier unterscheidet sich AutoDiag EU:
-        Der <strong>KI-Audio-Scan</strong> und die{" "}
-        <strong>Smartphone-Sensoren</strong> (Beschleunigungsmesser,
-        Gyroskop, GPS) liefern Informationen, die OBD2 allein nicht bieten
-        kann &mdash; ohne zusätzliche Hardware.
+        teurere Diagnosesoftware. Und ein müder Stoßdämpfer oder eine verzogene Bremsscheibe löst gar keinen Code aus: Hinhören und Hinsehen bleiben nötig.
       </p>
       <p>
         Die Zukunft? OBD3 wird diskutiert &mdash; mit drahtloser
         Kommunikation direkt an die Behörden (Fernüberwachung der
         Abgaswerte). Und Connected-Car-APIs wie Smartcar ermöglichen
         bereits heute den Zugriff auf Fahrzeugdaten über die Cloud, ohne
-        physischen Dongle. AutoDiag EU unterstützt beides und ist damit
-        bereit für die nächste Generation der Fahrzeugdiagnose.
+        physischen Dongle. AutoDiag EU arbeitet heute mit dem Adapter an der OBD2-Buchse.
       </p>
     </ArticleLayout>
   );

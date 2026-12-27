@@ -49,8 +49,7 @@ export function ArticleDieselMOT2026() {
 
         <h2>The 5 points that fail a diesel MOT</h2>
         <p>
-          Statistically, 60% of diesel retests concern one of these five
-          points: smoke opacity too high, DPF cut out or missing, AdBlue
+          Five points often come up in diesel retests: smoke opacity too high, DPF cut out or missing, AdBlue
           (SCR) failure, exhaust leak, or blocked differential pressure
           sensor. The first four penalise, the last one is usually
           detectable ahead of the MOT with a simple OBD2 scan.
@@ -102,8 +101,7 @@ export function ArticleDieselMOT2026() {
           Common leak points: manifold (tired gasket), stainless flex
           after the turbo (cracks), rear silencer body (corrosion). A
           small weld repair costs 70 to 130 GBP. A full rear line
-          replacement runs 350 to 800 GBP. Sound scanning detects
-          leaks by their typical signature — see{" "}
+          replacement runs 350 to 800 GBP. A puffing or ticking sound that follows engine speed often gives a leak away — see{" "}
           
           preventive sound check
           
@@ -128,8 +126,7 @@ export function ArticleDieselMOT2026() {
           Day D-14: two long motorway runs to regenerate the DPF. Day
           D-10: full OBD2 scan, fix any codes. Day D-7: visual check
           for exhaust leaks and engine oil drips. Day D-5: tyres,
-          lights, washer fluid. Day D-3: sound scan to catch any
-          abnormal engine noise. Day D: appointment booked, warm
+          lights, washer fluid. Day D-3: listen to the engine cold and warm to catch any abnormal noise. Day D: appointment booked, warm
           engine on arrival, AdBlue tank at least half full.
         </p>
 

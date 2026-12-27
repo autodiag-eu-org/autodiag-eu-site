@@ -22,7 +22,7 @@ export function ArticleVoyantMoteurQueFaire() {
     },
     {
       q: "Quels sont les codes défaut les plus courants quand le voyant s'allume ?",
-      a: "Les codes les plus fréquents sur les voitures européennes sont P0420 (efficacité du catalyseur), P0171 (mélange trop pauvre), P0300 (ratés d'allumage aléatoires), P0442 (petite fuite EVAP) et P0128 (thermostat). Ensemble, ils représentent environ 60% des voyants moteur allumés.",
+      a: "Les codes les plus fréquents sur les voitures européennes sont P0420 (efficacité du catalyseur), P0171 (mélange trop pauvre), P0300 (ratés d'allumage aléatoires), P0442 (petite fuite EVAP) et P0128 (thermostat). ",
     },
   ];
 
@@ -42,7 +42,7 @@ export function ArticleVoyantMoteurQueFaire() {
           bord. Il ressemble à un moteur stylisé, parfois suivi d&apos;un
           point d&apos;exclamation, et vous vous demandez si vous devez vous
           arrêter immédiatement, appeler un dépanneur, ou continuer votre
-          route. Respirez : dans 90% des cas, ce voyant ne signifie pas que
+          route. Respirez : le plus souvent, ce voyant ne signifie pas que
           votre voiture va tomber en panne dans les cinq minutes. Mais il
           faut quand même l&apos;écouter. Voici exactement ce qu&apos;il faut
           faire, étape par étape.
@@ -100,8 +100,7 @@ export function ArticleVoyantMoteurQueFaire() {
           AutoDiag EU. Vous branchez le dongle sur la prise OBD2 de votre
           voiture (sous le volant dans la plupart des cas), vous ouvrez
           l&apos;app, et en dix secondes vous voyez tous les codes actifs,
-          expliqués en français, avec les causes probables et une estimation
-          du coût de réparation.
+          expliqués en français, avec leur gravité quand elle est connue.
         </p>
 
         <h2>3. Identifiez la cause probable</h2>
@@ -135,8 +134,7 @@ export function ArticleVoyantMoteurQueFaire() {
           </li>
         </ul>
         <p>
-          Si votre code correspond à l&apos;un de ces cinq, vous tombez dans
-          60% des cas les plus fréquents en Europe. La réparation est souvent
+          Si votre code correspond à l&apos;un de ces cinq, c&apos;est l&apos;un des plus fréquents en Europe. La réparation est souvent
           moins chère que ce que vous imaginez, surtout si vous pouvez la
           faire vous-même sur des interventions simples comme un bouchon de
           réservoir ou un nettoyage de capteur.
@@ -147,8 +145,7 @@ export function ArticleVoyantMoteurQueFaire() {
           Avant même de lire les codes, voici cinq choses à vérifier qui
           peuvent parfois éteindre un voyant moteur sans aucun outil.
           D&apos;abord, revissez correctement le bouchon de votre réservoir
-          de carburant. Un bouchon mal vissé est responsable de 20% des
-          voyants moteur allumés en Europe. Ensuite, vérifiez le niveau
+          de carburant. Un bouchon mal vissé peut suffire à allumer le voyant moteur. Ensuite, vérifiez le niveau
           d&apos;huile : un niveau trop bas peut déclencher un voyant. Puis
           le niveau de liquide de refroidissement. Écoutez aussi les bruits
           inhabituels au ralenti — un sifflement peut indiquer une prise

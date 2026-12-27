@@ -90,8 +90,7 @@ export function ArticlePTLuzMotorQueFazer() {
           adaptador ELM327 Bluetooth (desde 20 EUR) com AutoDiag EU. Liga
           o adaptador à porta OBD2 (por baixo do volante na maioria dos
           carros), abre a app e em dez segundos vê todos os códigos
-          ativos, explicados em português, com causas prováveis e
-          estimativa de custos.
+          ativos, explicados em português, com a gravidade quando é conhecida.
         </p>
 
         <h2>3. Identifique a causa provável</h2>

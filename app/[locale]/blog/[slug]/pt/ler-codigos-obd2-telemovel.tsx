@@ -123,9 +123,7 @@ export function ArticlePTLerCodigosOBD2Telemovel() {
         <p>
           Além dos códigos, o AutoDiag EU oferece dados em tempo real:
           rpm, líquido de refrigeração, sonda lambda, caudalímetro e
-          muitos outros. O scan áudio é útil: aproxime o telemóvel do
-          motor e a IA analisa o som para detetar problemas típicos como
-          rolamentos, batidas ou correias.
+          muitos outros. A análise automática dos sons está em preparação, mas ainda não está disponível.
         </p>
 
         <h2>Passo 7: Apagar códigos &mdash; com cuidado</h2>

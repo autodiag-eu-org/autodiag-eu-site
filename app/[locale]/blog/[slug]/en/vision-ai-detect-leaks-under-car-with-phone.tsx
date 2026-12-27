@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -6,7 +7,7 @@ export function ArticleVisionLeaksUnderCar() {
   const faq: FaqItem[] = [
     {
       q: "How does Vision AI tell an oil leak apart from a coolant leak?",
-      a: "The model analyses three signals at once: the colour of the stain (brown-black for engine oil, green/orange/pink for coolant), the estimated viscosity from the halo shape, and the position under the vehicle. A bright green puddle in front of the engine bay is coolant at 95% confidence. A brown-black one under the block is engine oil.",
+      a: "The model analyses three signals at once: the colour of the stain (brown-black for engine oil, green/orange/pink for coolant), the estimated viscosity from the halo shape, and the position under the vehicle. A bright green puddle in front of the engine bay is very probably coolant. A brown-black one under the block is engine oil.",
     },
     {
       q: "How big does the stain have to be before I worry?",
@@ -37,6 +38,7 @@ export function ArticleVisionLeaksUnderCar() {
         readingTime={9}
         category="Vision AI"
       >
+        <UpcomingNotice locale="en" />
         <p>
           You roll the car off the drive on a Tuesday morning and spot a
           shiny patch on the concrete. Your first instinct is to squint and

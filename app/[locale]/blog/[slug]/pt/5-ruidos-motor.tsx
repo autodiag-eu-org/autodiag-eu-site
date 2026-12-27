@@ -147,19 +147,8 @@ export function ArticlePT5RuidosMotor() {
         <strong>300&euro;&ndash;800&euro;</strong>, consoante o motor.
       </p>
 
-      <h2>Como o Scan Sonoro pode ajudar</h2>
-      <p>
-        O AutoDiag EU inclui uma funcionalidade chamada{" "}
-        <strong>Scan Sonoro</strong> &mdash; uma análise de áudio por
-        inteligência artificial que ouve o som do seu motor através do
-        microfone do telemóvel. O algoritmo de IA foi treinado para
-        reconhecer 11 classes de sons anómalos, incluindo os cinco
-        descritos neste artigo. Em poucos segundos, recebe uma avaliação
-        com o nível de confiança, a causa provável e a recomendação de
-        ação. Não substitui a opinião de um mecânico, mas funciona como
-        um primeiro filtro inteligente que lhe diz se vale a pena ir
-        à oficina ou se pode ficar descansado.
-      </p>
+      <h2>Como descrever bem o ruído</h2>
+      <p>Uma gravação vale mais do que uma imitação: cerca de 20 segundos, com o rádio e a ventilação desligados, no momento do ruído. Aponte as rotações, a velocidade e a temperatura do motor, e leia os códigos de erro. A análise automática dos sons está em preparação no AutoDiag EU, mas ainda não está disponível.</p>
 
       <h2>Em resumo</h2>
       <p>
@@ -168,8 +157,7 @@ export function ArticlePT5RuidosMotor() {
         se ignorado. Um ronco que parece inofensivo pode significar um
         rolamento de roda prestes a ceder. A regra é simples: se ouvir
         algo diferente do habitual, investigue. O seu ouvido é o primeiro
-        sensor de diagnóstico &mdash; e com o Scan Sonoro do AutoDiag EU,
-        pode ter uma segunda opinião em segundos.
+        sensor de diagnóstico . Na dúvida, peça a um mecânico para ouvir.
       </p>
     </ArticleLayout>
   );

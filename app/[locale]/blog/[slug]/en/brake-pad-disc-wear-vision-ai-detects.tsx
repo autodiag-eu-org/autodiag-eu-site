@@ -1,3 +1,4 @@
+import { UpcomingNotice } from "../_shared/UpcomingNotice";
 import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
@@ -6,7 +7,7 @@ export function ArticleBrakePadDiscWearVision() {
   const faq: FaqItem[] = [
     {
       q: "How do you measure pad thickness without taking the wheel off?",
-      a: "Vision AI photographs the pad through the spokes of the wheel with the phone torch on. It measures the visible portion of the friction material with a tolerance of plus or minus 0.5 mm by calibrating on the disc diameter it detects in the image. That precision holds as long as the shot is sharp and well lit.",
+      a: "Vision AI photographs the pad through the spokes of the wheel with the phone torch on. It measures the visible portion of the friction material by calibrating on the disc diameter it detects in the image. The shot must be sharp and well lit; only a check with the wheel off gives a reliable measurement.",
     },
     {
       q: "At what thickness should brake pads be changed?",
@@ -37,6 +38,7 @@ export function ArticleBrakePadDiscWearVision() {
         readingTime={9}
         category="Vision AI"
       >
+        <UpcomingNotice locale="en" />
         <p>
           Brakes are the most important part of your car — more than the
           engine, more than the gearbox, more than the suspension.
@@ -112,8 +114,7 @@ export function ArticleBrakePadDiscWearVision() {
           
           brake noise sound scan
           {" "}
-          catches what is audible. Together they cover 95% of brake
-          problems. If you see a pad at 4 mm and you already hear a
+          catches what is audible. Looking and listening complement each other. If you see a pad at 4 mm and you already hear a
           cyclic squeal, you are beyond normal use: there is probably
           a caliper or piston component involved. If you see a pad at 5
           mm with no noise, you still have three to four months ahead

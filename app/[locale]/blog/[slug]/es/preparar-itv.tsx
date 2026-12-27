@@ -14,9 +14,7 @@ export function ArticleESPrepararITV() {
         La ITV (Inspección Técnica de Vehículos) es obligatoria en España
         &mdash; y en toda Europa. Sin embargo, cada año miles de coches son
         rechazados por defectos que podrían haberse detectado y corregido
-        fácilmente antes de la cita. Según las estadísticas de las estaciones
-        ITV, aproximadamente <strong>un 30% de los vehículos</strong> no
-        supera la inspección a la primera. Y eso supone tiempo perdido, dinero
+        fácilmente antes de la cita. En 2025, el 19,1% de los vehículos no superó la primera inspección, según AECA-ITV. Y eso supone tiempo perdido, dinero
         extra y frustración innecesaria.
       </p>
       <p>
@@ -154,13 +152,13 @@ export function ArticleESPrepararITV() {
         <li><strong>El día de la ITV</strong> &mdash; Llega con el motor caliente (los monitores dan mejor lectura en caliente).</li>
       </ul>
 
-      <h2>Los 5 motivos de rechazo más frecuentes</h2>
+      <h2>Los motivos de rechazo más frecuentes</h2>
       <ol>
-        <li><strong>Iluminación defectuosa</strong> &mdash; bombillas fundidas o faros desalineados (28% de los rechazos)</li>
-        <li><strong>Emisiones fuera de norma</strong> &mdash; FAP obstruido, catalizador gastado, sonda lambda averiada (22%)</li>
-        <li><strong>Frenos desgastados</strong> &mdash; pastillas al límite, discos alabeados, líquido bajo (18%)</li>
-        <li><strong>Suspensión deteriorada</strong> &mdash; amortiguadores vencidos, rótulas con holgura (15%)</li>
-        <li><strong>Neumáticos en mal estado</strong> &mdash; dibujo insuficiente, deformaciones, presión incorrecta (10%)</li>
+        <li><strong>Alumbrado y señalización</strong>: bombillas fundidas o faros desalineados (23% de los defectos graves en 2025, según AECA-ITV)</li>
+        <li><strong>Emisiones contaminantes</strong>: FAP obstruido, catalizador gastado, sonda lambda averiada (22%)</li>
+        <li><strong>Ruedas, neumáticos y suspensión</strong>: dibujo insuficiente, amortiguadores vencidos (20%)</li>
+        <li><strong>Frenos</strong>: pastillas al límite, discos alabeados (11,4%)</li>
+        
       </ol>
 
       <h2>En resumen</h2>

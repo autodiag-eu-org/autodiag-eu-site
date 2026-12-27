@@ -58,9 +58,7 @@ export function ArticleOBD2FaultCodesExplainedUK() {
         <li>Under a cover near the fuse box (some French cars like Renault and Peugeot)</li>
       </ul>
       <p>
-        If you&apos;re struggling to find it, AutoDiag EU&apos;s app includes
-        a visual guide showing the OBD2 port location for over 677 vehicle
-        models. Just select your car and it will show you exactly where to look.
+        If you&apos;re struggling to find it, look in the owner&apos;s manual. Just select your car and it will show you exactly where to look.
       </p>
 
       <h2>How OBD2 fault codes are structured</h2>
@@ -74,7 +72,7 @@ export function ArticleOBD2FaultCodesExplainedUK() {
         <li>
           <strong>P (Powertrain):</strong> Engine, gearbox, fuel system,
           ignition, emissions. This is by far the most common type &mdash;
-          roughly 70% of all fault codes you&apos;ll encounter are P codes.
+          most of the fault codes you&apos;ll encounter are P codes.
         </li>
         <li>
           <strong>C (Chassis):</strong> ABS, traction control, stability
@@ -219,9 +217,7 @@ export function ArticleOBD2FaultCodesExplainedUK() {
       </ul>
       <p>
         The whole process takes about two minutes. AutoDiag EU goes further by
-        explaining each code in plain English, telling you whether it&apos;s
-        MOT-relevant, giving you an estimated repair cost in pounds, and even
-        suggesting what to check first.
+        explaining each code in plain English, telling you how serious it is when that is known, and suggesting what to check first.
       </p>
 
       <h2>Fault codes and the MOT</h2>
@@ -353,8 +349,8 @@ export function ArticleOBD2FaultCodesExplainedUK() {
         second tells you whether it&apos;s generic or specific, and the
         remaining digits narrow down the exact fault. With a &pound;15 dongle
         and a free app like AutoDiag EU, you can read these codes yourself in
-        minutes &mdash; saving &pound;50&ndash;&pound;100 per garage visit and
-        giving you the knowledge to make informed decisions about your car&apos;s
+        minutes, which gives
+        you the knowledge to make informed decisions about your car&apos;s
         maintenance. That&apos;s not just a nice-to-have &mdash; in the age of
         increasingly complex vehicles, it&apos;s becoming essential.
       </p>

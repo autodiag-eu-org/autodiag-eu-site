@@ -59,7 +59,7 @@ export function ArticleESPWarningLight() {
 
         <h2>Cause 1: wheel speed sensor</h2>
         <p>
-          The most common cause, about 40% of cases. The sensor
+          The most common cause. The sensor
           reads a toothed target on the hub. It gets contaminated by
           brake dust, snaps from impact, or simply ages. Replacement
           costs 70 to 180 GBP for the part, plus 50 to 100 GBP

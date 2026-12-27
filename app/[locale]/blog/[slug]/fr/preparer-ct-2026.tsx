@@ -22,7 +22,7 @@ export function ArticlePreparerCT2026() {
     },
     {
       q: "Quels sont les motifs de contre-visite les plus fréquents ?",
-      a: "Les quatre motifs qui reviennent le plus sont : l'éclairage (ampoules grillées, feux mal réglés), le freinage (disques usés, plaquettes, écarts de freinage gauche/droite), les émissions (codes défaut moteur actifs, fumée diesel) et les pneus (usure inégale, profondeur insuffisante). À eux quatre, ils représentent près de 70% des contre-visites en France.",
+      a: "Les quatre motifs qui reviennent le plus sont : l'éclairage (ampoules grillées, feux mal réglés), le freinage (disques usés, plaquettes, écarts de freinage gauche/droite), les émissions (codes défaut moteur actifs, fumée diesel) et les pneus (usure inégale, profondeur insuffisante). En 2025, 18,9% des voitures particulières ont dû repasser une contre-visite (bilan UTAC-OTC).",
     },
   ];
 
