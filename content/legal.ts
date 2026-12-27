@@ -291,7 +291,7 @@ Tem alguma pergunta? Escreva-nos para info@autodiag-eu.com.
       description: 'Datenschutzerklärung von AutoDiag EU: konform mit der DSGVO (EU) und dem Schweizer Datenschutzgesetz. Volle Transparenz über Ihre Daten.',
       body: `
 [[
-AutoDiag EU beachtet das **Schweizer Bundesgesetz über den Datenschutz (revDSG)**, in Kraft seit dem 1. September 2023, sowie die **Datenschutz-Grundverordnung (DSGVO)** der Europäischen Union. Diese doppelte Konformität sorgt für ein hohes Schutzniveau Ihrer personenbezogenen Daten, ob Sie in der Schweiz oder in der EU leben.
+AutoDiag EU beachtet das **Schweizer Bundesgesetz über den Datenschutz (revDSG)**, in Kraft seit dem 1. September 2023, sowie die **Datenschutz-Grundverordnung (DSGVO)** der Europäischen Union. Diese Regeln gelten, ob Sie in der Schweiz oder in der EU leben.
 ]]
 ## 1. Verantwortlicher
 AutoDiag EU (Unternehmen noch nicht eingetragen)
@@ -360,7 +360,7 @@ Bei Fragen zum Schutz Ihrer Daten schreiben Sie uns an info@autodiag-eu.com.
       description: 'Política de privacidad de AutoDiag EU: conforme con el RGPD (UE) y la ley suiza de protección de datos. Transparencia total sobre tus datos.',
       body: `
 [[
-AutoDiag EU respeta la **Ley Federal suiza de Protección de Datos (nLPD)**, en vigor desde el 1 de septiembre de 2023, y el **Reglamento General de Protección de Datos (RGPD)** de la Unión Europea. Esta doble conformidad garantiza un alto nivel de protección de tus datos personales, tanto si estás en Suiza como en la UE.
+AutoDiag EU respeta la **Ley Federal suiza de Protección de Datos (nLPD)**, en vigor desde el 1 de septiembre de 2023, y el **Reglamento General de Protección de Datos (RGPD)** de la Unión Europea. Estas normas se aplican tanto si estás en Suiza como en la UE.
 ]]
 ## 1. Responsable del tratamiento
 AutoDiag EU (sociedad aún no inscrita)
@@ -428,7 +428,7 @@ Para cualquier pregunta sobre la protección de tus datos, escríbenos a info@au
       description: 'Política de privacidade da AutoDiag EU: em conformidade com o RGPD (UE) e a lei suíça de proteção de dados. Transparência total sobre os seus dados.',
       body: `
 [[
-A AutoDiag EU respeita a **Lei Federal suíça sobre a Proteção de Dados (nLPD)**, em vigor desde 1 de setembro de 2023, e o **Regulamento Geral sobre a Proteção de Dados (RGPD)** da União Europeia. Esta dupla conformidade garante um elevado nível de proteção dos seus dados pessoais, quer esteja na Suíça ou na UE.
+A AutoDiag EU respeita a **Lei Federal suíça sobre a Proteção de Dados (nLPD)**, em vigor desde 1 de setembro de 2023, e o **Regulamento Geral sobre a Proteção de Dados (RGPD)** da União Europeia. Estas regras aplicam-se quer esteja na Suíça ou na UE.
 ]]
 ## 1. Responsável pelo tratamento
 AutoDiag EU (sociedade ainda não registada)

@@ -20,8 +20,8 @@ export async function generateMetadata({
       ? "Privacy Policy — UK GDPR & Swiss nDSG"
       : "Politique de confidentialité — RGPD et nDSG",
     description: isEn
-      ? "Privacy Policy for AutoDiag EU: compliant with UK GDPR, EU GDPR, and Swiss nDSG. Full transparency on how your personal data is processed."
-      : "Politique de confidentialité d'AutoDiag EU : double conformité RGPD (UE) et nDSG (Suisse). Transparence totale sur vos données.",
+      ? "AutoDiag EU privacy policy: the rules we follow (UK GDPR, EU GDPR, Swiss nDSG), the data we use and how long we keep it."
+      : "Politique de confidentialité d'AutoDiag EU : les règles suivies (RGPD, nDSG), les données utilisées et leur durée de conservation.",
     locale,
     path: "confidentialite",
   });
@@ -58,9 +58,7 @@ export default async function ConfidentialitePage({
                 <strong>
                   Swiss Federal Act on Data Protection (nDSG)
                 </strong>{" "}
-                which entered into force on 1 September 2023. This triple
-                compliance ensures the highest level of protection for your
-                personal data, whether you are in the United Kingdom,
+                which entered into force on 1 September 2023. These rules apply whether you are in the United Kingdom,
                 the European Union, or Switzerland.
               </p>
             </div>
@@ -386,8 +384,7 @@ export default async function ConfidentialitePage({
               <strong>
                 Règlement général sur la protection des données (RGPD)
               </strong>{" "}
-              de l&apos;Union européenne. Cette double conformité garantit le
-              plus haut niveau de protection de vos données personnelles, que
+              de l&apos;Union européenne. Ces règles s&apos;appliquent, que
               vous soyez en Suisse ou dans l&apos;UE.
             </p>
           </div>
