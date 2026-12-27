@@ -1,15 +1,18 @@
 {
   "name": "AutoDiag EU",
   "short_name": "AutoDiag",
-  "description": "Diagnostic automobile intelligent — scan audio IA, vision AI, 677 vehicules europeens",
-  "start_url": "/fr",
+  "description": "Diagnostic automobile OBD2, en clair",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#050510",
-  "theme_color": "#00e5ff",
+  "background_color": "#06080D",
+  "theme_color": "#06080D",
   "lang": "fr",
-  "categories": ["auto", "utilities"],
+  "categories": [
+    "auto",
+    "utilities"
+  ],
   "icons": [
     {
       "src": "/images/icon-192.png",
