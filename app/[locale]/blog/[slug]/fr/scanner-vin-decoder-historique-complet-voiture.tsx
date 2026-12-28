@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 
@@ -55,9 +54,7 @@ export function ArticleScannerVIN() {
           forment le VDS (Vehicle Descriptor Section) : ils encodent le
           modèle, le type de carrosserie, la motorisation et parfois le
           système de retenue. Les huit derniers caractères forment le VIS
-          (Vehicle Indicator Section) : le dixième caractère est l&apos;année
-          modèle (A = 2010, B = 2011, etc., en sautant I, O, Q, U, Z), le
-          onzième est l&apos;usine d&apos;assemblage, les six derniers
+          (Vehicle Indicator Section) : chez beaucoup de marques, le dixième caractère indique l&apos;année modèle et le onzième l&apos;usine, mais ce n&apos;est pas obligatoire en Europe : fiez-vous à la carte grise pour l&apos;âge. En général, les six derniers
           sont le numéro de série unique dans cette usine pour cette
           année.
         </p>
@@ -122,9 +119,7 @@ export function ArticleScannerVIN() {
           pays : la France, l&apos;Allemagne et la Belgique ont des bases
           CT solides, d&apos;autres pays sont plus lacunaires. Côté confidentialité, le VIN que vous saisissez dans AutoDiag EU est rangé dans votre garage, lié à votre compte ; notre politique de confidentialité explique à qui il est envoyé pour être décodé. Pour
           compléter avec une vérification électronique, passez par un
-          scan OBD2 qui révèle les codes en mémoire comme le{" "}
-          <Link href="/codes/p0011">P0011</Link> souvent lié à un
-          entretien négligé de la distribution.
+          scan OBD2 qui montre les codes en mémoire.
         </p>
       </ArticleLayoutV2>
     </>

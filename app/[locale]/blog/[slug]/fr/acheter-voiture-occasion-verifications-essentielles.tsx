@@ -10,7 +10,7 @@ export function ArticleAcheterOccasionVerifs() {
     },
     {
       q: "Peut-on effacer un voyant juste avant la vente ?",
-      a: "Oui, et beaucoup de vendeurs peu scrupuleux le font. Mais certains codes reviennent après quelques kilomètres, et surtout les valeurs de readiness (moniteurs OBD2) sont alors toutes à zéro. Un vendeur honnête n&apos;efface pas les codes juste avant la visite : les moniteurs sont prêts, ce qui signifie que le calculateur a eu le temps de se réinitialiser après les réparations.",
+      a: "Oui, et beaucoup de vendeurs peu scrupuleux le font. Mais certains codes reviennent après quelques kilomètres, et surtout les tests internes du moteur (moniteurs OBD2) repassent alors à « non terminé ». Il faut plusieurs trajets pour qu'ils se terminent. Si beaucoup de tests sont en attente, demandez pourquoi : une batterie débranchée donne le même résultat.",
     },
     {
       q: "Comment repérer un compteur trafiqué ?",
@@ -77,8 +77,7 @@ export function ArticleAcheterOccasionVerifs() {
           Regardez le sol où la voiture est stationnée. Une tache fraîche
           brune signale une fuite d&apos;huile. Verte, rose ou orange :
           c&apos;est du liquide de refroidissement. Rouge : ATF de boîte
-          automatique. Transparente : liquide de frein ou condensat
-          climatisation (bénin). Les couleurs parlent. Voir{" "}
+          automatique. Transparente et sans odeur, comme de l&apos;eau : c&apos;est la condensation de la climatisation, sans gravité. Transparente ou jaunâtre et grasse au toucher : c&apos;est peut-être du liquide de frein, et là, la voiture ne doit pas rouler. Les couleurs parlent. Voir{" "}
           <Link href="/blog/fuite-huile-liquide-frein-coolant-couleur-revele-panne">
             la couleur des fluides révèle la panne
           </Link>
@@ -89,8 +88,7 @@ export function ArticleAcheterOccasionVerifs() {
         <p>
           Les pneus racontent la géométrie et l&apos;usure. Usure centrale
           : surgonflage chronique. Usure sur les épaules : sous-gonflage
-          ou amortisseur mort. Usure en creux (cupping) : suspension ou
-          parallélisme. Usure uniforme avec profondeur inférieure à 3 mm : pneus à
+          ou amortisseur mort. Usure en vagues : amortisseurs ou équilibrage. Usure uniforme avec profondeur inférieure à 3 mm : pneus à
           changer, facteur à négocier. Vérifiez aussi les dates de
           fabrication (DOT) : des pneus de plus de 6 ans durcissent et
           perdent en adhérence, même avec du profil.

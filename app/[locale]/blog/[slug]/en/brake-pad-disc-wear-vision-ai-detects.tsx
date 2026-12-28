@@ -11,7 +11,7 @@ export function ArticleBrakePadDiscWearVision() {
     },
     {
       q: "At what thickness should brake pads be changed?",
-      a: "A new pad is 10 to 12 mm thick. At 4 mm you should plan the change within three months. At 3 mm the wear indicator will soon rub the disc and start squealing. At 2 mm you are riding the metal backing plate, which ruins the disc: immediate change and probably a disc replacement at the same time.",
+      a: "A new pad is 10 to 12 mm thick. At 4 mm you should plan the change within three months. At 3 mm the wear indicator will soon rub the disc and start squealing. At 2 mm, change them without delay: once the friction material is gone, the metal backing plate rubs on the disc, ruins it and brakes very badly.",
     },
     {
       q: "What is a scored or warped disc?",
@@ -144,12 +144,7 @@ export function ArticleBrakePadDiscWearVision() {
           GBP saved on brakes alone. Combine that with{" "}
           <Link href="/en/blog/how-to-prepare-car-for-mot">
             proper MOT preparation
-          </Link>{" "}
-          and a regular OBD2 scan (watch the{" "}
-          <Link href="/en/codes/p0325">P0325 knock sensor code</Link>{" "}
-          which can signal abnormal heat in the system), and you have
-          the complete equation: Vision AI + sound scan + OBD2 equals a
-          car without nasty surprises.
+          </Link>, and you avoid many of the nasty surprises with brakes.
         </p>
       </ArticleLayoutV2>
     </>

@@ -15,7 +15,7 @@ export function ArticleVisionLeaksUnderCar() {
     },
     {
       q: "Can I still drive if I see one drop a day under the car?",
-      a: "Usually yes, but check the affected level every few days. One drop of oil a day adds up to about 30 ml a month — top up accordingly. If it is brake fluid, stop driving immediately. The brake circuit tolerates no loss.",
+      a: "For oil, yes, as long as you check the level every week and book a garage visit. If it is brake fluid or fuel, do not drive: the brake circuit tolerates no loss, and fuel can catch fire.",
     },
     {
       q: "Should I put anything under the car for the scan?",
@@ -77,8 +77,7 @@ export function ArticleVisionLeaksUnderCar() {
         <h2>Severity by flow rate</h2>
         <p>
           Two identical looking stains do not tell the same story. A ten
-          centimetre pool after eight hours parked is a serious alert:
-          count on roughly 200 ml lost overnight. The same size accumulated
+          centimetre pool after eight hours parked is a serious alert. The same size accumulated
           over three weeks is a weep. That is why the app asks you how long
           the car has been parked. Using that figure, it works out a flow
           rate in millilitres per hour and classes it into four tiers:
@@ -103,10 +102,7 @@ export function ArticleVisionLeaksUnderCar() {
           drive normally, book the garage this week. Slow leak: check the
           level before every trip, repair within two weeks. Moderate leak:
           essential trips only, workshop within 48 hours. Critical brake
-          fluid or major coolant loss: do not drive, recovery truck. It is
-          the same logic as the{" "}
-          <Link href="/en/codes/p0128">P0128 code</Link> that flags a
-          sticking thermostat — anticipating is always cheaper.
+          fluid or major coolant loss: do not drive, recovery truck.
         </p>
 
         <h2>What the photo cannot do</h2>
@@ -115,13 +111,7 @@ export function ArticleVisionLeaksUnderCar() {
           replace a full mechanical diagnosis. It will not tell you which
           specific seal has failed — a lift inspection is needed for that.
           It misses internal leaks that never reach the ground, like a
-          head gasket pushing coolant into the oil gallery. For those
-          cases the{" "}
-          
-          engine sound scan
-          {" "}
-          takes over: it catches the micro-knocks a hidden leak creates on
-          the bearings.
+          head gasket pushing coolant into the oil gallery. For those cases, watch the levels: a fluid that drops with no stain on the ground, or a creamy deposit under the oil cap, needs a garage check.
         </p>
 
         <h2>The protocol that actually works</h2>
@@ -145,10 +135,7 @@ export function ArticleVisionLeaksUnderCar() {
           </Link>{" "}
           you can run in five minutes a month. The others: tyre wear, pad
           depth through the spokes, fluid levels under the bonnet,
-          external lighting. If you also run an OBD2 dongle, watch out for
-          the <Link href="/en/codes/p0420">P0420 code</Link> which often
-          accompanies an oil drip that has reached the catalytic converter.
-          Vision and Sound Scan complement each other.
+          external lighting. Reading the codes completes this check: a leak usually triggers no code at all.
         </p>
       </ArticleLayoutV2>
     </>

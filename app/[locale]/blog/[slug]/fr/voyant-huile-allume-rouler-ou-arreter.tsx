@@ -148,8 +148,7 @@ export function ArticleVoyantHuileAllume() {
         <p>
           Couleur rouge = stop immédiat. Couleur orange = jauge
           le jour même, puis rendez-vous. Si vous devez retenir une seule chose de cet
-          article, c&apos;est celle-là. Cette règle a sauvé plus de
-          moteurs que n&apos;importe quelle technologie de diagnostic.
+          article, c&apos;est celle-là.
         </p>
       </ArticleLayoutV2>
     </>

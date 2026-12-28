@@ -78,7 +78,7 @@ export function ArticleMostExpensiveRepairs2026() {
           Range: 350 to 1100 GBP. The EGR valve sticks from carbon
           build-up on diesels used mainly in town. Symptoms: jerks,
           black smoke, power loss, associated{" "}
-          <Link href="/en/codes/p0420">P0420 code</Link>. Professional
+          <Link href="/en/codes/p0401">P0401 code</Link>. Professional
           cleaning costs 130 to 270 GBP, full replacement 700 to 1100
           GBP.
         </p>
@@ -148,10 +148,7 @@ export function ArticleMostExpensiveRepairs2026() {
 
         <h2>Anticipation: your best ally</h2>
         <p>
-          Nine of these ten faults give weak signals detectable long
-          before total failure. A combined sound-OBD2-vision scan
-          once a month for 5 minutes catches most of these signals
-          before they turn into four-figure invoices. See{" "}
+          Many of these faults give signs before total failure. Once a month, look under the car, check the levels, listen to the cold start and read the codes: that is often where you see them coming. See{" "}
           <Link href="/en/blog/preventive-diagnostics-save-thousands-per-year">
             preventive diagnostics and their concrete savings
           </Link>

@@ -6,7 +6,7 @@ export function ArticlePreparerCTDiesel2026() {
   const faq: FaqItem[] = [
     {
       q: "Qu&apos;est-ce qui change au CT diesel en 2026 ?",
-      a: "Les seuils d&apos;opacimétrie restent exigeants : 1,5 m-1 pour les diesels d'après 2008 et 2,5 m-1 pour les plus anciens. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforcés sur les systèmes de dépollution prennent encore plus d&apos;importance.",
+      a: "Les seuils d&apos;opacimétrie restent exigeants : la valeur donnée par le constructeur s'applique d'abord. À défaut : 0,7 m-1 pour les Euro 6, 1,5 m-1 pour les diesels mis en circulation depuis juillet 2008, et avant cette date 2,5 m-1 sans turbo ou 3 m-1 avec turbo. Le contrôle visuel du FAP est obligatoire : FAP absent ou découpé = contre-visite automatique. L&apos;AdBlue est vérifié sur les Euro 6, toute défaillance SCR est pénalisée. En 2026, les contrôles renforcés sur les systèmes de dépollution prennent encore plus d&apos;importance.",
     },
     {
       q: "Comment éviter une contre-visite pour opacité ?",
@@ -61,10 +61,7 @@ export function ArticlePreparerCTDiesel2026() {
         <p>
           Le technicien monte un opacimètre sur la sortie d&apos;échappement
           et effectue trois accélérations libres moteur chaud. L&apos;appareil
-          mesure l&apos;absorption lumineuse des fumées. Seuils 2026 : 1,5
-          m-1 pour les diesels Euro 5 et Euro 6 (post-2011), 2,5 m-1 pour les
-          diesels anciens. Un FAP en bon état donne typiquement des valeurs
-          entre 0,2 et 0,8 m-1. Au-delà de 1,2, c&apos;est un avertissement sérieux.
+          mesure l&apos;absorption lumineuse des fumées. La valeur du constructeur s&apos;applique d&apos;abord. À défaut, la limite est de 0,7 m-1 pour les Euro 6, de 1,5 m-1 pour les diesels mis en circulation depuis juillet 2008, et avant cette date de 2,5 m-1 sans turbo ou 3 m-1 avec turbo. Avec un FAP en bon état, la mesure reste très basse : une valeur proche de la limite mérite une recherche.
         </p>
 
         <h2>Préparer le FAP avant le CT</h2>
@@ -91,9 +88,7 @@ export function ArticlePreparerCTDiesel2026() {
           nombre de redémarrages. Les causes fréquentes : capteur NOx aval
           en fin de vie (200 à 450 euros), injecteur AdBlue encrassé (180 à
           350 euros), cristallisation du réservoir en hiver, ou pompe
-          AdBlue fatiguée (350 à 600 euros). Un code{" "}
-          <Link href="/codes/p0420">P0420</Link> associe à des codes
-          P229F, P20EE ou P2BAD est typique. Scannez avant de passer le CT.
+          AdBlue fatiguée (350 à 600 euros). Les codes P20EE, P229F ou P2BAD sont typiques. Scannez avant de passer le CT.
         </p>
 
         <h2>Fuites d&apos;échappement : le silencieux montré du doigt</h2>

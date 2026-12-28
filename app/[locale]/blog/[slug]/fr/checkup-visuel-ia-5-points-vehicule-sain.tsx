@@ -92,8 +92,7 @@ export function ArticleCheckup5Points() {
           résiduelle de la garniture, détecte les traces de rainurage sur
           le disque (aspect strié), les débuts de vitrification et les
           marques de chauffe (teinte bleutée qui trahit une surchauffe).
-          Une plaquette à moins de 3 mm déclenche une alerte rouge : vous
-          avez environ 2000 km d&apos;autonomie restante. Une plaquette à 6
+          Une plaquette à moins de 3 mm déclenche une alerte rouge : prenez rendez-vous sans attendre. Une plaquette à 6
           mm est verte. Cette mesure précise épargne les surprises pendant
           un long trajet. Pour les détails, consultez{" "}
           <Link href="/blog/usure-plaquettes-disques-vision-ia-detecte">
@@ -113,8 +112,7 @@ export function ArticleCheckup5Points() {
           les courroies d'accessoires, repère une trace de suintement sur
           une durite. Si votre liquide de refroidissement est passé de vert
           franc à brun rouille, c&apos;est la signature d&apos;une
-          contamination à surveiller. Si votre huile est opaque sur la
-          jauge, vidange en retard. Quatre photos, quatre vérifications.
+          contamination à surveiller. La couleur de l&apos;huile ne dit pas si la vidange est en retard, surtout sur un diesel : fiez-vous à l&apos;intervalle du constructeur. Quatre photos, quatre vérifications.
         </p>
 
         <h2>Point 5 : l&apos;éclairage extérieur</h2>

@@ -74,9 +74,7 @@ export function ArticleFuiteCouleurRevele() {
           Les OAT (Organic Acid Technology) sont orange ou rose : G12+
           rose de Volkswagen, Dex-Cool orange de General Motors. Les HOAT
           (Hybrid Organic Acid Technology) mélangent les deux : jaune ou
-          turquoise. Chaque couleur signale une chimie différente, et
-          mélanger deux familles provoque une gélification qui détruit le
-          circuit. La Vision IA reconnaît la couleur, identifie le groupe,
+          turquoise. Les couleurs ne sont pas normalisées : c&apos;est la référence du manuel qui compte. Mélanger deux familles peut former des dépôts et réduire la protection du circuit. La Vision IA reconnaît la couleur, identifie le groupe,
           et vous prévient s&apos;il y a incohérence avec votre modèle de
           voiture. La fluidité est faible (presque comme de l&apos;eau),
           l&apos;odeur est légèrement sucrée. Position typique : devant le

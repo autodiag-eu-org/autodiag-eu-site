@@ -137,8 +137,7 @@ export function ArticleOilWarningLight() {
         <h2>The reflex that saves engines</h2>
         <p>
           Red colour = immediate stop. Amber colour = dipstick the same day, then an appointment. If you remember one thing from this
-          article, let it be that. This rule has saved more engines
-          than any diagnostic technology.
+          article, let it be that.
         </p>
       </ArticleLayoutV2>
     </>

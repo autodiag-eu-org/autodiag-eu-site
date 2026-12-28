@@ -53,8 +53,7 @@ export function ArticleUsurePrematureePneus() {
 
         <h2>Cinq motifs, cinq causes</h2>
         <p>
-          Dans quatre-vingt-dix pour cent des cas d&apos;usure anormale, on
-          retombe sur cinq familles. Usure centrale : le pneu est surgonflé,
+          La plupart des usures anormales se rangent en cinq familles. Usure centrale : le pneu est surgonflé,
           le contact se concentre au milieu et épargne les épaules. Usure des
           épaules : le pneu est sous-gonflé en permanence, les flancs
           s&apos;écrasent et déforment le contact. Usure interne marquée :
@@ -115,8 +114,7 @@ export function ArticleUsurePrematureePneus() {
           <Link href="/blog/preparer-controle-technique">
             contrôle technique
           </Link>
-          . Si vous passez le CT avec des pneus à 1,8 mm, vous avez une contre-visite quasi garantie dès qu&apos;une inégalité droite-gauche
-          dépasse quelques dixièmes. Avec la Vision IA, vous pouvez anticiper
+          . Si vous passez le CT avec des pneus à 1,8 mm, vous êtes tout près de la limite légale de 1,6 mm : quelques semaines de route suffisent pour passer dessous. Avec la Vision IA, vous pouvez anticiper
           deux mois à l&apos;avance, commander le train de pneus quand vous
           trouvez les meilleurs prix, et arriver au CT serein. Pour un train
           complet de pneus milieu de gamme en 205/55 R16, on parle de 380 à

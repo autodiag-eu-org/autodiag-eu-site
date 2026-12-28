@@ -14,7 +14,7 @@ export function ArticleBatterieFaiblesse() {
     },
     {
       q: "Comment tester une batterie soi-même ?",
-      a: "Un simple multimètre donne une première indication. Tension au repos après 2h d&apos;arrêt : doit être supérieure à 12,6V (100% charge). En dessous de 12,4V la batterie est à 75%. Sous 12,2V elle est à 50% et déjà dégradée. Pendant le démarrage, la tension ne doit jamais descendre sous 10V. Pour un test de capacité réel, il faut un testeur de charge ou un outil qui mesure la CCA (20 à 60 euros).",
+      a: "Un simple multimètre donne une première indication. Tension au repos après 2h d&apos;arrêt : environ 12,6V ou plus pour une batterie chargée. Vers 12,4V elle est à peu près aux trois quarts, vers 12,2V à la moitié. Pendant le démarrage, la tension ne doit jamais descendre sous 10V. Pour un test de capacité réel, il faut un testeur de charge ou un outil qui mesure la CCA (20 à 60 euros).",
     },
     {
       q: "Dois-je choisir une batterie au plomb ou AGM ?",
@@ -113,8 +113,7 @@ export function ArticleBatterieFaiblesse() {
         <h2>Tension au repos : le test de base</h2>
         <p>
           Moteur coupé depuis au moins 2 heures, mesurez aux bornes.
-          12,7V ou plus : batterie à 100%. 12,5V : 80%. 12,3V : 60%.
-          12,0V : 30%. Sous 11,8V : batterie déchargée ou en panne.
+          12,6V ou plus : batterie chargée. Vers 12,4V : environ trois quarts. Vers 12,2V : environ la moitié. Sous 12V : batterie presque vide, à recharger puis à tester.
           Ces valeurs supposent une batterie 12V classique. Pour une
           AGM, les paliers sont légèrement différents mais le
           principe reste identique.

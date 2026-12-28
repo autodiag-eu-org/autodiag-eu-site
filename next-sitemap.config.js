@@ -45,49 +45,15 @@ const enOnlyPages = [
 // Blog article groups — each group is a set of translations of the same article.
 // Entries in the same group are linked together via hreflang alternates.
 // Articles with no equivalent in another locale are standalone groups.
-const blogGroups = [
-  // Group: how to read OBD2 codes
-  [
-    { locale: 'fr', slug: 'comment-lire-code-defaut-obd2' },
-    { locale: 'en', slug: 'obd2-fault-codes-explained-uk' },
-    { locale: 'de', slug: 'obd2-fehlercodes-lesen-anleitung' },
-    { locale: 'es', slug: 'como-leer-codigos-fallo-obd2' },
-    { locale: 'pt', slug: 'como-ler-codigos-erro-obd2' },
-  ],
-  // Group: prepare CT / MOT / TÜV / ITV / IPO
-  [
-    { locale: 'fr', slug: 'preparer-controle-technique' },
-    { locale: 'en', slug: 'how-to-prepare-car-for-mot' },
-    { locale: 'de', slug: 'tuv-vorbereitung-checkliste' },
-    { locale: 'es', slug: 'preparar-itv-lista-completa' },
-    { locale: 'pt', slug: 'preparar-ipo-lista-completa' },
-  ],
-  // Group: 5 engine noises (no EN equivalent)
-  [
-    { locale: 'fr', slug: '5-bruits-moteur-a-ne-pas-ignorer' },
-    { locale: 'de', slug: '5-motorgerausche-nicht-ignorieren' },
-    { locale: 'es', slug: '5-ruidos-motor-no-ignorar' },
-    { locale: 'pt', slug: '5-ruidos-motor-nao-ignorar' },
-  ],
-  // Group: OBD2 in 5 minutes (no EN equivalent)
-  [
-    { locale: 'fr', slug: 'obd2-comprendre-en-5-minutes' },
-    { locale: 'de', slug: 'obd2-verstehen-in-5-minuten' },
-    { locale: 'es', slug: 'obd2-entender-en-5-minutos' },
-    { locale: 'pt', slug: 'obd2-compreender-em-5-minutos' },
-  ],
-  // Group: autodiag vs garage/workshop
-  [
-    { locale: 'fr', slug: 'autodiag-vs-garage-economies' },
-    { locale: 'en', slug: 'car-diagnostic-app-vs-garage-uk' },
-    { locale: 'de', slug: 'autodiag-vs-werkstatt-ersparnisse' },
-    { locale: 'es', slug: 'autodiag-vs-taller-ahorros' },
-    { locale: 'pt', slug: 'autodiag-vs-oficina-poupancas' },
-  ],
-  // EN-only standalone articles
-  [{ locale: 'en', slug: 'top-10-mot-failure-reasons-2026' }],
-  [{ locale: 'en', slug: 'best-obd2-app-uk-2026' }],
-];
+// Source unique : lib/blog-groups.ts (celle que les pages utilisent pour leurs hreflang), lue comme du texte.
+const blogGroups = (() => {
+  const src = require('fs').readFileSync(require('path').join(__dirname, 'lib', 'blog-groups.ts'), 'utf8');
+  const start = src.indexOf('export const blogTranslationGroups');
+  const body = src.slice(start, src.indexOf('\n];', start));
+  return [...body.matchAll(/\{([^{}]*)\}/g)]
+    .map((g) => [...g[1].matchAll(/\b(fr|en|de|es|pt):\s*"([^"]+)"/g)].map((m) => ({ locale: m[1], slug: m[2] })))
+    .filter((g) => g.length > 0);
+})();
 
 /**
  * Build hreflang alternate refs for a given page that exists in every locale.

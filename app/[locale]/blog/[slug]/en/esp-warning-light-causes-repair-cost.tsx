@@ -22,7 +22,7 @@ export function ArticleESPWarningLight() {
     },
     {
       q: "Which OBD2 codes typically accompany an ESP warning?",
-      a: "C0035 to C0050 for wheel speed sensors, C0196 for the steering angle sensor, C0265 for the ESP hydraulic block, C0710 for the yaw sensor. An OBD2 scan with access to chassis modules (not just engine) is required to read them — not all consumer scanners support it.",
+      a: "Codes starting with the letter C (chassis). Their meaning changes from one make to another: the same number does not always point to the same part. Look it up in your manufacturer's documentation. An OBD2 scan with access to chassis modules (not just engine) is required to read them — not all consumer scanners support it.",
     },
   ];
 
@@ -63,8 +63,7 @@ export function ArticleESPWarningLight() {
           reads a toothed target on the hub. It gets contaminated by
           brake dust, snaps from impact, or simply ages. Replacement
           costs 70 to 180 GBP for the part, plus 50 to 100 GBP
-          labour. A C0035 code (front left) or C0040 (front right)
-          identifies which wheel.
+          labour. The code read in the brake control unit usually tells you which wheel.
         </p>
 
         <h2>Cause 2: misaligned steering angle sensor</h2>

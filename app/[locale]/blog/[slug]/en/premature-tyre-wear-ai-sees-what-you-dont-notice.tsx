@@ -52,8 +52,7 @@ export function ArticleTyreWearAI() {
 
         <h2>Five patterns, five causes</h2>
         <p>
-          In ninety percent of abnormal wear cases, the problem belongs to
-          one of five families. Centre wear: the tyre is over-inflated,
+          Most abnormal wear belongs to one of five families. Centre wear: the tyre is over-inflated,
           contact concentrates in the middle and spares the shoulders.
           Shoulder wear: chronic under-inflation, the sidewalls squash and
           distort the contact patch. Marked inner edge wear: excessive
@@ -110,9 +109,7 @@ export function ArticleTyreWearAI() {
         <p>
           Tyres come down to weeks of planning around the{" "}
           <Link href="/en/blog/how-to-prepare-car-for-mot">MOT</Link>. Go
-          in with tyres at 1.8 mm and you are nearly guaranteed an advisory
-          the moment there is more than a couple of tenths between left
-          and right. With Vision AI you can anticipate two months out,
+          in with tyres at 1.8 mm and you are very close to the legal limit of 1.6 mm: a few weeks of driving can take you below it. With Vision AI you can anticipate two months out,
           order the tyre set when prices are best, and arrive at the MOT
           test bay in peace. For a mid-range set in 205/55 R16, expect 320
           to 460 GBP depending on brand. Rushing the day before the test

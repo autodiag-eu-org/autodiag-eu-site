@@ -71,9 +71,7 @@ export function ArticleFluidColourReveals() {
           green, still found on older Peugeots and Citroens. OAT
           (Organic Acid Technology) coolants are orange or pink: VW's
           G12+ pink, GM's Dex-Cool orange. HOAT (Hybrid Organic Acid
-          Technology) blends the two: yellow or turquoise. Each colour
-          signals a different chemistry, and mixing families causes a
-          gel that ruins the cooling circuit. Vision AI recognises the
+          Technology) blends the two: yellow or turquoise. Colours are not standardised: what counts is the specification in the handbook. Mixing two families can form deposits and reduce protection. Vision AI recognises the
           colour, identifies the family, and warns you if there is a
           mismatch with your car. Viscosity is low (almost like water),
           smell is faintly sweet. Typical location: front of the engine

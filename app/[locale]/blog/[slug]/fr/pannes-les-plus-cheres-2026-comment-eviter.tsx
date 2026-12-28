@@ -81,7 +81,7 @@ export function ArticlePannesPlusCheres2026() {
           Fourchette : 400 à 1200 euros. La vanne EGR se bloque par
           encrassement sur les diesels qui font surtout de la ville.
           Les symptômes : à-coups, fumée noire, perte de puissance, code{" "}
-          <Link href="/codes/p0420">P0420</Link> associe. Un nettoyage
+          <Link href="/codes/p0401">P0401</Link> associé. Un nettoyage
           professionnel coûte 150 à 300 euros, un remplacement complet
           800 à 1200 euros.
         </p>
@@ -155,11 +155,7 @@ export function ArticlePannesPlusCheres2026() {
 
         <h2>Anticipation : votre meilleur allié</h2>
         <p>
-          Neuf de ces dix pannes donnent des signaux faibles détectables
-          bien avant la casse complète. Un scan combiné son, OBD2 et vision
-          une fois par mois pendant 5 minutes attrape la majorité de ces
-          signaux avant qu&apos;ils ne deviennent des factures à quatre
-          chiffres. Voir{" "}
+          Beaucoup de ces pannes donnent des signes avant la casse complète. Une fois par mois, regardez sous la voiture, contrôlez les niveaux, écoutez le démarrage à froid et lisez les codes : c&apos;est souvent là qu&apos;on les voit venir. Voir{" "}
           <Link href="/blog/diagnostic-preventif-economiser-milliers-euros">
             le diagnostic préventif et ses économies concrètes
           </Link>

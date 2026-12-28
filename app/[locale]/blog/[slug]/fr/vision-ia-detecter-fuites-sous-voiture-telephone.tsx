@@ -15,7 +15,7 @@ export function ArticleVisionFuitesSousVoiture() {
     },
     {
       q: "Puis-je rouler si je vois une goutte par jour sous ma voiture ?",
-      a: "Oui, mais vérifiez le niveau concerné tous les trois jours. Une goutte d&apos;huile par jour fait environ 30 ml par mois : vous devez compenser. Si c&apos;est du liquide de frein, arrêtez immédiatement de rouler, le circuit ne tolère aucune perte.",
+      a: "Pour de l'huile, oui, en vérifiant le niveau chaque semaine et en prenant rendez-vous. Si c'est du liquide de frein ou du carburant, ne roulez pas : le circuit de freinage ne tolère aucune perte, et le carburant peut prendre feu.",
     },
     {
       q: "Faut-il placer quelque chose sous la voiture pour la détection ?",
@@ -79,8 +79,7 @@ export function ArticleVisionFuitesSousVoiture() {
         <h2>La gravité selon le débit</h2>
         <p>
           Deux taches identiques ne racontent pas la même histoire. Une tache
-          de dix centimètres apparue en huit heures de stationnement est une
-          alerte sérieuse : comptez une perte d&apos;environ 200 ml par nuit.
+          de dix centimètres apparue en huit heures de stationnement est une alerte sérieuse.
           La même tache accumulée sur trois semaines est un suintement à
           surveiller. C&apos;est pour ça que l&apos;application vous demande
           depuis combien de temps la voiture est garée. Avec cette donnée,
@@ -111,9 +110,7 @@ export function ArticleVisionFuitesSousVoiture() {
           limitez vos trajets au strict nécessaire, réparation sous
           quarante-huit heures. Fuite critique de liquide de frein ou de
           liquide de refroidissement important : ne roulez plus, remorquage
-          obligatoire. C&apos;est la même logique que le{" "}
-          <Link href="/codes/p0128">code P0128</Link> qui signale un
-          thermostat défaillant — anticiper coûte toujours moins cher.
+          obligatoire.
         </p>
 
         <h2>Ce que la photo ne peut pas faire</h2>
@@ -123,12 +120,7 @@ export function ArticleVisionFuitesSousVoiture() {
           quel joint précisément est en cause — il faudra une inspection sur
           pont. Elle ne détecte pas les fuites internes qui ne sortent pas au
           sol, comme un joint de culasse qui envoie du liquide de refroidissement dans
-          l&apos;huile. Pour ces cas, le{" "}
-          
-          scan sonore moteur
-          {" "}
-          prend le relais : il entend les micro-claquements que la fuite
-          interne produit sur les coussinets.
+          l&apos;huile. Pour ces cas, surveillez les niveaux : un liquide qui baisse sans tache au sol, ou un dépôt crème sous le bouchon d&apos;huile, doit être contrôlé au garage.
         </p>
 
         <h2>Le protocole qui marche</h2>
@@ -153,11 +145,7 @@ export function ArticleVisionFuitesSousVoiture() {
           </Link>{" "}
           que vous pouvez faire en cinq minutes chaque mois. Les autres
           points : usure des pneus, plaquettes à travers les rayons de jante,
-          niveaux sous le capot, éclairage extérieur. Si vous avez en plus
-          un dongle OBD2 connecté, pensez aussi au{" "}
-          <Link href="/codes/p0420">code P0420</Link> qui accompagne
-          souvent une fuite d&apos;huile qui a atteint le catalyseur. Les
-          deux technologies — Vision et Scan Sonore — se complètent.
+          niveaux sous le capot, éclairage extérieur. Une lecture des codes complète ce contrôle : une fuite ne déclenche en général aucun code.
         </p>
       </ArticleLayoutV2>
     </>

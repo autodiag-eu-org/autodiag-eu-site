@@ -10,7 +10,7 @@ export function ArticleExcessiveFuelConsumption() {
     },
     {
       q: "What is the most frequent cause of overconsumption?",
-      a: "A dirty MAF (mass air flow) sensor. It sends a biased value to the ECU which compensates by enriching the mixture. Dedicated spray cleaning: 12 GBP and 10 minutes. If that's not enough, replacement: 70 to 220 GBP. After the MAF come tired lambda sensors and fuel pressure out of range.",
+      a: "A dirty MAF (mass air flow) sensor. It sends a wrong value to the ECU, and the mixture is no longer right, especially under acceleration. Dedicated spray cleaning: 12 GBP and 10 minutes. If that's not enough, replacement: 70 to 220 GBP. After the MAF come tired lambda sensors and fuel pressure out of range.",
     },
     {
       q: "Does driving style really matter?",
@@ -74,9 +74,7 @@ export function ArticleExcessiveFuelConsumption() {
           The MAF (mass air flow) or MAP (manifold absolute
           pressure) sensor tells the ECU how much air is entering
           the engine. If it lies, the mixture is wrong. A fouled
-          MAF under-reads the flow, the ECU adds less fuel, then
-          listens to lambda feedback and corrects by enriching
-          persistently. Result: high LTFT, rising consumption.
+          MAF under-reads the flow, the ECU adds less fuel, then the lambda sensor notices and the ECU corrects. At a steady speed the mixture ends up almost right, but the correction stays high. When cold or at full load, when the sensor no longer guides the ECU, the dose is wrong: that is when the car runs badly and may use more fuel.
           Dedicated spray cleaning: 12 GBP and 10 minutes. A MAF
           past 120000 miles deserves replacement even after
           cleaning.

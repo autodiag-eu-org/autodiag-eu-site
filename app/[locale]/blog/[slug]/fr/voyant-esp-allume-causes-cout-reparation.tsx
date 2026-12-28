@@ -22,7 +22,7 @@ export function ArticleVoyantESPAllume() {
     },
     {
       q: "Quels codes OBD2 accompagnent généralement un voyant ESP ?",
-      a: "Les codes C0035 à C0050 pour les capteurs de vitesse de roue, C0196 pour le capteur d&apos;angle du volant, C0265 pour le bloc hydraulique ESP, C0710 pour le capteur de lacet. Un scan OBD2 avec accès aux modules châssis (pas seulement moteur) est nécessaire pour les lire — tous les scanners grand public ne le permettent pas.",
+      a: "Des codes qui commencent par la lettre C (châssis). Leur sens change selon la marque : le même numéro ne désigne pas toujours la même pièce. Cherchez-le dans la documentation de votre marque. Un scan OBD2 avec accès aux modules châssis (pas seulement moteur) est nécessaire pour les lire — tous les scanners grand public ne le permettent pas.",
     },
   ];
 
@@ -65,8 +65,7 @@ export function ArticleVoyantESPAllume() {
           capteur lit une cible crantée sur le moyeu. Il s'encrasse par
           dépôts de frein, se coupe par choc, ou vieillit simplement. Le
           remplacement coûte 80 à 200 euros pièce, plus 60 à 120 euros de
-          main d&apos;œuvre. Un code C0035 (roue avant gauche) ou C0040
-          (avant droite) identifie la roue concernée.
+          main d&apos;œuvre. Le code lu dans le calculateur de freinage indique le plus souvent la roue concernée.
         </p>
 
         <h2>Cause 2 : capteur d&apos;angle du volant désadapté</h2>

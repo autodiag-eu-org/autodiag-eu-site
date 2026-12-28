@@ -10,7 +10,7 @@ export function ArticleConsommationExcessiveCarburant() {
     },
     {
       q: "Quelle est la cause la plus fréquente de surconsommation ?",
-      a: "Le capteur MAF (débitmètre d&apos;air massique) encrassé. Il envoie une valeur biaisée au calculateur qui compense en enrichissant le mélange. Nettoyage au spray spécifique : 15 euros et 10 minutes. Si ça ne suffit pas, remplacement : 80 à 250 euros. Juste après le MAF, on trouve les sondes lambda fatiguées et les pressions de carburant hors plage.",
+      a: "Le capteur MAF (débitmètre d&apos;air massique) encrassé. Il envoie une valeur fausse au calculateur, et le mélange n'est plus bien dosé, surtout à l'accélération. Nettoyage au spray spécifique : 15 euros et 10 minutes. Si ça ne suffit pas, remplacement : 80 à 250 euros. Juste après le MAF, on trouve les sondes lambda fatiguées et les pressions de carburant hors plage.",
     },
     {
       q: "Le style de conduite compte-t-il vraiment ?",
@@ -77,9 +77,7 @@ export function ArticleConsommationExcessiveCarburant() {
           d&apos;admission) indique au calculateur la quantité
           d&apos;air qui entre dans le moteur. S&apos;il ment, le
           mélange est faussé. Un MAF encrassé sous-estime le débit, le
-          calculateur applique moins de carburant, puis écoute le
-          retour des lambdas et corrige en enrichissant durablement.
-          Résultat : LTFT élevé, consommation en hausse. Nettoyage au
+          calculateur applique moins de carburant, puis la sonde lambda le voit et il corrige. En roulant régulièrement, le mélange redevient presque juste, mais la correction reste élevée. À froid ou à pleine charge, quand la sonde ne guide plus le calculateur, le dosage est faux : c&apos;est là que la voiture marche mal et peut consommer plus. Nettoyage au
           spray dédié : 15 euros et 10 minutes. Un MAF au-delà de 200000
           km mérite un remplacement même après nettoyage.
         </p>

@@ -6,7 +6,7 @@ export function ArticleDieselMOT2026() {
   const faq: FaqItem[] = [
     {
       q: "What changes on the 2026 diesel MOT?",
-      a: "Smoke opacity thresholds remain strict: 1.5 m-1 for post-2008 diesels, 2.5 m-1 for older ones. Visual DPF inspection is mandatory: a removed or cut-out DPF means an automatic fail. AdBlue (SCR) is checked on Euro 6 vehicles, any SCR fault is penalised. In 2026 reinforced checks on emission-control systems matter even more.",
+      a: "Smoke opacity thresholds remain strict: the value on the manufacturer's plate applies. Without one: 0.7 m-1 for diesels first used from January 2014, 1.5 m-1 from July 2008, and before that 2.5 m-1 without a turbo or 3.0 m-1 with one. Visual DPF inspection is mandatory: a removed or cut-out DPF means an automatic fail. AdBlue (SCR) is checked on Euro 6 vehicles, any SCR fault is penalised. In 2026 reinforced checks on emission-control systems matter even more.",
     },
     {
       q: "How do I avoid a fail for smoke opacity?",
@@ -59,10 +59,7 @@ export function ArticleDieselMOT2026() {
         <p>
           The tester fits an opacimeter on the exhaust and performs
           three free accelerations with a hot engine. The device
-          measures light absorption by the fumes. 2026 thresholds: 1.5
-          m-1 for Euro 5 and Euro 6 diesels (post-2011), 2.5 m-1 for
-          older diesels. A healthy DPF typically reads between 0.2 and
-          0.8 m-1. Beyond 1.2, that is a serious warning.
+          measures light absorption by the fumes. The value on the manufacturer&apos;s plate applies. Without one, the limit is 0.7 m-1 for diesels first used from January 2014, 1.5 m-1 from July 2008, and before that 2.5 m-1 without a turbo or 3.0 m-1 with one. With a healthy DPF the reading stays very low: a value close to the limit is worth investigating.
         </p>
 
         <h2>Prepping the DPF before MOT day</h2>
@@ -88,8 +85,7 @@ export function ArticleDieselMOT2026() {
           causes: downstream NOx sensor at end of life (180 to 400
           GBP), fouled AdBlue injector (160 to 320 GBP), tank
           crystallisation in winter, or tired AdBlue pump (300 to 550
-          GBP). A <Link href="/en/codes/p0420">P0420 code</Link>{" "}
-          together with P229F, P20EE or P2BAD is typical. Scan before
+          GBP). Codes P20EE, P229F or P2BAD are typical. Scan before
           taking the MOT.
         </p>
 

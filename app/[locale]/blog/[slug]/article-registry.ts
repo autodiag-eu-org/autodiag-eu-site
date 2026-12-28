@@ -170,7 +170,6 @@ import { ArticleDELueftungspfeifen } from "./de/lueftungspfeifen-klimaanlage-dia
 import { ArticleDEBremsenquietschen } from "./de/bremsenquietschen-normal-oder-gefahr";
 import { ArticleDELenkungsklopfen } from "./de/lenkungsklopfen-traggelenk-lenkgetriebe-antriebswelle";
 import { ArticleDEFahrwerksgeraeusch } from "./de/fahrwerksgeraeusch-ki-erkennt-stossdaempfer";
-import { ArticleDEESPLeuchte } from "./de/esp-leuchte-ursachen-reparaturkosten";
 import { ArticleDEOBD2Unzureichend2026 } from "./de/warum-obd2-scanner-allein-nicht-mehr-ausreicht-2026";
 import { ArticleDEKennzeichenScannen } from "./de/kennzeichen-scannen-sofortige-fahrzeugidentifikation";
 import { ArticleDESonsInaudibles } from "./de/unhoerbare-geraeusche-ki-erkennt-was-ohr-nicht-hoert";
@@ -182,7 +181,6 @@ import { ArticleESSilbidoVentilacion } from "./es/silbido-ventilacion-diagnostic
 import { ArticleESChirridoFrenos } from "./es/chirrido-frenos-desgaste-normal-o-peligro";
 import { ArticleESGolpeteoDireccion } from "./es/golpeteo-direccion-rotula-cremallera-junta";
 import { ArticleESRuidoSuspension } from "./es/ruido-suspension-ia-identifica-amortiguador";
-import { ArticleESTestigoESP } from "./es/testigo-esp-encendido-causas-coste-reparacion";
 import { ArticleESOBD2NoBasta2026 } from "./es/por-que-escaner-obd2-solo-no-basta-2026";
 import { ArticleESEscanearMatricula } from "./es/escanear-matricula-identificacion-instantanea-vehiculo";
 import { ArticleESSonidosInaudibles } from "./es/sonidos-inaudibles-ia-detecta-lo-que-oido-no-puede";
@@ -194,7 +192,6 @@ import { ArticlePTAssobioVentilacao } from "./pt/assobio-ventilacao-diagnostico-
 import { ArticlePTChiarTravoes } from "./pt/chiar-travoes-desgaste-normal-ou-perigo";
 import { ArticlePTBatidaDirecao } from "./pt/batida-direcao-rotula-cremalheira-semi-eixo";
 import { ArticlePTRuidoSuspensao } from "./pt/ruido-suspensao-ia-identifica-amortecedor";
-import { ArticlePTLuzESP } from "./pt/luz-esp-acesa-causas-custo-reparacao";
 import { ArticlePTOBD2NaoBasta2026 } from "./pt/porque-scanner-obd2-sozinho-nao-basta-2026";
 import { ArticlePTScanearMatricula } from "./pt/scanear-matricula-identificacao-instantanea-veiculo";
 import { ArticlePTSonsInaudiveis } from "./pt/sons-inaudiveis-ia-deteta-o-que-ouvido-nao-consegue";
@@ -205,11 +202,8 @@ import { ArticleDE7Innenraumgeraeusche } from "./de/7-innenraumgeraeusche-niemal
 import { ArticleDEVorbeugendeKlangpruefung } from "./de/vorbeugende-klangpruefung-kaskadenrechnung-vermeiden";
 import { ArticleDEDreifachdiagnose } from "./de/dreifachdiagnose-klang-vision-obd2-ergaenzen-sich";
 import { ArticleDEMotorschadenVermeiden } from "./de/motorschaden-vermeiden-vorbeugende-klangdiagnose";
-import { ArticleDEVorzeitigerReifenverschleiss } from "./de/vorzeitiger-reifenverschleiss-ki-sieht-was-sie-nicht-bemerken";
-import { ArticleDEOellampeLeuchtet } from "./de/oellampe-leuchtet-weiterfahren-oder-stoppen";
 import { ArticleDEUnsichtbarerVerschleiss } from "./de/unsichtbarer-verschleiss-ein-teil-zerstoert-ein-anderes";
 import { ArticleDEMotorKlopfgeraeusch } from "./de/motor-klopfgeraeusch-ursachen-ki-diagnose";
-import { ArticleDETeuerstePannen2026 } from "./de/teuerste-pannen-2026-wie-vermeiden";
 import { ArticleDEAutodiagVsHerkoemmlicheWerkzeuge } from "./de/autodiag-eu-vs-herkoemmliche-werkzeuge-vergleich";
 
 /* ES translations batch 2 (10 articles) */
@@ -217,11 +211,8 @@ import { ArticleES7RuidosHabitaculo } from "./es/7-ruidos-habitaculo-nunca-ignor
 import { ArticleESControlPreventivoSonido } from "./es/control-preventivo-sonido-evitar-factura-cascada";
 import { ArticleESTripleDiagnostico } from "./es/triple-diagnostico-sonido-vision-obd2-se-complementan";
 import { ArticleESPrevenirRoturaMotor } from "./es/prevenir-rotura-motor-diagnostico-sonoro-preventivo";
-import { ArticleESDesgastePrematuroNeumaticos } from "./es/desgaste-prematuro-neumaticos-ia-ve-lo-que-no-notas";
-import { ArticleESTestigoAceite } from "./es/testigo-aceite-encendido-seguir-o-parar";
 import { ArticleESDesgasteInvisible } from "./es/desgaste-invisible-pieza-cansada-dana-otra";
 import { ArticleESGolpeteoMotor } from "./es/golpeteo-motor-causas-diagnostico-ia";
-import { ArticleESAveriasMasCaras2026 } from "./es/averias-mas-caras-2026-como-evitarlas";
 import { ArticleESAutodiagVsTradicionales } from "./es/autodiag-eu-vs-herramientas-tradicionales-comparacion";
 
 /* PT translations batch 2 (10 articles) */
@@ -229,54 +220,26 @@ import { ArticlePT7RuidosHabitaculo } from "./pt/7-ruidos-interior-carro-nao-ign
 import { ArticlePTControloPreventivoSom } from "./pt/controlo-preventivo-som-evitar-fatura-cascata";
 import { ArticlePTTriploDiagnostico } from "./pt/triplo-diagnostico-som-visao-obd2-completam-se";
 import { ArticlePTPrevenirAvariaMotor } from "./pt/prevenir-avaria-motor-diagnostico-sonoro-preventivo";
-import { ArticlePTDesgastePrematuroPneus } from "./pt/desgaste-prematuro-pneus-ia-ve-o-que-nao-nota";
-import { ArticlePTLuzOleoAcesa } from "./pt/luz-oleo-acesa-continuar-ou-parar";
 import { ArticlePTDesgasteInvisivel } from "./pt/desgaste-invisivel-peca-cansada-danifica-outra";
 import { ArticlePTBatidaMotor } from "./pt/batida-motor-causas-diagnostico-ia";
-import { ArticlePTAvariasMaisCaras2026 } from "./pt/avarias-mais-caras-2026-como-evitar";
 import { ArticlePTAutodiagVsTradicionais } from "./pt/autodiag-eu-vs-ferramentas-tradicionais-comparacao";
 
 /* DE translations batch 3 (10 articles) */
-import { ArticleDEDieselTUVVorbereitung2026 } from "./de/diesel-tuev-vorbereitung-2026-leitfaden";
-import { ArticleDEGebrauchtwagenKaufen } from "./de/gebrauchtwagen-kaufen-wichtige-pruefungen";
-import { ArticleDEHoherKraftstoffverbrauch } from "./de/hoher-kraftstoffverbrauch-ursachen-obd2";
-import { ArticleDEVerstopfterKatalysator } from "./de/verstopfter-katalysator-symptome-diagnose-loesungen";
-import { ArticleDEAutobatterieSchwaeche } from "./de/autobatterie-schwaechezeichen-vor-ausfall";
 import { ArticleDEDiagnoseZukunftTasche } from "./de/kfz-diagnose-zukunft-in-ihrer-tasche";
 import { ArticleDEFahrzeugGesundheitsscore } from "./de/fahrzeug-gesundheitsscore-berechnung-100-punkte";
-import { ArticleDEVorbeugendeDiagnose } from "./de/vorbeugende-diagnose-tausende-euro-sparen";
-import { ArticleDEKIVisionLeckagen } from "./de/ki-vision-leckagen-unter-auto-mit-handy-erkennen";
 import { ArticleDEKorrosionKIVision } from "./de/korrosion-rost-ki-vision-vor-tuev-erkennen";
 
 /* ES translations batch 3 (10 articles) */
-import { ArticleESPrepararITVDiesel2026 } from "./es/preparar-itv-diesel-2026-guia";
-import { ArticleESComprarSegundaManoVerifs } from "./es/comprar-coche-segunda-mano-verificaciones-esenciales";
-import { ArticleESConsumoExcesivoCombustible } from "./es/consumo-excesivo-combustible-causas-obd2";
-import { ArticleESCatalizadorObstruido } from "./es/catalizador-obstruido-sintomas-diagnostico-soluciones";
-import { ArticleESBateriaDebilidad } from "./es/bateria-coche-signos-debilidad-antes-averia";
 import { ArticleESDiagnosticoFuturoBolsillo } from "./es/diagnostico-automovil-futuro-en-tu-bolsillo";
 import { ArticleESPuntuacionSaludVehiculo } from "./es/puntuacion-salud-vehiculo-calculo-nota-100";
-import { ArticleESDiagnosticoPreventivo } from "./es/diagnostico-preventivo-ahorrar-miles-euros";
-import { ArticleESVisionFugasBajoCoche } from "./es/vision-ia-detectar-fugas-bajo-coche-movil";
 import { ArticleESCorrosionVisionIA } from "./es/detectar-corrosion-oxido-vision-ia-antes-itv";
 
 /* PT translations batch 3 (10 articles) */
-import { ArticlePTPrepararIPODiesel2026 } from "./pt/preparar-ipo-diesel-2026-guia";
-import { ArticlePTComprarUsadoVerifs } from "./pt/comprar-carro-usado-verificacoes-essenciais";
-import { ArticlePTConsumoExcessivoCombustivel } from "./pt/consumo-excessivo-combustivel-causas-obd2";
-import { ArticlePTCatalisadorEntupido } from "./pt/catalisador-entupido-sintomas-diagnostico-solucoes";
-import { ArticlePTBateriaFraqueza } from "./pt/bateria-carro-sinais-fraqueza-antes-avaria";
 import { ArticlePTDiagnosticoFuturoBolso } from "./pt/diagnostico-automovel-futuro-no-seu-bolso";
 import { ArticlePTPontuacaoSaudeVeiculo } from "./pt/pontuacao-saude-veiculo-calculo-nota-100";
-import { ArticlePTDiagnosticoPreventivo } from "./pt/diagnostico-preventivo-poupar-milhares-euros";
-import { ArticlePTVisaoIAFugasSobCarro } from "./pt/visao-ia-detetar-fugas-sob-carro-telemovel";
 import { ArticlePTCorrosaoVisaoIA } from "./pt/detetar-corrosao-ferrugem-visao-ia-antes-ipo";
 
 /* DE batch 4 */
-import { ArticleDECheckup5Punkte } from "./de/ki-sichtpruefung-5-punkte-gesundes-fahrzeug";
-import { ArticleDEFluessigkeitFarbeVerraet } from "./de/oel-bremsfluessigkeit-kuehlmittel-farbe-verraet-defekt";
-import { ArticleDEVINScannen } from "./de/vin-scannen-komplette-fahrzeughistorie-dekodieren";
-import { ArticleDEBremsbelagVerschleissKI } from "./de/bremsbelag-bremsscheiben-verschleiss-ki-vision-erkennt";
 import { ArticleDEMotorSpricht } from "./de/ihr-motor-spricht-ki-pannenerkennung-durch-klang";
 import { ArticleDE11PannenKlang } from "./de/11-motorpannen-erkennbar-durch-klanganalyse";
 import { ArticleDEZahnriemenKlang } from "./de/verschlissener-zahnriemen-durch-klang-erkennen";
@@ -285,10 +248,6 @@ import { ArticleDEWieSVMFunktioniert } from "./de/wie-svm-funktioniert-technolog
 import { ArticleDEDieselVsBenziner } from "./de/diesel-vs-benziner-ki-klangdiagnose-unterschiede";
 
 /* ES batch 4 */
-import { ArticleESChequeo5Puntos } from "./es/chequeo-visual-ia-5-puntos-vehiculo-sano";
-import { ArticleESFugaColorRevela } from "./es/fuga-aceite-liquido-frenos-refrigerante-color-revela-averia";
-import { ArticleESEscanearVIN } from "./es/escanear-vin-decodificar-historial-completo-coche";
-import { ArticleESDesgastePastillasVision } from "./es/desgaste-pastillas-discos-vision-ia-detecta";
 import { ArticleESMotorHabla } from "./es/tu-motor-habla-deteccion-averias-por-sonido";
 import { ArticleES11AveriasSonoras } from "./es/11-averias-motor-detectables-analisis-sonoro";
 import { ArticleESCorreaDistribucionSonido } from "./es/correa-distribucion-desgastada-detectar-por-sonido";
@@ -297,16 +256,59 @@ import { ArticleESComoFuncionaSVM } from "./es/como-funciona-svm-tecnologia-esca
 import { ArticleESDieselVsGasolinaSon } from "./es/diesel-vs-gasolina-diagnostico-sonoro-ia-diferencias";
 
 /* PT batch 4 */
-import { ArticlePTCheckup5Pontos } from "./pt/checkup-visual-ia-5-pontos-veiculo-saudavel";
-import { ArticlePTFugaCorRevela } from "./pt/fuga-oleo-liquido-travoes-refrigerante-cor-revela-avaria";
-import { ArticlePTScanearVIN } from "./pt/scanear-vin-descodificar-historico-completo-carro";
-import { ArticlePTDesgastePastilhasVisao } from "./pt/desgaste-pastilhas-discos-visao-ia-deteta";
 import { ArticlePTMotorFala } from "./pt/o-seu-motor-fala-detecao-avarias-por-som";
 import { ArticlePT11AvariasSonoras } from "./pt/11-avarias-motor-detetaveis-analise-sonora";
 import { ArticlePTCorreiaDistribuicaoSom } from "./pt/correia-distribuicao-gasta-detetar-pelo-som";
 import { ArticlePTChumaceiraFatigada } from "./pt/chumaceira-motor-fatigada-ia-ouve-a";
 import { ArticlePTComoFuncionaSVM } from "./pt/como-funciona-svm-tecnologia-scan-sonoro";
 import { ArticlePTDieselVsGasolinaSom } from "./pt/diesel-vs-gasolina-diagnostico-sonoro-ia-diferencas";
+
+/* DE, ES, PT : 45 articles du 29/12/2026 */
+import { ArticleDE2_DieselHuAuVorbereiten } from "./de/diesel-hu-au-vorbereiten";
+import { ArticleES2_PrepararItvDiesel } from "./es/preparar-itv-diesel";
+import { ArticlePT2_PrepararInspecaoDiesel } from "./pt/preparar-inspecao-diesel";
+import { ArticleDE2_TeuersteAutopannenVermeiden } from "./de/teuerste-autopannen-vermeiden";
+import { ArticleES2_AveriasMasCarasComoEvitarlas } from "./es/averias-mas-caras-como-evitarlas";
+import { ArticlePT2_AvariasMaisCarasComoEvitar } from "./pt/avarias-mais-caras-como-evitar";
+import { ArticleDE2_GebrauchtwagenKaufenCheckliste } from "./de/gebrauchtwagen-kaufen-checkliste";
+import { ArticleES2_ComprarCocheSegundaManoLista } from "./es/comprar-coche-segunda-mano-lista";
+import { ArticlePT2_ComprarCarroUsadoLista } from "./pt/comprar-carro-usado-lista";
+import { ArticleDE2_EspLeuchteAnUrsachen } from "./de/esp-leuchte-an-ursachen";
+import { ArticleES2_TestigoEspEncendidoCausas } from "./es/testigo-esp-encendido-causas";
+import { ArticlePT2_LuzEspAcesaCausas } from "./pt/luz-esp-acesa-causas";
+import { ArticleDE2_OellampeAnWeiterfahrenOderAnhalten } from "./de/oellampe-an-weiterfahren-oder-anhalten";
+import { ArticleES2_TestigoAceiteEncendidoQueHacer } from "./es/testigo-aceite-encendido-que-hacer";
+import { ArticlePT2_LuzOleoAcesaOQueFazer } from "./pt/luz-oleo-acesa-o-que-fazer";
+import { ArticleDE2_HoherKraftstoffverbrauchUrsachen } from "./de/hoher-kraftstoffverbrauch-ursachen";
+import { ArticleES2_ConsumoAltoCombustibleCausas } from "./es/consumo-alto-combustible-causas";
+import { ArticlePT2_ConsumoAltoCombustivelCausas } from "./pt/consumo-alto-combustivel-causas";
+import { ArticleDE2_KatalysatorVerstopftSymptome } from "./de/katalysator-verstopft-symptome";
+import { ArticleES2_CatalizadorObstruidoSintomas } from "./es/catalizador-obstruido-sintomas";
+import { ArticlePT2_CatalisadorEntupidoSintomas } from "./pt/catalisador-entupido-sintomas";
+import { ArticleDE2_AutobatterieSchwachAnzeichen } from "./de/autobatterie-schwach-anzeichen";
+import { ArticleES2_BateriaCocheDebilSenales } from "./es/bateria-coche-debil-senales";
+import { ArticlePT2_BateriaCarroFracaSinais } from "./pt/bateria-carro-fraca-sinais";
+import { ArticleDE2_AutoVorbeugendPruefen } from "./de/auto-vorbeugend-pruefen";
+import { ArticleES2_RevisionPreventivaCoche } from "./es/revision-preventiva-coche";
+import { ArticlePT2_VerificacaoPreventivaCarro } from "./pt/verificacao-preventiva-carro";
+import { ArticleDE2_FluessigkeitUnterDemAuto } from "./de/fluessigkeit-unter-dem-auto";
+import { ArticleES2_ManchaDebajoDelCoche } from "./es/mancha-debajo-del-coche";
+import { ArticlePT2_ManchaDebaixoDoCarro } from "./pt/mancha-debaixo-do-carro";
+import { ArticleDE2_ReifenverschleissUrsachen } from "./de/reifenverschleiss-ursachen";
+import { ArticleES2_DesgasteNeumaticosCausas } from "./es/desgaste-neumaticos-causas";
+import { ArticlePT2_DesgastePneusCausas } from "./pt/desgaste-pneus-causas";
+import { ArticleDE2_SichtpruefungAuto5Punkte } from "./de/sichtpruefung-auto-5-punkte";
+import { ArticleES2_RevisionVisualCoche5Puntos } from "./es/revision-visual-coche-5-puntos";
+import { ArticlePT2_VerificacaoVisualCarro5Pontos } from "./pt/verificacao-visual-carro-5-pontos";
+import { ArticleDE2_FarbeDerFluessigkeitLeck } from "./de/farbe-der-fluessigkeit-leck";
+import { ArticleES2_ColorFluidoFugaCoche } from "./es/color-fluido-fuga-coche";
+import { ArticlePT2_CorFluidoFugaCarro } from "./pt/cor-fluido-fuga-carro";
+import { ArticleDE2_FahrgestellnummerVinLesen } from "./de/fahrgestellnummer-vin-lesen";
+import { ArticleES2_NumeroBastidorVinLeer } from "./es/numero-bastidor-vin-leer";
+import { ArticlePT2_NumeroChassisVinLer } from "./pt/numero-chassis-vin-ler";
+import { ArticleDE2_BremsbelaegeBremsscheibenVerschleiss } from "./de/bremsbelaege-bremsscheiben-verschleiss";
+import { ArticleES2_DesgastePastillasDiscosFreno } from "./es/desgaste-pastillas-discos-freno";
+import { ArticlePT2_DesgastePastilhasDiscosTravao } from "./pt/desgaste-pastilhas-discos-travao";
 
 export const articleComponents: Record<string, () => JSX.Element> = {
   /* FR SEO long-tail series */
@@ -435,7 +437,6 @@ export const articleComponents: Record<string, () => JSX.Element> = {
   "bremsenquietschen-normal-oder-gefahr": ArticleDEBremsenquietschen,
   "lenkungsklopfen-traggelenk-lenkgetriebe-antriebswelle": ArticleDELenkungsklopfen,
   "fahrwerksgeraeusch-ki-erkennt-stossdaempfer": ArticleDEFahrwerksgeraeusch,
-  "esp-leuchte-ursachen-reparaturkosten": ArticleDEESPLeuchte,
   "warum-obd2-scanner-allein-nicht-mehr-ausreicht-2026": ArticleDEOBD2Unzureichend2026,
   "kennzeichen-scannen-sofortige-fahrzeugidentifikation": ArticleDEKennzeichenScannen,
   "unhoerbare-geraeusche-ki-erkennt-was-ohr-nicht-hoert": ArticleDESonsInaudibles,
@@ -456,7 +457,6 @@ export const articleComponents: Record<string, () => JSX.Element> = {
   "chirrido-frenos-desgaste-normal-o-peligro": ArticleESChirridoFrenos,
   "golpeteo-direccion-rotula-cremallera-junta": ArticleESGolpeteoDireccion,
   "ruido-suspension-ia-identifica-amortiguador": ArticleESRuidoSuspension,
-  "testigo-esp-encendido-causas-coste-reparacion": ArticleESTestigoESP,
   "por-que-escaner-obd2-solo-no-basta-2026": ArticleESOBD2NoBasta2026,
   "escanear-matricula-identificacion-instantanea-vehiculo": ArticleESEscanearMatricula,
   "sonidos-inaudibles-ia-detecta-lo-que-oido-no-puede": ArticleESSonidosInaudibles,
@@ -477,7 +477,6 @@ export const articleComponents: Record<string, () => JSX.Element> = {
   "chiar-travoes-desgaste-normal-ou-perigo": ArticlePTChiarTravoes,
   "batida-direcao-rotula-cremalheira-semi-eixo": ArticlePTBatidaDirecao,
   "ruido-suspensao-ia-identifica-amortecedor": ArticlePTRuidoSuspensao,
-  "luz-esp-acesa-causas-custo-reparacao": ArticlePTLuzESP,
   "porque-scanner-obd2-sozinho-nao-basta-2026": ArticlePTOBD2NaoBasta2026,
   "scanear-matricula-identificacao-instantanea-veiculo": ArticlePTScanearMatricula,
   "sons-inaudiveis-ia-deteta-o-que-ouvido-nao-consegue": ArticlePTSonsInaudiveis,
@@ -487,72 +486,38 @@ export const articleComponents: Record<string, () => JSX.Element> = {
   "vorbeugende-klangpruefung-kaskadenrechnung-vermeiden": ArticleDEVorbeugendeKlangpruefung,
   "dreifachdiagnose-klang-vision-obd2-ergaenzen-sich": ArticleDEDreifachdiagnose,
   "motorschaden-vermeiden-vorbeugende-klangdiagnose": ArticleDEMotorschadenVermeiden,
-  "vorzeitiger-reifenverschleiss-ki-sieht-was-sie-nicht-bemerken": ArticleDEVorzeitigerReifenverschleiss,
-  "oellampe-leuchtet-weiterfahren-oder-stoppen": ArticleDEOellampeLeuchtet,
   "unsichtbarer-verschleiss-ein-teil-zerstoert-ein-anderes": ArticleDEUnsichtbarerVerschleiss,
   "motor-klopfgeraeusch-ursachen-ki-diagnose": ArticleDEMotorKlopfgeraeusch,
-  "teuerste-pannen-2026-wie-vermeiden": ArticleDETeuerstePannen2026,
   "autodiag-eu-vs-herkoemmliche-werkzeuge-vergleich": ArticleDEAutodiagVsHerkoemmlicheWerkzeuge,
   /* ES batch 2 */
   "7-ruidos-habitaculo-nunca-ignorar": ArticleES7RuidosHabitaculo,
   "control-preventivo-sonido-evitar-factura-cascada": ArticleESControlPreventivoSonido,
   "triple-diagnostico-sonido-vision-obd2-se-complementan": ArticleESTripleDiagnostico,
   "prevenir-rotura-motor-diagnostico-sonoro-preventivo": ArticleESPrevenirRoturaMotor,
-  "desgaste-prematuro-neumaticos-ia-ve-lo-que-no-notas": ArticleESDesgastePrematuroNeumaticos,
-  "testigo-aceite-encendido-seguir-o-parar": ArticleESTestigoAceite,
   "desgaste-invisible-pieza-cansada-dana-otra": ArticleESDesgasteInvisible,
   "golpeteo-motor-causas-diagnostico-ia": ArticleESGolpeteoMotor,
-  "averias-mas-caras-2026-como-evitarlas": ArticleESAveriasMasCaras2026,
   "autodiag-eu-vs-herramientas-tradicionales-comparacion": ArticleESAutodiagVsTradicionales,
   /* PT batch 2 */
   "7-ruidos-interior-carro-nao-ignorar": ArticlePT7RuidosHabitaculo,
   "controlo-preventivo-som-evitar-fatura-cascata": ArticlePTControloPreventivoSom,
   "triplo-diagnostico-som-visao-obd2-completam-se": ArticlePTTriploDiagnostico,
   "prevenir-avaria-motor-diagnostico-sonoro-preventivo": ArticlePTPrevenirAvariaMotor,
-  "desgaste-prematuro-pneus-ia-ve-o-que-nao-nota": ArticlePTDesgastePrematuroPneus,
-  "luz-oleo-acesa-continuar-ou-parar": ArticlePTLuzOleoAcesa,
   "desgaste-invisivel-peca-cansada-danifica-outra": ArticlePTDesgasteInvisivel,
   "batida-motor-causas-diagnostico-ia": ArticlePTBatidaMotor,
-  "avarias-mais-caras-2026-como-evitar": ArticlePTAvariasMaisCaras2026,
   "autodiag-eu-vs-ferramentas-tradicionais-comparacao": ArticlePTAutodiagVsTradicionais,
   /* DE batch 3 */
-  "diesel-tuev-vorbereitung-2026-leitfaden": ArticleDEDieselTUVVorbereitung2026,
-  "gebrauchtwagen-kaufen-wichtige-pruefungen": ArticleDEGebrauchtwagenKaufen,
-  "hoher-kraftstoffverbrauch-ursachen-obd2": ArticleDEHoherKraftstoffverbrauch,
-  "verstopfter-katalysator-symptome-diagnose-loesungen": ArticleDEVerstopfterKatalysator,
-  "autobatterie-schwaechezeichen-vor-ausfall": ArticleDEAutobatterieSchwaeche,
   "kfz-diagnose-zukunft-in-ihrer-tasche": ArticleDEDiagnoseZukunftTasche,
   "fahrzeug-gesundheitsscore-berechnung-100-punkte": ArticleDEFahrzeugGesundheitsscore,
-  "vorbeugende-diagnose-tausende-euro-sparen": ArticleDEVorbeugendeDiagnose,
-  "ki-vision-leckagen-unter-auto-mit-handy-erkennen": ArticleDEKIVisionLeckagen,
   "korrosion-rost-ki-vision-vor-tuev-erkennen": ArticleDEKorrosionKIVision,
   /* ES batch 3 */
-  "preparar-itv-diesel-2026-guia": ArticleESPrepararITVDiesel2026,
-  "comprar-coche-segunda-mano-verificaciones-esenciales": ArticleESComprarSegundaManoVerifs,
-  "consumo-excesivo-combustible-causas-obd2": ArticleESConsumoExcesivoCombustible,
-  "catalizador-obstruido-sintomas-diagnostico-soluciones": ArticleESCatalizadorObstruido,
-  "bateria-coche-signos-debilidad-antes-averia": ArticleESBateriaDebilidad,
   "diagnostico-automovil-futuro-en-tu-bolsillo": ArticleESDiagnosticoFuturoBolsillo,
   "puntuacion-salud-vehiculo-calculo-nota-100": ArticleESPuntuacionSaludVehiculo,
-  "diagnostico-preventivo-ahorrar-miles-euros": ArticleESDiagnosticoPreventivo,
-  "vision-ia-detectar-fugas-bajo-coche-movil": ArticleESVisionFugasBajoCoche,
   "detectar-corrosion-oxido-vision-ia-antes-itv": ArticleESCorrosionVisionIA,
   /* PT batch 3 */
-  "preparar-ipo-diesel-2026-guia": ArticlePTPrepararIPODiesel2026,
-  "comprar-carro-usado-verificacoes-essenciais": ArticlePTComprarUsadoVerifs,
-  "consumo-excessivo-combustivel-causas-obd2": ArticlePTConsumoExcessivoCombustivel,
-  "catalisador-entupido-sintomas-diagnostico-solucoes": ArticlePTCatalisadorEntupido,
-  "bateria-carro-sinais-fraqueza-antes-avaria": ArticlePTBateriaFraqueza,
   "diagnostico-automovel-futuro-no-seu-bolso": ArticlePTDiagnosticoFuturoBolso,
   "pontuacao-saude-veiculo-calculo-nota-100": ArticlePTPontuacaoSaudeVeiculo,
-  "diagnostico-preventivo-poupar-milhares-euros": ArticlePTDiagnosticoPreventivo,
-  "visao-ia-detetar-fugas-sob-carro-telemovel": ArticlePTVisaoIAFugasSobCarro,
   "detetar-corrosao-ferrugem-visao-ia-antes-ipo": ArticlePTCorrosaoVisaoIA,
   /* DE batch 4 */
-  "ki-sichtpruefung-5-punkte-gesundes-fahrzeug": ArticleDECheckup5Punkte,
-  "oel-bremsfluessigkeit-kuehlmittel-farbe-verraet-defekt": ArticleDEFluessigkeitFarbeVerraet,
-  "vin-scannen-komplette-fahrzeughistorie-dekodieren": ArticleDEVINScannen,
-  "bremsbelag-bremsscheiben-verschleiss-ki-vision-erkennt": ArticleDEBremsbelagVerschleissKI,
   "ihr-motor-spricht-ki-pannenerkennung-durch-klang": ArticleDEMotorSpricht,
   "11-motorpannen-erkennbar-durch-klanganalyse": ArticleDE11PannenKlang,
   "verschlissener-zahnriemen-durch-klang-erkennen": ArticleDEZahnriemenKlang,
@@ -560,10 +525,6 @@ export const articleComponents: Record<string, () => JSX.Element> = {
   "wie-svm-funktioniert-technologie-hinter-klangscan": ArticleDEWieSVMFunktioniert,
   "diesel-vs-benziner-ki-klangdiagnose-unterschiede": ArticleDEDieselVsBenziner,
   /* ES batch 4 */
-  "chequeo-visual-ia-5-puntos-vehiculo-sano": ArticleESChequeo5Puntos,
-  "fuga-aceite-liquido-frenos-refrigerante-color-revela-averia": ArticleESFugaColorRevela,
-  "escanear-vin-decodificar-historial-completo-coche": ArticleESEscanearVIN,
-  "desgaste-pastillas-discos-vision-ia-detecta": ArticleESDesgastePastillasVision,
   "tu-motor-habla-deteccion-averias-por-sonido": ArticleESMotorHabla,
   "11-averias-motor-detectables-analisis-sonoro": ArticleES11AveriasSonoras,
   "correa-distribucion-desgastada-detectar-por-sonido": ArticleESCorreaDistribucionSonido,
@@ -571,14 +532,56 @@ export const articleComponents: Record<string, () => JSX.Element> = {
   "como-funciona-svm-tecnologia-escaneo-sonoro": ArticleESComoFuncionaSVM,
   "diesel-vs-gasolina-diagnostico-sonoro-ia-diferencias": ArticleESDieselVsGasolinaSon,
   /* PT batch 4 */
-  "checkup-visual-ia-5-pontos-veiculo-saudavel": ArticlePTCheckup5Pontos,
-  "fuga-oleo-liquido-travoes-refrigerante-cor-revela-avaria": ArticlePTFugaCorRevela,
-  "scanear-vin-descodificar-historico-completo-carro": ArticlePTScanearVIN,
-  "desgaste-pastilhas-discos-visao-ia-deteta": ArticlePTDesgastePastilhasVisao,
   "o-seu-motor-fala-detecao-avarias-por-som": ArticlePTMotorFala,
   "11-avarias-motor-detetaveis-analise-sonora": ArticlePT11AvariasSonoras,
   "correia-distribuicao-gasta-detetar-pelo-som": ArticlePTCorreiaDistribuicaoSom,
   "chumaceira-motor-fatigada-ia-ouve-a": ArticlePTChumaceiraFatigada,
   "como-funciona-svm-tecnologia-scan-sonoro": ArticlePTComoFuncionaSVM,
   "diesel-vs-gasolina-diagnostico-sonoro-ia-diferencas": ArticlePTDieselVsGasolinaSom,
+  /* DE, ES, PT : 45 articles du 29/12/2026 */
+  "diesel-hu-au-vorbereiten": ArticleDE2_DieselHuAuVorbereiten,
+  "preparar-itv-diesel": ArticleES2_PrepararItvDiesel,
+  "preparar-inspecao-diesel": ArticlePT2_PrepararInspecaoDiesel,
+  "teuerste-autopannen-vermeiden": ArticleDE2_TeuersteAutopannenVermeiden,
+  "averias-mas-caras-como-evitarlas": ArticleES2_AveriasMasCarasComoEvitarlas,
+  "avarias-mais-caras-como-evitar": ArticlePT2_AvariasMaisCarasComoEvitar,
+  "gebrauchtwagen-kaufen-checkliste": ArticleDE2_GebrauchtwagenKaufenCheckliste,
+  "comprar-coche-segunda-mano-lista": ArticleES2_ComprarCocheSegundaManoLista,
+  "comprar-carro-usado-lista": ArticlePT2_ComprarCarroUsadoLista,
+  "esp-leuchte-an-ursachen": ArticleDE2_EspLeuchteAnUrsachen,
+  "testigo-esp-encendido-causas": ArticleES2_TestigoEspEncendidoCausas,
+  "luz-esp-acesa-causas": ArticlePT2_LuzEspAcesaCausas,
+  "oellampe-an-weiterfahren-oder-anhalten": ArticleDE2_OellampeAnWeiterfahrenOderAnhalten,
+  "testigo-aceite-encendido-que-hacer": ArticleES2_TestigoAceiteEncendidoQueHacer,
+  "luz-oleo-acesa-o-que-fazer": ArticlePT2_LuzOleoAcesaOQueFazer,
+  "hoher-kraftstoffverbrauch-ursachen": ArticleDE2_HoherKraftstoffverbrauchUrsachen,
+  "consumo-alto-combustible-causas": ArticleES2_ConsumoAltoCombustibleCausas,
+  "consumo-alto-combustivel-causas": ArticlePT2_ConsumoAltoCombustivelCausas,
+  "katalysator-verstopft-symptome": ArticleDE2_KatalysatorVerstopftSymptome,
+  "catalizador-obstruido-sintomas": ArticleES2_CatalizadorObstruidoSintomas,
+  "catalisador-entupido-sintomas": ArticlePT2_CatalisadorEntupidoSintomas,
+  "autobatterie-schwach-anzeichen": ArticleDE2_AutobatterieSchwachAnzeichen,
+  "bateria-coche-debil-senales": ArticleES2_BateriaCocheDebilSenales,
+  "bateria-carro-fraca-sinais": ArticlePT2_BateriaCarroFracaSinais,
+  "auto-vorbeugend-pruefen": ArticleDE2_AutoVorbeugendPruefen,
+  "revision-preventiva-coche": ArticleES2_RevisionPreventivaCoche,
+  "verificacao-preventiva-carro": ArticlePT2_VerificacaoPreventivaCarro,
+  "fluessigkeit-unter-dem-auto": ArticleDE2_FluessigkeitUnterDemAuto,
+  "mancha-debajo-del-coche": ArticleES2_ManchaDebajoDelCoche,
+  "mancha-debaixo-do-carro": ArticlePT2_ManchaDebaixoDoCarro,
+  "reifenverschleiss-ursachen": ArticleDE2_ReifenverschleissUrsachen,
+  "desgaste-neumaticos-causas": ArticleES2_DesgasteNeumaticosCausas,
+  "desgaste-pneus-causas": ArticlePT2_DesgastePneusCausas,
+  "sichtpruefung-auto-5-punkte": ArticleDE2_SichtpruefungAuto5Punkte,
+  "revision-visual-coche-5-puntos": ArticleES2_RevisionVisualCoche5Puntos,
+  "verificacao-visual-carro-5-pontos": ArticlePT2_VerificacaoVisualCarro5Pontos,
+  "farbe-der-fluessigkeit-leck": ArticleDE2_FarbeDerFluessigkeitLeck,
+  "color-fluido-fuga-coche": ArticleES2_ColorFluidoFugaCoche,
+  "cor-fluido-fuga-carro": ArticlePT2_CorFluidoFugaCarro,
+  "fahrgestellnummer-vin-lesen": ArticleDE2_FahrgestellnummerVinLesen,
+  "numero-bastidor-vin-leer": ArticleES2_NumeroBastidorVinLeer,
+  "numero-chassis-vin-ler": ArticlePT2_NumeroChassisVinLer,
+  "bremsbelaege-bremsscheiben-verschleiss": ArticleDE2_BremsbelaegeBremsscheibenVerschleiss,
+  "desgaste-pastillas-discos-freno": ArticleES2_DesgastePastillasDiscosFreno,
+  "desgaste-pastilhas-discos-travao": ArticlePT2_DesgastePastilhasDiscosTravao,
 };

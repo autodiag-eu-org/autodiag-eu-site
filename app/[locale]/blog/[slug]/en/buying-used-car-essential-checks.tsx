@@ -10,7 +10,7 @@ export function ArticleBuyingUsedCarChecks() {
     },
     {
       q: "Can a seller clear a warning light just before sale?",
-      a: "Yes, and many unscrupulous sellers do. But some codes return after a few miles, and crucially the readiness monitors are then all at zero. An honest seller does not clear codes right before a viewing: the monitors are ready, meaning the ECU had time to re-evaluate its systems after any repairs.",
+      a: "Yes, and many unscrupulous sellers do. But some codes return after a few miles, and crucially the engine self-tests (readiness monitors) go back to “not ready”. They need several trips to complete. If many are pending, ask why: a disconnected battery has the same effect.",
     },
     {
       q: "How do I spot a tampered odometer?",
@@ -72,8 +72,7 @@ export function ArticleBuyingUsedCarChecks() {
         <p>
           Look at the ground where the car is parked. A fresh brown
           stain signals an oil leak. Green, pink or orange means
-          coolant. Red is automatic transmission fluid. Clear is
-          either brake fluid or AC condensate (benign). Colours tell
+          coolant. Red is automatic transmission fluid. Clear and odourless, like water, is air-conditioning condensation and harmless. Clear or yellowish and oily to the touch may be brake fluid: in that case the car must not be driven. Colours tell
           the story. See{" "}
           <Link href="/en/blog/oil-brake-fluid-coolant-leak-colour-reveals-fault">
             how fluid colour reveals the fault
@@ -85,7 +84,7 @@ export function ArticleBuyingUsedCarChecks() {
         <p>
           Tyres reveal geometry and wear. Centre wear: chronic
           overinflation. Shoulder wear: underinflation or dead shock
-          absorber. Feathering and cupping: suspension or alignment.
+          absorber. Wavy wear: shock absorbers or wheel balance.
           Uniform wear with depth under 3 mm: tyres to change, a
           negotiation factor. Also check manufacturing dates (DOT):
           tyres older than 6 years harden and lose grip even if

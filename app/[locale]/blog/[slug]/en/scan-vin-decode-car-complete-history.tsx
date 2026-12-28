@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArticleLayoutV2 } from "../_shared/ArticleLayoutV2";
 import { FaqJsonLd, type FaqItem } from "../_shared/FaqJsonLd";
 
@@ -52,9 +51,7 @@ export function ArticleScanVIN() {
           VF1 is Renault France, WVW is Volkswagen Germany. The next six
           form the VDS (Vehicle Descriptor Section): model, body style,
           engine family, sometimes the restraint system. The final
-          eight form the VIS (Vehicle Indicator Section): the tenth
-          character encodes model year (A is 2010, B is 2011 and so on,
-          skipping I, O, Q, U, Z), the eleventh is the assembly plant,
+          eight form the VIS (Vehicle Indicator Section): with many makes the tenth character gives the model year and the eleventh the plant, but this is not mandatory in Europe: trust the V5C for the age. Usually
           the last six are the serial number for that plant and year.
         </p>
 
@@ -114,10 +111,7 @@ export function ArticleScanVIN() {
           of history depends on country: the UK, France, Germany and
           Belgium have robust MOT/CT databases, other countries are
           thinner. On the privacy side, the VIN you enter in AutoDiag EU is kept in your garage, linked to your account; our privacy policy explains who receives it for decoding. To
-          round it off with an electronic check, add an OBD2 scan that
-          exposes the stored codes — including the{" "}
-          <Link href="/en/codes/p0011">P0011 code</Link> often linked
-          to neglected timing maintenance.
+          round it off with an electronic check, add an OBD2 scan that shows the stored codes.
         </p>
       </ArticleLayoutV2>
     </>

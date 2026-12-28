@@ -85,8 +85,7 @@ export function ArticleVisualCheckup5Points() {
           shot. Same on the left. Vision AI measures residual friction
           material, detects scoring on the disc (striated surface),
           early glazing, and the bluish tint that gives away overheating.
-          A pad below 3 mm triggers a red alert: you have roughly 1200
-          miles of life left. A pad at 6 mm is green. That precise
+          A pad below 3 mm triggers a red alert: book a garage visit without delay. A pad at 6 mm is green. That precise
           measurement saves long-trip surprises. Full detail in the{" "}
           <Link href="/en/blog/brake-pad-disc-wear-vision-ai-detects">
             brake pad and disc wear article
@@ -103,8 +102,7 @@ export function ArticleVisualCheckup5Points() {
           tanks, spots early cracking on accessory belts, detects any
           seeping trace on a hose. If your coolant has shifted from
           bright green to a rust brown, that is a contamination alert.
-          If your oil is opaque on the dipstick, the service is
-          overdue. Four photos, four checks.
+          Oil colour does not tell you whether the service is overdue, especially on a diesel: trust the manufacturer&apos;s interval. Four photos, four checks.
         </p>
 
         <h2>Point 5: exterior lighting</h2>

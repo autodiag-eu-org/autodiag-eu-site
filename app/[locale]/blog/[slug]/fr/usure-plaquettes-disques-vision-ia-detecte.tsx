@@ -11,7 +11,7 @@ export function ArticleUsurePlaquettesVision() {
     },
     {
       q: "À partir de quelle épaisseur faut-il changer les plaquettes ?",
-      a: "Une plaquette neuve mesure entre 10 et 12 mm. À 4 mm, vous devez planifier le changement dans les trois mois. À 3 mm, le témoin d&apos;usure va bientôt frotter le disque et déclencher un grincement. À 2 mm, vous roulez sur la plaque support et vous abîmez le disque : changement immédiat et probablement remplacement du disque aussi.",
+      a: "Une plaquette neuve mesure entre 10 et 12 mm. À 4 mm, vous devez planifier le changement dans les trois mois. À 3 mm, le témoin d&apos;usure va bientôt frotter le disque et déclencher un grincement. À 2 mm, changez-les sans attendre : quand la garniture est finie, la plaque métallique frotte sur le disque, l'abîme et freine très mal.",
     },
     {
       q: "Qu&apos;est-ce qu'un disque voilé ou rayé ?",
@@ -158,12 +158,7 @@ export function ArticleUsurePlaquettesVision() {
           vous combinez avec la{" "}
           <Link href="/blog/preparer-controle-technique">
             préparation du contrôle technique
-          </Link>{" "}
-          et un scan OBD2 régulier (surveillez le{" "}
-          <Link href="/codes/p0325">code P0325 cliquetis</Link> qui
-          peut signer une chauffe anormale du système), vous avez
-          l&apos;équation complète : Vision IA + scan sonore + OBD2 = un
-          véhicule sans mauvaise surprise.
+          </Link>, vous évitez une bonne partie des mauvaises surprises sur les freins.
         </p>
       </ArticleLayoutV2>
     </>
