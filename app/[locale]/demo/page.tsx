@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { generatePageMetadata } from "@/lib/seo";
 import AppSimulator from "@/components/tools/AppSimulator";
 
@@ -11,6 +11,7 @@ export async function generateMetadata({
   params,
 }: DemoPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "demo" });
   return generatePageMetadata({
     title: t("metaTitle"),
@@ -20,7 +21,9 @@ export async function generateMetadata({
   });
 }
 
-export default async function DemoPage() {
+export default async function DemoPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations("demo");
 
   return (

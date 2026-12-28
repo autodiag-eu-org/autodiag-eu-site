@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import HeroSection from "@/components/landing/HeroSection";
 import StatsBar from "@/components/landing/StatsBar";
 import DiagnosticExpress from "@/components/landing/DiagnosticExpress";
@@ -17,6 +18,7 @@ interface LandingPageProps {
 
 export default async function LandingPage({ params }: LandingPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const softwareAppSchema = buildSoftwareApplicationSchema(locale);
   const webSiteSchema = buildWebSiteSchema(locale);
 

@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { UI, uiLang } from "@/lib/ui-text";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -19,6 +20,7 @@ export async function generateMetadata({
   params,
 }: BlogPostPageProps): Promise<Metadata> {
   const { locale, slug } = await params;
+  setRequestLocale(locale);
   const post = getBlogPost(slug);
   if (!post) return { title: `${UI.articleNotFound[uiLang(locale)]} | AutoDiag EU` };
 
@@ -35,6 +37,7 @@ export async function generateMetadata({
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { locale, slug } = await params;
+  setRequestLocale(locale);
 
   const ArticleComponent = articleComponents[slug];
   const post = getBlogPost(slug);

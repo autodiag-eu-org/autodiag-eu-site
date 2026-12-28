@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { getBlogPostsByLocale } from "@/lib/blog";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { lp } from '@/lib/links';
 
 interface BlogPageProps {
@@ -21,6 +21,7 @@ export async function generateMetadata({
   params,
 }: BlogPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "blog" });
   return generatePageMetadata({
     title: t("metaTitle"),
@@ -32,6 +33,7 @@ export async function generateMetadata({
 
 export default async function BlogPage({ params }: BlogPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const posts = getBlogPostsByLocale(locale)
     .slice()
     .sort((a, b) => b.date.localeCompare(a.date));

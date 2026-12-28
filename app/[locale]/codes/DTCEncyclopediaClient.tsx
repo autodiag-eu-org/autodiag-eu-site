@@ -51,11 +51,14 @@ function DTCEncyclopediaContent({ initialCodes, locale = "fr" }: DTCEncyclopedia
   return (
     <>
       <div className="mb-6">
-        <DTCSearch
-          onSearch={handleSearch}
-          resultCount={filteredCodes.length}
-          totalCount={initialCodes.length}
-        />
+        {/* Seule la recherche lit l'adresse : la liste des codes reste dans la page préparée d'avance (liens lus par Google). */}
+        <Suspense>
+          <DTCSearch
+            onSearch={handleSearch}
+            resultCount={filteredCodes.length}
+            totalCount={initialCodes.length}
+          />
+        </Suspense>
       </div>
 
       <div className="mb-8">

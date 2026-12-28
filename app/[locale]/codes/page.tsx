@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getAllCodes } from "@/lib/dtc";
 import { generatePageMetadata } from "@/lib/seo";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import DTCEncyclopediaClient from "./DTCEncyclopediaClient";
 import Link from "next/link";
 import { lp } from "@/lib/links";
@@ -23,6 +23,7 @@ export async function generateMetadata({
   params,
 }: CodesPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "codes" });
   return generatePageMetadata({
     title: t("metaTitle"),
@@ -36,6 +37,7 @@ export default async function CodesPage({
   params,
 }: CodesPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const allCodes = getAllCodes();
   const t = await getTranslations({ locale, namespace: "codes" });
 

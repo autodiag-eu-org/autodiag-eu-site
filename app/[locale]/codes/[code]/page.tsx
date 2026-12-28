@@ -8,7 +8,7 @@ import {
 } from "@/lib/dtc";
 import { generateDTCMetadata } from "@/lib/seo";
 import { locales } from "@/lib/i18n";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import SchemaMarkup from "@/components/shared/SchemaMarkup";
 import DTCDetail from "@/components/codes/DTCDetail";
@@ -43,6 +43,7 @@ export async function generateMetadata({
   params,
 }: CodePageProps): Promise<Metadata> {
   const { locale, code } = await params;
+  setRequestLocale(locale);
   const dtc = getDTCByCode(code);
   const lang = dtcLang(locale);
   const t = await getTranslations({ locale, namespace: "codes" });
@@ -85,6 +86,7 @@ export async function generateMetadata({
 
 export default async function CodePage({ params }: CodePageProps) {
   const { locale, code } = await params;
+  setRequestLocale(locale);
   const dtc = getDTCByCode(code);
 
   if (!dtc) {

@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
@@ -18,12 +19,14 @@ const TXT: Record<Lang, { title: string; desc: string; h1: string; intro: string
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = TXT[L(locale)];
   return generatePageMetadata({ title: t.title, description: t.desc, locale, path: "symptomes" });
 }
 
 export default async function SymptomesPage({ params }: Props) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const l = L(locale);
   const t = TXT[l];
   const groups = SYMPTOM_GROUPS.map((g) => ({ g, codes: codesForGroup(g) })).filter((x) => x.codes.length > 0);

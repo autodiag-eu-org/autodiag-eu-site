@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { generatePageMetadata } from "@/lib/seo";
 import EconomiesClient from "./EconomiesClient";
 
@@ -11,6 +11,7 @@ export async function generateMetadata({
   params,
 }: EconomiesPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "savings" });
   return generatePageMetadata({
     title: t("metaTitle"),
@@ -20,7 +21,9 @@ export async function generateMetadata({
   });
 }
 
-export default async function EconomiesPage() {
+export default async function EconomiesPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations("savings");
 
   return (

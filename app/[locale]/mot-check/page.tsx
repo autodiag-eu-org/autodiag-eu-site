@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { APP_PUBLISHED, downloadUrl } from '@/lib/links';
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
@@ -14,6 +15,7 @@ export async function generateMetadata({
   params,
 }: MOTPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   return generatePageMetadata({
     title: "MOT Preparation Checklist — Free MOT Check Guide 2026",
     description:
@@ -25,6 +27,7 @@ export async function generateMetadata({
 
 export default async function MOTCheckPage({ params }: MOTPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
   if (locale !== "en") {
     redirect(lp(locale, `/controle-technique`));

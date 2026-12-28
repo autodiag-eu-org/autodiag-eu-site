@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo";
 import { uiLang, type UiLang } from "@/lib/ui-text";
@@ -42,12 +43,14 @@ const TEXT: Record<UiLang, { title: string; description: string; h1: [string, st
 
 export async function generateMetadata({ params }: CTPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const { title, description } = TEXT[uiLang(locale)];
   return generatePageMetadata({ title, description, locale, path: "controle-technique" });
 }
 
 export default async function ControleTechniquePage({ params }: CTPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const text = TEXT[uiLang(locale)];
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">

@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo";
 import { LegalText } from "@/components/legal/LegalText";
@@ -11,6 +12,7 @@ export async function generateMetadata({
   params,
 }: ConfidentialitePageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const own = legalContent("confidentialite", locale);
   if (own)
     return generatePageMetadata({ title: own.metaTitle, description: own.description, locale, path: "confidentialite" });
@@ -31,6 +33,7 @@ export default async function ConfidentialitePage({
   params,
 }: ConfidentialitePageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const own = legalContent("confidentialite", locale);
   if (own) return <LegalText content={own} />;
 

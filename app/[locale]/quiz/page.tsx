@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo";
 import { uiLang, type UiLang } from "@/lib/ui-text";
@@ -42,12 +43,14 @@ const TEXT: Record<UiLang, { title: string; description: string; h1: [string, st
 
 export async function generateMetadata({ params }: QuizPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const { title, description } = TEXT[uiLang(locale)];
   return generatePageMetadata({ title, description, locale, path: "quiz" });
 }
 
 export default async function QuizPage({ params }: QuizPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const text = TEXT[uiLang(locale)];
   return (
     <div className="mx-auto max-w-3xl overflow-x-clip px-4 py-12 sm:px-6 lg:px-8">

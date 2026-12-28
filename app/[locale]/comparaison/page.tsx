@@ -1,7 +1,8 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { downloadUrl } from '@/lib/links';
-import { getLocale, getTranslations } from 'next-intl/server';
+import { getTranslations } from 'next-intl/server';
 import { generatePageMetadata } from '@/lib/seo';
 
 interface ComparaisonPageProps {
@@ -12,6 +13,7 @@ export async function generateMetadata({
   params,
 }: ComparaisonPageProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'comparison' });
   return {
     ...generatePageMetadata({
@@ -121,8 +123,9 @@ function CardIcon({ type }: { type: typeof UNIQUE_ICON_KEYS[number] }) {
   }
 }
 
-export default async function ComparaisonPage() {
-  const locale = await getLocale();
+export default async function ComparaisonPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations('comparison');
 
   return (

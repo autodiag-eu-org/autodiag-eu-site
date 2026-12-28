@@ -2,7 +2,8 @@ import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { routing } from "@/lib/i18n";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
 import ScrollToTop from "@/components/shared/ScrollToTop";
@@ -18,10 +19,19 @@ interface LocaleLayoutProps {
   params: Promise<{ locale: string }>;
 }
 
+/**
+ * Pages préparées d'avance (29/12/2026). Sans cette liste et sans setRequestLocale (ici et dans chaque page),
+ * next-intl lit l'en-tête de la requête et chaque page est recalculée à chaque visite.
+ */
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export async function generateMetadata({
   params,
 }: LocaleLayoutProps): Promise<Metadata> {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "seo" });
 
   const ogImage = `${SITE_URL}/api/og?title=${encodeURIComponent(
@@ -75,6 +85,7 @@ export default async function LocaleLayout({
   params,
 }: LocaleLayoutProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const messages = await getMessages();
   const organizationSchema = buildOrganizationSchema(locale);
 
